@@ -12785,6 +12785,60 @@
         ],
         "eligibility": "People without a regular primary-care provider who face barriers to accessing care; an OHIP card is not required. The operator excludes people with a current provider, post-secondary/international students without local care, and people who do not face access barriers. Call for eligibility questions."
       }
+    },
+    {
+      "id": "c255",
+      "name": "Monark Medical",
+      "community": "Cambridge",
+      "address": "1150 Franklin Boulevard, Cambridge, ON N1R 7J2",
+      "clinic_type": "MD",
+      "care_model": "ongoing",
+      "care_model_basis": "Clinic homepage describes a group practice with primary care providers; family-doctor inquiry page is distinct from ordinary appointment booking.",
+      "care_model_source": "https://www.monarkmedical.com/",
+      "status": "unknown",
+      "intake_detail": "Monark’s website offers a family-doctor inquiry form and says staff will call back with more information. Current enrolment and waitlist status are not confirmed. Call 519-620-7044 for details. This is not a walk-in listing.",
+      "phone": "519-620-7044",
+      "providers": "Family medicine group; accepting clinicians not confirmed",
+      "evidence_url": "https://www.monarkmedical.com/new-patients-intake-form",
+      "clinic_url": "https://www.monarkmedical.com/",
+      "source_published": "",
+      "last_reviewed": "2026-11-29",
+      "location_quality": "Region of Waterloo civic address point; not a suite or entrance.",
+      "community_distance_km": 68.41,
+      "latitude": 43.400018220233065,
+      "longitude": -80.30542994587087,
+      "coordinate_source": "https://services.arcgis.com/ExP11I9o3OS7Krz9/ArcGIS/rest/services/Address/FeatureServer/0",
+      "coordinate_checked_on": "2026-11-28",
+      "coordinate_quality": "Address-matched Region of Waterloo building point; OBJECTID 150455.",
+      "notes": "Inquiry only. The external form requests personal and health information; the directory does not collect or transmit it.",
+      "review_basis": "The clinic’s current family-doctor inquiry page offers a callback with more information. An older indexed copy advertised acceptance; the current readable page does not establish active enrolment, a waitlist or a named accepting clinician. No outreach or form submission.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://www.monarkmedical.com/contact-us",
+      "address_verified_on": "2026-11-29",
+      "address_verification_scope": "Clinic contact page confirms civic address, postal code and phone. No entrance or suite inferred.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "uncertainty_reason": "no_current_statement",
+      "uncertainty_label": "Inquiry only; current enrolment unconfirmed",
+      "intake_verification": {
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location",
+        "reviewed_on": "2026-11-29",
+        "method": "public_webpage_review",
+        "source_url": "https://www.monarkmedical.com/new-patients-intake-form",
+        "finding": "The clinic’s current family-doctor inquiry page offers a callback with more information. An older indexed copy advertised acceptance; the current readable page does not establish active enrolment, a waitlist or a named accepting clinician. No outreach or form submission.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "online_review": {
+        "reviewed_on": "2026-11-29",
+        "finding": "The clinic’s current family-doctor inquiry page offers a callback with more information. An older indexed copy advertised acceptance; the current readable page does not establish active enrolment, a waitlist or a named accepting clinician. No outreach or form submission.",
+        "sources": [
+          "https://www.monarkmedical.com/new-patients-intake-form",
+          "https://www.monarkmedical.com/",
+          "https://www.monarkmedical.com/contact-us"
+        ]
+      }
     }
   ]
 }
