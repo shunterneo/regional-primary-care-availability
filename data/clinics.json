@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-11-28",
+  "data_as_of": "2026-11-29",
   "clinics": [
     {
       "id": "c001",
@@ -1147,7 +1147,7 @@
       "clinic_url": "https://www.sherifmikhail.ca/",
       "source_published": "",
       "last_reviewed": "2026-11-18",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c100; 67.14 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "community_distance_km": 64.4,
       "notes": "",
       "review_basis": "Current published sources reviewed November 18, 2026; original evidence tier retained. No telephone confirmation or guaranteed enrolment.",
@@ -1177,7 +1177,12 @@
           "https://www.doctors4cambridge.com/contact.htm",
           "https://www.sherifmikhail.ca/"
         ]
-      }
+      },
+      "latitude": 43.390471,
+      "longitude": -80.313995,
+      "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c023",
@@ -2313,7 +2318,7 @@
       "clinic_url": "https://www.oldsouthfho.ca/doctor-profile-1-5-1",
       "source_published": "",
       "last_reviewed": "2026-11-12",
-      "location_quality": "Future office street address and suite verified; map remains community-level.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c008; 47.20 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "community_distance_km": 44.6,
       "notes": "The January 2027 date describes the practice opening, not the start of waitlist registration. CPSO hospital business address does not negate the FHO’s explicit future office address. Current intake instructions provide an email/waitlist route, not a practice phone. An older university mobile or hospital switchboard is not substituted.",
       "review_basis": "Clinic-owned public page reviewed online on 2026-11-12; no telephone contact; application does not guarantee enrolment.",
@@ -2349,7 +2354,12 @@
           "https://www.oldsouthfho.ca/doctor-profile-1-5-1",
           "https://www.oldsouthfho.ca/new-patients"
         ]
-      }
+      },
+      "latitude": 42.9671305,
+      "longitude": -81.2855056,
+      "coordinate_source": "https://www.openstreetmap.org/node/1993164397",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c048",
@@ -7234,7 +7244,7 @@
       "address_verification_source": "https://advancedpracticefho.com/contact-us",
       "address_verified_on": "2026-11-18",
       "address_verification_scope": "FHO contact page confirms Unit 221 and same office phone; intake not rechecked in this address-only review.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c064; 46.15 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "community_distance_km": 44.6,
       "notes": "",
       "auto_updates_enabled": false,
@@ -7249,7 +7259,12 @@
         "finding": "Physician’s own site invites applications for long-term family medicine at 230 Victoria Street. Spaces are limited; the office must confirm acceptance. An application does not establish a physician–patient relationship.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
-      }
+      },
+      "latitude": 43.00447,
+      "longitude": -81.256931,
+      "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c146",
@@ -7372,7 +7387,7 @@
       "address_verification_source": "https://advancedpracticefho.com/contact-us",
       "address_verified_on": "2026-11-18",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c235; 45.61 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "community_distance_km": 44.6,
       "notes": "",
       "auto_updates_enabled": false,
@@ -7398,7 +7413,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=97631"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=97631",
+      "latitude": 42.9963312,
+      "longitude": -81.2538212,
+      "coordinate_source": "https://www.openstreetmap.org/way/188285694",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c149",
@@ -9426,7 +9446,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c009; 40.24 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -9448,7 +9468,12 @@
         ]
       },
       "uncertainty_reason": "scope_unclear",
-      "uncertainty_label": "Application or program scope unclear"
+      "uncertainty_label": "Application or program scope unclear",
+      "latitude": 42.7642748,
+      "longitude": -81.1964396,
+      "coordinate_source": "https://www.openstreetmap.org/way/196174893",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c191",
@@ -10177,7 +10202,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published office address; not entrance or suite-coordinate confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c113; 67.31 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
@@ -10196,7 +10221,12 @@
           "https://healthycaledonia.ca/about",
           "https://healthycaledonia.ca/contact"
         ]
-      }
+      },
+      "latitude": 43.0796473,
+      "longitude": -79.9489812,
+      "coordinate_source": "https://www.openstreetmap.org/node/836851104",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c207",
@@ -10331,7 +10361,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c125; 43.12 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -10353,7 +10383,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=77325"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=77325",
+      "latitude": 42.7878033,
+      "longitude": -80.2047385,
+      "coordinate_source": "https://www.openstreetmap.org/way/67468439",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c210",
@@ -10688,7 +10723,7 @@
       "notes": "Address conflict in site template: 350 Conestoga Boulevard appears elsewhere, despite primary contact listing 460 Hespeler Road Unit 103.",
       "source_published": "",
       "review_basis": "Official clinic home/contact reviewed online 2026-11-15; no telephone verification.",
-      "location_quality": "Official primary contact lists 460 Hespeler Road Unit 103; template contains alternative address; exact building coordinate not verified.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c055; 67.34 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "confidence": "Moderate: intake clear, site address/contact conflict.",
       "address_conflict": true,
       "last_reviewed": "2026-11-15",
@@ -10724,7 +10759,12 @@
         "sources": [
           "https://460hespelermedicalcentre.ca/"
         ]
-      }
+      },
+      "latitude": 43.396884,
+      "longitude": -80.324669,
+      "coordinate_source": "https://www.openstreetmap.org/node/4035136814",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c217",
@@ -10745,7 +10785,7 @@
       "notes": "Shares clinic building with existing c025 Shepherd Medical Centre — Dr. Hisham Ghali; unique provider opportunity, not new physical location.",
       "source_published": "",
       "review_basis": "Physician-owned page inspected online 2026-11-15; no phone confirmation.",
-      "location_quality": "Physician-site verified clinic street address; exact coordinate not verified.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c025; 65.29 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "confidence": "High provider-specific published waitlist.",
       "last_reviewed": "2026-11-15",
       "intake_reviewed_on": "2026-11-15",
@@ -10763,7 +10803,12 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": null
+      "community_distance_km": null,
+      "latitude": 43.37324,
+      "longitude": -80.318774,
+      "coordinate_source": "https://www.openstreetmap.org/node/4035137020",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c218",
@@ -10783,7 +10828,7 @@
       "notes": "Distinct Suite 205 in same Boardwalk building as other practices; don't merge with other suites.",
       "source_published": "",
       "review_basis": "Official practice new-patient and relocation pages inspected online 2026-11-15.",
-      "location_quality": "Official clinic suite verified; building coordinate not independently verified.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c104; 65.12 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "confidence": "High first-party non-acceptance.",
       "last_reviewed": "2026-11-15",
       "intake_reviewed_on": "2026-11-15",
@@ -10801,7 +10846,12 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": null
+      "community_distance_km": null,
+      "latitude": 43.4399269,
+      "longitude": -80.566129,
+      "coordinate_source": "https://www.openstreetmap.org/way/835426819",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c219",
@@ -10821,7 +10871,7 @@
       "notes": "Separate Suite 408; not a duplicate of Boardwalk Family Care Suite 205.",
       "source_published": "",
       "review_basis": "Official clinic capacity page inspected online 2026-11-15.",
-      "location_quality": "Official clinic suite verified; precise coordinate not independently verified.",
+      "location_quality": "Published clinic address matched to the same civic-address point already documented for c104; 65.12 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "confidence": "High first-party non-acceptance.",
       "last_reviewed": "2026-11-15",
       "intake_reviewed_on": "2026-11-15",
@@ -10839,7 +10889,12 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": null
+      "community_distance_km": null,
+      "latitude": 43.4399269,
+      "longitude": -80.566129,
+      "coordinate_source": "https://www.openstreetmap.org/way/835426819",
+      "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
+      "coordinate_reviewed_on": "2026-11-29"
     },
     {
       "id": "c220",
