@@ -157,10 +157,13 @@ assert(html.includes('Explore directory service listings'));
 // Independent episodic and ongoing-care evidence remains visible, searchable and exportable.
 ids.downloadScope.value='all';
 const mixed=f.exportRows().find(c=>c.care_model==='both');assert(mixed);
-const saved={walk:mixed.walk_in_review,ongoing:mixed.ongoing_care_review,status:mixed.display_status};
+const saved={walk:mixed.walk_in_review,ongoing:mixed.ongoing_care_review,status:mixed.display_status,expiry:mixed.display_expires_on};
 mixed.walk_in_review={status:'advertised',reviewed_on:'2026-11-18',finding:'Fixture: walk-in visits published; not live capacity.',eligibility:'Fixture eligibility is limited to adults.',sources:['https://example.org/walk-in']};
 mixed.ongoing_care_review={reviewed_on:'2026-11-18',finding:'Fixture: separate ongoing-care evidence.',sources:['https://example.org/family-care']};
 mixed.display_status='not_accepting';
+// Isolate this fresh service-label fixture from the intentionally expired rows above.
+// The earlier tests still exercise actual expiry and export fail-closed behavior.
+mixed.display_expires_on='2999-01-01';
 f.setFilter('status',['not_accepting']);
 const getMixed=()=>ids.results.children.find(c=>c.innerText.includes(mixed.name));
 let card=getMixed();assert(card);assert(card.innerText.includes('Walk-in service advertised (check access)'));assert(card.innerText.includes('Family-practice intake: Not accepting'));
@@ -175,7 +178,7 @@ assert(getMixed().children.find(c=>c.className==='pills').children[0].innerText.
 mixed.walk_in_review={status:'advertised',reviewed_on:'2026-11-18',finding:'Fixture: walk-in visits published; not live capacity.',eligibility:'Fixture eligibility is limited to adults.',sources:['https://example.org/walk-in']};
 const csv=f.csvBytes([mixed]);assert(csv.includes('Family-practice intake: Not accepting'));assert(csv.includes('Walk-in service advertised'));assert(csv.includes('https://example.org/walk-in'));assert(csv.includes('https://example.org/family-care'));assert(csv.includes('Incomplete walk-in inventory'));
 for(const text of [f.pdfBytes([mixed]),new TextDecoder().decode(f.docxBytes([mixed]))]){assert(text.includes('Family-practice intake:'));assert(text.includes('Walk-in evidence reviewed:'));assert(text.includes('Fixture eligibility'));assert(text.includes('https://example.org/walk-in'));assert(text.includes('https://example.org/family-care'))}
-Object.assign(mixed,{walk_in_review:saved.walk,ongoing_care_review:saved.ongoing,display_status:saved.status});
+Object.assign(mixed,{walk_in_review:saved.walk,ongoing_care_review:saved.ongoing,display_status:saved.status,display_expires_on:saved.expiry});
 ids.reset.handlers.click();ids.reset.handlers.click();assert.equal(f.chosen.town.length,0);assert.equal(f.chosen.status.length,0);assert.equal(ids.search.value,'');assert.equal(ids.results.children.filter(c=>c.className==='item').length,N);
 ids.mapMode.handlers.change({target:{value:'clinics'}});assert(ids.map.children.some(c=>c.tag==='g'));ids.mapMode.handlers.change({target:{value:'towns'}});
 console.log('PASS: single search includes unverified care; no hidden legacy controls; independent service evidence, search, attachment filter, repeated reset and all exports preserved');
