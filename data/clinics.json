@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-11-29",
+  "data_as_of": "2026-11-30",
   "clinics": [
     {
       "id": "c001",
@@ -3256,7 +3256,7 @@
       "clinic_url": "https://londonfht.ca/family-physicians/",
       "source_published": "",
       "last_reviewed": "2026-11-27",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
+      "location_quality": "Public business address point for the same 1205 Oxford Street West building; London FHT and Healthline confirm the clinical civic address. Not the clinic entrance.",
       "community_distance_km": 44.6,
       "notes": "",
       "review_basis": "FAQ says other physicians not accepting and no waitlist; August announcement names only Beaverbrook and Stoney Creek. Public-source review only; no telephone confirmation.",
@@ -3289,7 +3289,14 @@
           "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/"
         ]
       },
-      "intake_reviewed_on": "2026-11-27"
+      "intake_reviewed_on": "2026-11-27",
+      "latitude": 42.9765267,
+      "longitude": -81.3228982,
+      "coordinate_source": "https://opengovca.com/place/ChIJtzWr_GvwLogRrJxtkqXl6xs",
+      "coordinate_checked_on": "2026-11-30",
+      "coordinate_quality": "Public business address point for the same 1205 Oxford Street West building; London FHT and Healthline confirm the clinical civic address. Not the clinic entrance.",
+      "clinic_distance_km": 50.4,
+      "coordinate_corroboration_source": "https://www.southwesthealthline.ca/displayService.aspx?id=221502"
     },
     {
       "id": "c066",
@@ -3519,7 +3526,7 @@
       "clinic_url": "https://www.westlondonfhc.com/",
       "source_published": "",
       "last_reviewed": "2026-11-12",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
+      "location_quality": "Address-matched Westmount Shopping Centre building point, corroborated by 211 suite 200 listing; not a suite entrance.",
       "community_distance_km": 44.6,
       "notes": "",
       "review_basis": "Clinic-owned intake page and linked registration route reviewed November 12, 2026. No telephone contact; no guaranteed enrolment.",
@@ -3548,7 +3555,14 @@
         "sources": [
           "https://www.westlondonfhc.com/faqs"
         ]
-      }
+      },
+      "latitude": 42.94825,
+      "longitude": -81.29235,
+      "coordinate_source": "https://mapcarta.com/W122862196",
+      "coordinate_checked_on": "2026-11-30",
+      "coordinate_quality": "Address-matched Westmount Shopping Centre building point, corroborated by 211 suite 200 listing; not a suite entrance.",
+      "clinic_distance_km": 47.29,
+      "coordinate_corroboration_source": "https://211ontario.ca/service/97758089/thames-valley-family-health-team-london-west-london-family-health-clinic/"
     },
     {
       "id": "c071",
@@ -3564,7 +3578,7 @@
       "clinic_url": "https://www.westmountfamilyphysicians.ca/",
       "source_published": "",
       "last_reviewed": "2026-11-12",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
+      "location_quality": "Address-matched Westmount Shopping Centre building point, corroborated by Ontario Health atHome suite 254 listing; not a suite entrance.",
       "community_distance_km": 44.6,
       "notes": "",
       "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
@@ -3588,7 +3602,14 @@
       "address_verified_on": "2026-11-11",
       "address_verification_scope": "Public office address independently cross-checked; intake not inferred",
       "phone_note": "Clinic main number shown in its own FAQ.",
-      "auto_updates_enabled": false
+      "auto_updates_enabled": false,
+      "latitude": 42.94825,
+      "longitude": -81.29235,
+      "coordinate_source": "https://mapcarta.com/W122862196",
+      "coordinate_checked_on": "2026-11-30",
+      "coordinate_quality": "Address-matched Westmount Shopping Centre building point, corroborated by Ontario Health atHome suite 254 listing; not a suite entrance.",
+      "clinic_distance_km": 47.29,
+      "coordinate_corroboration_source": "https://www.southwesthealthline.ca/displayservice.aspx?id=159420"
     },
     {
       "id": "c072",
@@ -4201,7 +4222,7 @@
       "clinic_url": "https://sfht.on.ca/contact-us/",
       "source_published": "",
       "last_reviewed": "2026-11-11",
-      "location_quality": "Street address independently compared with current public source; map marker remains community-centre estimate",
+      "location_quality": "211 map link (43.36772000,-80.96130000) for 444 Douro Street Suite 202. Building/address point, not a suite entrance.",
       "community_distance_km": 59.9,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
@@ -4233,7 +4254,14 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 43.36772,
+      "longitude": -80.9613,
+      "coordinate_source": "https://211ontario.ca/service/71108681/stratford-family-health-team-stratford-family-health-team/",
+      "coordinate_checked_on": "2026-11-30",
+      "coordinate_quality": "211 map link (43.36772000,-80.96130000) for 444 Douro Street Suite 202. Building/address point, not a suite entrance.",
+      "clinic_distance_km": 59.1,
+      "coordinate_corroboration_source": "https://211ontario.ca/service/71108681/stratford-family-health-team-stratford-family-health-team/"
     },
     {
       "id": "c085",
@@ -4352,7 +4380,7 @@
       "clinic_url": "https://thamesvalleyfht.ca/locations/strathroy-family-health-organization/",
       "source_published": "",
       "last_reviewed": "2026-11-11",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
+      "location_quality": "Named West Middlesex Health Centre OSM building point at 278 Metcalfe Street; Healthline confirms West street designation. Not an entrance. Near radius boundary but building point is within 75 km.",
       "community_distance_km": 73.8,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
@@ -4383,7 +4411,14 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 42.95039,
+      "longitude": -81.62902,
+      "coordinate_source": "https://mapcarta.com/fr/W1564276049",
+      "coordinate_checked_on": "2026-11-30",
+      "coordinate_quality": "Named West Middlesex Health Centre OSM building point at 278 Metcalfe Street; Healthline confirms West street designation. Not an entrance. Near radius boundary but building point is within 75 km.",
+      "clinic_distance_km": 74.41,
+      "coordinate_corroboration_source": "https://www.southwesthealthline.ca/displayService.aspx?id=132265"
     },
     {
       "id": "c088",
@@ -12837,6 +12872,146 @@
           "https://www.monarkmedical.com/new-patients-intake-form",
           "https://www.monarkmedical.com/",
           "https://www.monarkmedical.com/contact-us"
+        ]
+      }
+    },
+    {
+      "id": "c256",
+      "name": "Ottawa and River Medical Centre",
+      "community": "Kitchener",
+      "address": "1020 Ottawa Street North, Unit 109, Kitchener, ON N2A 3Z3",
+      "clinic_type": "MD",
+      "latitude": 43.4523064,
+      "longitude": -80.4435323,
+      "coordinate_source": "https://waterloo.211centralsouth.ca/detail/92838494/",
+      "coordinate_checked_on": "2026-11-30",
+      "coordinate_quality": "211 map point (43.45230640,-80.44353230) for the same civic address, corroborated by Mapcarta River Run Shopping Centre; 211 lists Unit 110, clinic lists Unit 109. Building-level point; not a suite entrance.",
+      "location_quality": "211 map point (43.45230640,-80.44353230) for the same civic address, corroborated by Mapcarta River Run Shopping Centre; 211 lists Unit 110, clinic lists Unit 109. Building-level point; not a suite entrance.",
+      "community_distance_km": 69.07,
+      "clinic_url": "https://ottawariverclinic.com/",
+      "phone": "647-360-2218",
+      "providers": "Dr. Obiora Nelson Okonkwo, Dr. Adesola Ajiboye, Dr. Fouad Majeed",
+      "source_published": "",
+      "last_reviewed": "2026-11-30",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://ottawariverclinic.com/contact-us/",
+      "address_verified_on": "2026-11-30",
+      "address_verification_scope": "Published public clinic address; map coordinate is a building/address point, not an entrance.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "care_model": "both",
+      "care_model_basis": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated.",
+      "care_model_source": "https://ottawariverclinic.com/",
+      "status": "accepting",
+      "intake_detail": "Drs. Okonkwo, Ajiboye and Majeed are advertised as accepting family-practice patients. Select Book your family practice appointment on the clinic booking page or call 647-360-2218. Confirm suite when arranging care. No guaranteed enrolment; specific eligibility not stated.",
+      "application_url": "https://ottawariverclinic.com/booking/",
+      "evidence_url": "https://ottawariverclinic.com/",
+      "notes": "Clinic's current homepage/contact page list Unit 109; 211 (March 23, 2026) and Healthline (May 11, 2026) list Unit 110 and document walk-in only. Same phone, website and civic address; do not duplicate. Confirm suite with clinic. No clinic contact or form submission. CPSO registration not independently confirmed in this review.",
+      "review_basis": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated. Suite discrepancy documented separately; no intake conflict established.",
+      "confidence": "High for clinic-published named ongoing-care application; roster capacity, suite and registration details require confirmation.",
+      "intake_verification": {
+        "tier": "clinic_first_party",
+        "scope": "named_clinician",
+        "reviewed_on": "2026-11-30",
+        "method": "public_webpage_review",
+        "source_url": "https://ottawariverclinic.com/",
+        "finding": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-11-30",
+        "finding": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated.",
+        "sources": [
+          "https://ottawariverclinic.com/",
+          "https://ottawariverclinic.com/booking/"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-11-30",
+        "finding": "Separate walk-in appointment option published. No live slot or current hours independently checked.",
+        "sources": [
+          "https://ottawariverclinic.com/booking/",
+          "https://www.wwhealthline.ca/displayService.aspx?id=221696"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-11-30",
+        "finding": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated. Unit 109 versus 110 discrepancy remains.",
+        "sources": [
+          "https://ottawariverclinic.com/",
+          "https://ottawariverclinic.com/booking/",
+          "https://ottawariverclinic.com/contact-us/",
+          "https://waterloo.211centralsouth.ca/detail/92838494/",
+          "https://www.wwhealthline.ca/displayService.aspx?id=221696",
+          "https://mapcarta.com/W144058437"
+        ]
+      }
+    },
+    {
+      "id": "c257",
+      "name": "Quickcare Medical Clinic — Waterloo",
+      "community": "Waterloo",
+      "address": "725 Bridge Street West, Unit 202, Waterloo, ON N2V 2H1",
+      "clinic_type": "MD",
+      "latitude": 43.511266,
+      "longitude": -80.52211,
+      "coordinate_source": "https://waterloo.211centralsouth.ca/detail/94864430/",
+      "coordinate_checked_on": "2026-11-30",
+      "coordinate_quality": "211 map link (43.51126600,-80.52211000) for exact civic address and unit; building/address point, not a suite entrance.",
+      "location_quality": "211 map link (43.51126600,-80.52211000) for exact civic address and unit; building/address point, not a suite entrance.",
+      "community_distance_km": 73.62,
+      "clinic_url": "https://quickcarewalkinclinic.com/",
+      "phone": "519-340-2164",
+      "providers": "Dr. Sonika Kainth named on current homepage; earlier sources name Dr. Nnamdi Orazulike (current role unconfirmed)",
+      "source_published": "",
+      "last_reviewed": "2026-11-30",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://quickcarewalkinclinic.com/contact-us/",
+      "address_verified_on": "2026-11-30",
+      "address_verification_scope": "Published public clinic address; map coordinate is a building/address point, not an entrance.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "care_model": "ongoing",
+      "care_model_basis": "Clinic homepage identifies family practice and follow-up; walk-in provision conflicts across sources and is not treated as confirmed.",
+      "care_model_source": "https://quickcarewalkinclinic.com/",
+      "status": "unknown",
+      "intake_detail": "Current new-patient attachment unconfirmed. Call 519-340-2164 to clarify family-practice intake and office operation; appointment booking is not proof of enrolment.",
+      "evidence_url": "https://quickcarewalkinclinic.com/",
+      "notes": "211 June 24, 2025 describes walk-in only; a third-party listing says walk-in ended November 17, 2025; current homepage advertises follow-up and walk-in appointments and displays all days closed. Contact page lists hours. Do not publish historical acceptance or confirmed closure; verify before referral.",
+      "review_basis": "Current clinic homepage identifies family practice and follow-up appointments with Dr. Sonika Kainth but does not explicitly offer new ongoing-care enrolment. Older third-party listings name Dr. Orazulike and advertise intake; current clinic wording does not confirm that claim. Current homepage lists all days closed, while contact page lists operating hours; current operation and walk-in scope require confirmation.",
+      "confidence": "High for documented clinic address; low for current clinician capacity, walk-in operation and hours.",
+      "uncertainty_reason": "no_current_statement",
+      "uncertainty_label": "Current intake and operation require confirmation",
+      "intake_verification": {
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location",
+        "reviewed_on": "2026-11-30",
+        "method": "public_webpage_review",
+        "source_url": "https://quickcarewalkinclinic.com/",
+        "finding": "Current clinic homepage identifies family practice and follow-up appointments with Dr. Sonika Kainth but does not explicitly offer new ongoing-care enrolment. Older third-party listings name Dr. Orazulike and advertise intake; current clinic wording does not confirm that claim. Current homepage lists all days closed, while contact page lists operating hours; current operation and walk-in scope require confirmation.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "walk_in_review": {
+        "status": "uncertain",
+        "reviewed_on": "2026-11-30",
+        "finding": "Current clinic wording and historic discontinuation notice disagree; do not assume walk-in access.",
+        "sources": [
+          "https://quickcarewalkinclinic.com/",
+          "https://www.walkinclinicca.com/quickcare-walk-in-clinic-and-family-practice/",
+          "https://waterloo.211centralsouth.ca/detail/94864430/"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-11-30",
+        "finding": "Current clinic homepage identifies family practice and follow-up appointments with Dr. Sonika Kainth but does not explicitly offer new ongoing-care enrolment. Older third-party listings name Dr. Orazulike and advertise intake; current clinic wording does not confirm that claim. Current homepage lists all days closed, while contact page lists operating hours; current operation and walk-in scope require confirmation.",
+        "sources": [
+          "https://quickcarewalkinclinic.com/",
+          "https://quickcarewalkinclinic.com/contact-us/",
+          "https://waterloo.211centralsouth.ca/detail/94864430/",
+          "https://www.walkinclinicca.com/quickcare-walk-in-clinic-and-family-practice/"
         ]
       }
     }
