@@ -60,28 +60,28 @@
       "community": "Brantford",
       "address": "207 Greenwich Street",
       "clinic_type": "MD",
-      "status": "accepting",
-      "intake_detail": "Clinic advertises family-practice registration, but its linked registration form shows conflicting address and phone details. Call the published main number, 519-751-8843, to confirm the correct registration route before sending personal information. Registration does not guarantee enrolment.",
+      "status": "unknown",
+      "intake_detail": "The clinic advertises family-practice registration, but its linked intake page gives a conflicting Cambridge-associated street address and telephone number in the form area, and the same link serves both walk-in and family registration. Current location-specific application route is unconfirmed. Call the clinic's published Brantford number (519-751-8843) before sending any personal information. This is not a finding of closure.",
       "phone": "519-751-8843",
       "providers": "",
       "evidence_url": "https://greenwichmedical.ca/appointment",
       "clinic_url": "https://greenwichmedical.ca/appointment",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-11-30",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 48.1,
       "notes": "Online review November 12, 2026: the appointment page and registration-page header identify 207 Greenwich Street, Brantford and 519-751-8843. The linked registration form instead displays 140 Hespeler Rd F, Brantford, ON NIR 3H2 and 519-267-5030; its phone link targets 905-876-5088. The form requests health-card information. These conflicting details do not establish where submissions go. Confirm the route with the clinic before submitting; no personal information was entered during review.",
-      "review_basis": "Clinic-owned appointment and linked registration pages reviewed online November 12, 2026, including the rendered form. NOT telephone-confirmed; advertised application is NOT guaranteed attachment. Conflicting form identity requires confirmation before use.",
+      "review_basis": "November 30 public appointment and registration pages independently reviewed; prior location/form identity discrepancy persists. Do not promote the form or green status until clarified. No submission, patient data or telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://greenwichmedical.ca/appointment",
       "intake_verification": {
-        "tier": "clinic_first_party",
-        "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified",
+        "reviewed_on": "2026-11-30",
         "method": "public_webpage_review",
         "source_url": "https://greenwichmedical.ca/appointment",
-        "finding": "Own appointment page advertises family-practice registration. Linked registration form has conflicting address and phone details; preserve the advertised invitation but require route confirmation before personal information is submitted.",
+        "finding": "The clinic advertises family-practice registration, but its linked intake page gives a conflicting Cambridge-associated street address and telephone number in the form area, and the same link serves both walk-in and family registration. Current location-specific application route is unconfirmed. Call the clinic's published Brantford number (519-751-8843) before sending any personal information. This is not a finding of closure.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -98,12 +98,14 @@
       "coordinate_reviewed_on": "2026-11-12",
       "auto_updates_enabled": false,
       "application_route_review": {
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-11-30",
         "source_url": "https://greenwichmedical.ca/registration/",
         "status": "conflicting_identity_details",
-        "method": "rendered_public_page_review",
-        "finding": "Form address and phone differ from the clinic header; no submission or telephone confirmation. Direct application link is not promoted."
-      }
+        "method": "public_webpage_review",
+        "finding": "The form area displays a conflicting Cambridge-associated address and telephone number; family and walk-in buttons share the same link. Verify with clinic by telephone before sending personal information."
+      },
+      "intake_reviewed_on": "2026-11-30",
+      "intake_conflict": true
     },
     {
       "id": "c003",
@@ -112,27 +114,27 @@
       "address": "140 Hespeler Road, Unit F",
       "clinic_type": "MD",
       "status": "accepting",
-      "intake_detail": "Family practice advertises new-patient registration; clinic intake and physician availability to reconfirm.",
+      "intake_detail": "The clinic's Cambridge registration page explicitly invites applications for continuing family practice and separately describes walk-in care. The published address and phone identify this Cambridge location. Call 519-267-5030 to confirm the current registration route and capacity before submitting any sensitive information; registration does not guarantee attachment.",
       "phone": "519-267-5030",
       "providers": "",
       "evidence_url": "https://emeraldcaremax.ca/registration/",
       "clinic_url": "https://emeraldcaremax.ca/registration/",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-11-30",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "Public clinic/program-specific application page reviewed November 11, 2026. NOT telephone-confirmed; registration is NOT guaranteed attachment.",
+      "review_basis": "November 30 original clinic registration page reviewed, with matching Cambridge address and telephone. No dated intake announcement or telephone confirmation.",
       "care_model": "both",
       "care_model_basis": "Official clinic: separate family-practice registration and walk-in service.",
       "care_model_source": "https://emeraldcaremax.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-11-30",
         "method": "public_webpage_review",
         "source_url": "https://emeraldcaremax.ca/registration/",
-        "finding": "Own registration page separately describes family-practice and walk-in forms.",
+        "finding": "The clinic's Cambridge registration page explicitly invites applications for continuing family practice and separately describes walk-in care. The published address and phone identify this Cambridge location. Call 519-267-5030 to confirm the current registration route and capacity before submitting any sensitive information; registration does not guarantee attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -163,7 +165,8 @@
           "https://emeraldcaremax.ca/",
           "https://emeraldcaremax.ca/registration/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-11-30"
     },
     {
       "id": "c004",
@@ -1234,27 +1237,27 @@
       "address": "525 Saginaw Parkway, Unit A2",
       "clinic_type": "MD",
       "status": "accepting",
-      "intake_detail": "Clinic homepage advertises a downloadable new-patient family-practice registration form. The form provides submission instructions and requires a meet-and-greet before registration; it does not guarantee enrolment or identify the available physician.",
+      "intake_detail": "Clinic homepage links a downloadable new-patient intake form for ongoing family practice. The blank form explicitly requires an initial meet-and-greet before enrolment. Call 226-666-0345 to confirm capacity and a secure submission route before sharing any medical information. No guarantee of attachment or a named available physician.",
       "phone": "226-666-0345",
       "providers": "Dr Sunil Bhatia",
       "evidence_url": "https://www.saginawmedicalcentre.com/home",
       "clinic_url": "https://www.saginawmedicalcentre.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-11-30",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "Clinic-owned intake page and linked registration route reviewed November 12, 2026. No telephone contact; no guaranteed enrolment.",
+      "review_basis": "November 30 official clinic homepage and linked two-page blank intake form independently reviewed; no intake publication date or telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.doctors4cambridge.com/contact.htm",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-11-30",
         "method": "public_webpage_review",
         "source_url": "https://www.saginawmedicalcentre.com/home",
-        "finding": "Clinic homepage advertises a downloadable new-patient family-practice registration form. The form provides submission instructions and requires a meet-and-greet before registration; it does not guarantee enrolment or identify the available physician.",
+        "finding": "Clinic homepage links a downloadable new-patient intake form for ongoing family practice. The blank form explicitly requires an initial meet-and-greet before enrolment. Call 226-666-0345 to confirm capacity and a secure submission route before sharing any medical information. No guarantee of attachment or a named available physician.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1278,7 +1281,8 @@
           "https://www.saginawmedicalcentre.com/home",
           "https://www.saginawmedicalcentre.com/_files/ugd/ffa3dd_cb576c286938472f96b8a43118a3a0e5.pdf"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-11-30"
     },
     {
       "id": "c025",

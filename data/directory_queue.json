@@ -1000,7 +1000,7 @@
       "source_url": "https://norfolkfht.ca/find-a-doctor/",
       "source_mode": "page",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Find a Doctor or Nurse Practitioner - Norfolk Family Health Team Skip to content FOR PATIENTS | FIND A DOCTOR or NURSE PRACTITIONER Find a Doctor or Nurse Practitioner Health Care Connect helps Ontarians who are without a family health care provider (family doctor or nurse practitioner) to find one. People without a family health care provider are referred to a family doctor or a nurse practitioner who is accepting new patients in their",
       "current_excerpt": "One moment, please... Please wait while your request is being verified...",
@@ -1009,7 +1009,13 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-11-30",
+      "review_outcome": "Access challenge / restored directory, no new intake",
+      "reviewer_note": "November 30 original directory independently re-opened. The intermediate one-moment verification page was an access challenge, not a clinic announcement. The later content hash returns to the original directory snapshot. No new location-specific status change.",
+      "review_sources": [
+        "https://norfolkfht.ca/find-a-doctor/"
+      ]
     },
     {
       "id": "ef97ec196823e13710",
@@ -1023,7 +1029,7 @@
       "source_url": "https://norfolkfht.ca/find-a-doctor/",
       "source_mode": "page",
       "event_sequence": 4,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "One moment, please... Please wait while your request is being verified...",
       "current_excerpt": "Find a Doctor or Nurse Practitioner - Norfolk Family Health Team Skip to content FOR PATIENTS | FIND A DOCTOR or NURSE PRACTITIONER Find a Doctor or Nurse Practitioner Health Care Connect helps Ontarians who are without a family health care provider (family doctor or nurse practitioner) to find one. People without a family health care provider are referred to a family doctor or a nurse practitioner who is accepting new patients in their",
@@ -1032,7 +1038,13 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-11-30",
+      "review_outcome": "Access challenge / restored directory, no new intake",
+      "reviewer_note": "November 30 original directory independently re-opened. The intermediate one-moment verification page was an access challenge, not a clinic announcement. The later content hash returns to the original directory snapshot. No new location-specific status change.",
+      "review_sources": [
+        "https://norfolkfht.ca/find-a-doctor/"
+      ]
     }
   ]
 }

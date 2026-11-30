@@ -41,4 +41,10 @@ class DirectoryRetryTests(unittest.TestCase):
   with self.assertRaises(d.ExtractionError) as cm:d.extract_snapshot(body,SOURCE)
   self.assertEqual(cm.exception.category,'blocked_page')
   self.assertIsNone(c.page_problem('<title>Verification</title><p>Clinic verification information describes our public registration process.</p>'))
+ def test_one_moment_challenge_is_not_directory_content(self):
+  body='<title>One moment, please...</title><p>Please wait while your request is being verified...</p>'
+  self.assertEqual(c.page_problem(body)[0],'blocked_page')
+  with self.assertRaises(d.ExtractionError) as cm:d.extract_snapshot(body,SOURCE)
+  self.assertEqual(cm.exception.category,'blocked_page')
+  self.assertIsNone(c.page_problem('<title>Clinic information</title><p>Our family practice accepts applications. Please wait while your request is being verified after submitting a form.</p>'))
 if __name__=='__main__':unittest.main(verbosity=2)

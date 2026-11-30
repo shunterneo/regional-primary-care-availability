@@ -288,7 +288,7 @@ def extract_snapshot(html,source):
     has_script=bool(soup.find('script'))
     for node in soup(['script','style','noscript','template','svg','head','title','nav','footer','form']):node.decompose()
     plain=canonical(soup.get_text(' ',strip=True))
-    challenge=r'just a moment[.!…]*|access denied|attention required!?|verify (?:you are|that you are) human|checking your browser'
+    challenge=r'just a moment[.!…]*|access denied|attention required!?|verify (?:you are|that you are) human|checking your browser|one moment,? please[.!…]*|please wait while your request is being verified[.!…]*'
     if re.fullmatch(challenge,title.strip(),re.I) or re.match(challenge,plain,re.I) or (has_script and len(plain)<12 and title.strip().lower()=='verification'):
         raise ExtractionError('blocked_page','Access challenge or denial; no bypass attempted')
     if re.search(r'\b(?:sign|log) in to (?:continue|view|access)\b',title+' '+plain,re.I):
