@@ -3918,5 +3918,75 @@
     "new_status": "accepting",
     "source": "https://aafiyat.ca/dr-ejaz-ahmed/",
     "reviewer_note": "Named ongoing family-practice application remains advertised. Pending relocation to Duke Street is not confirmed effective; retain previous location and caution to confirm appointment address."
+  },
+  {
+    "date": "2026-11-30",
+    "clinic_id": "c256",
+    "clinic_name": "Ottawa and River Medical Centre",
+    "old_status": "not listed",
+    "new_status": "accepting",
+    "source": "https://ottawariverclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated. Suite discrepancy documented separately; no intake conflict established. Clinic's current homepage/contact page list Unit 109; 211 (March 23, 2026) and Healthline (May 11, 2026) list Unit 110 and document walk-in only. Same phone, website and civic address; do not duplicate. Confirm suite with clinic. No clinic contact or form submission. CPSO registration not independently confirmed in this review."
+  },
+  {
+    "date": "2026-11-30",
+    "clinic_id": "c257",
+    "clinic_name": "Quickcare Medical Clinic — Waterloo",
+    "old_status": "not listed",
+    "new_status": "unknown",
+    "source": "https://quickcarewalkinclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Current clinic homepage identifies family practice and follow-up appointments with Dr. Sonika Kainth but does not explicitly offer new ongoing-care enrolment. Older third-party listings name Dr. Orazulike and advertise intake; current clinic wording does not confirm that claim. Current homepage lists all days closed, while contact page lists operating hours; current operation and walk-in scope require confirmation. 211 June 24, 2025 describes walk-in only; a third-party listing says walk-in ended November 17, 2025; current homepage advertises follow-up and walk-in appointments and displays all days closed. Contact page lists hours. Do not publish historical acceptance or confirmed closure; verify before referral."
+  },
+  {
+    "date": "2026-11-30",
+    "clinic_id": "c065",
+    "clinic_name": "London FHT — Medway",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://opengovca.com/place/ChIJtzWr_GvwLogRrJxtkqXl6xs",
+    "type": "coordinate_verification",
+    "reviewer_note": "Public business address point for the same 1205 Oxford Street West building; London FHT and Healthline confirm the clinical civic address. Not the clinic entrance. Corroboration: https://www.southwesthealthline.ca/displayService.aspx?id=221502. No intake-status change."
+  },
+  {
+    "date": "2026-11-30",
+    "clinic_id": "c070",
+    "clinic_name": "West London Family Health Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://mapcarta.com/W122862196",
+    "type": "coordinate_verification",
+    "reviewer_note": "Address-matched Westmount Shopping Centre building point, corroborated by 211 suite 200 listing; not a suite entrance. Corroboration: https://211ontario.ca/service/97758089/thames-valley-family-health-team-london-west-london-family-health-clinic/. No intake-status change."
+  },
+  {
+    "date": "2026-11-30",
+    "clinic_id": "c071",
+    "clinic_name": "Westmount Family Physicians",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://mapcarta.com/W122862196",
+    "type": "coordinate_verification",
+    "reviewer_note": "Address-matched Westmount Shopping Centre building point, corroborated by Ontario Health atHome suite 254 listing; not a suite entrance. Corroboration: https://www.southwesthealthline.ca/displayservice.aspx?id=159420. No intake-status change."
+  },
+  {
+    "date": "2026-11-30",
+    "clinic_id": "c084",
+    "clinic_name": "Stratford Family Health Team",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://211ontario.ca/service/71108681/stratford-family-health-team-stratford-family-health-team/",
+    "type": "coordinate_verification",
+    "reviewer_note": "211 map link (43.36772000,-80.96130000) for 444 Douro Street Suite 202. Building/address point, not a suite entrance. Corroboration: https://211ontario.ca/service/71108681/stratford-family-health-team-stratford-family-health-team/. No intake-status change."
+  },
+  {
+    "date": "2026-11-30",
+    "clinic_id": "c087",
+    "clinic_name": "West Middlesex Health Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://mapcarta.com/fr/W1564276049",
+    "type": "coordinate_verification",
+    "reviewer_note": "Named West Middlesex Health Centre OSM building point at 278 Metcalfe Street; Healthline confirms West street designation. Not an entrance. Near radius boundary but building point is within 75 km. Corroboration: https://www.southwesthealthline.ca/displayService.aspx?id=132265. No intake-status change."
   }
 ]
