@@ -464,21 +464,21 @@
       "evidence_url": "https://elmdalehealth.com/",
       "clinic_url": "https://elmdalehealth.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 39,
       "notes": "The accepting physician is not named. This registration notice should not be attributed to every physician in the building.",
-      "review_basis": "Official Elmdale website and its linked registration form checked; an unnamed physician does not invalidate the explicit location-specific application invitation.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); The official Elmdale homepage invites unattached people in Elgin County to register online with a family physician; linked Elmdale form repeats eligibility and no guarantee. Separate from TMC+; no in-person registration. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "ongoing",
       "care_model_basis": "Official website and linked form invite registration with a family physician for ongoing care.",
       "care_model_source": "https://elmdalehealth.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://elmdalehealth.com/",
-        "finding": "Elmdale’s website advertises a family physician accepting new patients. Apply online if you are not registered with another family physician in Elgin County. Registration is online only; do not visit the building to register. The office will contact applicants. Acceptance is not guaranteed. This application is separate from TMC+.",
+        "finding": "The official Elmdale homepage invites unattached people in Elgin County to register online with a family physician; linked Elmdale form repeats eligibility and no guarantee. Separate from TMC+; no in-person registration.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -507,7 +507,8 @@
         "field": "phone",
         "finding": "Registration is explicitly online-only; no dedicated intake phone published. A building tenant’s number is not a building-wide registration number."
       },
-      "application_url": "https://docs.google.com/forms/d/e/1FAIpQLScE26mW_eBPBVAEl8xY1t2sPs3pPlJdHx3GN4sEr2MlXXZpBw/viewform"
+      "application_url": "https://docs.google.com/forms/d/e/1FAIpQLScE26mW_eBPBVAEl8xY1t2sPs3pPlJdHx3GN4sEr2MlXXZpBw/viewform",
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c010",
@@ -965,21 +966,21 @@
       "evidence_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "clinic_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 48.1,
       "notes": "",
-      "review_basis": "Public clinic/program-specific application page reviewed November 11, 2026. NOT telephone-confirmed; registration is NOT guaranteed attachment.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Colborne location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Gbolagade is listed at the location, not independently confirmed as accepting. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "both",
       "care_model_basis": "Official clinic site describes both ongoing family medicine and walk-in visits; intake pertains to family practice only.",
       "care_model_source": "https://valleyviewbrantford.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
-        "finding": "Valleyview clinic website says family-practice registration is open with location selection; Colborne site listed.",
+        "finding": "Colborne location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Gbolagade is listed at the location, not independently confirmed as accepting.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1003,7 +1004,8 @@
         "sources": [
           "https://valleyviewmedical.ca/locations/brantford-colborne"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c020",
@@ -1018,21 +1020,21 @@
       "evidence_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
       "clinic_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 48.1,
       "notes": "Source identity discrepancy (reviewed 2026-11-19): lyndenmedical.ca independently advertises a clinic at the exact same Unit A5-A but uses phone 905-595-6967 and names no doctors. Valleyview's own website, Brant Community Healthcare System and 211 identify Dr. Tunde Omisore / Valleyview at this unit, phone 519-398-7477. Relationship between names is unverified. Do not create a duplicate office or assume the alternate site is a separate practice. Confirm the operator by phone before visiting.",
-      "review_basis": "Public clinic/program-specific application page reviewed November 11, 2026. NOT telephone-confirmed; registration is NOT guaranteed attachment.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Lynden Road location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Omisore is listed at the location, not independently confirmed as accepting. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "both",
       "care_model_basis": "Official clinic site describes both ongoing family medicine and walk-in visits; intake pertains to family practice only.",
       "care_model_source": "https://valleyviewbrantford.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
-        "finding": "Valleyview Lynden site has new-patient registration path and identifies Dr Omisore; application reviewed by clinic.",
+        "finding": "Lynden Road location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Omisore is listed at the location, not independently confirmed as accepting.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1071,7 +1073,8 @@
           "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
           "https://211ontario.ca/service/97799476/agency/valleyview-medical-centre-brantford-walk-in-and-family-medicine-clinic/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c021",
@@ -1347,21 +1350,21 @@
       "evidence_url": "https://standrewsclinic.ca/booking/",
       "clinic_url": "https://standrewsclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-18",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "Current published sources reviewed November 18, 2026; original evidence tier retained. No telephone confirmation or guaranteed enrolment.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official St. Andrews booking page distinguishes walk-in appointments, rostered-patient appointments and family-practice registration; enrolment requires a meet-and-greet and agreement. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "both",
       "care_model_basis": "Official clinic: family-practice enrolment is distinct from walk-in bookings.",
       "care_model_source": "https://standrewsclinic.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://standrewsclinic.ca/booking/",
-        "finding": "Clinic page confirms family-practice registration and a meet-and-greet process. Its registration link redirects to Cortico patient sign-in; no information was entered or appointment booked. No guaranteed enrolment.",
+        "finding": "Official St. Andrews booking page distinguishes walk-in appointments, rostered-patient appointments and family-practice registration; enrolment requires a meet-and-greet and agreement.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1397,7 +1400,8 @@
         "sources": [
           "https://standrewsclinic.ca/booking/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c027",
@@ -1412,21 +1416,21 @@
       "evidence_url": "https://townlineclinic.com/",
       "clinic_url": "https://townlineclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-18",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "Current published source reviewed November 18, 2026; source tier retained. No telephone confirmation or guaranteed enrolment.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Townline homepage retains its August 2025 family-doctor announcement and explicit family-practice registration route. Meet-and-greet and mutual agreement required. Current provider-specific capacity not confirmed. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "both",
       "care_model_basis": "Official clinic: separate family-practice registration and walk-in visits.",
       "care_model_source": "https://townlineclinic.com/booking/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://townlineclinic.com/",
-        "finding": "Clinic website invites family-practice registration for Dr. Mehreen Saif and Dr. Muhammad Waqar Faisal. Use “Register for Family Practice Today,” not the existing-patient appointment button. Enrolment follows a meet-and-greet and mutual agreement; submitting the form does not guarantee attachment. The physician-arrival announcement is dated August 2025.",
+        "finding": "Townline homepage retains its August 2025 family-doctor announcement and explicit family-practice registration route. Meet-and-greet and mutual agreement required. Current provider-specific capacity not confirmed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1464,7 +1468,8 @@
         "sources": [
           "https://townlineclinic.com/booking/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c028",
@@ -1845,21 +1850,21 @@
       "evidence_url": "https://vivamedicalclinic.ca/",
       "clinic_url": "https://vivamedicalclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Public clinic/program-specific application page reviewed November 11, 2026. NOT telephone-confirmed; registration is NOT guaranteed attachment.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Viva official homepage explicitly names Dr. Osita Ohaeto as accepting new patients for ongoing family medicine and offers a registration route. Other doctors not confirmed. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://vivamedicalclinic.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://vivamedicalclinic.ca/",
-        "finding": "Viva clinic own site explicitly identifies Dr Osita Ohaeto as currently accepting and provides a registration route.",
+        "finding": "Viva official homepage explicitly names Dr. Osita Ohaeto as accepting new patients for ongoing family medicine and offers a registration route. Other doctors not confirmed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1873,7 +1878,8 @@
       "longitude": -81.2560885,
       "coordinate_source": "https://www.openstreetmap.org/way/188285568",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c037",
@@ -1888,21 +1894,21 @@
       "evidence_url": "https://www.wonderlandsouthmedicalcentre.ca/",
       "clinic_url": "https://www.wonderlandsouthmedicalcentre.ca",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Public clinic/program-specific application page reviewed November 11, 2026. NOT telephone-confirmed; registration is NOT guaranteed attachment.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official clinic homepage identifies Dr. Kay Arogundade as a new family physician and invites applicants to complete the new-patient form and drop it off. This is an application, not guaranteed enrolment. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.wonderlandsouthmedicalcentre.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://www.wonderlandsouthmedicalcentre.ca/",
-        "finding": "Wonderland South site names Dr Kay Arogundade and provides new-patient application instructions.",
+        "finding": "Official clinic homepage identifies Dr. Kay Arogundade as a new family physician and invites applicants to complete the new-patient form and drop it off. This is an application, not guaranteed enrolment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1916,7 +1922,8 @@
       "longitude": -81.2819223,
       "coordinate_source": "https://www.openstreetmap.org/node/1993162158",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c038",
@@ -2424,21 +2431,21 @@
       "evidence_url": "https://primemedical.ca/",
       "clinic_url": "https://primemedical.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address independently compared with current public source; map marker remains community-centre estimate",
       "community_distance_km": 30.2,
       "notes": "",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official physician practice states full capacity and no further acceptance from its waitlist. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://primemedical.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://primemedical.ca/",
-        "finding": "Practice website says capacity is full and patients are no longer being accepted from its waitlist.",
+        "finding": "Official physician practice states full capacity and no further acceptance from its waitlist.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -2447,7 +2454,8 @@
       "clinic_address_verified": true,
       "address_verification_source": "https://primemedical.ca/",
       "address_verified_on": "2026-11-11",
-      "address_verification_scope": "Dr. Ferlisi official family-practice website confirms 527 Adelaide Street and office telephone."
+      "address_verification_scope": "Dr. Ferlisi official family-practice website confirms 527 Adelaide Street and office telephone.",
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c050",
@@ -3120,21 +3128,21 @@
       "evidence_url": "https://www.bfmc.ca/home",
       "clinic_url": "https://www.bfmc.ca/home",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Byron homepage expressly excludes walk-in and new patients; registered patients only. Holiday-hours notice is not a permanent closure. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://www.bfmc.ca/home",
-        "finding": "Byron's own website says it is not accepting new patients and only sees registered patients.",
+        "finding": "Official Byron homepage expressly excludes walk-in and new patients; registered patients only. Holiday-hours notice is not a permanent closure.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3149,7 +3157,8 @@
       "longitude": -81.3305057,
       "coordinate_source": "https://www.openstreetmap.org/way/187738618",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c063",
@@ -3581,21 +3590,21 @@
       "evidence_url": "https://www.westmountfamilyphysicians.ca/faq",
       "clinic_url": "https://www.westmountfamilyphysicians.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Address-matched Westmount Shopping Centre building point, corroborated by Ontario Health atHome suite 254 listing; not a suite entrance.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Westmount FAQ states no new patients; the holiday closing dates are not a permanent practice closure. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://www.westmountfamilyphysicians.ca/faq",
-        "finding": "Clinic FAQ explicitly says it is not currently accepting new patients. Corrects the earlier inconclusive review.",
+        "finding": "Official Westmount FAQ states no new patients; the holiday closing dates are not a permanent practice closure.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3613,7 +3622,8 @@
       "coordinate_checked_on": "2026-11-30",
       "coordinate_quality": "Address-matched Westmount Shopping Centre building point, corroborated by Ontario Health atHome suite 254 listing; not a suite entrance.",
       "clinic_distance_km": 47.29,
-      "coordinate_corroboration_source": "https://www.southwesthealthline.ca/displayservice.aspx?id=159420"
+      "coordinate_corroboration_source": "https://www.southwesthealthline.ca/displayservice.aspx?id=159420",
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c072",
@@ -4997,16 +5007,16 @@
       "status": "not_accepting",
       "evidence_url": "https://www.forbesparkmedical.com/new-patients",
       "intake_detail": "Not accepting new patients. The clinic explicitly states that none of its physicians are accepting patients at this time.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Explicit clinic-owned new-patient notice rechecked online November 12, 2026. Regional directory discrepancy resolved in favour of the clinic notice; no telephone contact.",
+      "last_reviewed": "2026-12-01",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Forbes Park new-patient page expressly states no physicians are accepting patients. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://www.forbesparkmedical.com/new-patients",
-        "finding": "Not accepting new patients. The clinic explicitly states that none of its physicians are accepting patients at this time.",
+        "finding": "Official Forbes Park new-patient page expressly states no physicians are accepting patients.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5014,7 +5024,8 @@
       "longitude": -80.3072157,
       "coordinate_source": "https://www.openstreetmap.org/way/180347923",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c100",
@@ -7979,9 +7990,9 @@
       "clinic_url": "https://www.drjonathongriffin.ca/",
       "evidence_url": "https://www.drjonathongriffin.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-01",
       "notes": "",
-      "review_basis": "Clinic website read through both web retrieval and live browser November 12, 2026; current visible waitlist invitation supersedes older indexed closure wording.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Named physician's official clinic homepage invites requests to join his waitlist by contacting the office; no immediate attachment or timing guaranteed. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
       "clinic_address_verified": true,
@@ -7993,10 +8004,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-12",
-        "method": "live_clinic_webpage_review",
+        "reviewed_on": "2026-12-01",
+        "method": "public_webpage_review",
         "source_url": "https://www.drjonathongriffin.ca/",
-        "finding": "Dr. Jonathon Griffin’s current clinic website invites patients to join his waitlist. Contact the office at 519-681-8860 to request a place. A waitlist place does not guarantee enrolment or a start date.",
+        "finding": "Named physician's official clinic homepage invites requests to join his waitlist by contacting the office; no immediate attachment or timing guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -8012,7 +8023,8 @@
         "sources": [
           "https://www.drjonathongriffin.ca/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-01"
     },
     {
       "id": "c160",
@@ -10490,10 +10502,10 @@
       "clinic_url": "https://greygretzkymedicalcentre.ca/",
       "evidence_url": "https://greygretzkymedicalcentre.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-27",
-      "intake_reviewed_on": "2026-11-27",
+      "last_reviewed": "2026-12-01",
+      "intake_reviewed_on": "2026-12-01",
       "notes": "Public website review only; no telephone confirmation. Walk-in access does not establish ongoing family-practice attachment.",
-      "review_basis": "Current clinic homepage explicitly excludes new family patients; walk-in care remains available. Public-source review only; no telephone confirmation.",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Grey Gretzky homepage expressly excludes new family patients; separately advertises same-day walk-in care. Walk-in care does not establish attachment. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "care_model_basis": "Clinic describes itself as a walk-in and family practice clinic; explicit negative family-patient notice overrides the general meet-and-greet invitation.",
       "care_model_source": "https://greygretzkymedicalcentre.ca/",
       "clinic_address_verified": true,
@@ -10506,10 +10518,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://greygretzkymedicalcentre.ca/",
-        "finding": "Current clinic homepage explicitly excludes new family patients; walk-in care remains available.",
+        "finding": "Official Grey Gretzky homepage expressly excludes new family patients; separately advertises same-day walk-in care. Walk-in care does not establish attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11485,7 +11497,7 @@
       "evidence_url": "https://www.drmichaelvu.ca/",
       "clinic_url": "https://www.drmichaelvu.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-18",
+      "last_reviewed": "2026-12-01",
       "location_quality": "Official site address-query map centre; not suite entrance.",
       "community_distance_km": 44,
       "latitude": 43.024041,
@@ -11493,15 +11505,15 @@
       "coordinate_source": "https://www.drmichaelvu.ca/",
       "coordinate_checked_on": "2026-11-18",
       "notes": "",
-      "review_basis": "Clinician-owned first-party page reviewed November 18, 2026. Comprehensive family primary care at the stated London office. Notice undated; no telephone confirmation.",
-      "intake_reviewed_on": "2026-11-18",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Dr. Michael Vu homepage states no new patients and care is by appointment; no walk-ins. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "intake_reviewed_on": "2026-12-01",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-01",
         "source_url": "https://www.drmichaelvu.ca/",
         "method": "public_webpage_review",
-        "finding": "The clinic website explicitly says it is not accepting new patients and advises checking back for updates. Existing care is by appointment; no walk-ins.",
+        "finding": "Official Dr. Michael Vu homepage states no new patients and care is by appointment; no walk-ins.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12336,9 +12348,9 @@
       "care_model_basis": "Official KWIC homepage distinguishes family-practice new-patient intake and family-physician hours from walk-in and virtual visits; secondary 211 and Healthline records document walk-in at the exact Manitou office only.",
       "care_model_source": "https://www.kwicwalkin.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-21",
-      "intake_reviewed_on": "2026-11-21",
-      "review_basis": "2026-11-21 first-party homepage specifically advertises family practice accepting patients; 211 Waterloo and Ontario Healthline corroborate physical 5 Manitou Drive office and separate walk-in care. No Ocean form fields inspected and no patient data or clinic calls.",
+      "last_reviewed": "2026-12-01",
+      "intake_reviewed_on": "2026-12-01",
+      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official KWIC Manitou homepage confirms family-practice applications separately from walk-in and virtual care. Dedicated family-practice email remains listed; old appointment system ends after December 2, 2026. Replacement enrolment link is not verified. Existing-patient transfer is not evidence of new physician roster capacity. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
       "clinic_address_verified": true,
       "address_verification_source": "https://waterloo.211centralsouth.ca/detail/90178359/",
       "address_verified_on": "2026-11-21",
@@ -12353,10 +12365,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-21",
+        "reviewed_on": "2026-12-01",
         "method": "public_webpage_review",
         "source_url": "https://www.kwicwalkin.ca/",
-        "finding": "Official Suite 202 clinic homepage states NOW ACCEPTING PATIENTS FOR FAMILY PRACTICE and gives dedicated family-practice email. Walk-in, virtual and existing-patient transfer pathways are not evidence of enrolment. No physician-specific allocation or guarantee.",
+        "finding": "Official KWIC Manitou homepage confirms family-practice applications separately from walk-in and virtual care. Dedicated family-practice email remains listed; old appointment system ends after December 2, 2026. Replacement enrolment link is not verified. Existing-patient transfer is not evidence of new physician roster capacity.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
