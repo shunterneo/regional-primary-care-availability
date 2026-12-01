@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-11-30",
+  "data_as_of": "2026-12-01",
   "clinics": [
     {
       "id": "c001",
@@ -13018,6 +13018,70 @@
           "https://www.walkinclinicca.com/quickcare-walk-in-clinic-and-family-practice/"
         ]
       }
+    },
+    {
+      "id": "c258",
+      "name": "Henry Medical Centre",
+      "community": "Brantford",
+      "address": "195 Henry Street, Unit 5, Brantford, ON N3S 5C9",
+      "clinic_type": "MD",
+      "care_model": "ongoing",
+      "care_model_basis": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+      "care_model_source": "https://henrymedicalcentre.com/",
+      "status": "unknown",
+      "intake_detail": "Ongoing family practice verified. Current new-patient enrolment unconfirmed despite undated homepage registration banner. For information call the clinic at 519-752-9999; no specific ongoing-care application route established. 211 lists registered patients and OHIP requirements for some services.",
+      "phone": "519-752-9999",
+      "providers": "Dr. Adeela Arooj, Dr. K. M. Anisur Rahman, Dr. Rebecca Leitch (211 lists these physicians; individual intake unconfirmed)",
+      "evidence_url": "https://henrymedicalcentre.com/",
+      "clinic_url": "https://henrymedicalcentre.com/",
+      "source_published": "",
+      "last_reviewed": "2026-12-01",
+      "location_quality": "Public 211 address-linked map point for 195 Henry Street Unit 5; building-level, not a suite entrance. Clinic website map pin not used.",
+      "community_distance_km": 50.8,
+      "latitude": 43.156226,
+      "longitude": -80.240805,
+      "coordinate_source": "https://211north.ca/record/95698538/?exct=1&latitude=43.30181&longitude=-80.462376&searchLocation=North+Dumfries&topicPath=84",
+      "coordinate_checked_on": "2026-12-01",
+      "coordinate_quality": "Public 211 address-linked map point for 195 Henry Street Unit 5; building-level, not a suite entrance. Clinic website map pin not used.",
+      "notes": "211 verified August 18, 2026. CPSO corroborates Dr. Rahman's practice location, not intake. Website also names residents; no independent roster capacity verified. Do not use generic booking or contact form as an enrolment pathway.",
+      "review_basis": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://henrymedicalcentre.com/contact-us/",
+      "address_verified_on": "2026-12-01",
+      "address_verification_scope": "Clinic and 211 exact unit/address; CPSO corroborates same office. Public business address only.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "intake_verification": {
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location",
+        "reviewed_on": "2026-12-01",
+        "method": "public_webpage_review",
+        "source_url": "https://henrymedicalcentre.com/",
+        "finding": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-01",
+        "finding": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+        "sources": [
+          "https://henrymedicalcentre.com/",
+          "https://henrymedicalcentre.com/contact-us/",
+          "https://211north.ca/record/95698538/?exct=1&latitude=43.30181&longitude=-80.462376&searchLocation=North+Dumfries&topicPath=84",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=89188"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-01",
+        "finding": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+        "sources": [
+          "https://henrymedicalcentre.com/",
+          "https://henrymedicalcentre.com/contact-us/",
+          "https://211north.ca/record/95698538/?exct=1&latitude=43.30181&longitude=-80.462376&searchLocation=North+Dumfries&topicPath=84",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=89188"
+        ]
+      },
+      "confidence": "High for office and care model; current patient intake unknown."
     }
   ]
 }
