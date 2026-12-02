@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-01",
+  "data_as_of": "2026-12-02",
   "clinics": [
     {
       "id": "c001",
@@ -2966,16 +2966,16 @@
       "address": "36 Heritage Drive",
       "clinic_type": "MD",
       "status": "unknown",
-      "intake_detail": "Office page reviewed; no site-specific new-patient intake statement found. Contact the office to confirm.",
+      "intake_detail": "Current intake unconfirmed directly. Ontario 211's office-specific record, last verified October 9, 2026, explicitly states not currently accepting new patients; this older secondary report needs direct reconfirmation. Clinic homepage and contact page do not establish current intake. Rostered after-hours appointments are not new-patient attachment. Call 519-666-1610 for clarification.",
       "phone": "519-666-1610",
       "providers": "",
       "evidence_url": "https://thamesvalleyfht.ca/locations/middlesex-centre-regional-medical-clinic/",
       "clinic_url": "https://mcfmc.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 57.9,
-      "notes": "",
+      "last_reviewed": "2026-12-02",
+      "location_quality": "211 linked office map coordinate, not the search-origin coordinate; civic address independently matched to https://mcfmc.ca/contact-us. Building/address-level point; not a surveyed entrance.",
+      "community_distance_km": 58.04,
+      "notes": "December 2 public review: 211 reports non-acceptance (October 9 verification); first-party pages do not independently confirm a closure. No telephone contact.",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
@@ -2997,11 +2997,12 @@
       "address_verified_on": "2026-11-11",
       "address_verification_scope": "Public office address independently cross-checked; intake not inferred",
       "online_review": {
-        "reviewed_on": "2026-11-12",
-        "finding": "Own clinic website confirms the practice but no current intake route was established. Healthline carries a closure statement; retained as secondary information, not upgraded to clinic-confirmed closure.",
+        "reviewed_on": "2026-12-02",
+        "finding": "Current intake unconfirmed directly. Ontario 211's office-specific record, last verified October 9, 2026, explicitly states not currently accepting new patients; this older secondary report needs direct reconfirmation. Clinic homepage and contact page do not establish current intake. Rostered after-hours appointments are not new-patient attachment. Call 519-666-1610 for clarification.",
         "sources": [
           "https://mcfmc.ca/",
-          "https://www.southwesthealthline.ca/"
+          "https://mcfmc.ca/contact-us",
+          "https://211north.ca/record/97758061/?exct=1&latitude=43.4340351&longitude=-81.507266&searchLocation=Bluewater&topicPath=84"
         ]
       },
       "uncertainty_reason": "no_current_statement",
@@ -3014,7 +3015,12 @@
         "sources": [
           "https://thamesvalleyfht.ca/locations/middlesex-centre-regional-medical-clinic/"
         ]
-      }
+      },
+      "latitude": 43.078288,
+      "longitude": -81.37416,
+      "coordinate_source": "https://211north.ca/record/97758061/?exct=1&latitude=43.4340351&longitude=-81.507266&searchLocation=Bluewater&topicPath=84",
+      "coordinate_checked_on": "2026-12-02",
+      "coordinate_quality": "211 linked office map coordinate, not the search-origin coordinate; civic address independently matched to https://mcfmc.ca/contact-us. Building/address-level point; not a surveyed entrance."
     },
     {
       "id": "c060",
@@ -3639,8 +3645,8 @@
       "clinic_url": "https://smhc.net/",
       "source_published": "",
       "last_reviewed": "2026-11-18",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 62,
+      "location_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
+      "community_distance_km": 61.28,
       "notes": "",
       "review_basis": "Current published source reviewed November 18, 2026; source tier retained. No telephone confirmation or guaranteed enrolment.",
       "care_model": "ongoing",
@@ -3668,7 +3674,12 @@
         "sources": [
           "https://smhc.net/"
         ]
-      }
+      },
+      "latitude": 42.898698,
+      "longitude": -81.47357,
+      "coordinate_source": "https://211ontario.ca/service/97588026/thames-valley-family-health-team-southwest-middlesex-health-centre/",
+      "coordinate_checked_on": "2026-12-02",
+      "coordinate_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance."
     },
     {
       "id": "c073",
@@ -3895,8 +3906,8 @@
       "clinic_url": "https://thamesvalleyfht.ca/locations/elmwood-family-health-organization/",
       "source_published": "",
       "last_reviewed": "2026-11-11",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 39,
+      "location_quality": "OpenStreetMap Elgin Centre building centroid; clinic and mall operator both identify 417 Wellington Street (Suite 111 clinic), corroborated by https://211ontario.ca/service/97588041/thames-valley-family-health-team-elmwood-family-health-centre/. Building/address-level point; not a surveyed entrance.",
+      "community_distance_km": 37.06,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
       "care_model": "ongoing",
@@ -3926,7 +3937,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 42.77574,
+      "longitude": -81.16044,
+      "coordinate_source": "https://mapcarta.com/fr/W197417925",
+      "coordinate_checked_on": "2026-12-02",
+      "coordinate_quality": "OpenStreetMap Elgin Centre building centroid; clinic and mall operator both identify 417 Wellington Street (Suite 111 clinic), corroborated by https://211ontario.ca/service/97588041/thames-valley-family-health-team-elmwood-family-health-centre/. Building/address-level point; not a surveyed entrance."
     },
     {
       "id": "c078",
@@ -4034,8 +4050,8 @@
       "clinic_url": "https://thamesvalleyfht.ca/locations/windemere-family-medical-centre/",
       "source_published": "",
       "last_reviewed": "2026-11-11",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 39,
+      "location_quality": "211 linked map coordinate for 460 Wellington Street Suite 301, not the search-origin coordinate. Building/address-level point; not a surveyed entrance.",
+      "community_distance_km": 36.86,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
       "care_model": "ongoing",
@@ -4066,7 +4082,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "phone_note": "Call 519-631-5670 and press 0 for reception. Extension 2285 is for Family Health Team services. After-hours appointments are for existing Windemere patients only."
+      "phone_note": "Call 519-631-5670 and press 0 for reception. Extension 2285 is for Family Health Team services. After-hours appointments are for existing Windemere patients only.",
+      "latitude": 42.774818,
+      "longitude": -81.15755,
+      "coordinate_source": "https://211north.ca/record/97758143/?exct=1&latitude=42.7483&longitude=-80.7778&searchLocation=Bayham&topicPath=84",
+      "coordinate_checked_on": "2026-12-02",
+      "coordinate_quality": "211 linked map coordinate for 460 Wellington Street Suite 301, not the search-origin coordinate. Building/address-level point; not a surveyed entrance."
     },
     {
       "id": "c081",
