@@ -4168,5 +4168,45 @@
     "new_status": "accepting",
     "source": "https://www.kwicwalkin.ca/",
     "reviewer_note": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official KWIC Manitou homepage confirms family-practice applications separately from walk-in and virtual care. Dedicated family-practice email remains listed; old appointment system ends after December 2, 2026. Replacement enrolment link is not verified. Existing-patient transfer is not evidence of new physician roster capacity. Intake notice publication date not newly established. No telephone contact, form submission or guarantee."
+  },
+  {
+    "date": "2026-12-02",
+    "clinic_id": "c059",
+    "clinic_name": "Middlesex Centre Family Medicine Clinic",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://211north.ca/record/97758061/?exct=1&latitude=43.4340351&longitude=-81.507266&searchLocation=Bluewater&topicPath=84",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Address-matched public building/office map point verified, 58.04 km straight-line from configured origin. Not a surveyed suite entrance. Intake classification unchanged; location verification is not intake evidence. 211 record last verified October 9 reports no new patients; no current clinic-owned confirmation, so retain unknown and flag secondary report."
+  },
+  {
+    "date": "2026-12-02",
+    "clinic_id": "c072",
+    "clinic_name": "Southwest Middlesex Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://211ontario.ca/service/97588026/thames-valley-family-health-team-southwest-middlesex-health-centre/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Address-matched public building/office map point verified, 61.28 km straight-line from configured origin. Not a surveyed suite entrance. Intake classification unchanged; location verification is not intake evidence."
+  },
+  {
+    "date": "2026-12-02",
+    "clinic_id": "c077",
+    "clinic_name": "Elmwood Family Health Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://mapcarta.com/fr/W197417925",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Address-matched public building/office map point verified, 37.06 km straight-line from configured origin. Not a surveyed suite entrance. Intake classification unchanged; location verification is not intake evidence."
+  },
+  {
+    "date": "2026-12-02",
+    "clinic_id": "c080",
+    "clinic_name": "Windemere Family Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://211north.ca/record/97758143/?exct=1&latitude=42.7483&longitude=-80.7778&searchLocation=Bayham&topicPath=84",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Address-matched public building/office map point verified, 36.86 km straight-line from configured origin. Not a surveyed suite entrance. Intake classification unchanged; location verification is not intake evidence."
   }
 ]
