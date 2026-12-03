@@ -7919,7 +7919,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "5f794ebbc28f3c51defdb393b959f972bb6d23960f7f7093633ebaed8ec93c95",
-      "new_hash": "91f8bf8619b132eb20464a423b9e50268df6a10bea4ff6e67bf7d6cf4f6f77ee",
+      "new_hash": "a5f382c33818cd0111613d7454bf15721f5b0be44c4aeb9e36b5a7a5e1b1543a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -7969,10 +7969,23 @@
             "Health Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "6000c6c8f3b3e6e326",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "91f8bf8619b132eb20464a423b9e50268df6a10bea4ff6e67bf7d6cf4f6f77ee",
+          "new_hash": "a5f382c33818cd0111613d7454bf15721f5b0be44c4aeb9e36b5a7a5e1b1543a",
+          "prior_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
+          "current_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Health Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 4
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 5
     },
     {
       "id": "63631d1efb21cc3f68",
@@ -8630,7 +8643,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "3ce034e4f85cfa15888d60c75fd8d7f1b1ff865d883f62281ea76823e50b5a83",
-      "new_hash": "2b77fcb5958508b0b6a76a0ba24a11b30c25f33aae5a55d54e1e5f52126ff510",
+      "new_hash": "28cfb9b3b5666f5c2679a1b38cae32b21519cefecaf9ade04f3dbc5cc2ba6e14",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -8670,10 +8683,24 @@
             "Faraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "c28f29bdefd203102c",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "2b77fcb5958508b0b6a76a0ba24a11b30c25f33aae5a55d54e1e5f52126ff510",
+          "new_hash": "28cfb9b3b5666f5c2679a1b38cae32b21519cefecaf9ade04f3dbc5cc2ba6e14",
+          "prior_excerpt": "Meet our New Medical Operations Administrator Our Administrative Director, Mary Hay, is semi-retiring on September 1, and taking on a purely financial role.\nReycraft is currently accepting patients who are family members of his existing patients.\nFaraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients.\nOne-Stop Shop Health Care Southwest Middlesex Health Centre is a non-profit, charitable community-governed organization in Mount Brydges, Ontario that provides comprehensive primary care, health promotion, disease prevention and management, education and research for the benefit of our enrolled clients.\nAs a “one-stop shop” for all your healthcare needs, we have staff physicians, medical residents, and family practice registered nurses.\nSocial Worker Please inquire with your physician about a referral.\n519-264-2800",
+          "current_excerpt": "Meet our New Medical Operations Administrator Our Administrative Director, Mary Hay, is semi-retiring on September 1, and taking on a purely financial role.\nReycraft is currently accepting patients who are family members of his existing patients.\nFaraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients.\nOne-Stop Shop Health Care Southwest Middlesex Health Centre is a non-profit, charitable community-governed organization in Mount Brydges, Ontario that provides comprehensive primary care, health promotion, disease prevention and management, education and research for the benefit of our enrolled clients.\nAs a “one-stop shop” for all your healthcare needs, we have staff physicians, medical residents, and family practice registered nurses.\nSocial Worker Please inquire with your physician about a referral.\n519-264-2800 x2333 Occupational Therapist Please inquire with your physician about a referral.\nStaff Physicians Experienced family doctors certified by the College of Family Physicians of Canada and faculty members of the Department of Family Physicians at Western.\nRegistered Nurses Family practice registered nurses are your first point of contact.\nDietician Please inquire with your physician about a referral.\nHours of Operation Medical Centre Monday 9:00 am - 5:00 pm Tuesday 9:00 am - 5:00 pm Wednesday Lim",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Reycraft is currently accepting patients who are family members of his existing patients.",
+            "Faraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-01T03:52:33+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 4
     },
     {
       "id": "221a8f2f5b3205a9a5",
@@ -8891,15 +8918,30 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "f51d577b7fabffaf5d2acefbf14a431e137cc80c1227a261a8490c12377aab00",
-      "new_hash": "7e99987f3697c101ee35e0eeeb46e75da9d6cfff073480fd7bd4f35a31fd3301",
+      "new_hash": "926033c475bf1b1ce7678045d05e45809e65bfab96d620e4aacd4bfa5918cf80",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
       "prior_excerpt": "AlKhatib walk-ins during regular hours, no appointment needed, simply come to the clinic and let us know View / Download Flu Clinic Flyer (PDF) Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Wednesday November 25 5pm to 8pm Dr.\nNo walk-ins accepted Thursday November 26 5pm to 7:30pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.",
-      "current_excerpt": "AlKhatib walk-ins during regular hours, no appointment needed, simply come to the clinic and let us know View / Download Flu Clinic Flyer (PDF) Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 1 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 2 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 3 5pm to 7:30pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.",
+      "current_excerpt": "AlKhatib walk-ins during regular hours, no appointment needed, simply come to the clinic and let us know View / Download Flu Clinic Flyer (PDF) Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 1 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 2 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 3 5pm to 7:000pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "transition_history": [
+        {
+          "id": "883158defab2b202ce",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "7e99987f3697c101ee35e0eeeb46e75da9d6cfff073480fd7bd4f35a31fd3301",
+          "new_hash": "926033c475bf1b1ce7678045d05e45809e65bfab96d620e4aacd4bfa5918cf80",
+          "prior_excerpt": "AlKhatib walk-ins during regular hours, no appointment needed, simply come to the clinic and let us know View / Download Flu Clinic Flyer (PDF) Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 1 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 2 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 3 5pm to 7:30pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.",
+          "current_excerpt": "AlKhatib walk-ins during regular hours, no appointment needed, simply come to the clinic and let us know View / Download Flu Clinic Flyer (PDF) Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 1 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 2 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 3 5pm to 7:000pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
+        }
+      ],
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 2
     },
     {
       "id": "5c457dabc4acf4892a",
@@ -9041,7 +9083,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "85c4f424f9ab6d1a3da8dc7fcd5363128d14fb3cdb4ad5c58bf5481bf87e61a8",
-      "new_hash": "e977f353ea687b24a058f2a5cbe81828ad6eaad3c1852373384109ce631a4789",
+      "new_hash": "8d676fc25096d70f478fb5eec2ba708d3958c0de2fa3418583a30b753908bb79",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -9083,10 +9125,21 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "d3d7926094b873466d",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "e977f353ea687b24a058f2a5cbe81828ad6eaad3c1852373384109ce631a4789",
+          "new_hash": "8d676fc25096d70f478fb5eec2ba708d3958c0de2fa3418583a30b753908bb79",
+          "prior_excerpt": "The program aims to expand research capacity and training opportunities, creating a sustainable and replicable model for trauma and violence informed specialized primary care across the province.",
+          "current_excerpt": "The program aims to expand research capacity and training opportunities, creating a sustainable and replicable model for trauma and violence informed specialized primary care across the province.",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 4
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 5
     },
     {
       "id": "1e167a8c407d2e565e",
@@ -9247,7 +9300,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "c5700009b862f899de0c0046d2ecc215ea671418094138d1d91028a67f71fe3c",
-      "new_hash": "5187e52713ff08809f0ff178775cf76598ffe4ed91c61f69be684042ebb402b8",
+      "new_hash": "88688cc9d58c40e31d6c3d64f2f6958481c009ffc797a3838d2479d289aa22bc",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -9289,10 +9342,21 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "358b9b143e045e9d5f",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "5187e52713ff08809f0ff178775cf76598ffe4ed91c61f69be684042ebb402b8",
+          "new_hash": "88688cc9d58c40e31d6c3d64f2f6958481c009ffc797a3838d2479d289aa22bc",
+          "prior_excerpt": "KGK Science Inc. | LinkedIn Skip to main content LinkedIn Top Content People Learning Jobs Games Sign in Join now KGK Science Inc. Research Services London, Ontario 4,332 followers Leading contract research organization in the nutraceutical & cannabinoid industries. Scientific & regulatory services. Follow View all 64 employees Report this company About us Since 1997, KGK Science has played a key role in the natural health product industry by providing our clients with high-quality clinical research and regulatory expertise to bring safe and effective products to global markets. As a full-service premium contract research organization (CRO) supporting the nutraceutical, cannabis and hemp industries, KGK is one of the most reliable resources for brands looking for an experienced, trustworthy team of scientific researchers, consultants, and regulatory specialists to develop customized clai",
+          "current_excerpt": "KGK Science Inc. | LinkedIn Skip to main content LinkedIn Top Content People Learning Jobs Games Sign in Join now KGK Science Inc. Research Services London, Ontario 4,332 followers Leading contract research organization in the nutraceutical & cannabinoid industries. Scientific & regulatory services. Follow View all 64 employees Report this company About us Since 1997, KGK Science has played a key role in the natural health product industry by providing our clients with high-quality clinical research and regulatory expertise to bring safe and effective products to global markets. As a full-service premium contract research organization (CRO) supporting the nutraceutical, cannabis and hemp industries, KGK is one of the most reliable resources for brands looking for an experienced, trustworthy team of scientific researchers, consultants, and regulatory specialists to develop customized claim substantiation and path-to-market strategies. From clinical study design to impactful product marketing, KGK has client success down to a science. At our state-of-the-art clinical research facilities, clinical staff, researchers, and regulatory experts quickly turn requests into results. We’ve gui",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 4
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 5
     },
     {
       "id": "1c2b3b20c1ba1b0f10",
@@ -9360,7 +9424,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "77b918c99448e5611169baa2c80ce0f7b22d8ea8c7f0f4bd3e04ecc0a877fdf5",
-      "new_hash": "8cbbb881db6f9da6315d253958bfec53f2873b3e3c936cf28c9349381504187d",
+      "new_hash": "74fa7e4e6d7258542743d444e9fde19d9b9f3d9ef42c3ad1564c9e76187b6394",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -9391,10 +9455,21 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "3f079999c7296a3920",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "8cbbb881db6f9da6315d253958bfec53f2873b3e3c936cf28c9349381504187d",
+          "new_hash": "74fa7e4e6d7258542743d444e9fde19d9b9f3d9ef42c3ad1564c9e76187b6394",
+          "prior_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Thu, Dec 24 10:00 AM – 2:00 PM Fri, Dec 25 Closed ",
+          "current_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Thu, Dec 24 10:00 AM – 2:00 PM Fri, Dec 25 Closed ",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 4
     },
     {
       "id": "55abb35727b3df67cc",
@@ -9507,7 +9582,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "5306ca28bfb0b1855c7f285900911d2948a75213b83fcb71f50362cd7263efb7",
-      "new_hash": "10418705aa5e25bee8dd394740551042af1b41f5a970ba27e1f36d7ba5a90d3c",
+      "new_hash": "ee702dff8f61ff2b1202a878a42af068431dc6e2afec6dd33182808f66a7a6a0",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -9557,10 +9632,23 @@
             "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "4fe218c612eecf34ee",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "10418705aa5e25bee8dd394740551042af1b41f5a970ba27e1f36d7ba5a90d3c",
+          "new_hash": "ee702dff8f61ff2b1202a878a42af068431dc6e2afec6dd33182808f66a7a6a0",
+          "prior_excerpt": "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more.\nPlease note: new patients must identify as Indigenous including First Nations (Status/Non-Status), Métis, or Inuit or or direct household member of an current patient at DAHC.\nIf you’d like to become a patient, please complete the “New Patient Request” form below.\nCookie Settings Accept All Manage consent Close Privacy Overview This website uses cookies to improve your experience while you navigate through the website.\nSAVE & ACCEPT De dwa da dehs nye>s Aboriginal Health Centre De dwa da dehs nye>s Aboriginal Health Centre Join the Team we're hiring This-is-our-shot CCA-Acredited By Canadian Centre for Accreditation De dwa da dehs nye>s Aboriginal Health Centre",
+          "current_excerpt": "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more.\nPlease note: new patients must identify as Indigenous including First Nations (Status/Non-Status), Métis, or Inuit or or direct household member of an current patient at DAHC.\nIf you’d like to become a patient, please complete the “New Patient Request” form below.\nCookie Settings Accept All Manage consent Close Privacy Overview This website uses cookies to improve your experience while you navigate through the website.\nSAVE & ACCEPT De dwa da dehs nye>s Aboriginal Health Centre De dwa da dehs nye>s Aboriginal Health Centre Join the Team we're hiring This-is-our-shot CCA-Acredited By Canadian Centre for Accreditation De dwa da dehs nye>s Aboriginal Health Centre",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 4
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 5
     },
     {
       "id": "d55c1da411ddf0c761",
@@ -9723,7 +9811,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "d08e394f6f17804b50ec53da77817bd6ba656d34be7a9104837c9a3db0488372",
-      "new_hash": "c37e34a306e18f6d6384c0d6693fa080af718d7d02f76397a4986fcae315984e",
+      "new_hash": "559d17c5aa5b31156663c446eb49ae28fdc9f37774e7011abce46375a321b4cf",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -9760,10 +9848,23 @@
             "It is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse"
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "654834c685d6f1823e",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "c37e34a306e18f6d6384c0d6693fa080af718d7d02f76397a4986fcae315984e",
+          "new_hash": "559d17c5aa5b31156663c446eb49ae28fdc9f37774e7011abce46375a321b4cf",
+          "prior_excerpt": "Skip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nOutreach Teams: Nurse Practitioner Registered Nurse Outreach and Service Navigation Worker Together, these teams deliver a wide range of services including medical assessments, mental health support, harm reduction, sexual health care, wound care, immunizations, and connections to community resources.\nIt is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a prim",
+          "current_excerpt": "Skip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nOutreach Teams: Nurse Practitioner Registered Nurse Outreach and Service Navigation Worker Together, these teams deliver a wide range of services including medical assessments, mental health support, harm reduction, sexual health care, wound care, immunizations, and connections to community resources.\nIt is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse ",
+          "possible_claim": "possible_limited",
+          "matched_excerpts": [
+            "It is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse"
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 4
     },
     {
       "id": "d7bcf9e3175cd17d47",
@@ -9797,7 +9898,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "91ef7459d4ab427ca059a468167c046190459a99a11be6ba6dfa24ed3411cbe4",
-      "new_hash": "5840553a134ff5b2c317bc09f51394205430d83176e4481e6e1dea3b66017d73",
+      "new_hash": "60fed54ca39e7c70f9f0fca395f1a1cd1f86e3d6bfb2fd18a18e8fa5ee270168",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -9823,10 +9924,24 @@
             "Please note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "1f08866c6e85c27d9b",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "5840553a134ff5b2c317bc09f51394205430d83176e4481e6e1dea3b66017d73",
+          "new_hash": "60fed54ca39e7c70f9f0fca395f1a1cd1f86e3d6bfb2fd18a18e8fa5ee270168",
+          "prior_excerpt": "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.\nPlease note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients.\nDoctors, Nurse Practitioners and Clinic Address Website Telephone Grandview Medical Centre FHT, welcomes two new physicians Dr.\n343 to register Langs North Dumfries Community Health Centre (for residents of North Dumfries) 2938 Greenfield Road, Ayr Please call 519-653-1470 Ext.\n343 to register Dr.\nSunil Bhatia Saginaw Medical Centre 525 Saginaw Pkwy, Cambridge Please email [email protected] to request a Patient Registration Form Townline Walk-in & Medical Clinic 940 Jamieson Pkwy Register to become a patient with Dr.\nUnit B2 Register to become a patient with Dr.\n",
+          "current_excerpt": "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.\nPlease note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients.\nDoctors, Nurse Practitioners and Clinic Address Website Telephone Grandview Medical Centre FHT, welcomes two new physicians Dr.\n343 to register Langs North Dumfries Community Health Centre (for residents of North Dumfries) 2938 Greenfield Road, Ayr Please call 519-653-1470 Ext.\n343 to register Dr.\nSunil Bhatia Saginaw Medical Centre 525 Saginaw Pkwy, Cambridge Please email [email protected] to request a Patient Registration Form Townline Walk-in & Medical Clinic 940 Jamieson Pkwy Register to become a patient with Dr.\nUnit B2 Register to become a patient with Dr.\nFares Hayek Coronation Family Physicians 182 Pinebush Road www.coronationfamilyphysicians.ca Dr.\nUnit B7A Please call to register (519) 740-1700 Dr.\nemeraldcaremax.ca/registration/ (519) 267-5030 Waterloo Region Nurse Practitioner Led Clinic 13 Water St.\nUnit #1 , Cambridge (519) 740-6437 Forbes Park Medical Centre 26 Forbes Street Please visit clinic to pick up application Physician details To view details for licensed physicians practising in Ontario, such as language spoken, visit the physici",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.",
+            "Please note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 2
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 3
     },
     {
       "id": "5fd9deecd7d43c1164",
@@ -9905,7 +10020,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "c64068956dbadd2c8e477e4a37e5fe62a744ad5d8c26f08bc79813b54cdb87db",
-      "new_hash": "9df18a4f5f8b11428df64d089c5306254c24861e630fd56511d7e14a5a2f62cd",
+      "new_hash": "733beff200ff69cccc274764448e1a533f190d72773f6b1549b6461305824115",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -9915,7 +10030,24 @@
       "matched_excerpts": [
         "Or if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "transition_history": [
+        {
+          "id": "d977ec69dfd18235c5",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "9df18a4f5f8b11428df64d089c5306254c24861e630fd56511d7e14a5a2f62cd",
+          "new_hash": "733beff200ff69cccc274764448e1a533f190d72773f6b1549b6461305824115",
+          "prior_excerpt": "How to become a Patient – Two Rivers Family Health Team Report Your Flu Shot Book Appointment Online Home About Us About Two Rivers Family Health Team News Two Rivers Family Health Team Strategic Plan 2026-2030 Cambridge & North Dumfries Ontario Health Team Career Opportunities Privacy Statements Accessibility Policy Territorial Acknowledgement Patient Centre For Hespeler Medical Clinic Patients O\nOr if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients.\nThe Health Care Connect online registration tool provides: Round-the clock access to on-line registration – saving time for busy Ontarians Options to register more than one patient – you can register your family and dependants Registration that will connect patients to a Care Connector – a nurse who will help patients without a family health care pr",
+          "current_excerpt": "How to become a Patient – Two Rivers Family Health Team Report Your Flu Shot Book Appointment Online Home About Us About Two Rivers Family Health Team News Two Rivers Family Health Team Strategic Plan 2026-2030 Cambridge & North Dumfries Ontario Health Team Career Opportunities Privacy Statements Accessibility Policy Territorial Acknowledgement Patient Centre For Hespeler Medical Clinic Patients O\nOr if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients.\nThe Health Care Connect online registration tool provides: Round-the clock access to on-line registration – saving time for busy Ontarians Options to register more than one patient – you can register your family and dependants Registration that will connect patients to a Care Connector – a nurse who will help patients without a family health care provider to find one Security features to protect t\nYour will receive contact information for your Care Connector by mail after you have registered for the program.\nYou will be referred to a family physician or a nurse practitioner in your community once one is found.",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Or if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients."
+          ],
+          "extraction_version": "review-context-v2"
+        }
+      ],
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 2
     },
     {
       "id": "ff01792ea558a156f5",
@@ -9984,7 +10116,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "41301680d8839c8e7f7aaacc0bba19eab649cac94c8e911088fe29de80139825",
-      "new_hash": "9f2c73626cb0f25e6bcc238cf0b931c0b84c7484e39678dffd7daf996afc993a",
+      "new_hash": "0b5055c961f625985160df4bfe2217914d8e834994a62842a53fa856ab0ea616",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -10008,10 +10140,23 @@
             "Altaf are accepting new patients."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "990db96b37ee01a30b",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "9f2c73626cb0f25e6bcc238cf0b931c0b84c7484e39678dffd7daf996afc993a",
+          "new_hash": "0b5055c961f625985160df4bfe2217914d8e834994a62842a53fa856ab0ea616",
+          "prior_excerpt": "Altaf are accepting new patients.\nAddress 380 King St N Unit 5, Waterloo, ON, N2J 2Z3 Phone (519) 579-8858 Fax (226) 777-8211 Email curex@verismohealth.com Book an appointment → Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat,\nBook appointment Contact › Visit 380 King St N Unit 5 Waterloo, ON · N2J 2Z3 (519) 579-8858 (226) 777-8211 curex@verismohealth.com Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat, Dec 26 9:00 ",
+          "current_excerpt": "Altaf are accepting new patients.\nAddress 380 King St N Unit 5, Waterloo, ON, N2J 2Z3 Phone (519) 579-8858 Fax (226) 777-8211 Email curex@verismohealth.com Book an appointment → Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat,\nBook appointment Contact › Visit 380 King St N Unit 5 Waterloo, ON · N2J 2Z3 (519) 579-8858 (226) 777-8211 curex@verismohealth.com Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat, Dec 26 9:00 ",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Altaf are accepting new patients."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-02T11:49:30+00:00",
-      "observations_count": 2
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 3
     },
     {
       "id": "e0693449f13647b089",
@@ -10050,7 +10195,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "db5212da97b216a3af913712d0c072b2597a7e4f11524f327b01bcdea5092019",
-      "new_hash": "8810c7a9143ca69edccacdec6cd176c47c5251f24835913758d15d2b79a79b06",
+      "new_hash": "251a91e7f004beb769414e2485bf974e78f3443e48ecc3df885a3706947741b7",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -10058,7 +10203,22 @@
       "current_excerpt": "If you wish to be enrolled in our family practice, you must first complete the registration form found below.\nOnce you have completed a Meet-&-Greet session with the physician and you become enrolled in their practice, you will be able to use the Family Practice Book Appointment Today button to schedule subsequent appointments.\nWalk-In Patients – Book Appointment Today Family Practice Book Appointment Today Register for Family Practice Today .\nIf both you and the doctor agree to move forward, you will be given a final registration form.\nThis form completes the family practice rostering process and officially registers you with the clinic.\nIf you are or were rostered with another family doctor, your medical records will need to be transferred.\nYour physician will let you know when your next physical exam should be booked based on your age and health history.\nDo you accept Walk-Ins or is everything appointment-based?\nWe accept walk-ins during operational hours, however walk-in doctor availability is subject to clinic volume.\nWe accept appointment for rostered patients to book appointments with their family doctors.\nHow early should I book a family doctor appointment?\nRostered patients may select their family physician.\nWalk-in physician availability depends on scheduling.\nIf you are a rostered family practice patient, you can book an appointment with your family doctor for prescr",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "transition_history": [
+        {
+          "id": "ebb5e1ceca26230689",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "8810c7a9143ca69edccacdec6cd176c47c5251f24835913758d15d2b79a79b06",
+          "new_hash": "251a91e7f004beb769414e2485bf974e78f3443e48ecc3df885a3706947741b7",
+          "prior_excerpt": "If you wish to be enrolled in our family practice, you must first complete the registration form found below.\nOnce you have completed a Meet-&-Greet session with the physician and you become enrolled in their practice, you will be able to use the Family Practice Book Appointment Today button to schedule subsequent appointments.\nWalk-In Patients – Book Appointment Today Family Practice Book Appointment Today Register for Family Practice Today .\nIf both you and the doctor agree to move forward, you will be given a final registration form.\nThis form completes the family practice rostering process and officially registers you with the clinic.\nIf you are or were rostered with another family doctor, your medical records will need to be transferred.\nYour physician will let you know when your next physical exam should be booked based on your age and health history.\nDo you accept Walk-Ins or is e",
+          "current_excerpt": "If you wish to be enrolled in our family practice, you must first complete the registration form found below.\nOnce you have completed a Meet-&-Greet session with the physician and you become enrolled in their practice, you will be able to use the Family Practice Book Appointment Today button to schedule subsequent appointments.\nWalk-In Patients – Book Appointment Today Family Practice Book Appointment Today Register for Family Practice Today .\nIf both you and the doctor agree to move forward, you will be given a final registration form.\nThis form completes the family practice rostering process and officially registers you with the clinic.\nIf you are or were rostered with another family doctor, your medical records will need to be transferred.\nYour physician will let you know when your next physical exam should be booked based on your age and health history.\nDo you accept Walk-Ins or is everything appointment-based?\nWe accept walk-ins during operational hours, however walk-in doctor availability is subject to clinic volume.\nWe accept appointment for rostered patients to book appointments with their family doctors.\nHow early should I book a family doctor appointment?\nRostered patients may select their family physician.\nWalk-in physician availability depends on scheduling.\nIf you are a rostered family practice patient, you can book an appointment with your family doctor for prescr",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
+        }
+      ],
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 2
     },
     {
       "id": "ebfedb5411760883a3",
@@ -10069,7 +10229,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "72074c07ca8019f03234024085204377ba0806d42d80f47e1ef02a0aa963096a",
-      "new_hash": "98ac03117231ceeb9ec3500ccc65743615c323340f2d5d994edfb4ade72899e2",
+      "new_hash": "b2628044ec9bbfbac9ded559b8c7efa91d9da00cfa49833839dc9438bc2173c7",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -10077,7 +10237,22 @@
       "current_excerpt": "Townline Walk-in & Family Medical clinic Home Services About Us Contact Booking Call Us: 519-260-8100 Walk-in Patients Book Appointment Family Patients Book Appointment New Family Doctors Joining August 2025 REGISTER NOW AS A FAMILY PATIENT Dr.\nMehreen Saif is a compassionate female family physician with a special interest in Integrated Medicine, which focuses on healing the mind, body, and soul as one.\nMuhammad Waqar Faisal is an experienced male family physician with advanced qualifications from the UK’s Royal Colleges.\nClick to Register as a Family Practice Patient WHAT TO EXPECT AFTER SUBMITTING THE REGISTRATION FORM 1.\nMutual Agreement: If both you and the doctor agree to proceed, you will be provided with the final registration form to complete the onboarding process.\nTransfer of Medical Records (if applicable): If you currently have a family physician and would like us to obtain your previous medical records, you will need to sign a medical release form.\nHours of Operation Sunday: Closed Monday: 9:30 am – 6:00 pm Tuesday: 9:30 am – 6:00 pm Wednesday: 9:30 am – 6:00 pm Thursday: 9:30 am – 6:00 pm Friday: 9:30 am – 5:30 pm Saturday: 9:30 am – 2:30 pm Synchronized with Google in real time Holiday Hours our location Conveniently located with everything else you need Restaurants Nearby Pharmacy Accessible Free Parking TESTIMONIALS What our patients say\nWe have successfully re",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "transition_history": [
+        {
+          "id": "c0dc479284aac80fb9",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "98ac03117231ceeb9ec3500ccc65743615c323340f2d5d994edfb4ade72899e2",
+          "new_hash": "b2628044ec9bbfbac9ded559b8c7efa91d9da00cfa49833839dc9438bc2173c7",
+          "prior_excerpt": "Townline Walk-in & Family Medical clinic Home Services About Us Contact Booking Call Us: 519-260-8100 Walk-in Patients Book Appointment Family Patients Book Appointment New Family Doctors Joining August 2025 REGISTER NOW AS A FAMILY PATIENT Dr.\nMehreen Saif is a compassionate female family physician with a special interest in Integrated Medicine, which focuses on healing the mind, body, and soul as one.\nMuhammad Waqar Faisal is an experienced male family physician with advanced qualifications from the UK’s Royal Colleges.\nClick to Register as a Family Practice Patient WHAT TO EXPECT AFTER SUBMITTING THE REGISTRATION FORM 1.\nMutual Agreement: If both you and the doctor agree to proceed, you will be provided with the final registration form to complete the onboarding process.\nTransfer of Medical Records (if applicable): If you currently have a family physician and would like us to obtain y",
+          "current_excerpt": "Townline Walk-in & Family Medical clinic Home Services About Us Contact Booking Call Us: 519-260-8100 Walk-in Patients Book Appointment Family Patients Book Appointment New Family Doctors Joining August 2025 REGISTER NOW AS A FAMILY PATIENT Dr.\nMehreen Saif is a compassionate female family physician with a special interest in Integrated Medicine, which focuses on healing the mind, body, and soul as one.\nMuhammad Waqar Faisal is an experienced male family physician with advanced qualifications from the UK’s Royal Colleges.\nClick to Register as a Family Practice Patient WHAT TO EXPECT AFTER SUBMITTING THE REGISTRATION FORM 1.\nMutual Agreement: If both you and the doctor agree to proceed, you will be provided with the final registration form to complete the onboarding process.\nTransfer of Medical Records (if applicable): If you currently have a family physician and would like us to obtain your previous medical records, you will need to sign a medical release form.\nHours of Operation Sunday: Closed Monday: 9:30 am – 6:00 pm Tuesday: 9:30 am – 6:00 pm Wednesday: 9:30 am – 6:00 pm Thursday: 9:30 am – 6:00 pm Friday: 9:30 am – 5:30 pm Saturday: 9:30 am – 2:30 pm Synchronized with Google in real time Holiday Hours our location Conveniently located with everything else you need Restaurants Nearby Pharmacy Accessible Free Parking TESTIMONIALS What our patients say\nWe have successfully re",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
+        }
+      ],
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 2
     },
     {
       "id": "5e86b061586423ff72",
@@ -10131,7 +10306,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "04e4875848f30b61588165c4c1ceef2cb39c01d0092b160744403f3817340c4d",
-      "new_hash": "1af39b08745ecad029285ecb1fe4239a80dd8d2d789288a6e509fc4d4420cc76",
+      "new_hash": "e97e04546735911f375828a85ebd51ed25820721205f5720fa6c386d2c24a1d9",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -10141,7 +10316,24 @@
       "matched_excerpts": [
         "Please note that we are not a walk-in clinic and are not accepting new patients at this time."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "transition_history": [
+        {
+          "id": "67a02da9d42080ce8f",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "1af39b08745ecad029285ecb1fe4239a80dd8d2d789288a6e509fc4d4420cc76",
+          "new_hash": "e97e04546735911f375828a85ebd51ed25820721205f5720fa6c386d2c24a1d9",
+          "prior_excerpt": "Byron Family Medical Search this site Embedded Files Skip to main content Skip to navigation Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map More Home News Hours For Patients Virtual Visits About Us Contact Us Map Wednesday, November 11, 2026 - Remembrance Day The Byron\nIf you have an urgent issue that cannot wait until Tuesday, please call 519-685-8500 and ask the LHSC switchboard to connect you with the Byron Family Medical Centre on-call physician.\nWhen callin g it is very important to specify that you wish to speak with the on-call physician from the BYRON Family Medical Centre so that you are directed to the appropriate on-call team.\nPlease note that we are not a walk-in clinic and are not accepting new patients at this time.\nWe only see registered patien",
+          "current_excerpt": "Byron Family Medical Search this site Embedded Files Skip to main content Skip to navigation Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map More Home News Hours For Patients Virtual Visits About Us Contact Us Map Wednesday, November 11, 2026 - Remembrance Day The Byron\nIf you have an urgent issue that cannot wait until Tuesday, please call 519-685-8500 and ask the LHSC switchboard to connect you with the Byron Family Medical Centre on-call physician.\nWhen callin g it is very important to specify that you wish to speak with the on-call physician from the BYRON Family Medical Centre so that you are directed to the appropriate on-call team.\nPlease note that we are not a walk-in clinic and are not accepting new patients at this time.\nWe only see registered patients of our centre.",
+          "possible_claim": "possible_closed",
+          "matched_excerpts": [
+            "Please note that we are not a walk-in clinic and are not accepting new patients at this time."
+          ],
+          "extraction_version": "review-context-v2"
+        }
+      ],
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 2
     },
     {
       "id": "dc1a113dfb5f992b5d",
@@ -10199,7 +10391,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "c1dd75f90e3458bcc4c710e0d2355389bf3203bc0b674de77766a31c6276fad0",
-      "new_hash": "c31483ed6d46961eb7e05c4e12897859d8b9f90c3548829aaf592746e1fcaf8f",
+      "new_hash": "b04d59b7cc7a70de5f708ab7bcfc062ca43d27cd319f6acafea3c4236c32caa7",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -10209,7 +10401,24 @@
       "matched_excerpts": [
         "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "transition_history": [
+        {
+          "id": "6ac5d6f98c63fbbd54",
+          "detected_at": "2026-12-03T15:53:44+00:00",
+          "old_hash": "c31483ed6d46961eb7e05c4e12897859d8b9f90c3548829aaf592746e1fcaf8f",
+          "new_hash": "b04d59b7cc7a70de5f708ab7bcfc062ca43d27cd319f6acafea3c4236c32caa7",
+          "prior_excerpt": "About & Contact Us - Synergy Centre - London Welcome Services Services Cosmetic & Family Dentistry Beauty Within Medical Aesthetics Aesthetics & Skincare Registered-Massage-Therapy Chiropractic & Acupuncture Physiotherapy Laser Therapy Pharmacy Foot Care Natural Health Psychotherapy Family Medicine Liver Health Assessment Orthotics & Compression Therapy About Us About Us Privacy Policy Join Our Te\nThe lower level of Synergy Centre contains a peaceful oasis where patients can relax and enjoy a massage from one of our Registered Massage Therapists, or address any of their Physiotherapy or Chiropractic needs.\nThe dental area has both open areas and a closed room for complete privacy.\nOUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients.\nSYNERGY CENTRE MAIN DESK HOURS Monday - Friday: 9am - 5pm The Centre is closed for Statutory a",
+          "current_excerpt": "About & Contact Us - Synergy Centre - London Welcome Services Services Cosmetic & Family Dentistry Beauty Within Medical Aesthetics Aesthetics & Skincare Registered-Massage-Therapy Chiropractic & Acupuncture Physiotherapy Laser Therapy Pharmacy Foot Care Natural Health Psychotherapy Family Medicine Liver Health Assessment Orthotics & Compression Therapy About Us About Us Privacy Policy Join Our Te\nThe lower level of Synergy Centre contains a peaceful oasis where patients can relax and enjoy a massage from one of our Registered Massage Therapists, or address any of their Physiotherapy or Chiropractic needs.\nThe dental area has both open areas and a closed room for complete privacy.\nOUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients.\nSYNERGY CENTRE MAIN DESK HOURS Monday - Friday: 9am - 5pm The Centre is closed for Statutory and Recognized Holidays.\nPHARMACY HOURS Monday - Friday: 9am - 6pm Saturday: 9am - 12pm Sundays & Holidays: Closed Email pharma questions during or after hours to: pharmacy@sclondon.ca FAMILY MEDICINE HOURS By Appointment Only Monday – Friday: 9am – 5pm Some triaged appointments may fall outside of these parameters for our rostered patients AESTHETIC & LASER HOURS By Appointment ONLY Monday, Tuesday, Wednesday, Thursday: \nWelcome About Us About & Contact Us Synergy Centre 519-266–3600 1635 Hyde P",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
+          ],
+          "extraction_version": "review-context-v2"
+        }
+      ],
+      "last_detected_at": "2026-12-03T15:53:44+00:00",
+      "observations_count": 2
     },
     {
       "id": "d1a5f374265efa8269",
@@ -10371,6 +10580,232 @@
       "current_excerpt": "Hours of Operation Monday: 9:00 am – 4:00 pm Tuesday: Closed Wednesday: Closed Thursday: 9:00 am – 4:00 pm Friday: Closed Saturday: Closed Sunday: Closed Synchronized with Google in real time our location Conveniently located with everything else you need Restaurants and Groceries Nearby On-site Pharmacy Accessible Free Parking TESTIMONIALS What our patients say 4.1 117 reviews Connie Deighan My p\nNnamdi Orazulike is our family physician—Kind and attentive.\nWe have successfully recruited over 200 talented physicians to serve patients at our various locations in Ontario.\nTechnology We use bleeding edge technology powered by machine intelligence to ensure low wait times with real-time notification of when it is your turn so you do not have to wait Patient Care We employ only the best physicians and allied healthcare professionals in Ontario, who are carefully vetted and onboarded to provide you with the best quality episodic care Innovation We care about the patien\nComprised of experienced physicians, compassionate nurses, and friendly support staff, we’re committed to your health and well-being.\nAlex Yeh, BASc Co-Founder, Verismo Apps BASc, University of Toronto Jordan Liu, BASc Co-Founder, Verismo Apps BASc, University of Toronto 725 Bridge Street West, Unit 202, Waterloo, ON N2V 2H1 519-340-2164 519-340-1818 bridge@verismohealth.com LinkedIn Facebook Instagram Hours Monday: 9:",
       "possible_claim": "unclear",
       "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "390a7e05a2b365deb1",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://valleyviewmedical.ca/locations/brantford-colborne",
+      "clinic_ids": [
+        "c019"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "33a71133552056a7730c610824fb52a70f2a38e9308860be874926963327fb9b",
+      "new_hash": "888bdb9c3c606cab3cdabdf0f3070f0a84ca8530cfb3b4ac52ac4acf6d3b44e2",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Brantford Colborne St E Medical Clinic & Walk-in | Valleyview Medical Centre Call Book Directions Skip to content Brantford (Colborne St E) 519-929-9819 clinic.colborne@valleyviewmedical.ca Mon–Fri 9AM–7PM | Sat–Sun 9AM–2PM Selected: Brantford (Colborne St E) Valleyview Medical Centre Home Locations Team Services Contact New patient registration Book appointment Valleyview Medical Centre - Colborn\nRegistered patients can book through Ocean; new patients can use the registration form to request registration.\nContact Information 603 Colborne St E, Brantford, ON N3S 7S8 519-929-9819 clinic.colborne@valleyviewmedical.ca Fax: 519-929-9820 Register at this clinic Get Directions Book at This Location Clinic Hours Day Hours Monday (Today) 9:00 AM – 7:00 PM Tuesday 9:00 AM – 7:00 PM Wednesday 9:00 AM – 7:00 PM Thursday 9:00 AM – 7:00 PM Friday 9:00 AM – 7:00 PM Saturday 9:00 AM – 2:00 PM Sunday 9",
+      "current_excerpt": "Brantford Colborne St E Medical Clinic & Walk-in | Valleyview Medical Centre Call Book Directions Skip to content Brantford (Colborne St E) 519-929-9819 clinic.colborne@valleyviewmedical.ca Mon–Fri 9AM–7PM | Sat 9AM–2PM | Sun Closed Selected: Brantford (Colborne St E) Valleyview Medical Centre Home Locations Team Services Contact New patient registration Book appointment Valleyview Medical Centre \nRegistered patients can book through Ocean; new patients can use the registration form to request registration.\nContact Information 603 Colborne St E, Unit 8, Brantford, ON N3S 7S8 519-929-9819 clinic.colborne@valleyviewmedical.ca Fax: 519-929-9820 Register at this clinic Get Directions Book at This Location Clinic Hours Day Hours Monday 9:00 AM – 7:00 PM Tuesday 9:00 AM – 7:00 PM Wednesday 9:00 AM – 7:00 PM Thursday 9:00 AM – 7:00 PM Friday 9:00 AM – 7:00 PM Saturday 9:00 AM – 2:00 PM Sunday Closed Find Us\nKolawole Gbolagade Family Physician View Profile Administrative Team Susan Laurentino Medical Office Assistant (MOA) Amber Desjardins Medical Office Assistant (MOA) Management Team Musab Waseem Manager View Profile Seven Valleyview Medical Centre clinics in Durham Region, Peterborough and Brantford .\nClinic addresses and hours Whitby (Dundas St) 1916 Dundas St E, Unit 6, Whitby, ON L1N 2L6 Mon–Thu 9AM–7PM · Fri 9AM–5PM · Sat 9AM–2PM · Sun 9AM–1PM Oshawa (Harmony) 991 Taunton Rd E, ",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "da9ab43eca04e7593a",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
+      "clinic_ids": [
+        "c020"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "0bbddc235cc4adc7685cae25196cf3e8afa7f012157c6e3f53b1391965e76fd4",
+      "new_hash": "ee9756e06b6470ef82d9259c0285b58f6bf1296a427ff3b193a72e8e5d643707",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Brantford Lynden Rd Medical Clinic & Walk-in | Valleyview Medical Centre Call Book Directions Skip to content Brantford (Lynden Rd) 519-398-7477 clinic.lynden@valleyviewmedical.ca Mon–Fri 9AM–7PM | Sat–Sun 9AM–2PM Selected: Brantford (Lynden Rd) Valleyview Medical Centre Home Locations Team Services Contact New patient registration Book appointment Valleyview Medical Centre - Lynden Road Valleyvie\nRegistered patients can book through Ocean; new patients can use the registration form to request registration.\nContact Information 175 Lynden Rd, Unit A5-A, Brantford, ON N3R 8A7 519-398-7477 clinic.lynden@valleyviewmedical.ca Fax: 519-398-7555 Register at this clinic Get Directions Book at This Location Clinic Hours Day Hours Monday (Today) 9:00 AM – 7:00 PM Tuesday 9:00 AM – 7:00 PM Wednesday 9:00 AM – 7:00 PM Thursday 9:00 AM – 7:00 PM Friday 9:00 AM – 7:00 PM Saturday 9:00 AM – 2:00 PM Sun",
+      "current_excerpt": "Brantford Lynden Rd Medical Clinic & Walk-in | Valleyview Medical Centre Call Book Directions Skip to content Brantford (Lynden Rd) 519-398-7477 clinic.lynden@valleyviewmedical.ca Mon–Fri 9AM–7PM | Sat 9AM–2PM | Sun Closed Selected: Brantford (Lynden Rd) Valleyview Medical Centre Home Locations Team Services Contact New patient registration Book appointment Valleyview Medical Centre - Lynden Road \nRegistered patients can book through Ocean; new patients can use the registration form to request registration.\nContact Information 175 Lynden Rd, Unit A5-A, Brantford, ON N3R 8A7 519-398-7477 clinic.lynden@valleyviewmedical.ca Fax: 519-398-7555 Register at this clinic Get Directions Book at This Location Clinic Hours Day Hours Monday 9:00 AM – 7:00 PM Tuesday 9:00 AM – 7:00 PM Wednesday 9:00 AM – 7:00 PM Thursday 9:00 AM – 7:00 PM Friday 9:00 AM – 7:00 PM Saturday 9:00 AM – 2:00 PM Sunday Closed Find Us Op\nTunde Samuel Omisore Family Physician MBChB, CCFP, MRCGP View Profile Administrative Team Jaspreet Kaur Clinic Coordinator Shafaq Memon Medical Office Assistant (MOA) Taryn Gulotta Medical Office Assistant (MOA) Management Team Musab Waseem Manager View Profile Seven Valleyview Medical Centre clinics in Durham Region, Peterborough and Brantford .\nClinic addresses and hours Whitby (Dundas St) 1916 Dundas St E, Unit 6, Whitby, ON L1N 2L6 Mon–Thu 9AM–7PM · Fri 9AM–5PM · Sat 9AM–2PM · ",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "2888621298d4dff9f1",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://www.gmcfht.ca/wait-list/",
+      "clinic_ids": [
+        "c043"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "723a3ac3f2a3e2cf04f269304da29d1e2ccfb55a265b5fcedb8c177c823a0c52",
+      "new_hash": "da3f01b9212d1b20655e0b54766053a6df03a57266cbed7c488abe275f31ecf4",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Wait List – Grandview Medical Centre Skip to content ABOUT US Board of Directors Career Opportunities Diversity, Equity and Inclusion Land Acknowledgment Our Team Vision, Mission and Strategic Plan PROGRAMS Prenatal Care Nutritional Counselling Mental Health Memory Clinic Cervical Screening Medication Management Hypertension Foot Care Flu Clinic Diabetes Movement Therapy PATIENT INFORMATION Appoin\nRequests are reviewed as physician availability allows, and placement on the wait list does not guarantee immediate attachment to a provider.\nDue to the high volume of inquiries, our administrative staff are unable to provide updates, timelines, or confirmation of an individual’s position on the wait list.\nFor this reason, we kindly ask that you do not contact the office regarding wait list status.\nPatients seeking a family physician in Ontario are also encouraged to register with Health Care C",
+      "current_excerpt": "Grandview Medical Centre Skip to content ABOUT US Board of Directors Career Opportunities Diversity, Equity and Inclusion Land Acknowledgment Our Team Vision, Mission and Strategic Plan PROGRAMS Prenatal Care Nutritional Counselling Mental Health Memory Clinic Cervical Screening Medication Management Hypertension Foot Care Flu Clinic Diabetes Movement Therapy PATIENT INFORMATION Appointments Refer\nGrandview Medical Centre Family Health Team Grandview Medical Centre is currently accepting requests from individuals who would like a family physician and wish to be added to our patient wait list.\nRequests are reviewed as physician availability allows.\nPlease note that placement on the wait list does not guarantee immediate attachment to a provider.\nImportant information about wait list inquiries Due to the high volume of inquiries, our administrative staff are unable to provide updates, timelines, or confirmation of an individual’s position on the wait list.\nWe kindly ask that you do not contact the office regarding your wait list status.\nLooking for a Family Physician in Ontario?\nWe also encourage individuals seeking a family physician to register with Health Care Connect , Ontario’s provincial program that helps connect individuals with family doctors, nurse practitioners, and primary care teams accepting new patients.\nPatient Wait List Request Form Please complete the form below",
+      "possible_claim": "conflicting_or_conditional",
+      "matched_excerpts": [
+        "We also encourage individuals seeking a family physician to register with Health Care Connect , Ontario’s provincial program that helps connect individuals with family doctors, nurse practitioners, and primary care teams accepting new patients.",
+        "Grandview Medical Centre Family Health Team Grandview Medical Centre is currently accepting requests from individuals who would like a family physician and wish to be added to our patient wait list.",
+        "Please note that placement on the wait list does not guarantee immediate attachment to a provider."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "68ee9f18af3ef394d1",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+      "clinic_ids": [
+        "c073",
+        "c252"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "d0e2b099a11d519fcfccb60caf53559de3f1d7115bb4d2a936999e97b7450b58",
+      "new_hash": "b04c9170f64b79b8ffdba6f2b756840bd27d079daeb6134e93bb26df5cb68dd3",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member\nHofer Physician Address: 11 Stover Street N., Norwich Phone Number: 226 325 0108 Languages Spoken: English & Czech Email: michaelhofermd@gmail.com How to register?\nSend email with subject line NEW PATIENT REGISTRATION Thamesford Thamesford Medical Centre Nurse Practitioner Address: 141 Dundas Street W., Phone Number: 519 285 3770 Languages Spoken: Greek| Email: tmc141@live.ca How to register?\nSign up with HealthCare Connect Tillsonburg Oxford County Nurse Practitioner Led Clinic Nurse Practitio",
+      "current_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member\nTo learn more about your options and how to register with a primary care provider, please see the information below.\nHofer Physician Address: 11 Stover Street N., Norwich Phone Number: 226 325 0108 Languages Spoken: English & Czech Email: michaelhofermd@gmail.com How to register?\nSend email with subject line NEW PATIENT REGISTRATION Thamesford Thamesford Medical Centre Nurse Practitioner Address: 141 Dundas Street W., Phone Number: 519 285 3770 Languages Spoken: Greek| Email: tmc141@live.ca How to register?\nSign up with HealthCare Connect Tillsonburg Oxford County Nurse Practitioner Led Clinic Nurse Practitioner How to register?\nFill out new patient form on their website Phone Number: 519 926 6752 Website: https://www.ocnplc.ca Ingersoll Address: 19 King Street East, Ingersoll Tillsonburg Address: 671 Broadway St.\nAman Doctor Address : 600 Princess Street, Suite 304 Woodstock ON N4S 4H4 Phone Number: 519 430 8186 Email: Website: https://oxfordiamedical.com/ Dr Mustafa Al-Noman Doctor ",
+      "possible_claim": "conflicting_or_conditional",
+      "matched_excerpts": [
+        "Register yourself and/or your whole family for Health Care Connect and a care connector will search for a Doctor or Nurse Practitioner who is accepting new patients in your community.",
+        "Register with Health Care Connect, which refers people without a family health care provider to those accepting new patients in their community.",
+        "A representative will help you complete the registration over the phone What You’ll Need to Register: Your Ontario Health Card Your contact information (phone number, address, email) Information about your current health needs or preferences Once you’re registered, Health Care Connect will keep you on the waitlist and contact you when a match becomes available in your area."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "f1748eca1f227d9e1a",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://www.forbesparkmedical.com/new-patients",
+      "clinic_ids": [
+        "c099"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "b3708d95023b45ee911734a6581c90d3b70db564152aefe9770320c3cd45c2ae",
+      "new_hash": "7baaa61ab03ecb19b9dcae0ab6dc5d9463ea43c9ee154444638e0eb4dd622edf",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time.",
+      "current_excerpt": "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time.",
+      "possible_claim": "possible_closed",
+      "matched_excerpts": [
+        "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "525c33339b0696c8fb",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://www.southwestfho.com/",
+      "clinic_ids": [
+        "c146"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "433e9dcd2276960f657681cc2b081f60ed98fe6fb68bab299e0cd860aee09fb8",
+      "new_hash": "996612ed50e282d60ca161aea92413bac2ba744ec7add8ba0b538e12c3ad03ac",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "After 5pm and on weekends, you may also visit Health811 to speak to or message a registered nurse, or you may visit Urgent Care Ontario for virtual medical attention.\n​ ​ We are pleased to welcome 3 additional Family Physicians to Southwest FHO!\nPlease see their contact information here: www.radiantfamilyphysicians.ca ​ Please call either hosting clinic at 9:00am to book an appointment in the after hours clinic.\n​ For Menopause Health consultations, please have your physician fax us a referral.\nIf you do not have a primary care physician, please call our office.",
+      "current_excerpt": "After 5pm and on weekends, you may also visit Health811 to speak to or message a registered nurse, or you may visit Urgent Care Ontario for virtual medical attention.\nNEWS ​ ​ We are pleased to welcome Family Physician Dr.\nHe is working with us as a locum physician in order to improve wait times for all patients in our clinic.\nPlease see their contact information here: www.radiantfamilyphysicians.ca ​ Please call either hosting clinic at 9:00am to book an appointment in the after hours clinic.\n​ For Menopause Health consultations, please have your physician fax us a referral.\nIf you do not have a primary care physician, please call our office.",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "38957f4279ed432673",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://www.drjonathongriffin.ca/",
+      "clinic_ids": [
+        "c159"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "c7228f286f7e6e0ddc18a429a269f117de81a73f17bfaf8d88b3bf096c31e93d",
+      "new_hash": "bd979b062276500e1c02ecebb7867acd17d4f6099c5362bef686f3e4db8006bf",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "We are currently adding patients to our wait list.\nOffice Hours: Monday - 8:30am-4:00pm Tuesday - 8:30am-4:00pm Wednesday - 8:30am-4:00pm Thursday - 8:30am-4:00pm Friday - 8:30am-12:30pm Saturday/Sunday - closed **Office hours subject to change After Hours Clinic: (for urgent medical concerns) Monday - 5:00pm-8:00pm Tuesday - 5:00pm-8:00pm Wednesday - 5:00pm-8:00pm Thursday - 5:00pm-8:00pm Friday- closed Saturday- 8:30am-5:30pm Sunday - closed Sta\nGriffin and the Nurse Practitioner is unable to see you.",
+      "current_excerpt": "We are currently adding patients to our wait list.\nOffice Hours: Monday - 8:30am-4:00pm Tuesday - 8:30am-4:00pm Wednesday - 8:30am-4:00pm Thursday - 8:30am-4:00pm Friday - 8:30am-12:30pm Saturday/Sunday - closed **Office hours subject to change After Hours Clinic: (for urgent medical concerns) Monday - 5:00pm-8:00pm Tuesday - 5:00pm-8:00pm Wednesday - 5:00pm-8:00pm Thursday - 5:00pm-8:00pm Friday- closed Saturday- 8:30am-5:30pm Sunday - closed Sta\nGriffin and the Nurse Practitioner is unable to see you.",
+      "possible_claim": "possible_waitlist",
+      "matched_excerpts": [
+        "We are currently adding patients to our wait list."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "6e3895b2589c8a419f",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://kwhlclinic.com/",
+      "clinic_ids": [
+        "c215"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "6eba0bc45e15fe60841012a8e11b813ad178227c7f53609da6e56663684e3cfa",
+      "new_hash": "00289d2788065dd7c8baf9c10cbe17bc59ce49f86176bd927f55cfcce0e85c27",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "OHIP, WSIB and Blue Cross accepted.\nBook an appointment → Explore services › Book Your Flu Shot – Vaccination → Accepted coverage OHIP WSIB Blue Cross Our services Comprehensive care, all in one place .\nClear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nPhysicians, nurses, and support staff working together — so you always have someone who knows you.\nMA Mohsin Ahsan Physician View profile → DW Dilini Wijayanayaka Physician View profile → Clinical Support AS Anna Senko Medical Office Administrator View profile → SS Shivali Singh Medical Office Administrator View profile → AS Aini Shamim Client View profile → AB Adetola Bakare Medical Office Administrator View profile → × Hours of operation Here when you need us .\nBook visit (519) 340-3043 Please Note: We are no longer Accepting Walk-In Patients.\nPatients who are looking for a new family doctor are welcome to call the clinic or visit",
+      "current_excerpt": "OHIP, WSIB and Blue Cross accepted.\nBook an appointment → Explore services › Book Your Flu Shot – Vaccination → Accepted coverage OHIP WSIB Blue Cross Our services Comprehensive care, all in one place .\nClear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nPhysicians, nurses, and support staff working together — so you always have someone who knows you.\nMA Mohsin Ahsan Physician View profile → DW Dilini Wijayanayaka Physician View profile → Clinical Support AS Anna Senko Medical Office Administrator View profile → SS Shivali Singh Medical Office Administrator View profile → AS Aini Shamim Client View profile → AB Adetola Bakare Medical Office Administrator View profile → × Hours of operation Here when you need us .\nBook visit (519) 340-3043 Please Note: We are no longer Accepting Walk-In Patients.\nPatients who are looking for a new family doctor are welcome to call the clinic or visit us in person to register.\nMonday 10:00 AM – 4:00 PM Tuesday 10:00 AM – 4:00 PM Wednesday 10:00 AM – 4:00 PM Thursday 10:00 AM – 4:00 PM Friday Closed Saturday Closed Sunday Closed Special hours Thu, Dec 3 1:00 PM – 4:00 PM From the practice Staying informed shouldn’t be hard .\nPatient Resources 5 Things to Prepare Before Your First Appointment Starting with a new family doctor is an important step in taking control of your health.\nWe are no longer accepting walk-ins.\nPatients looking for a new ",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "c050180d075e2beadb",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://www.duttondunwich.on.ca/your-government/news/post/continuing-primary-healthcare-for-our-community",
+      "clinic_ids": [
+        "c223"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "b7003d18fb7e2f0abe52b9312603eded55adf334acdeb3bceee683325a3a3f25",
+      "new_hash": "e372c775edc02080f4404bf9711ba32961c85684b458287b58c65b5437edfe7a",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Events Calendar Home / Your Government / News / Continuing Primary Healthcare for Our Community / News Back to all News More News November 26 2026 Watershed Conditions - Flood Outlook November 20 2026 Proposed Updates to Proceedural By-Law November 9 2026 Upcoming New Council Orientation Dates Back to all News Continuing Primary Healthcare for Our Community Media Release October 14 2026 Public Ann\nSharman is currently going to continue at the medical centre and a decision will be made regarding his retirement.\nKamar has made the decision to relocate his medical practice to London.\nKamar will be contacting patients currently attached to his practice roster and providing them with the option to: Follow Dr.\nIn addition, the Municipality will be immediately commencing efforts to recruit a new physician to replace Dr.\nThe Municipality is also pleased to announce that the West Elgin CHC has hi",
+      "current_excerpt": "Events Calendar Home / Your Government / News / Continuing Primary Healthcare for Our Community / News Back to all News More News December 2 2026 Elgin Area Primary Water Supply System November 26 2026 Watershed Conditions - Flood Outlook November 20 2026 Proposed Updates to Proceedural By-Law Back to all News Continuing Primary Healthcare for Our Community Media Release October 14 2026 Public Ann\nSharman is currently going to continue at the medical centre and a decision will be made regarding his retirement.\nKamar has made the decision to relocate his medical practice to London.\nKamar will be contacting patients currently attached to his practice roster and providing them with the option to: Follow Dr.\nIn addition, the Municipality will be immediately commencing efforts to recruit a new physician to replace Dr.\nThe Municipality is also pleased to announce that the West Elgin CHC has hired a new Nurse Practitioner and Registered Practical Nurse who are accepting new clients.\nNew clients are also being accepted at the site in West Lorne.",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "The Municipality is also pleased to announce that the West Elgin CHC has hired a new Nurse Practitioner and Registered Practical Nurse who are accepting new clients."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "daa0532badef93281f",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://spurlinemedclinic.com/about-us/",
+      "clinic_ids": [
+        "c227"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "b398b2db9033124bddc6dca35cd9b4380294d8ba1c1098f50e4112f70d0d6fbe",
+      "new_hash": "2040cacbd6aec3ea451916fbeca94af59782efdd80f803f24e3d9af510f16ce1",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Clear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nOF Ope Folorunsho Physician View profile → SW Dr.\nStefanie Wright Physician View profile → Clinical Support KJ Kayesanmi Jijoho-Ogun Client View profile → SS Shabnam Shereef Sabeena Beevi Medical Office Administrator View profile → CA Cletus Akoh Medical Office Administrator View profile → TF Troydon Fernandes Medical Office Administrator View profile → EJ Esther Jijoho-Ogun Client View profile → MK Mansharan Kang Medical Office Administrator Vie\nVerismo Health partners with independent family medicine clinics across Ontario — handling the operational side so physicians can focus entirely on patient care.\n“A practice that runs well is a practice that heals well.” — Verismo Health Learn about Verismo → New patients welcome Ready to become a patient ?\nMost new patients get their first appointment within 48 hours.\nBook appointment Con",
+      "current_excerpt": "Clear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nOF Ope Folorunsho Physician View profile → SW Dr.\nStefanie Wright Physician View profile → Clinical Support KJ Kayesanmi Jijoho-Ogun Client View profile → SS Shabnam Shereef Sabeena Beevi Medical Office Administrator View profile → CA Cletus Akoh Medical Office Administrator View profile → TF Troydon Fernandes Medical Office Administrator View profile → EJ Esther Jijoho-Ogun Client View profile → MK Mansharan Kang Medical Office Administrator Vie\nVerismo Health partners with independent family medicine clinics across Ontario — handling the operational side so physicians can focus entirely on patient care.\n“A practice that runs well is a practice that heals well.” — Verismo Health Learn about Verismo → New patients welcome Ready to become a patient ?\nMost new patients get their first appointment within 48 hours.\nBook appointment Contact › Visit 55 Erb Street East, Unit 108 Waterloo, ON · N2J 4K8 (519) 883-8581 (519) 883-7192 spurline@verismohealth.com Hours Monday 9:00 AM – 7:00 PM Tuesday 9:00 AM – 7:00 PM Wednesday 9:00 AM – 7:00 PM Thursday 10:00 AM – 7:00 PM Friday 9:00 AM – 7:00 PM Saturday 10:00 AM – 2:00 PM Sunday Closed Special hours Sat, Dec 5 Closed Thu, Dec 24 9:00 AM – 3:00 PM Dec 25–26 Closed",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "4867bf8f2e285b459b",
+      "detected_at": "2026-12-03T15:53:44+00:00",
+      "url": "https://www.drmichaelvu.ca/",
+      "clinic_ids": [
+        "c230"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "a9e1e40b4c068a02a57ebcb4be47ed0c36f6156c59e93e495561bc5eb605ff11",
+      "new_hash": "63ab8770af4e607bd4713580cc54145abd55a761c1ea80b3a228a465229410ac",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "At this time, we are not accepting new patients.\nVu has been certified by the College of Family Physicians of Canada (CFPC) and licensed by the College of Physicians and Surgeons of Ontario (CPSO) since 2024.\nIn 2025, he completed a certificate in Acceptance and Commitment (ACT) Therapy from Wilfred Laurier University.\nContact Us Address: 1329 Fuller Street Suite 2 London, Ontario, N5Y 4R1 Contact: Phone: (519) 455-2200 Fax: (519) 471-8725 Clinic Hours: Monday - Friday: 10:00 AM - 3:30 PM Saturday - Sunday: Closed Closed for lunch: 1:00 PM - 2:00 PM By appointment only.",
+      "current_excerpt": "At this time, we are not accepting new patients.\nVu has been certified by the College of Family Physicians of Canada (CFPC) and licensed by the College of Physicians and Surgeons of Ontario (CPSO) since 2024.\nIn 2025, he completed a certificate in Acceptance and Commitment (ACT) Therapy from Wilfred Laurier University.\nContact Us Address: 1329 Fuller Street Suite 2 London, Ontario, N5Y 4R1 Contact: Phone: (519) 455-2200 Fax: (519) 471-8725 Clinic Hours: Monday - Friday: 10:00 AM - 3:30 PM Saturday - Sunday: Closed Closed for lunch: 1:00 PM - 2:00 PM By appointment only.",
+      "possible_claim": "possible_closed",
+      "matched_excerpts": [
+        "At this time, we are not accepting new patients."
+      ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
     }
   ]

@@ -1045,6 +1045,29 @@
       "review_sources": [
         "https://norfolkfht.ca/find-a-doctor/"
       ]
+    },
+    {
+      "id": "88627b6a86f39d0693",
+      "detected_at": "2026-12-03",
+      "title": "Oxford OHT — primary care resources for unattached patients",
+      "url": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+      "source_directory": "oxford_oht",
+      "source_name": "Oxford OHT — primary care resources for unattached patients",
+      "extraction_version": "directory-v4",
+      "source_signature": "9446165d4ad80f8cd1007f2eea89e016eca11bf6b0270b4e2a759e4dc701527d",
+      "source_url": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+      "source_mode": "page",
+      "event_sequence": 2,
+      "review_status": "pending",
+      "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
+      "prior_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Find Services Home Find Services Health Services for People Without a Family Doctor or Nurse Practitioner IF YOU ARE EXPERIENCING A HEALTH EMERGENCY, CALL 911 PDF Download - Full Colour (Sept 9, 2",
+      "current_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Find Services Home Find Services Health Services for People Without a Family Doctor or Nurse Practitioner IF YOU ARE EXPERIENCING A HEALTH EMERGENCY, CALL 911 PDF Download - Full Colour (Sept 9, 2",
+      "prior_content_hash": "8404e19a55413da950b4554c53510d8ed779095599d9812cdb062a0c4cb12183",
+      "current_content_hash": "8a062edf4de2e4ea072bccdedd6872fd00cc3cbf2b880c0b30bb2cc1821068e1",
+      "preview_unchanged": true,
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
     }
   ]
 }
