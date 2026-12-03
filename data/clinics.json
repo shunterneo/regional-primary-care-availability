@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-02",
+  "data_as_of": "2026-12-03",
   "clinics": [
     {
       "id": "c001",
@@ -11892,46 +11892,76 @@
       "id": "c237",
       "name": "Cambridge Medicare Clinic — Family Practice",
       "community": "Cambridge",
-      "address": "1174 King Street East",
+      "address": "1174 King Street East, Cambridge, ON N3H 3P6",
       "clinic_type": "MD",
-      "status": "reported",
-      "intake_detail": "The on-site pharmacy says a family doctor at this address is accepting new patients. Its link opens the clinic's appointment portal, which includes a meet-and-greet option, not a dedicated enrolment form. Call the pharmacy at 519-219-8500 to confirm how to apply and which physician is taking patients. No placement guaranteed.",
-      "phone": "519-219-8500",
-      "phone_note": "Host pharmacy’s public number for confirming registration instructions, not a verified physician office line.",
-      "providers": "",
-      "evidence_url": "https://www.cambridgemedicalpharmacy.ca/visit",
-      "clinic_url": "https://app.avaros.ca/av/weblink/cambridge",
+      "status": "accepting",
+      "intake_detail": "Clinic-owned doctors and visit pages explicitly invite new family-practice patients at 1174 King Street East and distinguish walk-in visits. Both Dr. Chinyemike James Okonji and Dr. Chimezie Martin Idi are listed, but individual roster capacity is not separately stated. Call 519-650-1518 or follow the clinic's registration instructions; ask specifically for ongoing family care. Bring OHIP card; other eligibility not stated. No attachment guaranteed. No appointment or form submitted.",
+      "phone": "519-650-1518",
+      "phone_note": "Clinic's own published telephone; supersedes host pharmacy inquiry number.",
+      "providers": "Dr. Chinyemike James Okonji; Dr. Chimezie Martin Idi (listed family doctors; individual roster availability not confirmed)",
+      "evidence_url": "https://cambridgemedicareclinic.ca/doctors",
+      "clinic_url": "https://cambridgemedicareclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-19",
-      "location_quality": "Community-level distance; public street address confirmed. No building coordinate asserted.",
-      "notes": "Public online review only. No telephone contact, personal information entry or test booking.",
-      "review_basis": "Host pharmacy intake notice plus browser review of the clinic's provider-linked appointment portal.",
-      "care_model": "ongoing",
-      "care_model_basis": "Host location explicitly advertises joining a family physician practice, separately from vaccine walk-ins.",
-      "care_model_source": "https://www.cambridgemedicalpharmacy.ca/visit",
+      "last_reviewed": "2026-12-03",
+      "location_quality": "Address-matched building point independently corroborated by same-address pharmacy Healthline directions; 65.85 km straight-line; not surveyed entrance.",
+      "notes": "Original pharmacy notice is corroborating evidence; clinic now provides its own family-practice registration instructions. Avaros is also an appointment portal; call and request ongoing family-practice registration, not episodic care. Clinic advises against emailing health information. First-party notice undated. Pharmacy notice says intake starting November 2026.",
+      "review_basis": "Clinic-owned doctors and visit pages explicitly invite new family-practice patients at 1174 King Street East and distinguish walk-in visits. Both Dr. Chinyemike James Okonji and Dr. Chimezie Martin Idi are listed, but individual roster capacity is not separately stated. Call 519-650-1518 or follow the clinic's registration instructions; ask specifically for ongoing family care. Bring OHIP card; other eligibility not stated. No attachment guaranteed. No appointment or form submitted.",
+      "care_model": "both",
+      "care_model_basis": "Clinic-owned visit page separately identifies family practice and walk-in services; doctors page explicitly invites ongoing family-practice registration.",
+      "care_model_source": "https://cambridgemedicareclinic.ca/visit",
       "clinic_address_verified": true,
-      "address_verification_source": "https://wwhealthline.ca/displayService.aspx?id=197039",
-      "address_verified_on": "2026-11-19",
-      "address_verification_scope": "Published street address corroborated; not entrance or map-point verification.",
+      "address_verification_source": "https://cambridgemedicareclinic.ca/visit",
+      "address_verified_on": "2026-12-03",
+      "address_verification_scope": "Clinic-owned pages and host pharmacy corroborate the same civic address; Healthline and an independent address-linked map listing corroborate building location.",
       "intake_verification": {
-        "tier": "authoritative_secondary",
+        "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-19",
+        "reviewed_on": "2026-12-03",
         "method": "public_webpage_review",
-        "source_url": "https://www.cambridgemedicalpharmacy.ca/visit",
-        "finding": "The on-site pharmacy says a family doctor at this address is accepting new patients. Its link opens the clinic's appointment portal, which includes a meet-and-greet option, not a dedicated enrolment form. Call the pharmacy at 519-219-8500 to confirm how to apply and which physician is taking patients. No placement guaranteed.",
+        "source_url": "https://cambridgemedicareclinic.ca/doctors",
+        "finding": "Clinic-owned doctors and visit pages explicitly invite new family-practice patients at 1174 King Street East and distinguish walk-in visits. Both Dr. Chinyemike James Okonji and Dr. Chimezie Martin Idi are listed, but individual roster capacity is not separately stated. Call 519-650-1518 or follow the clinic's registration instructions; ask specifically for ongoing family care. Bring OHIP card; other eligibility not stated. No attachment guaranteed. No appointment or form submitted.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-19",
-        "finding": "The on-site pharmacy says a family doctor at this address is accepting new patients. Its link opens the clinic's appointment portal, which includes a meet-and-greet option, not a dedicated enrolment form. Call the pharmacy at 519-219-8500 to confirm how to apply and which physician is taking patients. No placement guaranteed.",
+        "reviewed_on": "2026-12-03",
+        "finding": "Clinic-owned doctors and visit pages explicitly invite new family-practice patients at 1174 King Street East and distinguish walk-in visits. Both Dr. Chinyemike James Okonji and Dr. Chimezie Martin Idi are listed, but individual roster capacity is not separately stated. Call 519-650-1518 or follow the clinic's registration instructions; ask specifically for ongoing family care. Bring OHIP card; other eligibility not stated. No attachment guaranteed. No appointment or form submitted.",
         "sources": [
-          "https://www.cambridgemedicalpharmacy.ca/visit",
-          "https://app.avaros.ca/av/weblink/cambridge"
+          "https://cambridgemedicareclinic.ca/doctors",
+          "https://cambridgemedicareclinic.ca/visit",
+          "https://www.cambridgemedicalpharmacy.ca/visit"
         ]
       },
-      "auto_updates_enabled": false
+      "auto_updates_enabled": false,
+      "application_url": "https://cambridgemedicareclinic.ca/doctors",
+      "intake_reviewed_on": "2026-12-03",
+      "latitude": 43.392259,
+      "longitude": -80.351917,
+      "coordinate_source": "https://canadapharmacymap.com/pharmacy/cambridge-on/cambridge-medicare-clinic/",
+      "coordinate_checked_on": "2026-12-03",
+      "coordinate_quality": "Address-matched map listing links to 43.392259,-80.351917; independent Ontario Health atHome pharmacy map directions at same address give 43.3923,-80.3519; building point, not surveyed entrance.",
+      "community_distance_km": 65.85,
+      "confidence": "High for first-party clinic-level application invitation, office address and distinct care models. Individual physician capacity and enrolment not confirmed.",
+      "intake_reviewed_by_phone": false,
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-03",
+        "finding": "Clinic-owned visit page lists separate episodic walk-in services; not evidence of family-practice attachment or today's appointment availability.",
+        "sources": [
+          "https://cambridgemedicareclinic.ca/visit"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-03",
+        "finding": "Clinic-owned doctors and visit pages explicitly invite new family-practice patients at 1174 King Street East and distinguish walk-in visits. Both Dr. Chinyemike James Okonji and Dr. Chimezie Martin Idi are listed, but individual roster capacity is not separately stated. Call 519-650-1518 or follow the clinic's registration instructions; ask specifically for ongoing family care. Bring OHIP card; other eligibility not stated. No attachment guaranteed. No appointment or form submitted.",
+        "sources": [
+          "https://cambridgemedicareclinic.ca/doctors",
+          "https://cambridgemedicareclinic.ca/visit",
+          "https://www.cambridgemedicalpharmacy.ca/visit",
+          "https://canadapharmacymap.com/pharmacy/cambridge-on/cambridge-medicare-clinic/",
+          "https://www.wwhealthline.ca/mapService.aspx?id=197039"
+        ]
+      }
     },
     {
       "id": "c238",
@@ -12300,9 +12330,9 @@
       "care_model_basis": "Clinic's own website identifies Dr. Yostos and Dr. Andraous's ongoing family practice in the Masonville FHO. New-patient form explicitly concerns joining the practice; the office's policies do not accept public walk-ins.",
       "care_model_source": "https://famymedical.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-21",
-      "intake_reviewed_on": "2026-11-21",
-      "review_basis": "2026-11-21 live first-party homepage and 10-page application introduction; 215 Fanshawe Park Road West Suite 201 independently matched to public Fanshawe Medical Centre building point. No form submission, phone contact, or guaranteed roster place.",
+      "last_reviewed": "2026-12-03",
+      "intake_reviewed_on": "2026-12-03",
+      "review_basis": "Clinic homepage and application introduction independently re-read December 3: application joins ongoing family-practice waitlist only; staff contact applicant if space becomes available. Not immediate registration or guaranteed physician assignment. No form submitted. Routine booking for existing patients only; office policies prohibit public walk-ins.",
       "clinic_address_verified": true,
       "address_verification_source": "https://famymedical.com/",
       "address_verified_on": "2026-11-21",
@@ -12317,20 +12347,19 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-21",
+        "reviewed_on": "2026-12-03",
         "method": "public_webpage_review",
         "source_url": "https://famymedical.com/new-patient",
-        "finding": "Clinic-owned application says explicitly: completing the form adds a person to the waitlist to join the practice and does not register them as a patient. Eligibility and future roster space not promised.",
+        "finding": "Clinic homepage and application introduction independently re-read December 3: application joins ongoing family-practice waitlist only; staff contact applicant if space becomes available. Not immediate registration or guaranteed physician assignment. No form submitted. Routine booking for existing patients only; office policies prohibit public walk-ins.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "online_review": {
-        "reviewed_on": "2026-11-21",
-        "finding": "Clinic homepage identifies Dr. Yostos and Dr. Andraous and Suite 201 at 215 Fanshawe Park Rd W; separate application page offers a waitlist only. Not an immediate family-physician opening.",
+        "reviewed_on": "2026-12-03",
+        "finding": "Clinic homepage and application introduction independently re-read December 3: application joins ongoing family-practice waitlist only; staff contact applicant if space becomes available. Not immediate registration or guaranteed physician assignment. No form submitted. Routine booking for existing patients only; office policies prohibit public walk-ins.",
         "sources": [
           "https://famymedical.com/",
-          "https://famymedical.com/new-patient",
-          "https://mapcarta.com/fr/W749116734"
+          "https://famymedical.com/new-patient"
         ]
       },
       "walk_in_review": {
@@ -12343,8 +12372,8 @@
         ]
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-21",
-        "finding": "Existing FHO family practice; explicitly advertises application to join ongoing practice's waitlist, with no guarantee of attachment.",
+        "reviewed_on": "2026-12-03",
+        "finding": "Clinic homepage and application introduction independently re-read December 3: application joins ongoing family-practice waitlist only; staff contact applicant if space becomes available. Not immediate registration or guaranteed physician assignment. No form submitted. Routine booking for existing patients only; office policies prohibit public walk-ins.",
         "sources": [
           "https://famymedical.com/",
           "https://famymedical.com/new-patient"
@@ -12365,13 +12394,13 @@
       "status": "accepting",
       "clinic_url": "https://www.kwicwalkin.ca/",
       "evidence_url": "https://www.kwicwalkin.ca/",
-      "intake_detail": "Clinic's current official homepage explicitly advertises NOW ACCEPTING PATIENTS FOR FAMILY PRACTICE, separate from walk-in and virtual visits. To inquire about ongoing family-practice attachment email kwicfamilypractice@gmail.com or call 519-725-1111. KWIC says its old online booking system will no longer be available after December 2, 2026 as it switches to MYLE. A replacement enrolment link was not verified. The posted family-practice email is the better starting point if the old link is unavailable. No guaranteed enrolment, immediate roster place, named accepting doctor or specific patient eligibility was established. Dr. Bharati's existing-patient transfer notice does not establish her new-patient acceptance.",
+      "intake_detail": "December 3 reread: clinic still explicitly advertises new family-practice patients and dedicated email kwicfamilypractice@gmail.com. The December 2 MYLE transition notice states old online booking ends after that date and appointments may be limited for the first weeks. Family-practice sign-up link could not be independently retrieved; MYLE portal registration also serves walk-in patients and is not a verified attachment pathway. Use dedicated email to express interest or 519-725-1111 for guidance. No named accepting physician, eligibility, roster space or attachment guaranteed.",
       "care_model_basis": "Official KWIC homepage distinguishes family-practice new-patient intake and family-physician hours from walk-in and virtual visits; secondary 211 and Healthline records document walk-in at the exact Manitou office only.",
       "care_model_source": "https://www.kwicwalkin.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
-      "intake_reviewed_on": "2026-12-01",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official KWIC Manitou homepage confirms family-practice applications separately from walk-in and virtual care. Dedicated family-practice email remains listed; old appointment system ends after December 2, 2026. Replacement enrolment link is not verified. Existing-patient transfer is not evidence of new physician roster capacity. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "last_reviewed": "2026-12-03",
+      "intake_reviewed_on": "2026-12-03",
+      "review_basis": "December 3 reread: clinic still explicitly advertises new family-practice patients and dedicated email kwicfamilypractice@gmail.com. The December 2 MYLE transition notice states old online booking ends after that date and appointments may be limited for the first weeks. Family-practice sign-up link could not be independently retrieved; MYLE portal registration also serves walk-in patients and is not a verified attachment pathway. Use dedicated email to express interest or 519-725-1111 for guidance. No named accepting physician, eligibility, roster space or attachment guaranteed.",
       "clinic_address_verified": true,
       "address_verification_source": "https://waterloo.211centralsouth.ca/detail/90178359/",
       "address_verified_on": "2026-11-21",
@@ -12386,20 +12415,18 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-03",
         "method": "public_webpage_review",
         "source_url": "https://www.kwicwalkin.ca/",
-        "finding": "Official KWIC Manitou homepage confirms family-practice applications separately from walk-in and virtual care. Dedicated family-practice email remains listed; old appointment system ends after December 2, 2026. Replacement enrolment link is not verified. Existing-patient transfer is not evidence of new physician roster capacity.",
+        "finding": "December 3 reread: clinic still explicitly advertises new family-practice patients and dedicated email kwicfamilypractice@gmail.com. The December 2 MYLE transition notice states old online booking ends after that date and appointments may be limited for the first weeks. Family-practice sign-up link could not be independently retrieved; MYLE portal registration also serves walk-in patients and is not a verified attachment pathway. Use dedicated email to express interest or 519-725-1111 for guidance. No named accepting physician, eligibility, roster space or attachment guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "online_review": {
-        "reviewed_on": "2026-11-21",
-        "finding": "First-party family practice invitation and dedicated inquiry email at Unit 202 verified, separately from walk-in. Current clinic-owned notice undated; third-party directories document walk-in service only.",
+        "reviewed_on": "2026-12-03",
+        "finding": "December 3 reread: clinic still explicitly advertises new family-practice patients and dedicated email kwicfamilypractice@gmail.com. The December 2 MYLE transition notice states old online booking ends after that date and appointments may be limited for the first weeks. Family-practice sign-up link could not be independently retrieved; MYLE portal registration also serves walk-in patients and is not a verified attachment pathway. Use dedicated email to express interest or 519-725-1111 for guidance. No named accepting physician, eligibility, roster space or attachment guaranteed.",
         "sources": [
-          "https://www.kwicwalkin.ca/",
-          "https://waterloo.211centralsouth.ca/detail/90178359/",
-          "https://wwhealthline.ca/displayService.aspx?id=204608"
+          "https://www.kwicwalkin.ca/"
         ]
       },
       "walk_in_review": {
@@ -12413,8 +12440,8 @@
         ]
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-21",
-        "finding": "Separate official announcement explicitly invites new patients for family practice and dedicated family-practice email, but does not prove roster space, doctor-specific openings or eligibility.",
+        "reviewed_on": "2026-12-03",
+        "finding": "December 3 reread: clinic still explicitly advertises new family-practice patients and dedicated email kwicfamilypractice@gmail.com. The December 2 MYLE transition notice states old online booking ends after that date and appointments may be limited for the first weeks. Family-practice sign-up link could not be independently retrieved; MYLE portal registration also serves walk-in patients and is not a verified attachment pathway. Use dedicated email to express interest or 519-725-1111 for guidance. No named accepting physician, eligibility, roster space or attachment guaranteed.",
         "sources": [
           "https://www.kwicwalkin.ca/"
         ]
