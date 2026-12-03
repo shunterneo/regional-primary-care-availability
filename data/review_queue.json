@@ -9408,12 +9408,19 @@
       "new_hash": "9c1c4dd96fc60cc98a230d7d4cd6ef6b91f247f3c9e1be3b4b45f65fd06979d8",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_excerpt": "New Patient Application — F.A.M.Y Medical ← F.A.M.Y Medical F.A.M.Y Medical – New Patient Application Page 1 of 10 · Before you begin F.A.M.Y Medical Family practice · London, Ontario.\nNew Patients After-Hours Hours Contact",
       "current_excerpt": "New Patient Application — F.A.M.Y Medical ← F.A.M.Y Medical F.A.M.Y Medical – New Patient Application Page 1 of 10 · Before you begin F.A.M.Y Medical Family practice · London, Ontario.\nNew Patients After-Hours Hours Policies Contact",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-03",
+      "review_decision": "Independent original public-source review; existing waitlist classification reconfirmed",
+      "reviewer_note": "Homepage and application introduction explicitly say waitlist only; navigation/policy change does not establish roster capacity. Record c244 refreshed; c140 unchanged. No form submitted.",
+      "review_sources": [
+        "https://famymedical.com/",
+        "https://famymedical.com/new-patient"
+      ]
     },
     {
       "id": "48caf40c63dc7561c6",
