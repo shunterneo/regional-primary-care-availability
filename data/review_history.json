@@ -4208,5 +4208,35 @@
     "source": "https://211north.ca/record/97758143/?exct=1&latitude=42.7483&longitude=-80.7778&searchLocation=Bayham&topicPath=84",
     "type": "independent_public_source_audit",
     "reviewer_note": "Address-matched public building/office map point verified, 36.86 km straight-line from configured origin. Not a surveyed suite entrance. Intake classification unchanged; location verification is not intake evidence."
+  },
+  {
+    "date": "2026-12-03",
+    "clinic_id": "c237",
+    "clinic_name": "Cambridge Medicare Clinic — Family Practice",
+    "old_status": "reported",
+    "new_status": "accepting",
+    "source": "https://cambridgemedicareclinic.ca/doctors",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "First-party clinic doctors and visit pages confirm location-level ongoing family-practice intake, separate from walk-in; own phone 519-650-1518; Drs. Okonji and Idi listed, individual roster capacity unknown. 1174 King St E building point 43.392259,-80.351917 independently corroborated by same-address Healthline map directions (43.3923,-80.3519); 65.85 km. No guaranteed attachment or form submission."
+  },
+  {
+    "date": "2026-12-03",
+    "clinic_id": "c245",
+    "clinic_name": "KWIC Walk-In Clinic — Manitou family practice",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.kwicwalkin.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Post-December 2 MYLE transition recheck: separate ongoing family-practice invitation and dedicated interest email remain advertised. Sign-up link not retrievable; portal also serves walk-ins and is not a verified enrolment flow. No named roster capacity or guaranteed attachment."
+  },
+  {
+    "date": "2026-12-03",
+    "clinic_id": "c244",
+    "clinic_name": "F.A.M.Y Medical — Dr. Yostos and Dr. Andraous",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://famymedical.com/new-patient",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "First-party homepage and application introduction reconfirm waitlist only, no immediate attachment; existing office record retained, c140 unchanged."
   }
 ]
