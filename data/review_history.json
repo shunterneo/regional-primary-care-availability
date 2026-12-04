@@ -4238,5 +4238,25 @@
     "source": "https://famymedical.com/new-patient",
     "type": "independent_public_source_audit",
     "reviewer_note": "First-party homepage and application introduction reconfirm waitlist only, no immediate attachment; existing office record retained, c140 unchanged."
+  },
+  {
+    "date": "2026-12-04",
+    "clinic_id": "c019",
+    "clinic_name": "Valleyview Medical Centre — Colborne",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://valleyviewmedical.ca/contact",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic-owned location index and contact page specify Unit 8 at 603 Colborne Street East. 211 (https://211ontario.ca/service/97799475/) confirms clinic inside Maple Care Pharmacy and links public address map point 43.138874,-80.241373, 49.56 km. Clinic phone 519-929-9819 retained instead of conflicting 211 number. Existing family-practice application designation retained; not guaranteed attachment."
+  },
+  {
+    "date": "2026-12-04",
+    "clinic_id": "c215",
+    "clinic_name": "KW Healthy Living Family Practice",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://kwhlclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic explicitly invites new family-doctor registration by phone or in person; specific no-walk-in notice takes precedence over generic site wording and older 211 walk-in classification. Ontario 211 address-linked map (https://211north.ca/record/90174481/) gives 43.43387,-80.44015, 67.23 km. No new clinician-specific opening or guaranteed attachment."
   }
 ]
