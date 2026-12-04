@@ -333,11 +333,14 @@
       "matched_query": "southwestern Ontario new family medicine clinic physician recruitment",
       "source_type": "news_search_feed",
       "proposed_action": "investigate clinic or intake",
-      "within_75km": "not verified",
+      "within_75km": "no",
       "current_intake": "not verified",
       "geography": "headline appears regional; clinic-specific address and straight-line distance NOT verified",
-      "review_status": "pending",
-      "note": "Lead only. Identify original source, exact office address, radius, current clinic-specific intake and eligibility."
+      "review_status": "reviewed",
+      "note": "Lead only. Identify original source, exact office address, radius, current clinic-specific intake and eligibility.",
+      "reviewed_on": "2026-12-04",
+      "review_outcome": "Out of configured regional radius; no listing or intake change",
+      "reviewer_note": "Independent review of the Town of Wasaga Beach November 26 recruitment release identifies 160 Beck Street, Wasaga Beach, far outside the configured Tillsonburg-centered 75 km region. Recruitment is not current clinic-specific intake evidence. https://www.wasagabeach.com/news/posts/wasaga-beach-doctor-recruitment-strategy-delivers-four-physicians-in-four-years/"
     }
   ]
 }
