@@ -21,4 +21,16 @@ assert summary['display_status_counts'].get('accepting',0)==sum(qualified_public
 original=next(c for c in C.values() if (c.get('intake_verification')or{}).get('tier')=='clinic_first_party')
 wrong=copy.deepcopy(original);wrong['evidence_url']='https://unrelated.example.org/notice'
 assert any('CRITICAL' in s for s in review(wrong,T)['issues'])
+# Expired valid evidence must not block an entire site build or remain green.
+accepted=next(c for c in C.values() if c['status']=='accepting')
+reviewed=dt.date.fromisoformat(accepted['intake_verification']['reviewed_on'])
+expired=review(accepted,reviewed+dt.timedelta(days=22))
+assert expired['display_intake']=='needs_review'
+assert not any('CRITICAL' in s for s in expired['issues'])
+assert any('expired' in s for s in expired['issues'])
+# Invalid future dates and missing evidence are still fatal.
+future=review(accepted,reviewed-dt.timedelta(days=1))
+assert any('CRITICAL' in s for s in future['issues'])
+invalid=copy.deepcopy(accepted);invalid['intake_verification']['source_url']='https://unrelated.example.org/notice'
+assert any('CRITICAL' in s for s in review(invalid,reviewed+dt.timedelta(days=22))['issues'])
 print('PASS: live integrity, evidence gating, source attribution and coordinate provenance')
