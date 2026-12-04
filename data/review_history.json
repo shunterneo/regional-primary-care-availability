@@ -4278,5 +4278,35 @@
     "source": "https://famymedical.com/new-patient",
     "type": "independent_public_source_audit",
     "reviewer_note": "Clinic application still joins a wait list only, with contact if space becomes available. Page now explicitly offers a printable paper alternative, which can be dropped at reception or in the locked second-floor dropbox. The clinic warns ordinary email is not secure; do not direct applicants to email health information. No form submitted."
+  },
+  {
+    "date": "2026-12-04",
+    "clinic_id": "c257",
+    "clinic_name": "Quickcare Medical Clinic — Waterloo",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://quickcarewalkinclinic.com/contact-us/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Homepage and contact pages now both show Monday/Thursday 9–4, other days closed, with dynamic hours. Follow-up and walk-in visits advertised, but no ongoing roster intake; unknown retained, stale all-closed conflict removed."
+  },
+  {
+    "date": "2026-12-04",
+    "clinic_id": "c239",
+    "clinic_name": "Waterloo St. Jacobs Urgent Care Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://urgentcarewaterloo.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Reread first-party homepage naming Ogunnowo and Uzuegbu as accepting; separate New Patient Enrollment registration page is accessible at the Waterloo address. No submission or guaranteed attachment. Existing accepting retained."
+  },
+  {
+    "date": "2026-12-04",
+    "clinic_id": "c221",
+    "clinic_name": "Aafiyat Medical Centre — Kitchener (Dr. Ejaz Ahmed)",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://aafiyat.ca/dr-ejaz-ahmed/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Named clinician page still explicitly accepts new family practice patients at Kitchener. Official location page still describes planned Duke Street move and tells patients to confirm address on booking; move not verified. Existing accepting and temporary address retained."
   }
 ]
