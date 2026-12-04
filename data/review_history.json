@@ -4258,5 +4258,25 @@
     "source": "https://kwhlclinic.com/",
     "type": "independent_public_source_audit",
     "reviewer_note": "Clinic explicitly invites new family-doctor registration by phone or in person; specific no-walk-in notice takes precedence over generic site wording and older 211 walk-in classification. Ontario 211 address-linked map (https://211north.ca/record/90174481/) gives 43.43387,-80.44015, 67.23 km. No new clinician-specific opening or guaranteed attachment."
+  },
+  {
+    "date": "2026-12-04",
+    "clinic_id": "c055",
+    "clinic_name": "Cambridge Gateway Medical Centre",
+    "old_status": "accepting",
+    "new_status": "unknown",
+    "source": "https://cambridgegatewaymedical.com/patient-registration/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "The Cambridge homepage advertises applications, but its linked form solicits health-card and medical-history information and displays GC Medical, Burlington, in the footer. The intended recipient and location-specific registration route are unresolved. Confirm the correct route using the published Cambridge office number before sending any personal information. No submission, telephone confirmation or closure inference."
+  },
+  {
+    "date": "2026-12-04",
+    "clinic_id": "c244",
+    "clinic_name": "F.A.M.Y Medical — Dr. Yostos and Dr. Andraous",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://famymedical.com/new-patient",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic application still joins a wait list only, with contact if space becomes available. Page now explicitly offers a printable paper alternative, which can be dropped at reception or in the locked second-floor dropbox. The clinic warns ordinary email is not secure; do not direct applicants to email health information. No form submitted."
   }
 ]
