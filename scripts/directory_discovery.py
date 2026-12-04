@@ -411,13 +411,23 @@ def process(sources,html_map,state,queue,clinics,day,fetch_errors=None):
 def run():
     sources=json.loads(CONF.read_text())
     state=json.loads(STATE.read_text());queue=json.loads(QUEUE.read_text());clinics=json.loads(CLINICS.read_text())['clinics']
-    day=dt.date.today().isoformat()
-    pages={};errors={}
+    started=dt.datetime.now(dt.timezone.utc)
+    day=started.date().isoformat()
+    pages={};errors={};attempt_times={}
     for src in sources:
         try:pages[src['id']]=fetch_html(src)
         except (requests.RequestException,ValueError) as exc:
             pages[src['id']]=None;errors[src['id']]={'category':fetch_error_category(exc),'error':str(exc)[:800]}
+        attempt_times[src['id']]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     summary=process(sources,pages,state,queue,clinics,day,fetch_errors=errors)
+    # Keep legacy date fields for existing consumers; add precise UTC observation
+    # times only for real fetch attempts. Extraction failures never refresh success.
+    for sid,attempted_at in attempt_times.items():
+        observed=state['sources'][sid]
+        observed['last_attempt_at']=attempted_at
+        if not observed.get('last_error'):
+            observed['last_success_at']=attempted_at
+    state['last_run_at']=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     STATE.write_text(json.dumps(state,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     QUEUE.write_text(json.dumps(queue,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     print('Regional directory discovery:',summary)

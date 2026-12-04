@@ -205,4 +205,23 @@ class DirectoryHealthTests(unittest.TestCase):
   conf.write_text.assert_not_called();clinics.write_text.assert_not_called()
   result=json.loads(state.write_text.call_args.args[0]);self.assertEqual(result['last_summary']['success'],1)
 
+ def test_run_records_precise_utc_observation_times_and_preserves_failed_success(self):
+  old_success='2026-11-15T13:25:14+00:00'
+  sources=[copy.deepcopy(PAGE),copy.deepcopy(TABLE)]
+  old_state={'sources':{'table':{'last_success':'2026-11-15','last_success_at':old_success}}}
+  conf,state,queue,clinics=[MagicMock() for _ in range(4)]
+  conf.read_text.return_value=json.dumps(sources);state.read_text.return_value=json.dumps(old_state)
+  queue.read_text.return_value=json.dumps({'items':[]});clinics.read_text.return_value=json.dumps({'clinics':[]})
+  with patch.multiple(d,CONF=conf,STATE=state,QUEUE=queue,CLINICS=clinics),patch.object(d,'fetch_html',side_effect=['<p>Public clinic information.</p>',requests.ConnectionError('offline')]):
+   self.assertEqual(d.run(),0)
+  result=json.loads(state.write_text.call_args.args[0])
+  self.assertEqual(result['last_summary']['success'],1)
+  self.assertEqual(result['last_summary']['failed'],1)
+  for stamp in [result['last_run_at'],result['sources']['page']['last_attempt_at'],result['sources']['table']['last_attempt_at']]:
+   self.assertEqual(d.dt.datetime.fromisoformat(stamp).utcoffset(),d.dt.timedelta(0))
+   self.assertIn('T',stamp)
+  self.assertEqual(result['sources']['page']['last_attempt_at'],result['sources']['page']['last_success_at'])
+  self.assertEqual(result['sources']['table']['last_success_at'],old_success)
+  self.assertNotEqual(result['sources']['table']['last_attempt_at'],old_success)
+
 if __name__=='__main__':unittest.main(verbosity=2)
