@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-03",
+  "data_as_of": "2026-12-04",
   "clinics": [
     {
       "id": "c001",
@@ -957,7 +957,7 @@
       "id": "c019",
       "name": "Valleyview Medical Centre — Colborne",
       "community": "Brantford",
-      "address": "603 Colborne Street East",
+      "address": "603 Colborne Street East, Unit 8, Brantford, ON N3S 7S8",
       "clinic_type": "MD",
       "status": "accepting",
       "intake_detail": "Valleyview’s Colborne location explicitly offers a family practice registration request, separate from same-day walk-in care. Dr. Kolawole Gbolagade is named at this site; enrolment requires clinic review.",
@@ -966,30 +966,30 @@
       "evidence_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "clinic_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
+      "last_reviewed": "2026-12-04",
+      "location_quality": "Public office address matched to Ontario 211 map point; 49.56 km straight-line; not entrance-level.",
       "community_distance_km": 48.1,
-      "notes": "",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Colborne location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Gbolagade is listed at the location, not independently confirmed as accepting. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "notes": "Clinic location index and contact page identify Unit 8 at 603 Colborne St E. Ontario 211 lists this office inside Maple Care Pharmacy and links to 43.138874,-80.241373; current clinic phone 519-929-9819 differs from 211's 519-929-8919. Use first-party phone. Clinic registration remains a request only, distinct from walk-in visits.",
+      "review_basis": "Clinic location index and contact page identify Unit 8 at 603 Colborne St E. Ontario 211 lists this office inside Maple Care Pharmacy and links to 43.138874,-80.241373; current clinic phone 519-929-9819 differs from 211's 519-929-8919. Use first-party phone. Clinic registration remains a request only, distinct from walk-in visits.",
       "care_model": "both",
       "care_model_basis": "Official clinic site describes both ongoing family medicine and walk-in visits; intake pertains to family practice only.",
       "care_model_source": "https://valleyviewbrantford.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-04",
         "method": "public_webpage_review",
         "source_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
-        "finding": "Colborne location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Gbolagade is listed at the location, not independently confirmed as accepting.",
+        "finding": "Clinic location index and contact page identify Unit 8 at 603 Colborne St E. Ontario 211 lists this office inside Maple Care Pharmacy and links to 43.138874,-80.241373; current clinic phone 519-929-9819 differs from 211's 519-929-8919. Use first-party phone. Clinic registration remains a request only, distinct from walk-in visits.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "audit_scope": "Public record and source-attribution audit; not a telephone/CPSO census",
       "intake_reviewed_by_phone": false,
       "clinic_address_verified": true,
-      "address_verification_source": "https://valleyviewmedical.ca/locations/brantford-colborne",
-      "address_verified_on": "2026-11-11",
-      "address_verification_scope": "Physical clinic street address from named organization or official health-system source; not intake verification",
+      "address_verification_source": "https://valleyviewmedical.ca/contact",
+      "address_verified_on": "2026-12-04",
+      "address_verification_scope": "Clinic-owned contact and location index identify Unit 8; 211 independently matches civic address.",
       "walk_in_review": {
         "status": "advertised",
         "reviewed_on": "2026-11-18",
@@ -1005,7 +1005,22 @@
           "https://valleyviewmedical.ca/locations/brantford-colborne"
         ]
       },
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-04",
+      "latitude": 43.138874,
+      "longitude": -80.241373,
+      "coordinate_source": "https://211ontario.ca/service/97799475/",
+      "coordinate_quality": "Address-matched Ontario 211 public clinic map point; not a surveyed suite or entrance.",
+      "coordinate_reviewed_on": "2026-12-04",
+      "online_review": {
+        "reviewed_on": "2026-12-04",
+        "finding": "Clinic location index and contact page identify Unit 8 at 603 Colborne St E. Ontario 211 lists this office inside Maple Care Pharmacy and links to 43.138874,-80.241373; current clinic phone 519-929-9819 differs from 211's 519-929-8919. Use first-party phone. Clinic registration remains a request only, distinct from walk-in visits.",
+        "sources": [
+          "https://valleyviewmedical.ca/locations/brantford-colborne",
+          "https://211ontario.ca/service/97799475/",
+          "https://valleyviewmedical.ca/locations",
+          "https://valleyviewmedical.ca/contact"
+        ]
+      }
     },
     {
       "id": "c020",
@@ -10732,19 +10747,19 @@
       "clinic_type": "MD",
       "care_model": "ongoing",
       "status": "accepting",
-      "intake_detail": "Clinic explicitly invites patients seeking a new ongoing family doctor to register by telephone, in person or using its booking link; exact clinician openings and attachment not guaranteed. The clinic explicitly says it no longer accepts walk-ins.",
+      "intake_detail": "Clinic explicitly invites people seeking a new family doctor to register by calling 519-340-3043 or visiting in person. No clinician-specific opening or attachment guaranteed. Specific notices say walk-ins are no longer accepted despite generic site language and older 211 walk-in listing. Use phone or in-person registration; generic booking is not proof of attachment.",
       "clinic_url": "https://kwhlclinic.com/",
       "evidence_url": "https://kwhlclinic.com/",
       "application_url": "https://kwhlclinic.com/",
       "care_model_basis": "Official clinic site describes family practice care and registration for a new family doctor; says no walk-ins.",
       "care_model_source": "https://kwhlclinic.com/",
-      "notes": "Do not interpret Friday video appointments as new-family-patient intake.",
+      "notes": "Do not interpret Friday video appointments as new-family-patient intake. Address-matched Ontario 211 map at 1360 Weber St E links to 43.43387,-80.44015. Clinic's current site explicitly welcomes registration for a new family doctor by phone or in person and says walk-ins are no longer accepted, despite generic walk-in wording and Ontario 211's March 23, 2026 walk-in listing. No clinician-specific capacity or attachment guarantee.",
       "source_published": "",
-      "review_basis": "Official clinic site inspected online 2026-11-15; no telephone verification.",
-      "location_quality": "Official clinic address verified; coordinate not independently resolved.",
+      "review_basis": "Address-matched Ontario 211 map at 1360 Weber St E links to 43.43387,-80.44015. Clinic's current site explicitly welcomes registration for a new family doctor by phone or in person and says walk-ins are no longer accepted, despite generic walk-in wording and Ontario 211's March 23, 2026 walk-in listing. No clinician-specific capacity or attachment guarantee.",
+      "location_quality": "Public office address matched to Ontario 211 map point; 67.23 km straight-line; not entrance-level.",
       "confidence": "High published ongoing-care registration; current roster capacity not phone-confirmed.",
-      "last_reviewed": "2026-11-15",
-      "intake_reviewed_on": "2026-11-15",
+      "last_reviewed": "2026-12-04",
+      "intake_reviewed_on": "2026-12-04",
       "clinic_address_verified": true,
       "address_verification_source": "https://kwhlclinic.com/",
       "address_verified_on": "2026-11-15",
@@ -10752,27 +10767,41 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-15",
+        "reviewed_on": "2026-12-04",
         "method": "public_webpage_review",
         "source_url": "https://kwhlclinic.com/",
-        "finding": "Clinic explicitly invites patients seeking a new ongoing family doctor to register by telephone, in person or using its booking link; exact clinician openings and attachment not guaranteed. The clinic explicitly says it no longer accepts walk-ins.",
+        "finding": "Address-matched Ontario 211 map at 1360 Weber St E links to 43.43387,-80.44015. Clinic's current site explicitly welcomes registration for a new family doctor by phone or in person and says walk-ins are no longer accepted, despite generic walk-in wording and Ontario 211's March 23, 2026 walk-in listing. No clinician-specific capacity or attachment guarantee.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "community_distance_km": null,
       "walk_in_review": {
         "status": "not_available",
-        "reviewed_on": "2026-11-18",
-        "finding": "Specific clinic notices say it no longer accepts walk-in patients, despite the legacy Walk-in branding and generic booking copy elsewhere on the same page. Its family-doctor registration invitation is separate. Do not infer episodic walk-in access from ongoing-family-practice intake. No clinic contact made.",
+        "reviewed_on": "2026-12-04",
+        "finding": "Specific first-party notices say no walk-ins, notwithstanding generic copy and 211 listing last verified March 23, 2026.",
+        "sources": [
+          "https://kwhlclinic.com/",
+          "https://211north.ca/record/90174481/"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-04",
+        "finding": "Clinic explicitly invites registration for a new family doctor by phone or in person; not guaranteed attachment.",
         "sources": [
           "https://kwhlclinic.com/"
         ]
       },
-      "ongoing_care_review": {
-        "reviewed_on": "2026-11-18",
-        "finding": "Official page explicitly invites people looking for a new family doctor to register by phone, in person or through the booking button. This supports advertised ongoing-care applications, not guaranteed attachment or walk-in access.",
+      "latitude": 43.43387,
+      "longitude": -80.44015,
+      "coordinate_source": "https://211north.ca/record/90174481/",
+      "coordinate_quality": "Address-matched Ontario 211 public clinic map point; not a surveyed suite or entrance.",
+      "coordinate_reviewed_on": "2026-12-04",
+      "online_review": {
+        "reviewed_on": "2026-12-04",
+        "finding": "Address-matched Ontario 211 map at 1360 Weber St E links to 43.43387,-80.44015. Clinic's current site explicitly welcomes registration for a new family doctor by phone or in person and says walk-ins are no longer accepted, despite generic walk-in wording and Ontario 211's March 23, 2026 walk-in listing. No clinician-specific capacity or attachment guarantee.",
         "sources": [
-          "https://kwhlclinic.com/"
+          "https://kwhlclinic.com/",
+          "https://211north.ca/record/90174481/"
         ]
       }
     },
