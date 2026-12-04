@@ -32,8 +32,18 @@ def review(c,day):
             issues.append('CRITICAL: Verification source URL does not match displayed evidence link')
     elif evidence and host(evidence)!=host(website):
         issues.append('Evidence source is another organization; label as referral/directory, not clinic intake')
-    if c['status']=='accepting' and not qualified_public_intake(c,day):
-        issues.append('CRITICAL: accepting lacks eligible current clinic-specific evidence')
+    if c['status']=='accepting':
+        # A valid historical review can expire without corrupting the record.
+        # Keep structural/source violations fatal; display stale evidence as needs_review.
+        try:
+            reviewed_day=dt.date.fromisoformat(v['reviewed_on'])
+            valid_historical=(reviewed_day<=day and qualified_public_intake(c,reviewed_day))
+        except (KeyError,TypeError,ValueError):
+            valid_historical=False
+        if not valid_historical:
+            issues.append('CRITICAL: accepting lacks eligible clinic-specific evidence at review date')
+        elif not qualified_public_intake(c,day):
+            issues.append('Intake evidence expired: needs reconfirmation; not a current opening')
     if c.get('care_model') not in CARE_MODELS:
         issues.append('CRITICAL: clinic care model missing/invalid')
     if c.get('operating_status') in ('closed','archived'):
