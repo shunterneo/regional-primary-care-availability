@@ -100,8 +100,8 @@
           "content_hash": "1fa8de19713d16f8bffb0e6f3d666722b4c5f959a7ca104ac98e4ee3f37f0d52"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 12,
@@ -109,7 +109,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "c04447bc23f449d1c2b47172c040f2b08aca1461168e26b12b9ce3489d90e4a3",
       "baseline_reason": null,
-      "event_sequence": 1
+      "event_sequence": 1,
+      "last_attempt_at": "2026-12-05T21:18:39+00:00",
+      "last_success_at": "2026-12-05T21:18:39+00:00"
     },
     "brant_hospital": {
       "entries": {
@@ -162,8 +164,8 @@
           "content_hash": "b4b6918af57dfcb910ca2447a2e9403711a1814f07b9ab1db3a200a4f41d2c61"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 6,
@@ -171,7 +173,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "9488ff977bf146dd47ad1ac08a60a563d6d61883050d4067f655558f468895d9",
       "baseline_reason": null,
-      "event_sequence": 0
+      "event_sequence": 0,
+      "last_attempt_at": "2026-12-05T21:18:39+00:00",
+      "last_success_at": "2026-12-05T21:18:39+00:00"
     },
     "cambridge_recruitment": {
       "entries": {
@@ -296,8 +300,8 @@
           "content_hash": "d653b99e5288a22f59b5aa1b4a854f1478d31c7f4e87c6473a3318ef7be12807"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 15,
@@ -305,7 +309,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "766bb5b31d9eccb36294cfa0b4de1299babd9578dc9f11b5b9bb413cc42bad8c",
       "baseline_reason": null,
-      "event_sequence": 2
+      "event_sequence": 2,
+      "last_attempt_at": "2026-12-05T21:18:40+00:00",
+      "last_success_at": "2026-12-05T21:18:40+00:00"
     },
     "sw_healthline": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=London",
@@ -416,8 +422,8 @@
           "content_hash": "63f039146ab5673a1e2fd6bed5936a5f0c387bdfac1b6a0ed284affa3e645f41"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 12,
@@ -425,12 +431,14 @@
       "extraction_version": "directory-v4",
       "source_signature": "cff9151f0dce91ac3594b9c4ffeb73924d71c075519541a7d7edda93a387393c",
       "baseline_reason": null,
-      "event_sequence": 1
+      "event_sequence": 1,
+      "last_attempt_at": "2026-12-05T21:18:40+00:00",
+      "last_success_at": "2026-12-05T21:18:40+00:00"
     },
     "woodstock_news": {
       "entries": {},
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 0,
@@ -438,7 +446,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "1f6bc0a89f81db77b6e5171baa4671ea74310947e19f2401ac2a685dd256bb6c",
       "baseline_reason": null,
-      "event_sequence": 0
+      "event_sequence": 0,
+      "last_attempt_at": "2026-12-05T21:18:40+00:00",
+      "last_success_at": "2026-12-05T21:18:40+00:00"
     },
     "oxford_oht": {
       "entries": {
@@ -451,8 +461,8 @@
           "scope": "resource notice; no clinic-specific intake claim"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 1,
@@ -460,7 +470,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "9446165d4ad80f8cd1007f2eea89e016eca11bf6b0270b4e2a759e4dc701527d",
       "baseline_reason": null,
-      "event_sequence": 2
+      "event_sequence": 2,
+      "last_attempt_at": "2026-12-05T21:18:41+00:00",
+      "last_success_at": "2026-12-05T21:18:41+00:00"
     },
     "healthline_oxford": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=Oxford",
@@ -515,8 +527,8 @@
           "content_hash": "e1b7872a202bce575120d898cd1cba316d534cb0956258e8244519f8db5674c6"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 5,
@@ -524,7 +536,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "5b69167263f68a7652858ac72f5135abe21bf69d23baa2c4579dd287c6d8569d",
       "baseline_reason": null,
-      "event_sequence": 0
+      "event_sequence": 0,
+      "last_attempt_at": "2026-12-05T21:18:42+00:00",
+      "last_success_at": "2026-12-05T21:18:42+00:00"
     },
     "healthline_elgin": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=Elgin",
@@ -579,8 +593,8 @@
           "content_hash": "e1b7872a202bce575120d898cd1cba316d534cb0956258e8244519f8db5674c6"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 5,
@@ -588,7 +602,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "61918fbf0f1e58c75e168793a96e30f2e107b5909cfda4cff7781fcbcc164b08",
       "baseline_reason": null,
-      "event_sequence": 0
+      "event_sequence": 0,
+      "last_attempt_at": "2026-12-05T21:18:42+00:00",
+      "last_success_at": "2026-12-05T21:18:42+00:00"
     },
     "healthline_southwest": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=SouthWestOntario",
@@ -795,8 +811,8 @@
           "content_hash": "40e5896b798fb019836724155e9b931531c13f253dc1cd19ce6187b033e15bcf"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 24,
@@ -804,7 +820,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "c3a49794e018a5e9e1551746a5e045d7efe50fe9bcebf7a099fe571943c8fcae",
       "baseline_reason": null,
-      "event_sequence": 1
+      "event_sequence": 1,
+      "last_attempt_at": "2026-12-05T21:18:42+00:00",
+      "last_success_at": "2026-12-05T21:18:42+00:00"
     },
     "norfolk_fht_resources": {
       "entries": {
@@ -817,8 +835,8 @@
           "scope": "resource notice; no clinic-specific intake claim"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 1,
@@ -826,7 +844,9 @@
       "extraction_version": "directory-v4",
       "source_signature": "c294e8b8de013daa139eb1cfd56dffa4029ea9f4d346e728a32350b91fa3773c",
       "baseline_reason": null,
-      "event_sequence": 4
+      "event_sequence": 4,
+      "last_attempt_at": "2026-12-05T21:18:42+00:00",
+      "last_success_at": "2026-12-05T21:18:42+00:00"
     },
     "huron_perth_oht": {
       "entries": {
@@ -839,7 +859,7 @@
           "scope": "resource notice; no clinic-specific intake claim"
         }
       },
-      "last_attempt": "2026-12-04",
+      "last_attempt": "2026-12-05",
       "last_success": "2026-12-03",
       "last_error": "404 Client Error: Not Found for url: https://hpaoht.ca/get-primary-care/; preserved previous results",
       "error_category": "http_error",
@@ -848,7 +868,8 @@
       "extraction_version": "directory-v4",
       "source_signature": "8c4f20a023de656b7ebbfc6e63555436e7a92ed0f31e9defd20a572f675ff67e",
       "baseline_reason": null,
-      "event_sequence": 1
+      "event_sequence": 1,
+      "last_attempt_at": "2026-12-05T21:18:43+00:00"
     },
     "elmdale_family_physician": {
       "entries": {
@@ -861,8 +882,8 @@
           "scope": "resource notice; no clinic-specific intake claim"
         }
       },
-      "last_attempt": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_attempt": "2026-12-05",
+      "last_success": "2026-12-05",
       "last_error": null,
       "error_category": null,
       "entry_count": 1,
@@ -870,10 +891,12 @@
       "extraction_version": "directory-v4",
       "source_signature": "877ab2466b9135ecd457572a8975a6e14fae8348b593d04e4624f8c46e7012d4",
       "baseline_reason": null,
-      "event_sequence": 0
+      "event_sequence": 0,
+      "last_attempt_at": "2026-12-05T21:18:43+00:00",
+      "last_success_at": "2026-12-05T21:18:43+00:00"
     }
   },
-  "last_run": "2026-12-04",
+  "last_run": "2026-12-05",
   "last_summary": {
     "sources": 12,
     "success": 11,
@@ -890,5 +913,6 @@
         "error": "404 Client Error: Not Found for url: https://hpaoht.ca/get-primary-care/"
       }
     ]
-  }
+  },
+  "last_run_at": "2026-12-05T21:18:44+00:00"
 }
