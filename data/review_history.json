@@ -4308,5 +4308,35 @@
     "source": "https://aafiyat.ca/dr-ejaz-ahmed/",
     "type": "independent_public_source_audit",
     "reviewer_note": "Named clinician page still explicitly accepts new family practice patients at Kitchener. Official location page still describes planned Duke Street move and tells patients to confirm address on booking; move not verified. Existing accepting and temporary address retained."
+  },
+  {
+    "date": "2026-12-05",
+    "clinic_id": "c145",
+    "clinic_name": "Dr. Alexander Adeyemi — Family Medicine",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.dralexadeyemi.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Reconfirmed first-party application for continuing family practice; spaces limited, no guaranteed attachment. Restores evidence freshness after expiry."
+  },
+  {
+    "date": "2026-12-05",
+    "clinic_id": "c011",
+    "clinic_name": "Oxford County Nurse Practitioner-Led Clinic — Tillsonburg",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.ocnplc.ca/patient-information/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Reconfirmed advertised applications using current intake page and dated clinic news (https://www.ocnplc.ca/news/); Ocean fields unreadable, direct form scope not reverified. Temporary Unit 12 remains; Unit 14 planned early 2027."
+  },
+  {
+    "date": "2026-12-05",
+    "clinic_id": "c038",
+    "clinic_name": "Oxford County Nurse Practitioner-Led Clinic — Ingersoll",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.ocnplc.ca/patient-information/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Current page says limited capacity; older clinic news says not accepting (https://www.ocnplc.ca/news/). Phone-first clarification; no confirmed opening."
   }
 ]
