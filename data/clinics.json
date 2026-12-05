@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-04",
+  "data_as_of": "2026-12-05",
   "clinics": [
     {
       "id": "c001",
@@ -578,27 +578,27 @@
       "address": "671 Broadway Street, Unit 12",
       "clinic_type": "NP",
       "status": "accepting",
-      "intake_detail": "New-patient applications are open for the Tillsonburg site. Apply through the clinic website. The linked intake form explicitly identifies Tillsonburg only and asks about Oxford County residency and an existing primary-care provider. Woodstock residents are directed to TVFHT. Applications are reviewed for eligibility and capacity; submitting does not guarantee enrolment. Care continues at temporary Unit 12 while permanent Unit 14 is listed to open early 2027.",
+      "intake_detail": "The clinic advertises open applications for ongoing NP care at Tillsonburg. The August 25 announcement identifies Tillsonburg specifically; the current intake page says registration is open and excludes or does not prioritize Woodstock residents, directing them to TVFHT. Applications are reviewed for eligibility and capacity. The linked Ocean form did not render its fields on December 5; use the clinic’s official new-patients page or call 519-926-6752 if the form fails. Temporary Unit 12 remains the documented current location; permanent Unit 14 is advertised for early 2027.",
       "phone": "519-926-6752",
       "providers": "Nurse-practitioner team; individual names not confirmed at this site",
       "evidence_url": "https://www.ocnplc.ca/patient-information/new-patients/",
       "clinic_url": "https://www.ocnplc.ca/patient-information/new-patients/",
       "source_published": "2026-08-25",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-05",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 0,
-      "notes": "",
-      "review_basis": "Clinic webpage and its live linked Ocean application reviewed; application explicitly identifies Tillsonburg site only.",
+      "notes": "December 5: the previously reviewed Ocean link still appears on the clinic website but its fields were not readable. No form was submitted. Published permanent Unit 14 opening is early 2027; temporary Unit 12 continues per Oxford OHT transition notice. Individual office coordinates remain unverified.",
+      "review_basis": "Current first-party registration page and dated August 25 clinic news confirm Tillsonburg applications; Oxford OHT September 8 transition notice corroborates ongoing care at temporary pharmacy site. Ocean form fields were not readable on December 5; previous Tillsonburg-only form scope was not independently reconfirmed.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://oxfordoht.ca/tillsonburg-unattached-care-clinic/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-05",
         "method": "public_webpage_review",
         "source_url": "https://www.ocnplc.ca/patient-information/new-patients/",
-        "finding": "The live application linked by the clinic explicitly identifies Tillsonburg site only. Clinic registration page states applications open. Office move timing is separate from intake.",
+        "finding": "Current first-party registration page and dated August 25 clinic news confirm Tillsonburg applications; Oxford OHT September 8 transition notice corroborates ongoing care at temporary pharmacy site. Ocean form fields were not readable on December 5; previous Tillsonburg-only form scope was not independently reconfirmed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -609,8 +609,17 @@
       "address_verification_source": "https://oxfordoht.ca/tillsonburg-unattached-care-clinic/",
       "address_verified_on": "2026-11-11",
       "address_verification_scope": "Physical clinic street address from named organization or official health-system source; not intake verification",
-      "application_url": "https://ocean.cognisantmd.com/eRequest/d5e47774-8987-4e5a-b069-f8bbf23fd9d9",
-      "application_scope_source": "https://ocean.cognisantmd.com/intake/IntakePortal.html?eReqRef=d5e47774-8987-4e5a-b069-f8bbf23fd9d9"
+      "application_url": "https://www.ocnplc.ca/patient-information/new-patients/",
+      "application_scope_source": "https://www.ocnplc.ca/news/",
+      "online_review": {
+        "reviewed_on": "2026-12-05",
+        "finding": "Current first-party registration page and dated August 25 clinic news confirm Tillsonburg applications; Oxford OHT September 8 transition notice corroborates ongoing care at temporary pharmacy site. Ocean form fields were not readable on December 5; previous Tillsonburg-only form scope was not independently reconfirmed.",
+        "sources": [
+          "https://www.ocnplc.ca/patient-information/new-patients/",
+          "https://www.ocnplc.ca/news/",
+          "https://oxfordoht.ca/tillsonburg-unattached-care-clinic/"
+        ]
+      }
     },
     {
       "id": "c012",
@@ -1947,27 +1956,27 @@
       "address": "19 King Street East",
       "clinic_type": "NP",
       "status": "limited",
-      "intake_detail": "The clinic webpage describes limited Ingersoll capacity, but its linked online application says Tillsonburg site only. Call 519-926-6752 to ask about Ingersoll eligibility and its application route; do not assume the Tillsonburg form registers you here.",
+      "intake_detail": "Limited capacity at Ingersoll is advertised on the current intake page; the older August 25 news item (updated August 26) says Ingersoll is not accepting. Exact availability and application route remain uncertain. Call 519-926-6752 to ask whether Ingersoll can consider an application. Do not assume the Tillsonburg registration applies; the linked form fields were not readable on December 5.",
       "phone": "519-926-6752",
       "providers": "Nurse practitioner-led team; roster not audited",
       "evidence_url": "https://www.ocnplc.ca/patient-information/new-patients/",
       "clinic_url": "https://www.ocnplc.ca/",
       "source_published": "2026-08-26",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-05",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 23,
-      "notes": "",
-      "review_basis": "Imported from the 2026-11-11 research audit; not re-confirmed by this automated build.",
+      "notes": "First-party source conflict: current intake page says limited capacity; older August 25/26 news says not accepting. Do not treat as a confirmed vacancy.",
+      "review_basis": "Current dedicated new-patients page says limited Ingersoll capacity, but the older clinic news post says not accepting. Retain limited intake with explicit conflict and phone-first inquiry; no current roster opening confirmed.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.ocnplc.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-05",
         "method": "public_webpage_review",
         "source_url": "https://www.ocnplc.ca/patient-information/new-patients/",
-        "finding": "Clinic webpage says limited capacity in Ingersoll; linked form is Tillsonburg-only. Ingersoll applicants should call.",
+        "finding": "Current dedicated new-patients page says limited Ingersoll capacity, but the older clinic news post says not accepting. Retain limited intake with explicit conflict and phone-first inquiry; no current roster opening confirmed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1981,7 +1990,15 @@
       "longitude": -80.881634,
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
-      "auto_updates_enabled": false
+      "auto_updates_enabled": false,
+      "online_review": {
+        "reviewed_on": "2026-12-05",
+        "finding": "Current dedicated new-patients page says limited Ingersoll capacity, but the older clinic news post says not accepting. Retain limited intake with explicit conflict and phone-first inquiry; no current roster opening confirmed.",
+        "sources": [
+          "https://www.ocnplc.ca/patient-information/new-patients/",
+          "https://www.ocnplc.ca/news/"
+        ]
+      }
     },
     {
       "id": "c039",
@@ -7327,14 +7344,14 @@
       "clinic_type": "MD",
       "status": "accepting",
       "care_model": "ongoing",
-      "care_model_basis": "Clinic or FHO-owned page identifies this family-medicine office; no current new-patient intake notice established.",
+      "care_model_basis": "Physician-owned website explicitly describes ongoing family medicine and long-term patient attachment; after-hours care is for rostered patients.",
       "care_model_source": "https://www.dralexadeyemi.ca/",
       "clinic_url": "https://www.dralexadeyemi.ca/",
       "evidence_url": "https://www.dralexadeyemi.ca/",
-      "intake_detail": "Physician’s own site invites applications for long-term family medicine at 230 Victoria Street. Spaces are limited; the office must confirm acceptance. An application does not establish a physician–patient relationship.",
+      "intake_detail": "Physician’s own site continues to invite applications for long-term family medicine at 230 Victoria Street, London. Spaces are limited; the office must confirm acceptance. Application does not establish a physician–patient relationship. Use the practice website’s Apply to become a patient link or call 226-270-9077 for inquiry. Individual eligibility and actual capacity are unconfirmed.",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Own live practice page and new-patient application instructions reviewed online on 2026-11-12.",
+      "last_reviewed": "2026-12-05",
+      "review_basis": "The current physician-owned homepage explicitly links to an application for ongoing family medicine and states that spaces are limited and the office confirms acceptance. No form submitted; current page is undated.",
       "clinic_address_verified": true,
       "address_verification_source": "https://advancedpracticefho.com/contact-us",
       "address_verified_on": "2026-11-18",
@@ -7348,10 +7365,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-05",
         "method": "public_webpage_review",
         "source_url": "https://www.dralexadeyemi.ca/",
-        "finding": "Physician’s own site invites applications for long-term family medicine at 230 Victoria Street. Spaces are limited; the office must confirm acceptance. An application does not establish a physician–patient relationship.",
+        "finding": "The current physician-owned homepage explicitly links to an application for ongoing family medicine and states that spaces are limited and the office confirms acceptance. No form submitted; current page is undated.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -7359,7 +7376,14 @@
       "longitude": -81.256931,
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
-      "coordinate_reviewed_on": "2026-11-29"
+      "coordinate_reviewed_on": "2026-11-29",
+      "online_review": {
+        "reviewed_on": "2026-12-05",
+        "finding": "The current physician-owned homepage explicitly links to an application for ongoing family medicine and states that spaces are limited and the office confirms acceptance. No form submitted; current page is undated.",
+        "sources": [
+          "https://www.dralexadeyemi.ca/"
+        ]
+      }
     },
     {
       "id": "c146",
