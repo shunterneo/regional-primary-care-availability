@@ -3685,21 +3685,21 @@
       "evidence_url": "https://smhc.net/",
       "clinic_url": "https://smhc.net/",
       "source_published": "",
-      "last_reviewed": "2026-11-18",
+      "last_reviewed": "2026-12-05",
       "location_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
       "community_distance_km": 61.28,
       "notes": "",
-      "review_basis": "Current published source reviewed November 18, 2026; source tier retained. No telephone confirmation or guaranteed enrolment.",
+      "review_basis": "Current first-party page independently reviewed December 5, 2026; named clinicians only; no telephone confirmation or guaranteed enrolment.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-05",
         "method": "public_webpage_review",
         "source_url": "https://smhc.net/",
-        "finding": "Clinic homepage still names Dr. Gabriella Schoettle and Dr. Faraz Hafezi as taking new patients. Dr. Joshua Reycraft’s separate intake is limited to family members of his existing patients. No intake inferred from the Dr. Ryan Biehn welcome announcement. Announcement dates/capacity remain unconfirmed.",
+        "finding": "First-party Southwest Middlesex homepage still explicitly names Schoettle and Hafezi taking new patients; separate Reycraft notice limited to family of existing patients. No year/deadline visible; retain named-clinician accepting applications, not a blanket practice opening.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3710,8 +3710,8 @@
       "address_verified_on": "2026-11-11",
       "address_verification_scope": "Public office address independently cross-checked; intake not inferred",
       "online_review": {
-        "reviewed_on": "2026-11-18",
-        "finding": "Clinic homepage still names Dr. Gabriella Schoettle and Dr. Faraz Hafezi as taking new patients. Dr. Joshua Reycraft’s separate intake is limited to family members of his existing patients. No intake inferred from the Dr. Ryan Biehn welcome announcement. Announcement dates/capacity remain unconfirmed.",
+        "reviewed_on": "2026-12-05",
+        "finding": "First-party Southwest Middlesex homepage still explicitly names Schoettle and Hafezi taking new patients; separate Reycraft notice limited to family of existing patients. No year/deadline visible; retain named-clinician accepting applications, not a blanket practice opening.",
         "sources": [
           "https://smhc.net/"
         ]
@@ -12215,9 +12215,9 @@
       "evidence_url": "https://fairwaymedical.ca/services/family-practice/",
       "application_url": "https://fairwaymedical.ca/patient-registration/",
       "source_published": "",
-      "last_reviewed": "2026-11-20",
-      "intake_reviewed_on": "2026-11-20",
-      "review_basis": "Reviewed first-party family-practice and patient-registration pages, plus independently indexed Waterloo Wellington Healthline walk-in listing and an address-matched OpenStreetMap clinic point. No live appointment submission, telephone inquiry or Ontario licensing conclusion.",
+      "last_reviewed": "2026-12-05",
+      "intake_reviewed_on": "2026-12-05",
+      "review_basis": "Independent public family-practice and walk-in pages re-read December 5, 2026; no telephone confirmation or guaranteed enrolment.",
       "care_model_basis": "First-party clinic service pages distinguish continuous family-physician care from separate walk-in treatment. Registration link appears on family-practice page.",
       "care_model_source": "https://fairwaymedical.ca/services/family-practice/",
       "clinic_address_verified": true,
@@ -12235,16 +12235,16 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-20",
+        "reviewed_on": "2026-12-05",
         "method": "public_webpage_review",
         "source_url": "https://fairwaymedical.ca/services/family-practice/",
-        "finding": "First-party family-practice page advertises continuous care and specifically offers new-patient registration, distinct from its walk-in service. Clinic-wide applications advertised, but no individual physician roster guarantee or evidence of immediate appointment placement.",
+        "finding": "First-party family-practice page invites new-patient registration and describes continuous care; separate walk-in page covers episodic urgent care. Existing clinic-level accepting applications retained; no form submission, named provider capacity or guaranteed attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "walk_in_review": {
         "status": "advertised",
-        "reviewed_on": "2026-11-20",
+        "reviewed_on": "2026-12-05",
         "finding": "Official clinic advertises separate walk-in visits for acute care; these do not indicate ongoing patient attachment.",
         "sources": [
           "https://fairwaymedical.ca/services/walk-in-practice/"
@@ -13091,7 +13091,7 @@
       "phone": "519-340-2164",
       "providers": "Dr. Sonika Kainth named on current homepage; earlier sources name Dr. Nnamdi Orazulike (current role unconfirmed)",
       "source_published": "",
-      "last_reviewed": "2026-12-04",
+      "last_reviewed": "2026-12-05",
       "clinic_address_verified": true,
       "address_verification_source": "https://quickcarewalkinclinic.com/contact-us/",
       "address_verified_on": "2026-11-30",
@@ -13102,20 +13102,20 @@
       "care_model_basis": "Clinic homepage identifies family practice and follow-up; walk-in provision conflicts across sources and is not treated as confirmed.",
       "care_model_source": "https://quickcarewalkinclinic.com/",
       "status": "unknown",
-      "intake_detail": "New family-practice enrolment is unconfirmed. Clinic homepage and contact page both currently advertise Monday and Thursday opening hours, but hours are dynamic. Call 519-340-2164 before visiting. Follow-up and walk-in booking do not establish ongoing family-practice enrolment.",
+      "intake_detail": "New family-practice enrolment is unconfirmed. Clinic homepage and contact page advertise Monday and Thursday opening, but Thursday closing times differ (4 p.m. versus noon). Hours are dynamic; call 519-340-2164 before visiting. Follow-up and walk-in bookings do not establish ongoing family-practice enrolment.",
       "evidence_url": "https://quickcarewalkinclinic.com/",
       "notes": "The December 2 discrepancy (contact page showed every day closed) was not present in the December 4 public pages. Both advertise Monday and Thursday 9 a.m.–4 p.m. at the time of review; hours may change. No telephone confirmation or clinic closure inference.",
-      "review_basis": "Homepage and contact pages now both show Monday/Thursday 9–4, other days closed, with dynamic hours. Follow-up and walk-in visits advertised, but no ongoing roster intake; unknown retained, stale all-closed conflict removed.",
+      "review_basis": "Public homepage and contact page reviewed December 5, 2026; conflicting Thursday hours, no confirmed roster intake.",
       "confidence": "High for documented clinic address; low for current clinician capacity, walk-in operation and hours.",
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "Current intake and operation require confirmation",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
-        "reviewed_on": "2026-12-04",
+        "reviewed_on": "2026-12-05",
         "method": "public_webpage_review",
         "source_url": "https://quickcarewalkinclinic.com/",
-        "finding": "Homepage and contact pages now both show Monday/Thursday 9–4, other days closed, with dynamic hours. Follow-up and walk-in visits advertised, but no ongoing roster intake; unknown retained, stale all-closed conflict removed.",
+        "finding": "Direct homepage and contact page both show Monday and Thursday operation, but Thursday hours differ (homepage 9–4; contact page 9–12). Corrected guidance to phone first; no roster acceptance inferred from follow-up or walk-in booking.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13130,16 +13130,14 @@
         ]
       },
       "online_review": {
-        "reviewed_on": "2026-11-30",
-        "finding": "December 2 first-party review: the homepage advertises follow-up and walk-in visits and displays Monday/Thursday hours; the contact page displays every day as closed. Neither establishes new ongoing-care enrolment. Operation, walk-in availability and provider-specific roster remain unconfirmed.",
+        "reviewed_on": "2026-12-05",
+        "finding": "Direct homepage and contact page both show Monday and Thursday operation, but Thursday hours differ (homepage 9–4; contact page 9–12). Corrected guidance to phone first; no roster acceptance inferred from follow-up or walk-in booking.",
         "sources": [
           "https://quickcarewalkinclinic.com/",
-          "https://quickcarewalkinclinic.com/contact-us/",
-          "https://waterloo.211centralsouth.ca/detail/94864430/",
-          "https://www.walkinclinicca.com/quickcare-walk-in-clinic-and-family-practice/"
+          "https://quickcarewalkinclinic.com/contact-us/"
         ]
       },
-      "intake_reviewed_on": "2026-12-04"
+      "intake_reviewed_on": "2026-12-05"
     },
     {
       "id": "c258",
