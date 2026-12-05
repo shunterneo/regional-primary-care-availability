@@ -84,6 +84,32 @@ class StageHealthTests(unittest.TestCase):
   self.assertEqual(m.clock('2026-11-15',dt.datetime(2026,11,17,13,tzinfo=dt.timezone.utc))['status'],'stale')
   self.assertEqual(m.clock('2026-11-16T02:00:00+02:00',NOW)['age_hours_max'],1)
 
+ def test_precise_directory_clocks_are_consumed_without_false_green(self):
+  f=fixture();f['now']=NOW.replace(hour=13)
+  ds=f['directory_state'];rec=ds['sources']['dir']
+  start='2026-11-15T20:00:00+00:00';attempt='2026-11-15T20:01:00+00:00';end='2026-11-15T20:02:00+00:00'
+  ds.update(last_run_at=end,last_run_started_at=start)
+  rec.update(last_attempt_at=attempt,last_success_at=attempt)
+  s=m.assess_all(**f)['stages']['directories']
+  self.assertTrue(s['healthy']);self.assertEqual(s['last_run']['precision'],'timestamp')
+  self.assertEqual(s['successful_count'],1)
+  # A precise attempt may not be from a prior scan on the same day.
+  rec.update(last_attempt_at='2026-11-15T19:00:00+00:00',last_success_at='2026-11-15T19:00:00+00:00')
+  self.assertFalse(m.assess_all(**f)['stages']['directories']['healthy'])
+  rec.update(last_attempt_at=attempt,last_success_at='2026-11-16T00:00:00+00:00')
+  self.assertFalse(m.assess_all(**f)['stages']['directories']['healthy'])
+  rec.update(last_success_at=attempt,last_error='403')
+  ds['last_summary'].update(success=0,failed=1)
+  s=m.assess_all(**f)['stages']['directories'];self.assertFalse(s['healthy']);self.assertEqual(s['failed_count'],1)
+  ds['last_run_at']='not a timestamp'
+  self.assertEqual(m.assess_all(**f)['stages']['directories']['last_run']['status'],'invalid')
+
+ def test_precise_directory_batch_can_cross_midnight(self):
+  f=fixture();ds=f['directory_state'];rec=ds['sources']['dir']
+  ds.update(last_run='2026-11-16',last_run_started_at='2026-11-15T23:59:00+00:00',last_run_at='2026-11-16T00:01:00+00:00')
+  rec.update(last_attempt_at='2026-11-15T23:59:30+00:00',last_success_at='2026-11-15T23:59:30+00:00')
+  self.assertTrue(m.assess_all(**f)['stages']['directories']['healthy'])
+
  def test_future_naive_malformed_clocks_fail_visible(self):
   for bad in ['2026-11-17','2026-11-16T02:00:00+00:00','2026-11-16T00:00:00','garbage',{},42]:
    with self.subTest(bad=bad):

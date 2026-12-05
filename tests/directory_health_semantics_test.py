@@ -217,7 +217,7 @@ class DirectoryHealthTests(unittest.TestCase):
   result=json.loads(state.write_text.call_args.args[0])
   self.assertEqual(result['last_summary']['success'],1)
   self.assertEqual(result['last_summary']['failed'],1)
-  for stamp in [result['last_run_at'],result['sources']['page']['last_attempt_at'],result['sources']['table']['last_attempt_at']]:
+  for stamp in [result['last_run_started_at'],result['last_run_at'],result['sources']['page']['last_attempt_at'],result['sources']['table']['last_attempt_at']]:
    self.assertEqual(d.dt.datetime.fromisoformat(stamp).utcoffset(),d.dt.timedelta(0))
    self.assertIn('T',stamp)
   self.assertEqual(result['sources']['page']['last_attempt_at'],result['sources']['page']['last_success_at'])

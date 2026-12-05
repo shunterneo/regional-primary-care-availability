@@ -425,9 +425,13 @@ def run():
     for sid,attempted_at in attempt_times.items():
         observed=state['sources'][sid]
         observed['last_attempt_at']=attempted_at
+        observed['last_attempt']=attempted_at[:10]
         if not observed.get('last_error'):
             observed['last_success_at']=attempted_at
+            observed['last_success']=attempted_at[:10]
+    state['last_run_started_at']=started.isoformat(timespec='seconds')
     state['last_run_at']=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    state['last_run']=state['last_run_at'][:10]
     STATE.write_text(json.dumps(state,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     QUEUE.write_text(json.dumps(queue,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     print('Regional directory discovery:',summary)

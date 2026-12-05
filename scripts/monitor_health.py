@@ -44,6 +44,30 @@ def clock(value,now):
     except (TypeError,ValueError):return {**result,'status':'invalid'}
 
 
+def _directory_clock(record,name,now):
+    """Prefer recorded UTC observations; never hide contradictory precise metadata.
+
+    Legacy date-only rows stay date-only until actually fetched again.
+    """
+    legacy=record.get(name)
+    field=name+'_at'
+    if field not in record:
+        return clock(legacy,now)
+    precise=clock(record[field],now)
+    legacy_clock=clock(legacy,now)
+    if precise['precision']!='timestamp' or precise['status'] in ('invalid','missing'):
+        return {**precise,'status':'invalid'}
+    if precise['status']=='future':
+        return precise
+    # The writer records the UTC calendar date of the precise observation.
+    if legacy_clock['precision']!='date' or legacy_clock['status'] in ('invalid','missing','future'):
+        return {**precise,'status':'invalid'}
+    observed=dt.datetime.fromisoformat(record[field].replace('Z','+00:00')).astimezone(UTC)
+    if observed.date().isoformat()!=legacy:
+        return {**precise,'status':'invalid'}
+    return precise
+
+
 def _count(value):return type(value) is int and value>=0
 
 def _impossible_success_order(success,attempt):
@@ -103,7 +127,7 @@ def _coverage(expected,state,now,directories=False,config_errors=None):
     sources=state.get('sources')
     if not isinstance(sources,dict):
         stage['schema_errors'].append('Source-state map missing or invalid');sources={}
-    run=clock(state.get('last_run'),now);stage['last_run']=run
+    run=_directory_clock(state,'last_run',now) if directories else clock(state.get('last_run'),now);stage['last_run']=run
     if run['status']!='fresh':stage['problems'].append('Stage clock '+run['status'])
     for ident,meta in expected.items():
         rec=sources.get(ident)
@@ -113,8 +137,8 @@ def _coverage(expected,state,now,directories=False,config_errors=None):
         elif not isinstance(rec,dict):
             item['status']='invalid';stage['invalid_count']+=1
         else:
-            fresh=clock(rec.get('last_success'),now);item['freshness']=fresh
-            attempted=clock(rec.get('last_attempt'),now);item['last_attempt']=attempted
+            fresh=_directory_clock(rec,'last_success',now) if directories else clock(rec.get('last_success'),now);item['freshness']=fresh
+            attempted=_directory_clock(rec,'last_attempt',now) if directories else clock(rec.get('last_attempt'),now);item['last_attempt']=attempted
             error=rec.get('last_error');item['error']=error[:600] if isinstance(error,str) else (None if error is None else repr(error)[:200]);item['category']=rec.get('error_category') or 'unclassified'
             invalid=error is not None and not isinstance(error,str)
             invalid=invalid or fresh['status'] in ('invalid','future') or attempted['status'] in ('invalid','future') or _impossible_success_order(fresh,attempted)
@@ -257,11 +281,33 @@ def _strict_batch(stage,state,expected,now,directories=False):
     summary=state.get('last_summary',{}) if isinstance(state,dict) else {}
     run=clock(state.get('last_run'),now) if isinstance(state,dict) else clock(None,now)
     issues=[];missing=outdated=unbound=0
+    # Directory completion is later than individual fetches. For new batches
+    # with a recorded start, bind each precise attempt to the actual interval.
+    # Older data has no start clock; retain the conservative calendar-day check.
+    bounds=None
+    if directories and isinstance(state,dict) and 'last_run_started_at' in state:
+        start=clock(state['last_run_started_at'],now)
+        end=_directory_clock(state,'last_run',now)
+        if (start['precision']!='timestamp' or end['precision']!='timestamp' or
+                start['status'] in ('missing','invalid','future') or end['status'] in ('missing','invalid','future')):
+            issues.append('Directory batch start/completion clocks invalid')
+        else:
+            bounds=tuple(dt.datetime.fromisoformat(value.replace('Z','+00:00')).astimezone(UTC)
+                         for value in (state['last_run_started_at'],state['last_run_at']))
+            if bounds[0]>bounds[1]:
+                issues.append('Directory batch completion precedes start');bounds=None
     for ident,meta in expected.items():
         rec=sources.get(ident)
         if not isinstance(rec,dict):continue
         attempt=clock(rec.get('last_attempt'),now)
-        if attempt['status']=='missing':missing+=1
+        if bounds is not None:
+            exact=_directory_clock(rec,'last_attempt',now)
+            if 'last_attempt_at' not in rec or exact['precision']!='timestamp' or exact['status'] in ('missing','invalid','future'):
+                missing+=1
+            else:
+                stamp=dt.datetime.fromisoformat(rec['last_attempt_at'].replace('Z','+00:00')).astimezone(UTC)
+                if not bounds[0]<=stamp<=bounds[1]:outdated+=1
+        elif attempt['status']=='missing':missing+=1
         elif (attempt.get('age_hours_min') is not None and run.get('age_hours_max') is not None
               and attempt['age_hours_min']>run['age_hours_max']):outdated+=1
         if directories:
