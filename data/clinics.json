@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-05",
+  "data_as_of": "2026-12-06",
   "clinics": [
     {
       "id": "c001",
@@ -585,9 +585,9 @@
       "clinic_url": "https://www.ocnplc.ca/patient-information/new-patients/",
       "source_published": "2026-08-25",
       "last_reviewed": "2026-12-05",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 0,
-      "notes": "December 5: the previously reviewed Ocean link still appears on the clinic website but its fields were not readable. No form was submitted. Published permanent Unit 14 opening is early 2027; temporary Unit 12 continues per Oxford OHT transition notice. Individual office coordinates remain unverified.",
+      "location_quality": "Ontario Health atHome static-map marker (42.8813,-80.7499) for Roulston's Pharmacy, 671 Broadway Unit 12, corroborated by pharmacy's own address and Oxford OHT transition notice; approximate public office marker, not entrance or surveyed point; 2.82 km straight-line from reference address.",
+      "community_distance_km": 2.82,
+      "notes": "December 5: the previously reviewed Ocean link still appears on the clinic website but its fields were not readable. No form was submitted. Published permanent Unit 14 opening is early 2027; temporary Unit 12 continues per Oxford OHT transition notice. December 6: address-linked Healthline pharmacy map marker matched to current shared clinic location; permanent Unit 14 remains future, not verified open.",
       "review_basis": "Current first-party registration page and dated August 25 clinic news confirm Tillsonburg applications; Oxford OHT September 8 transition notice corroborates ongoing care at temporary pharmacy site. Ocean form fields were not readable on December 5; previous Tillsonburg-only form scope was not independently reconfirmed.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
@@ -619,7 +619,12 @@
           "https://www.ocnplc.ca/news/",
           "https://oxfordoht.ca/tillsonburg-unattached-care-clinic/"
         ]
-      }
+      },
+      "latitude": 42.8813,
+      "longitude": -80.7499,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=226570",
+      "coordinate_checked_on": "2026-12-06",
+      "coordinate_quality": "Ontario Health atHome static-map marker (42.8813,-80.7499) for Roulston's Pharmacy, 671 Broadway Unit 12, corroborated by pharmacy's own address and Oxford OHT transition notice; approximate public office marker, not entrance or surveyed point"
     },
     {
       "id": "c012",
@@ -677,27 +682,27 @@
       "address": "959 Dundas Street East, Suite 204",
       "clinic_type": "FHT",
       "status": "limited",
-      "intake_detail": "TVFHT explicitly advertises new-patient applications for its NP clinics across London, Middlesex, Elgin and Oxford. Eligible: no family doctor/NP, or an existing provider outside the area with a request for local care. Contact the Attachment Team at 519-473-0530 ext. 2197 or use its contact-request form. The program is accepting applications; the team determines site placement and capacity. This does not open every affiliated physician roster.",
+      "intake_detail": "TVFHT’s own undated Become a Patient page invites applications for ongoing NP care across London, Middlesex, Elgin and Oxford. Oxford County NPLC’s registration page specifically directs Woodstock residents to the NP attachment pathway at 959 Dundas Street, and Oxford OHT lists the same suite. Contact the Attachment Team via the official form or 519-473-0530 ext. 2197. Applicants must lack a local provider (unattached or provider outside area); site allocation and capacity are not guaranteed. This is not evidence of family-physician roster openings. Retain limited/program-level classification because current local roster space is unconfirmed.",
       "phone": "519-473-0530 ext. 2197",
       "providers": "Family health team serving multiple physicians. Individual physicians may practise elsewhere.",
       "evidence_url": "https://thamesvalleyfht.ca/become-a-patient/",
       "clinic_url": "https://thamesvalleyfht.ca/locations/woodstock-medical-clinic-site-1/",
-      "source_published": "2026-11-11",
-      "last_reviewed": "2026-11-12",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 30.2,
+      "source_published": "",
+      "last_reviewed": "2026-12-06",
+      "location_quality": "Government planning point for the office civic address; not suite entrance; 29.96 km straight-line.",
+      "community_distance_km": 29.96,
       "notes": "Woodstock FHT office: 519-537-6701. NP attachment team (applications): 519-473-0530 ext. 2197.",
-      "review_basis": "Cross-organizational referral independently traced to Thames Valley FHT’s own registration page. This is a regional NP program, not proof that Woodstock family physicians are accepting.",
+      "review_basis": "TVFHT’s own undated Become a Patient page invites applications for ongoing NP care across London, Middlesex, Elgin and Oxford. Oxford County NPLC’s registration page specifically directs Woodstock residents to the NP attachment pathway at 959 Dundas Street, and Oxford OHT lists the same suite. Contact the Attachment Team via the official form or 519-473-0530 ext. 2197. Applicants must lack a local provider (unattached or provider outside area); site allocation and capacity are not guaranteed. This is not evidence of family-physician roster openings. Retain limited/program-level classification because current local roster space is unconfirmed.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/woodstock-medical-clinic-site-1/",
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://thamesvalleyfht.ca/become-a-patient/",
-        "finding": "TVFHT explicitly advertises new-patient applications for its NP clinics across London, Middlesex, Elgin and Oxford. Eligible: no family doctor/NP, or an existing provider outside the area with a request for local care. Contact the Attachment Team at 519-473-0530 ext. 2197 or use its contact-request form. The program is accepting applications; the team determines site placement and capacity. This does not open every affiliated physician roster.",
+        "finding": "TVFHT’s own undated Become a Patient page invites applications for ongoing NP care across London, Middlesex, Elgin and Oxford. Oxford County NPLC’s registration page specifically directs Woodstock residents to the NP attachment pathway at 959 Dundas Street, and Oxford OHT lists the same suite. Contact the Attachment Team via the official form or 519-473-0530 ext. 2197. Applicants must lack a local provider (unattached or provider outside area); site allocation and capacity are not guaranteed. This is not evidence of family-physician roster openings. Retain limited/program-level classification because current local roster space is unconfirmed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -712,13 +717,16 @@
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
       "online_review": {
-        "reviewed_on": "2026-11-12",
-        "finding": "TVFHT explicitly advertises new-patient applications for its NP clinics across London, Middlesex, Elgin and Oxford. Eligible: no family doctor/NP, or an existing provider outside the area with a request for local care. Contact the Attachment Team at 519-473-0530 ext. 2197 or use its contact-request form. The program is accepting applications; the team determines site placement and capacity. This does not open every affiliated physician roster.",
+        "reviewed_on": "2026-12-06",
+        "finding": "TVFHT’s own undated Become a Patient page invites applications for ongoing NP care across London, Middlesex, Elgin and Oxford. Oxford County NPLC’s registration page specifically directs Woodstock residents to the NP attachment pathway at 959 Dundas Street, and Oxford OHT lists the same suite. Contact the Attachment Team via the official form or 519-473-0530 ext. 2197. Applicants must lack a local provider (unattached or provider outside area); site allocation and capacity are not guaranteed. This is not evidence of family-physician roster openings. Retain limited/program-level classification because current local roster space is unconfirmed.",
         "sources": [
           "https://thamesvalleyfht.ca/become-a-patient/",
+          "https://www.ocnplc.ca/patient-information/new-patients/",
+          "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
           "https://thamesvalleyfht.ca/locations/woodstock-medical-clinic-site-1/"
         ]
-      }
+      },
+      "application_url": "https://thamesvalleyfht.ca/become-a-patient/"
     },
     {
       "id": "c014",
@@ -6890,7 +6898,7 @@
       "community": "Woodstock",
       "address": "959 Dundas Street, Suite 201",
       "phone": "519-539-5621",
-      "providers": "",
+      "providers": "Dr. Rosaria Domenicone; Dr. Pongrac Kocsis",
       "clinic_type": "MD",
       "status": "unknown",
       "care_model": "ongoing",
@@ -6906,8 +6914,8 @@
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=62101",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 30.2,
+      "location_quality": "Existing government planning point for the same 959 Dundas Street East civic address (TVFHT Suite 204); CPSO lists both physicians at Suite 201 and same postal code; shared building point, not suite entrance; 29.96 km straight-line from reference address.",
+      "community_distance_km": 29.96,
       "notes": "",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -6923,15 +6931,22 @@
         "enrolment_guaranteed": false
       },
       "online_review": {
-        "reviewed_on": "2026-11-18",
-        "finding": "The register source reviewed in this pass corroborates Dr. Rosaria Domenicone’s family-medicine office at 959 Dundas Street, Suite 201, and 519-539-5621. It does not independently reconfirm the second named practitioner, Kocsis. No new-patient opening or waitlist was established.",
+        "reviewed_on": "2026-12-06",
+        "finding": "Both public CPSO practice listings give 959 Dundas Street, Suite 201, Woodstock, N4S 1H2 and 519-539-5621. Current FHT site lists both at the same contact number. Shared address with FHT Suite 204 corroborates the existing planning point. Register snapshots date to March 9, 2026; current FHT listing corroborates affiliation, not new-patient capacity. No ongoing-care intake notice established.",
         "sources": [
-          "https://register.cpso.on.ca/physician-info/?cpsonum=62101"
+          "https://register.cpso.on.ca/physician-info/?cpsonum=62101",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=62155",
+          "https://thamesvalleyfht.ca/locations/woodstock-medical-clinic-site-1/"
         ]
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=62101"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=62101",
+      "latitude": 43.134833,
+      "longitude": -80.732611,
+      "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
+      "coordinate_checked_on": "2026-12-06",
+      "coordinate_quality": "Existing government planning point for the same 959 Dundas Street East civic address (TVFHT Suite 204); CPSO lists both physicians at Suite 201 and same postal code; shared building point, not suite entrance"
     },
     {
       "id": "c137",
