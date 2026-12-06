@@ -4805,5 +4805,35 @@
     "reviewer_note": "First-party family-practice page invites new-patient registration and describes continuous care; separate walk-in page covers episodic urgent care. Existing clinic-level accepting applications retained; no form submission, named provider capacity or guaranteed attachment.",
     "evidence_tier": "clinic_first_party",
     "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-06",
+    "clinic_id": "c011",
+    "clinic_name": "Oxford County Nurse Practitioner-Led Clinic — Tillsonburg",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.southwesthealthline.ca/mapService.aspx?id=226570",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ontario Health atHome address-linked marker for same-unit Roulston's Pharmacy, corroborated by Oxford OHT transition and pharmacy address; 2.82 km, not surveyed entrance. No intake status or evidence date changed."
+  },
+  {
+    "date": "2026-12-06",
+    "clinic_id": "c013",
+    "clinic_name": "Thames Valley Family Health Team — Woodstock",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://thamesvalleyfht.ca/become-a-patient/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Current program page plus Oxford County NPLC and Oxford OHT site-specific referrals corroborate Woodstock NP application pathway. Program-level intake retained; local capacity and family physician enrolment unconfirmed."
+  },
+  {
+    "date": "2026-12-06",
+    "clinic_id": "c136",
+    "clinic_name": "Drs. Domenicone & Kocsis — Family Medicine",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://register.cpso.on.ca/physician-info/?cpsonum=62155",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Both CPSO public office snapshots and current FHT roster corroborate Suite 201 and same civic building as Suite 204. Existing government planning point reused, 29.96 km; no intake evidence."
   }
 ]
