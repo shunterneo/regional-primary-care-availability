@@ -1690,11 +1690,11 @@
       "evidence_url": "https://hamiltonmedclinic.com/",
       "clinic_url": "https://hamiltonmedclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-06",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "Generic family-practice invitation remains on the website, but the explicit named-physician closure notice is more specific.",
-      "review_basis": "Clinic-owned public page reviewed online on 2026-11-12; no telephone contact; application does not guarantee enrolment.",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Clinic homepage explicitly says Dr. Adeniran no longer accepts new patients; care for existing and former Dr. Ukpong patients continues. No conclusion about other physicians. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://hamiltonmedclinic.com/",
@@ -1702,10 +1702,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://hamiltonmedclinic.com/",
-        "finding": "Clinic notice says Dr. Adeniran is no longer accepting new patients and continues caring for his patients and former Dr. Ukpong patients. This named-physician notice supersedes the regional opening report; capacity of any other clinician is not established.",
+        "finding": "Clinic homepage explicitly says Dr. Adeniran no longer accepts new patients; care for existing and former Dr. Ukpong patients continues. No conclusion about other physicians.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1719,7 +1719,8 @@
       "longitude": -81.228401,
       "coordinate_source": "https://www.openstreetmap.org/node/2016930355",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c033",
@@ -3137,21 +3138,21 @@
       "evidence_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
       "clinic_url": "https://family-medicine.ca/andrew-street/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-06",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 67.8,
       "notes": "Relocation announced at https://family-medicine.ca/joseph-street-relocation/. Do not direct patients to the former Joseph Street office.",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Organization FAQ explicitly excludes new family-doctor patients at every location. Existing Andrew Street relocation information retained; specialized program eligibility separate. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.kw4oht.com/members",
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
-        "finding": "Joseph Street is closed and its services moved to 16 Andrew Street. Team-wide FAQ says no new family-doctor attachment at any location; specialized services including refugee health have separate eligibility.",
+        "finding": "Organization FAQ explicitly excludes new family-doctor patients at every location. Existing Andrew Street relocation information retained; specialized program eligibility separate.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3168,7 +3169,8 @@
       "longitude": -80.5057751,
       "coordinate_source": "https://www.openstreetmap.org/way/839405173",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c062",
@@ -3587,27 +3589,27 @@
       "address": "785 Wonderland Road South, Suite 200",
       "clinic_type": "MD",
       "status": "not_accepting",
-      "intake_detail": "Clinic FAQ explicitly states it is not accepting new patients. After-hours services are for existing patients; no walk-in appointments. Public webpage checked November 12, 2026.",
+      "intake_detail": "Clinic FAQ explicitly states new patients are not currently accepted and no walk-in appointments are offered.",
       "phone": "519-641-6712",
       "providers": "",
       "evidence_url": "https://www.westlondonfhc.com/faqs",
       "clinic_url": "https://www.westlondonfhc.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-06",
       "location_quality": "Address-matched Westmount Shopping Centre building point, corroborated by 211 suite 200 listing; not a suite entrance.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Clinic-owned intake page and linked registration route reviewed November 12, 2026. No telephone contact; no guaranteed enrolment.",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Clinic FAQ explicitly states new patients are not currently accepted and no walk-in appointments are offered. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://www.westlondonfhc.com/faqs",
-        "finding": "Clinic FAQ explicitly states it is not accepting new patients. After-hours services are for existing patients; no walk-in appointments. Public webpage checked November 12, 2026.",
+        "finding": "Clinic FAQ explicitly states new patients are not currently accepted and no walk-in appointments are offered.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3630,7 +3632,8 @@
       "coordinate_checked_on": "2026-11-30",
       "coordinate_quality": "Address-matched Westmount Shopping Centre building point, corroborated by 211 suite 200 listing; not a suite entrance.",
       "clinic_distance_km": 47.29,
-      "coordinate_corroboration_source": "https://211ontario.ca/service/97758089/thames-valley-family-health-team-london-west-london-family-health-clinic/"
+      "coordinate_corroboration_source": "https://211ontario.ca/service/97758089/thames-valley-family-health-team-london-west-london-family-health-clinic/",
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c071",
@@ -4006,21 +4009,21 @@
       "evidence_url": "https://talbothealth.ca/",
       "clinic_url": "https://talbothealth.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-06",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 39,
       "notes": "",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Clinic homepage explicitly says it is not accepting new patients; after-hours walk-in care is restricted to its existing patients. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://talbothealth.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://talbothealth.ca/",
-        "finding": "Our clinic is not accepting new patients.",
+        "finding": "Clinic homepage explicitly says it is not accepting new patients; after-hours walk-in care is restricted to its existing patients.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -4034,7 +4037,8 @@
       "longitude": -81.2000827,
       "coordinate_source": "https://www.openstreetmap.org/way/778995341",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c079",
@@ -4813,21 +4817,21 @@
       "evidence_url": "https://www.daviesfamilymed.com/join-the-waitlist",
       "clinic_url": "https://www.daviesfamilymed.com/general-8",
       "source_published": "2026-11-06",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-06",
       "location_quality": "Street address independently compared with current public source; map marker remains community-centre estimate",
       "community_distance_km": 30.2,
       "notes": "",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Physician's waitlist page explicitly says the waitlist is closed because of application volume, despite retaining older instructions and link. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.daviesfamilymed.com/general-8",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://www.daviesfamilymed.com/join-the-waitlist",
-        "finding": "Dr. Davies's page explicitly closes the waitlist to new applications because of volume, despite retaining older application instructions and a link.",
+        "finding": "Physician's waitlist page explicitly says the waitlist is closed because of application volume, despite retaining older instructions and link.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -4837,7 +4841,8 @@
       "address_verification_source": "https://www.daviesfamilymed.com/contact-us",
       "address_verified_on": "2026-11-11",
       "address_verification_scope": "Dr. Sarah Davies' own office contact page confirms 645 Finkle Street Suite 1200 and telephone.",
-      "auto_updates_enabled": false
+      "auto_updates_enabled": false,
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c095",
@@ -5230,19 +5235,20 @@
       "status": "not_accepting",
       "evidence_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
       "intake_detail": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "last_reviewed": "2026-12-06",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate. No telephone confirmation.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
-        "finding": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
+        "finding": "Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
-      }
+      },
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c103",
@@ -5269,16 +5275,16 @@
       "status": "not_accepting",
       "evidence_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
       "intake_detail": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "last_reviewed": "2026-12-06",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate. No telephone confirmation.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
-        "finding": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
+        "finding": "Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5294,7 +5300,8 @@
           "https://family-medicine.ca/university-gates/",
           "https://family-medicine.ca/patient-resources/frequently-asked-questions/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c104",
@@ -5321,16 +5328,16 @@
       "status": "not_accepting",
       "evidence_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
       "intake_detail": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "last_reviewed": "2026-12-06",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate. No telephone confirmation.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
-        "finding": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
+        "finding": "Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5338,7 +5345,8 @@
       "longitude": -80.566129,
       "coordinate_source": "https://www.openstreetmap.org/way/835426819",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c105",
@@ -5365,19 +5373,20 @@
       "status": "not_accepting",
       "evidence_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
       "intake_detail": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "last_reviewed": "2026-12-06",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate. No telephone confirmation.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://family-medicine.ca/patient-resources/frequently-asked-questions/",
-        "finding": "Organization FAQ says no locations are accepting new family-doctor patients. This does not close specialized referral programs.",
+        "finding": "Organization FAQ explicitly excludes new family-doctor patients at every location; specialized services are separate.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
-      }
+      },
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c106",
@@ -5625,16 +5634,16 @@
       "status": "not_accepting",
       "evidence_url": "https://happyvalleyfht.ca/about-us/",
       "intake_detail": "Clinic FAQ says it is not actively accepting new patients. Homepage directs unattached people to Huron Perth and Area OHT resources.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Closure wording re-read on the organization's own webpage on 2026-11-12; no telephone confirmation. Applies to general ongoing-care attachment; separate program eligibility is not ruled out.",
+      "last_reviewed": "2026-12-06",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Clinic FAQ states it is not actively accepting new patients and directs people to Health Care Connect. No telephone confirmation.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://happyvalleyfht.ca/about-us/",
-        "finding": "Clinic FAQ says it is not actively accepting new patients. Homepage directs unattached people to Huron Perth and Area OHT resources.",
+        "finding": "Clinic FAQ states it is not actively accepting new patients and directs people to Health Care Connect.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5642,7 +5651,8 @@
       "longitude": -81.1519814,
       "coordinate_source": "https://www.openstreetmap.org/node/5583476994",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c111",
@@ -8565,15 +8575,15 @@
       "phone": "519-657-2032",
       "providers": "",
       "clinic_type": "MD",
-      "status": "not_accepting",
+      "status": "unknown",
       "care_model": "ongoing",
-      "intake_detail": "Clinic homepage explicitly says it is not accepting new patients. Displayed phone is for Drs. Elia/Perrier; other physician lines are on the contact page. This is distinct from Lambeth Station Medical Centre.",
+      "intake_detail": "Clinic homepage and physician contact page currently describe family practice but no longer show the previously recorded explicit non-acceptance statement. Current roster intake is unknown; removal of wording is not evidence of opening. Call the named physician's office using the contact page.",
       "clinic_url": "https://londonlambeth.ca/",
       "evidence_url": "https://londonlambeth.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-06",
       "notes": "",
-      "review_basis": "Public-source office and intake review; no telephone confirmation.",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Clinic homepage and physician contact page currently describe family practice but no longer show the previously recorded explicit non-acceptance statement. Current roster intake is unknown; removal of wording is not evidence of opening. Call the named physician's office using the contact page. No telephone confirmation.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://londonlambeth.ca/",
       "clinic_address_verified": true,
@@ -8583,12 +8593,12 @@
       "auto_updates_enabled": false,
       "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
       "intake_verification": {
-        "tier": "clinic_first_party",
-        "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://londonlambeth.ca/",
-        "finding": "Clinic homepage explicitly says it is not accepting new patients. Displayed phone is for Drs. Elia/Perrier; other physician lines are on the contact page. This is distinct from Lambeth Station Medical Centre.",
+        "finding": "Clinic homepage and physician contact page currently describe family practice but no longer show the previously recorded explicit non-acceptance statement. Current roster intake is unknown; removal of wording is not evidence of opening. Call the named physician's office using the contact page.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -8601,7 +8611,8 @@
           "https://londonlambeth.ca/contact-us",
           "https://fm.schulich.uwo.ca/webapi/practiceprofile/getpracticeprofilelocationdetails/38/pg"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c170",
@@ -8617,9 +8628,9 @@
       "clinic_url": "https://www.oldsouthmaternity.ca/clinic-policies.html",
       "evidence_url": "https://www.oldsouthmaternity.ca/clinic-policies.html",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-06",
       "notes": "",
-      "review_basis": "Public-source office and intake review; no telephone confirmation.",
+      "review_basis": "Original public clinic source re-read December 6, 2026. Clinic policy explicitly excludes new family-practice patients; pregnancy referrals remain separately available. No telephone confirmation.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://www.oldsouthmaternity.ca/clinic-policies.html",
       "clinic_address_verified": true,
@@ -8631,10 +8642,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-06",
         "method": "public_webpage_review",
         "source_url": "https://www.oldsouthmaternity.ca/clinic-policies.html",
-        "finding": "Clinic policy explicitly closes new family-practice intake. Pregnancy referrals remain possible at any stage; maternity care does not imply ongoing family-practice attachment.",
+        "finding": "Clinic policy explicitly excludes new family-practice patients; pregnancy referrals remain separately available.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -8646,7 +8657,8 @@
           "https://www.oldsouthmaternity.ca/clinic-policies.html",
           "https://fm.schulich.uwo.ca/webapi/practiceprofile/getpracticeprofilelocationdetails/38/pg"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-06"
     },
     {
       "id": "c171",
