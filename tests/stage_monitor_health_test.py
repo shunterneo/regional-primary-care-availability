@@ -139,6 +139,33 @@ class StageHealthTests(unittest.TestCase):
   for summary in [{'queries_attempted':0,'queries_failed':0,'errors':[]},{'queries_attempted':20,'queries_failed':21,'errors':[]},{'queries_attempted':20,'queries_failed':0,'errors':[{'error':'failure'}]}]:
    f=fixture();f['news_state']['last_summary']=summary;self.assertFalse(m.assess_all(**f)['healthy'])
 
+ def test_registry_precise_completion_and_failed_attempt_bounds(self):
+  f=fixture();f['now']=dt.datetime(2026,11,17,9,tzinfo=dt.timezone.utc)
+  state=f['registry_state']
+  start='2026-11-15T22:00:00+00:00';end='2026-11-15T22:00:30+00:00'
+  state.update(last_run='2026-11-15',last_run_started_at=start,last_run_at=end,
+               last_attempt=start,last_attempt_finished_at=end,last_success=end,last_error=None,consecutive_failures=0)
+  s=m.assess_all(**f)['stages']['official_registry']
+  self.assertTrue(s['healthy']);self.assertEqual(s['last_run']['precision'],'timestamp')
+  self.assertEqual(s['last_run']['age_hours_max'],34.99)
+  # Latest failed attempt preserves exact previous success, not a false refresh.
+  state.update(last_attempt='2026-11-17T08:00:00+00:00',last_attempt_finished_at='2026-11-17T08:00:10+00:00',last_error='503',consecutive_failures=1)
+  s=m.assess_all(**f)['stages']['official_registry']
+  self.assertFalse(s['healthy']);self.assertEqual(s['last_success']['value'],end);self.assertFalse(s['schema_errors'])
+  state['last_attempt_finished_at']='2026-11-17T07:59:00+00:00'
+  self.assertTrue(m.assess_all(**f)['stages']['official_registry']['schema_errors'])
+  state['last_attempt_finished_at']='2026-11-17T08:00:10+00:00'
+  state['last_run_at']='2026-11-15T23:00:00+00:00'
+  self.assertTrue(m.assess_all(**f)['stages']['official_registry']['schema_errors'])
+  # A successful scan crossing midnight records the end date, not the start date.
+  state.update(last_run='2026-11-16',last_run_started_at='2026-11-15T23:59:50+00:00',
+               last_run_at='2026-11-16T00:00:10+00:00',last_success='2026-11-16T00:00:10+00:00',
+               last_attempt='2026-11-15T23:59:50+00:00',last_attempt_finished_at='2026-11-16T00:00:10+00:00',
+               last_error=None,consecutive_failures=0)
+  self.assertTrue(m.assess_all(**f)['stages']['official_registry']['healthy'])
+  state['last_run']='2026-11-15'
+  self.assertFalse(m.assess_all(**f)['stages']['official_registry']['healthy'])
+
  def test_registry_legacy_explicit_failure_and_preserved_old_success(self):
   f=fixture();s=m.assess_all(**f)['stages']['official_registry'];self.assertTrue(s['healthy']);self.assertEqual(s['success_clock_basis'],'legacy_completed_run')
   f['registry_state'].update(last_success=STAMP,last_attempt=STAMP,last_error=None,consecutive_failures=0)

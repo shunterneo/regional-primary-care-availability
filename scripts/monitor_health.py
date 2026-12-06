@@ -221,7 +221,7 @@ def _news(conf,state,now):
 def _registry(state,now):
     stage=_base();stage['expected_count']=1
     if not isinstance(state,dict):state={};stage['schema_errors'].append('Official registry state missing or invalid')
-    stage['last_run']=clock(state.get('last_run'),now)
+    stage['last_run']=_directory_clock(state,'last_run',now)
     if 'last_success' in state:
         value=state.get('last_success');stage['success_clock_basis']='explicit_last_success'
     else:
@@ -231,8 +231,29 @@ def _registry(state,now):
     for name in ('last_run','last_success'):
         if stage[name]['status']!='fresh':stage['problems'].append(name+' '+stage[name]['status'])
     if stage['last_attempt']['status'] in ('invalid','future'):stage['schema_errors'].append('Official registry attempt clock invalid or future-dated')
-    if _impossible_success_order(stage['last_success'],stage['last_attempt']):stage['schema_errors'].append('Official registry success is later than its latest attempt')
     error=state.get('last_error');stage['error']=error[:600] if isinstance(error,str) else (None if error is None else repr(error)[:200])
+    # New exact schema records the request start and completion independently.
+    # Legacy success stamps represented the attempt start; preserve that check
+    # until a successful precise observation has actually been recorded.
+    if 'last_run_at' in state or 'last_run_started_at' in state:
+        stage['last_run_started_at']=clock(state.get('last_run_started_at'),now)
+        stage['last_attempt_finished_at']=clock(state.get('last_attempt_finished_at'),now)
+        stamps=[stage[k] for k in ('last_run_started_at','last_run','last_success','last_attempt','last_attempt_finished_at')]
+        if any(v['precision']!='timestamp' or v['status'] in ('missing','invalid','future') for v in stamps):
+            stage['schema_errors'].append('Official registry precise run/attempt clocks missing or invalid')
+        else:
+            start,end,success,attempt,finished=[dt.datetime.fromisoformat(v['value'].replace('Z','+00:00')).astimezone(UTC) for v in stamps]
+            if not (start<=end==success and attempt<=finished and end<=finished and
+                    ((end<=attempt) if error else (start==attempt and end==finished))):
+                stage['schema_errors'].append('Official registry precise run/attempt clocks contradict one another')
+    else:
+        if _impossible_success_order(stage['last_success'],stage['last_attempt']):stage['schema_errors'].append('Official registry success is later than its latest attempt')
+        if 'last_attempt_finished_at' in state:
+            finish=clock(state['last_attempt_finished_at'],now);stage['last_attempt_finished_at']=finish
+            if finish['precision']!='timestamp' or finish['status'] in ('missing','invalid','future') or stage['last_attempt']['precision']!='timestamp' or stage['last_attempt']['status'] in ('missing','invalid','future'):
+                stage['schema_errors'].append('Official registry attempt bounds missing or invalid')
+            elif dt.datetime.fromisoformat(finish['value'].replace('Z','+00:00'))<dt.datetime.fromisoformat(stage['last_attempt']['value'].replace('Z','+00:00')):
+                stage['schema_errors'].append('Official registry attempt completion precedes its start')
     if error is not None and not isinstance(error,str):stage['schema_errors'].append('Official registry error malformed')
     elif error:stage['failed_count']=1;stage['problems'].append('Official registry latest fetch failed')
     summary=state.get('last_summary')

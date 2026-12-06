@@ -150,19 +150,25 @@ def process(features, db, history, state, extra, day):
     return additions
 
 def run():
-    day=dt.date.today().isoformat()
     db=json.loads(DB.read_text());hist=json.loads(HISTORY.read_text());st=json.loads(FILE.read_text());extra=json.loads(EXTRA.read_text())
     attempt=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     st['last_attempt']=attempt
     try:
         features=fetch()
+        # Date of the retrieved observation, in UTC; not the runner start day.
+        day=dt.datetime.now(dt.timezone.utc).date().isoformat()
         additions=process(features,db,hist,st,extra,day)
     except (requests.RequestException,ValueError) as err:
+        st['last_attempt_finished_at']=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
         st['last_error']=str(err)[:300]
         st['consecutive_failures']=st.get('consecutive_failures',0)+1
         FILE.write_text(json.dumps(st,ensure_ascii=False,indent=2)+'\n')
         print('Ontario registry unavailable; preserving all current entries:',str(err)[:140]);return 0
-    st.update(last_success=attempt,last_error=None,consecutive_failures=0)
+    finished=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    # Preserve the legacy date but record actual start and completion separately.
+    # Failed attempts never overwrite these successful-run fields.
+    st.update(last_run=finished[:10],last_run_started_at=attempt,last_run_at=finished,
+              last_attempt_finished_at=finished,last_success=finished,last_error=None,consecutive_failures=0)
     FILE.write_text(json.dumps(st,ensure_ascii=False,indent=2)+'\n')
     if additions:
         DB.write_text(json.dumps(db,ensure_ascii=False,indent=2)+'\n')

@@ -96,7 +96,7 @@ with tempfile.TemporaryDirectory() as temp:
  before={k:p.read_bytes() for k,p in paths.items() if k!='FILE'}
  with patch.multiple(registry,**paths),patch.object(registry,'fetch',side_effect=ValueError('synthetic unavailable')):
   registry.run()
- state=json.loads(statefile.read_text());assert state['last_error']=='synthetic unavailable' and state['consecutive_failures']==1 and state['seen']==initial['seen'] and state['last_success']==initial['last_success']
+ state=json.loads(statefile.read_text());assert state['last_error']=='synthetic unavailable' and state['consecutive_failures']==1 and state['seen']==initial['seen'] and state['last_success']==initial['last_success'] and state['last_attempt']<=state['last_attempt_finished_at'] and 'last_run_at' not in state
  assert all(p.read_bytes()==before[k] for k,p in paths.items() if k!='FILE')
  # HTTP 200 with malformed feature arrays must persist degradation, not crash or partially publish.
  for malformed in ([None],[f,None],[{'attributes':None,'geometry':{}}],[{'attributes':{},'geometry':{'x':float('nan'),'y':42.8}}]):
@@ -109,5 +109,5 @@ with tempfile.TemporaryDirectory() as temp:
   failed=json.loads(statefile.read_text());assert failed['last_error'] and failed['seen']==old_seen
   assert all(p.read_bytes()==before[k] for k,p in paths.items() if k!='FILE')
  with patch.multiple(registry,**paths),patch.object(registry,'fetch',return_value=[f]):registry.run()
- state=json.loads(statefile.read_text());assert state['last_error'] is None and state['consecutive_failures']==0 and state['last_success']!=initial['last_success']
+ state=json.loads(statefile.read_text());assert state['last_error'] is None and state['consecutive_failures']==0 and state['last_success']!=initial['last_success'] and state['last_run_started_at']==state['last_attempt']<=state['last_run_at']==state['last_success']==state['last_attempt_finished_at'] and state['last_run']==state['last_run_at'][:10]
 print('PASS: version-bound approvals, office identity, finite/radius/provenance gates, generated/manual full integrity and persisted registry health; original data untouched')
