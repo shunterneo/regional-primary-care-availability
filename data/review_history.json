@@ -5303,5 +5303,160 @@
     "source": "https://www.southwesthealthline.ca/mapService.aspx?id=14232",
     "type": "independent_public_source_audit",
     "reviewer_note": "Healthline marker for Oxford Walk-In Clinic Suite 102 at the same 140 Oxford Street East civic building; CPSO practice snapshot December 5 confirms Dr. Bryk Suite 203, distinct from older corporate address; approximate public address/building point, not surveyed entrance or suite. 45.78 km straight-line. Geographic verification only; intake status and intake evidence date unchanged."
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c003",
+    "clinic_name": "Emerald Caremax Walk-in & Family Practice",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://emeraldcaremax.ca/registration/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Cambridge clinic registration page explicitly invites continuing family-practice patients at 140 Hespeler Rd F, separately from walk-in intake; clinic contacts applicants for next steps. Verify the correct form and capacity before sharing sensitive information. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://emeraldcaremax.ca/registration/"
+    ],
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c006",
+    "clinic_name": "TMC+ — Hyde Park",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://thompsonmedical.ca/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Clinic network page continues to advertise new patients, but no explicit Hyde Park-specific ongoing-care capacity or location assignment was established from readable content; existing-patient bookings are separate. Program-wide reported status retained. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://thompsonmedical.ca/new-patients/"
+    ],
+    "evidence_tier": "program_general",
+    "evidence_scope": "organization"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c011",
+    "clinic_name": "Oxford County Nurse Practitioner-Led Clinic — Tillsonburg",
+    "old_status": "accepting",
+    "new_status": "reported",
+    "source": "https://www.ocnplc.ca/patient-information/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; The current dedicated intake page AND the original August 25 news article now invite clinic-wide applications, without the former explicit Tillsonburg-specific sentence. Both say Ingersoll has limited capacity. The shared Ocean form opens but location fields are unreadable. Oxford OHT's September 8 notice confirms ongoing care at the temporary site for transitioned patients, not current new-patient intake at that site. Current location-specific acceptance cannot be established. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://www.ocnplc.ca/patient-information/new-patients/",
+      "https://www.ocnplc.ca/2026/08/25/new-patient-application/",
+      "https://oxfordoht.ca/tillsonburg-unattached-care-clinic/"
+    ],
+    "evidence_tier": "program_general",
+    "evidence_scope": "organization"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c016",
+    "clinic_name": "Avenue Medical Centre",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.avenuemedical.ca/index.aspx?PageName=Notices",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Avenue Medical Centre notice identifies Dr. Vidhi Desai's practice and local people without a doctor, with applicants selected from the clinic waitlist and Health Care Connect. Waitlist remains distinct from guaranteed acceptance. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://www.avenuemedical.ca/index.aspx?PageName=Notices"
+    ],
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "named_clinician"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c017",
+    "clinic_name": "Bonavista Medical Centre",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; BCHS directory continues to list Drs. Shaikh and Mutasher. Bonavista's own homepage confirms 104-265 King George Rd and ended walk-in service; contact page offers enrolment and intake forms but no explicit current roster availability. Third-party report only. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+      "https://bonavistamedicalcentrebrantford.com/",
+      "https://bonavistamedicalcentrebrantford.com/contact.php"
+    ],
+    "evidence_tier": "third_party",
+    "evidence_scope": "unverified"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c019",
+    "clinic_name": "Valleyview Medical Centre — Colborne",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://valleyviewmedical.ca/locations/brantford-colborne",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Colborne location page identifies 603 Colborne St E Unit 8, offers a registration request for family physician care separately from walk-in and existing-patient bookings, and names Dr. Kolawole Gbolagade. Registration does not guarantee acceptance. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://valleyviewmedical.ca/locations/brantford-colborne"
+    ],
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c027",
+    "clinic_name": "Townline Walk-in & Family Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://townlineclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Clinic homepage retains the August 2025 named-physician announcement and an explicit family-practice registration link with meet-and-greet and mutual agreement before onboarding; walk-in booking is separate. Current named physician roster capacity not guaranteed. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://townlineclinic.com/"
+    ],
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c038",
+    "clinic_name": "Oxford County Nurse Practitioner-Led Clinic — Ingersoll",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.ocnplc.ca/patient-information/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Current dedicated new-patient page and revised August 25 article both explicitly say Ingersoll has limited capacity. Earlier version said not accepting; that wording is superseded on the currently readable article. Shared Ocean form fields remain unreadable, so use phone-first inquiry; no individual roster opening or enrolment guaranteed. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://www.ocnplc.ca/patient-information/new-patients/",
+      "https://www.ocnplc.ca/2026/08/25/new-patient-application/"
+    ],
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c208",
+    "clinic_name": "Highbury Medical Clinic — Dr. Saadiyah Rao",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://kamvamedical.ca/patient-intake/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Clinic's own patient intake page names Dr. Saadiyah Rao accepting for family practice at Highbury and directs applicants to download the form and deliver it in person, not walk-in booking. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://kamvamedical.ca/patient-intake/"
+    ],
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "named_clinician"
+  },
+  {
+    "date": "2026-12-07",
+    "clinic_id": "c225",
+    "clinic_name": "KW Bruce Medical — Kitchener",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://kwbrucemedical.ca/patient-registration/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Independent public-source review December 7, 2026; Clinic registration page at 809 Victoria St N explicitly says physicians accepting from February 23, 2026 and lists Family Doctor as a service. It is an application, not proof of immediate attachment. No telephone confirmation or form submission.",
+    "review_sources": [
+      "https://kwbrucemedical.ca/patient-registration/"
+    ],
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
   }
 ]

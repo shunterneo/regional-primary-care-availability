@@ -47,3 +47,18 @@ assert a.prepare(s,q,'2026-11-16')==0
 assert a.prepare(s,q,'2026-11-17')==0
 assert q['items'][0]['intake_status']=='not provided by registries'
 print('PASS: directory discovery queues only review items; no auto acceptance/closures; audits are manual and bounded')
+
+# A verified same-organization replacement for a broken page URL must not
+# generate phantom clinic additions/removals or intake claims on migration.
+old_huron = {'id':'huron_perth_oht','name':'Huron Perth OHT','url':'https://hpaoht.ca/get-primary-care/','mode':'page'}
+new_huron = dict(old_huron,url='https://hpaoht.ca/resources/register-for-a-family-doctor-or-nurse-practitioner/')
+state_h={'sources':{}}; queue_h={'items':[]}
+old_html='<html><body><h1>Register for primary care</h1><p>Register to be matched with a family doctor or nurse practitioner when capacity becomes available.</p></body></html>'
+new_html='<html><body><h1>Register for a Family Doctor or Nurse Practitioner</h1><p>Health811 can register people to be matched when a provider has capacity. Unattached care is separate from attachment.</p></body></html>'
+d.process([old_huron],{'huron_perth_oht':old_html},state_h,queue_h,[],'2026-12-05')
+assert d.process([old_huron],{'huron_perth_oht':None},state_h,queue_h,[],'2026-12-06')['failed']==1
+assert state_h['sources']['huron_perth_oht']['last_success']=='2026-12-05'
+result_h=d.process([new_huron],{'huron_perth_oht':new_html},state_h,queue_h,[],'2026-12-07')
+assert result_h['success']==1 and result_h['version_baselines']==1 and result_h['new_directory_leads']==0 and result_h['listing_removals_to_review']==0,result_h
+assert queue_h['items']==[] and state_h['sources']['huron_perth_oht']['last_success']=='2026-12-07'
+print('PASS: same-organization replacement endpoint migrates discovery baseline without false intake or removal notices')

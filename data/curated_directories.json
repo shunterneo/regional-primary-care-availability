@@ -84,9 +84,11 @@
   {
     "id": "huron_perth_oht",
     "name": "Huron Perth Ontario Health Team — attachment pathway",
-    "url": "https://hpaoht.ca/get-primary-care/",
+    "url": "https://hpaoht.ca/resources/register-for-a-family-doctor-or-nurse-practitioner/",
     "mode": "page",
-    "kind": "local_care_resource"
+    "kind": "local_care_resource",
+    "previous_url": "https://hpaoht.ca/get-primary-care/",
+    "source_note": "December 7, 2026: old short endpoint returned HTTP 404 in Dec 6 research. Same organization official Resources menu links to this readable registration/matching guidance. Discovery only, no clinic-specific capacity claim. Source signature migration establishes fresh baseline."
   },
   {
     "id": "elmdale_family_physician",
