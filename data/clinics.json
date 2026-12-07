@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-06",
+  "data_as_of": "2026-12-07",
   "clinics": [
     {
       "id": "c001",
@@ -4054,8 +4054,8 @@
       "clinic_url": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
       "source_published": "",
       "last_reviewed": "2026-11-11",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 39,
+      "location_quality": "Healthline address-linked directions marker for the exact 230 First Avenue Suite 109, corroborated by TVFHT clinic location page; approximate public address/building point, not surveyed entrance or suite. 38.76 km straight-line.",
+      "community_distance_km": 38.76,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
       "care_model": "unverified",
@@ -4087,7 +4087,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 42.7777,
+      "longitude": -81.1827,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=222440",
+      "coordinate_checked_on": "2026-12-07",
+      "coordinate_quality": "Healthline address-linked directions marker for the exact 230 First Avenue Suite 109, corroborated by TVFHT clinic location page; approximate public address/building point, not surveyed entrance or suite."
     },
     {
       "id": "c080",
@@ -4156,8 +4161,8 @@
       "clinic_url": "https://www.eefht.ca/contact-us/",
       "source_published": "2026-11-06",
       "last_reviewed": "2026-11-11",
-      "location_quality": "Street address source checked; map pin still community-centre approximate.",
-      "community_distance_km": 13.6,
+      "location_quality": "Healthline address-linked directions marker for 9254 Plank Road, corroborated by East Elgin FHT contact and location pages; approximate public address/building point, not surveyed entrance or suite. 13.78 km straight-line.",
+      "community_distance_km": 13.78,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
       "care_model": "ongoing",
@@ -4190,7 +4195,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 42.7483,
+      "longitude": -80.7778,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=152136",
+      "coordinate_checked_on": "2026-12-07",
+      "coordinate_quality": "Healthline address-linked directions marker for 9254 Plank Road, corroborated by East Elgin FHT contact and location pages; approximate public address/building point, not surveyed entrance or suite."
     },
     {
       "id": "c082",
@@ -4574,8 +4584,8 @@
       "clinic_url": "https://tillsonburgfamilyphysicians.ca/",
       "source_published": "2026-11-06",
       "last_reviewed": "2026-11-11",
-      "location_quality": "Street address independently compared with current public source; map marker remains community-centre estimate",
-      "community_distance_km": 0,
+      "location_quality": "Healthline address-linked directions marker for 594 Broadway Unit 4; service listing updated May 21, 2026; approximate public address/building point, not surveyed entrance or suite. 2.33 km straight-line.",
+      "community_distance_km": 2.33,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
       "care_model": "ongoing",
@@ -4607,7 +4617,12 @@
         ]
       },
       "uncertainty_reason": "source_inaccessible",
-      "uncertainty_label": "Intake source could not be inspected"
+      "uncertainty_label": "Intake source could not be inspected",
+      "latitude": 42.878049,
+      "longitude": -80.745698,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=187735",
+      "coordinate_checked_on": "2026-12-07",
+      "coordinate_quality": "Healthline address-linked directions marker for 594 Broadway Unit 4; service listing updated May 21, 2026; approximate public address/building point, not surveyed entrance or suite."
     },
     {
       "id": "c090",
@@ -7275,8 +7290,8 @@
       "address_verification_source": "https://www.thamesriverfho.ca/doctors",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 44.6,
+      "location_quality": "Healthline marker for Oxford Walk-In Clinic Suite 102 at the same 140 Oxford Street East civic building; WELL first-party page confirms Suite 300; approximate public address/building point, not surveyed entrance or suite. 45.78 km straight-line.",
+      "community_distance_km": 45.78,
       "notes": "Location-specific application advertised; no direct form submission or capacity verification.",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -7308,7 +7323,12 @@
           "https://wellclinics.ca/ontario/london/london-whmc/",
           "https://wellclinics.ca/accepting-new-patients/ontario/"
         ]
-      }
+      },
+      "latitude": 42.9948,
+      "longitude": -81.2566,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=14232",
+      "coordinate_checked_on": "2026-12-07",
+      "coordinate_quality": "Healthline marker for Oxford Walk-In Clinic Suite 102 at the same 140 Oxford Street East civic building; WELL first-party page confirms Suite 300; approximate public address/building point, not surveyed entrance or suite."
     },
     {
       "id": "c144",
@@ -7586,8 +7606,8 @@
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=87374",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 44.6,
+      "location_quality": "Healthline marker for Oxford Walk-In Clinic Suite 102 at the same 140 Oxford Street East civic building; CPSO practice snapshot November 18 confirms Dr. Butchey Suite 200; approximate public address/building point, not surveyed entrance or suite. 45.78 km straight-line.",
+      "community_distance_km": 45.78,
       "notes": "",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -7611,7 +7631,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=87374"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=87374",
+      "latitude": 42.9948,
+      "longitude": -81.2566,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=14232",
+      "coordinate_checked_on": "2026-12-07",
+      "coordinate_quality": "Healthline marker for Oxford Walk-In Clinic Suite 102 at the same 140 Oxford Street East civic building; CPSO practice snapshot November 18 confirms Dr. Butchey Suite 200; approximate public address/building point, not surveyed entrance or suite."
     },
     {
       "id": "c150",
@@ -9791,7 +9816,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Healthline marker for Oxford Walk-In Clinic Suite 102 at the same 140 Oxford Street East civic building; CPSO practice snapshot December 5 confirms Dr. Bryk Suite 203, distinct from older corporate address; approximate public address/building point, not surveyed entrance or suite. 45.78 km straight-line.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -9802,7 +9827,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 45.78,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "CPSO primary business location is Suite 203 at Oxford Street. The university and older corporate-address entries retain 612 Colborne Street. Use the primary register address and confirm before travelling. No current intake statement found.",
@@ -9814,7 +9839,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=56735"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=56735",
+      "latitude": 42.9948,
+      "longitude": -81.2566,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=14232",
+      "coordinate_checked_on": "2026-12-07",
+      "coordinate_quality": "Healthline marker for Oxford Walk-In Clinic Suite 102 at the same 140 Oxford Street East civic building; CPSO practice snapshot December 5 confirms Dr. Bryk Suite 203, distinct from older corporate address; approximate public address/building point, not surveyed entrance or suite."
     },
     {
       "id": "c195",
