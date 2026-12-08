@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-07",
+  "data_as_of": "2026-12-08",
   "clinics": [
     {
       "id": "c001",
@@ -4842,8 +4842,8 @@
       "clinic_url": "https://www.daviesfamilymed.com/general-8",
       "source_published": "2026-11-06",
       "last_reviewed": "2026-12-06",
-      "location_quality": "Street address independently compared with current public source; map marker remains community-centre estimate",
-      "community_distance_km": 30.2,
+      "location_quality": "Ontario Health atHome address-linked map marker for HearingLife (Suite 2200) at the same civic address; independently matched to clinic contact page and CPSO October 24, 2026 snapshot. Building-level public location, not surveyed entrance or suite. 26.76 km straight-line from reference point.",
+      "community_distance_km": 26.76,
       "notes": "",
       "review_basis": "Original public clinic source re-read December 6, 2026. Physician's waitlist page explicitly says the waitlist is closed because of application volume, despite retaining older instructions and link. No telephone confirmation.",
       "care_model": "ongoing",
@@ -4866,7 +4866,12 @@
       "address_verified_on": "2026-11-11",
       "address_verification_scope": "Dr. Sarah Davies' own office contact page confirms 645 Finkle Street Suite 1200 and telephone.",
       "auto_updates_enabled": false,
-      "intake_reviewed_on": "2026-12-06"
+      "intake_reviewed_on": "2026-12-06",
+      "latitude": 43.1053,
+      "longitude": -80.7509,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=173118",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for HearingLife (Suite 2200) at the same civic address; independently matched to clinic contact page and CPSO October 24, 2026 snapshot. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c095",
@@ -7054,8 +7059,8 @@
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=70097",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 30.2,
+      "location_quality": "Ontario Health atHome address-linked map marker for LifeLabs (Suite 205) at the same civic address; independently matched to CPSO October 2026 snapshots. Building-level public location, not surveyed entrance or suite. 30.27 km straight-line from reference point.",
+      "community_distance_km": 30.27,
       "notes": "",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -7079,7 +7084,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=70097"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=70097",
+      "latitude": 43.1365,
+      "longitude": -80.7583,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=12723",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for LifeLabs (Suite 205) at the same civic address; independently matched to CPSO October 2026 snapshots. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c139",
@@ -7103,8 +7113,8 @@
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=114431",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 30.2,
+      "location_quality": "Ontario Health atHome address-linked map marker for LifeLabs (Suite 205) at the same civic address; independently matched to CPSO October 2026 snapshots. Building-level public location, not surveyed entrance or suite. 30.27 km straight-line from reference point.",
+      "community_distance_km": 30.27,
       "notes": "",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -7129,7 +7139,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=114431"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=114431",
+      "latitude": 43.1365,
+      "longitude": -80.7583,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=12723",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for LifeLabs (Suite 205) at the same civic address; independently matched to CPSO October 2026 snapshots. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c140",
@@ -7361,8 +7376,8 @@
       "address_verification_source": "https://www.thamesriverfho.ca/doctors",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 44.6,
+      "location_quality": "Ontario Health atHome address-linked map marker for Procare Pharmacy (Suite 102) at the same civic address; independently matched to CPSO October 2026 snapshots and FHO roster. Building-level public location, not surveyed entrance or suite. 46.28 km straight-line from reference point.",
+      "community_distance_km": 46.28,
       "notes": "",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -7386,7 +7401,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 42.991316,
+      "longitude": -81.264656,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13734",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for Procare Pharmacy (Suite 102) at the same civic address; independently matched to CPSO October 2026 snapshots and FHO roster. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c145",
@@ -8955,7 +8975,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome address-linked map marker for Primepoint Pharmacy at the same civic address; independently matched to CPSO October 27, 2026 snapshot and Healthline clinic profile updated July 19, 2026. Building-level public location, not surveyed entrance or suite. 39.96 km straight-line from reference point.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -8966,7 +8986,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 39,
+      "community_distance_km": 39.96,
       "online_review": {
         "reviewed_on": "2026-11-18",
         "finding": "The stored Healthline source could not be freshly read: direct and web retrieval failed, and its official French edition timed out. Earlier evidence distinguishes family practice from pain-clinic and pharmacy services, but this pass did not reconfirm the current listing or any new-patient availability. Keep intake unconfirmed; source failure does not mean closure.",
@@ -8976,7 +8996,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 42.7783,
+      "longitude": -81.1981,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=224274",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for Primepoint Pharmacy at the same civic address; independently matched to CPSO October 27, 2026 snapshot and Healthline clinic profile updated July 19, 2026. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c177",
@@ -9287,7 +9312,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome address-linked map marker for London Medical Pharmacy at the same civic address; independently matched to CPSO snapshots September–October 2026. Building-level public location, not surveyed entrance or suite. 45.66 km straight-line from reference point.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -9298,7 +9323,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 45.66,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "University and CPSO confirm family-practice office details. No current clinic-owned intake statement found. Shared-building practices are not automatically accepting.",
@@ -9310,7 +9335,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=98111"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=98111",
+      "latitude": 43.015412,
+      "longitude": -81.245061,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13566",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for London Medical Pharmacy at the same civic address; independently matched to CPSO snapshots September–October 2026. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c184",
@@ -9680,7 +9710,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome address-linked map marker for HearingLife (Suite 2200) at the same civic address; independently matched to clinic contact page and CPSO October 24, 2026 snapshot. Building-level public location, not surveyed entrance or suite. 26.76 km straight-line from reference point.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -9691,7 +9721,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 30.2,
+      "community_distance_km": 26.76,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "CPSO places this physician at Finkle Street with a separate phone. The university misspells Finkle and gives a different number. A 2021 opening announcement at Devonshire Avenue is historical, not current intake evidence.",
@@ -9702,7 +9732,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=103033"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=103033",
+      "latitude": 43.1053,
+      "longitude": -80.7509,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=173118",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for HearingLife (Suite 2200) at the same civic address; independently matched to clinic contact page and CPSO October 24, 2026 snapshot. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c192",
@@ -9728,7 +9763,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome address-linked map marker for Procare Pharmacy (Suite 102) at the same civic address; independently matched to CPSO October 2026 snapshots and FHO roster. Building-level public location, not surveyed entrance or suite. 46.28 km straight-line from reference point.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -9739,7 +9774,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 46.28,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "Family-practice identity and public contact details established. No current clinic-owned statement confirming new-patient intake found.",
@@ -9750,7 +9785,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=98770"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=98770",
+      "latitude": 42.991316,
+      "longitude": -81.264656,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13734",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for Procare Pharmacy (Suite 102) at the same civic address; independently matched to CPSO October 2026 snapshots and FHO roster. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c193",
@@ -9776,7 +9816,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome address-linked map marker for Procare Pharmacy (Suite 102) at the same civic address; independently matched to CPSO October 2026 snapshots and FHO roster. Building-level public location, not surveyed entrance or suite. 46.28 km straight-line from reference point.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -9787,7 +9827,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 46.28,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "Family-practice identity and public contact details established. No current clinic-owned statement confirming new-patient intake found.",
@@ -9799,7 +9839,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=81324"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=81324",
+      "latitude": 42.991316,
+      "longitude": -81.264656,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13734",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for Procare Pharmacy (Suite 102) at the same civic address; independently matched to CPSO October 2026 snapshots and FHO roster. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c194",
@@ -9969,7 +10014,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome address-linked map marker for London Medical Pharmacy at the same civic address; independently matched to CPSO snapshots September–October 2026. Building-level public location, not surveyed entrance or suite. 45.66 km straight-line from reference point.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -9980,7 +10025,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 45.66,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "University and physician register confirm the family-practice office. A commercial acceptance badge is not clinic confirmation; no current first-party intake statement established.",
@@ -9990,7 +10035,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=58164"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=58164",
+      "latitude": 43.015412,
+      "longitude": -81.245061,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13566",
+      "coordinate_checked_on": "2026-12-08",
+      "coordinate_quality": "Ontario Health atHome address-linked map marker for London Medical Pharmacy at the same civic address; independently matched to CPSO snapshots September–October 2026. Building-level public location, not surveyed entrance or suite."
     },
     {
       "id": "c198",
