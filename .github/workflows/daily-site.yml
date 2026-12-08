@@ -8,6 +8,7 @@ on:
       - 'data/review_queue.json'
       - 'data/discovery_queue.json'
       - 'data/directory_queue.json'
+      - 'data/registry_audit_queue.json'
       - 'data/extra_communities.json'
       - 'scripts/**'
       - 'tests/**'

@@ -5558,5 +5558,275 @@
     "source": "https://www.southwesthealthline.ca/mapService.aspx?id=224274",
     "type": "independent_public_source_audit",
     "reviewer_note": "Ontario Health atHome address-linked map marker for Primepoint Pharmacy at the same civic address; independently matched to CPSO October 27, 2026 snapshot and Healthline clinic profile updated July 19, 2026. Building-level public location, not surveyed entrance or suite. 39.96 km. Address corroboration: https://register.cpso.on.ca/physician-info/?cpsonum=122773 ; https://lignesantesud-ouest.ca/displayService.aspx?id=224103. No change to intake classification or review date."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c017",
+    "clinic_name": "Bonavista Medical Centre",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Hospital directory still lists Obanor and Bonavista's Shaikh and Mutasher. Secondary report only; Health Care Connect wording is not a clinic acceptance claim. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: third_party/unverified."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c018",
+    "clinic_name": "Dr. Clara Obanor — King George Road",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Hospital directory still lists Obanor and Bonavista's Shaikh and Mutasher. Secondary report only; Health Care Connect wording is not a clinic acceptance claim. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: third_party/unverified."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c022",
+    "clinic_name": "Dr. Sherif Mikhail — Conestoga",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Current directory still lists Ghali, Mikhail and Schuster; it cautions that capacity can change. Retain reported only. Forbes Park's own negative intake page supersedes directory listing. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: third_party/unverified."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c025",
+    "clinic_name": "Shepherd Medical Centre — Dr. Hisham Ghali",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Current directory still lists Ghali, Mikhail and Schuster; it cautions that capacity can change. Retain reported only. Forbes Park's own negative intake page supersedes directory listing. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: third_party/unverified."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c098",
+    "clinic_name": "Dr. Martin Schuster — Family Practice",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Current directory still lists Ghali, Mikhail and Schuster; it cautions that capacity can change. Retain reported only. Forbes Park's own negative intake page supersedes directory listing. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: authoritative_secondary/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c026",
+    "clinic_name": "St. Andrews Walk-in & Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://standrewsclinic.ca/booking/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic booking page still separates walk-in bookings, family registration and final mutual-agreement rostering; no guaranteed placement. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c027",
+    "clinic_name": "Townline Walk-in & Family Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://townlineclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic homepage still offers family-patient registration for Saif and Faisal, separate from walk-in booking; dated August 2025 announcement remains posted. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c056",
+    "clinic_name": "Hopeton Medical Centre",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://hopetonmedical.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic banner still instructs applicants to join the waitlist in person, notwithstanding general acceptance wording; waitlist retained. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c062",
+    "clinic_name": "Byron Family Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.bfmc.ca/home",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic homepage explicitly states no new patients and registered patients only; holiday notice is not a permanent closure. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c072",
+    "clinic_name": "Southwest Middlesex Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://smhc.net/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic's news continues to name Schoettle and Hafezi as taking patients; Reycraft family-member restriction retained. Undated announcement, no guaranteed placement. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/named_clinician."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c078",
+    "clinic_name": "Talbot Family Health",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://talbothealth.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic homepage explicitly states no new patients; no change to intake. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c099",
+    "clinic_name": "Forbes Park Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.forbesparkmedical.com/new-patients",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic new-patient page explicitly states no physician accepting; supersedes regional directory. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c110",
+    "clinic_name": "Happy Valley Family Health Team",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://happyvalleyfht.ca/about-us/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic FAQ explicitly states not actively accepting new patients. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c132",
+    "clinic_name": "Synergy Centre — Family Medicine",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://synergycentre.ca/about-us/about-us",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "About page and linked family medicine page https://synergycentre.ca/services/family-medicine re-read. Rostered-patient care described; no explicit new family-practice intake. Dentistry and generic booking are not evidence. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/named_clinician."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c159",
+    "clinic_name": "Old South FHO — Dr. Jonathon Griffin",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.drjonathongriffin.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Physician homepage explicitly offers a waitlist by contacting office; no immediate attachment. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/named_clinician."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c195",
+    "clinic_name": "St. Joseph’s — Trauma and Violence Specialized Primary Care",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Hospital access page says specialized program is open to public; exact referral eligibility and capacity remain unconfirmed. Limited specialized pathway retained. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: program_general/program."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c199",
+    "clinic_name": "Wharnox Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://wharnox.medicalsolutionclinic.com/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic asks new patients to contact office about availability and registration requirements; upload form alone is not roster capacity. Unknown retained. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: conflicting_or_unconfirmed/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c215",
+    "clinic_name": "KW Healthy Living Family Practice",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://kwhlclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic explicitly invites new family doctor registration by phone or in person, no walk-ins per specific notice; dated hours and generic booking not intake evidence. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c230",
+    "clinic_name": "Dr. Michael Vu Family Medical Clinic",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.drmichaelvu.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Physician's own homepage explicitly states not accepting new patients. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c236",
+    "clinic_name": "Medicare Pharmacy and Medical Center — Kitchener",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://medicareclinicandpharmacy.com/booking/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Booking page still advertises family-practice appointments, not explicit rostering; special holiday hours changed, unknown intake retained. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: conflicting_or_unconfirmed/unverified."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c238",
+    "clinic_name": "Benton Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://bentonmedicalclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic explicitly accepts new family-practice patients and directs inquiries to front desk, separate from urgent care. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c249",
+    "clinic_name": "De dwa da dehs nye>s Aboriginal Health Centre — Brantford",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://aboriginalhealthcentre.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Operator homepage welcomes new primary-care requests at all locations with Indigenous identity/current-patient household eligibility; limited pathway retained. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c253",
+    "clinic_name": "Grand River CHC — Friendship House outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Operator's outreach page still identifies two drop-in sites for people facing barriers, not ongoing attachment; retain unknown intake for both. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: undefined/undefined."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c254",
+    "clinic_name": "Grand River CHC — St. Andrew’s Church outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Operator's outreach page still identifies two drop-in sites for people facing barriers, not ongoing attachment; retain unknown intake for both. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: undefined/undefined."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c257",
+    "clinic_name": "Quickcare Medical Clinic — Waterloo",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://quickcarewalkinclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic homepage describes follow-up and walk-in appointments, not explicit new family rostering; unknown retained. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: conflicting_or_unconfirmed/location."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c004",
+    "clinic_name": "London Family Health Team — Beaverbrook",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://londonfht.ca/our-locations/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Locations page still denies team-wide intake; FAQ https://londonfht.ca/frequently-asked-questions/ names Hassani and NP exception; Aug 26 article https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/ lists two sites subject to capacity. Existing named exception and Stoney Creek uncertainty remain appropriate. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: clinic_first_party/named_clinician."
+  },
+  {
+    "date": "2026-12-08",
+    "clinic_id": "c005",
+    "clinic_name": "London Family Health Team — Stoney Creek",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://londonfht.ca/our-locations/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Locations page still denies team-wide intake; FAQ https://londonfht.ca/frequently-asked-questions/ names Hassani and NP exception; Aug 26 article https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/ lists two sites subject to capacity. Existing named exception and Stoney Creek uncertainty remain appropriate. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: conflicting_or_unconfirmed/conflicting_first_party_pages."
   }
 ]

@@ -25,3 +25,7 @@ assert 'select(.name == $name and .expired == false)' in poll
 assert 'exit 1' in poll
 assert 'set -x' not in poll
 print('PASS: Pages artifact visibility uses read-scoped authenticated API and retains exact non-expired artifact gate')
+
+# Registry-only review changes must trigger publication just like other queues.
+assert "      - 'data/registry_audit_queue.json'" in daily.split('  schedule:',1)[0]
+print('PASS: registry review queue changes trigger publication')
