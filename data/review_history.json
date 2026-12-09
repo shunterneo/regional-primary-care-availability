@@ -5828,5 +5828,75 @@
     "source": "https://londonfht.ca/our-locations/",
     "type": "independent_public_source_audit",
     "reviewer_note": "Locations page still denies team-wide intake; FAQ https://londonfht.ca/frequently-asked-questions/ names Hassani and NP exception; Aug 26 article https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/ lists two sites subject to capacity. Existing named exception and Stoney Creek uncertainty remain appropriate. Public web review only; no intake verification date renewed by this queue resolution. Existing evidence tier/scope: conflicting_or_unconfirmed/conflicting_first_party_pages."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c134",
+    "clinic_name": "Dr. Michelle Andersen-Kay — Family Medicine",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.southwesthealthline.ca/mapService.aspx?id=13720",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ontario Health atHome map marker for Medical Access Care Pharmacy, 729 Devonshire Avenue Unit 4; CPSO public office record 71229 confirms physician at Unit 3 of same civic address. Approximate address-matched building point, not surveyed suite entrance. 31.03 km from configured origin. Geographic review only; no intake status or review date changed."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c135",
+    "clinic_name": "Dr. Jeffrey Nichols — Family Medicine",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.southwesthealthline.ca/mapService.aspx?id=13720",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ontario Health atHome map marker for Medical Access Care Pharmacy, 729 Devonshire Avenue Unit 4; CPSO public office record 56952 confirms physician at same civic address. Approximate address-matched building point, not surveyed suite entrance. 31.03 km from configured origin. Geographic review only; no intake status or review date changed."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c170",
+    "clinic_name": "Old South Maternity Care & Family Practice",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.southwesthealthline.ca/mapService.aspx?id=15081",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ontario Health atHome map marker for Pharmasave at 190 Wortley Road Suite 206; clinic contact and Healthline confirm clinic at Suite 208 of same building. Approximate address-matched building point, not surveyed suite entrance. 44.64 km from configured origin. Geographic review only; no intake status or review date changed."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c171",
+    "clinic_name": "Core Family Health Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.southwesthealthline.ca/mapService.aspx?id=179278",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ontario Health atHome clinic-specific map marker and service listing both identify Core Family Health Centre at 825 Richmond Street. Approximate address-matched building point, not surveyed suite entrance. 45.74 km from configured origin. Geographic review only; no intake status or review date changed."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c173",
+    "clinic_name": "MedService — Family Health Practice",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.southwesthealthline.ca/mapService.aspx?id=15234",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ontario Health atHome clinic-specific map marker and service listing both identify MedService at 905 Adelaide Street North. Approximate address-matched building point, not surveyed suite entrance. 44.88 km from configured origin. Geographic review only; no intake status or review date changed."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c208",
+    "clinic_name": "Highbury Medical Clinic — Dr. Saadiyah Rao",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.southwesthealthline.ca/mapService.aspx?id=227078",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ontario Health atHome clinic-specific map marker at 1345 Huron Street Unit 4, corroborated by Kamva Medical first-party Highbury location listing. Approximate address-matched building point, not surveyed suite entrance. 43.45 km from configured origin. Geographic review only; no intake status or review date changed."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c259",
+    "clinic_name": "Midtown Medical Center — Dr. Andrew Kamphuis",
+    "old_status": "not listed",
+    "new_status": "not_accepting",
+    "source": "https://midtown.clinic/enrolment",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic's own enrolment and FAQ pages explicitly close family practice to new patients. Existing roster remains with Dr. Andrew Kamphuis. Walk-in visits and online appointment booking are separate, open without enrolment. CPSO September 1 snapshot corroborates office and physician; Healthline same-building pharmacy marker corroborates public civic address. Combined practice; no attachment application. Distance 67.92 km."
   }
 ]
