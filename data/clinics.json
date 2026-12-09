@@ -13419,6 +13419,73 @@
         ]
       },
       "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=112287"
+    },
+    {
+      "id": "c260",
+      "name": "Phillbrook Family Medical Clinic — Dr. Abiola Adebola",
+      "community": "London",
+      "address": "1599 Adelaide Street North, Unit 105, London, ON N5X 4E8",
+      "phone": "519-713-0542",
+      "providers": "Dr. Abiola Victor Adebola (clinic-advertised physician)",
+      "clinic_type": "MD",
+      "status": "unknown",
+      "care_model": "both",
+      "care_model_basis": "Clinic describes continuity, preventive and chronic disease care and accepts walk-in visits; public CPSO confirms family physician's primary office. Familyinfo lists episodic services at same unit.",
+      "care_model_source": "https://phillbrookfamilyclinic.ca/",
+      "clinic_url": "https://phillbrookfamilyclinic.ca/",
+      "evidence_url": "https://phillbrookfamilyclinic.ca/",
+      "intake_detail": "The clinic advertises Dr. Adebola accepting new patients and links to provider-specific booking. Whether this is for ongoing family-practice enrolment rather than a new-patient episodic visit could not be established. Call the clinic's published 519-713-0542 to ask specifically about ongoing family-doctor attachment. No enrolment form verified. Eligibility, roster capacity and immediate attachment unknown.",
+      "source_published": "",
+      "last_reviewed": "2026-12-09",
+      "review_basis": "Clinic's first-party homepage names Dr. Abiola Adebola in a new-patient advertisement and describes continuity and family medicine. The dedicated provider-specific booking link did not expose its appointment type or enrolment fields; the network booking listing labels its new-patient option a virtual visit. No explicit ongoing roster-enrolment wording independently established. Do not infer attachment from generic visits or booking. CPSO September 14 snapshot confirms Dr. Adebola's primary office at the same unit; family practice and walk-in services are documented.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=283353",
+      "address_verified_on": "2026-12-09",
+      "address_verification_scope": "Published clinical office address independently corroborated by clinic and same-unit public pharmacy listing.",
+      "location_quality": "Ontario Health atHome address-matched map marker for Phillbrook Pharmacy at same civic address and unit; 47.48 km straight-line, not surveyed entrance.",
+      "community_distance_km": 47.48,
+      "latitude": 43.0378,
+      "longitude": -81.2566,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=191307",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Public Healthline map directions destination for same-unit Phillbrook Pharmacy; exact civic address and unit corroborated by CPSO and clinic.",
+      "notes": "Use clinic-published reception number; older CPSO and walk-in directory numbers differ. No form submitted, clinic contacted or individual roster capacity established. The clinic's named advertisement is undated; no claim that all physicians are accepting.",
+      "confidence": "High for address and named advertisement; ongoing enrolment unconfirmed because booking purpose is not established.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "intake_verification": {
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "named_clinician",
+        "reviewed_on": "2026-12-09",
+        "method": "public_webpage_review",
+        "source_url": "https://phillbrookfamilyclinic.ca/",
+        "finding": "Clinic's first-party homepage names Dr. Abiola Adebola in a new-patient advertisement and describes continuity and family medicine. The dedicated provider-specific booking link did not expose its appointment type or enrolment fields; the network booking listing labels its new-patient option a virtual visit. No explicit ongoing roster-enrolment wording independently established. Do not infer attachment from generic visits or booking. CPSO September 14 snapshot confirms Dr. Adebola's primary office at the same unit; family practice and walk-in services are documented.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-09",
+        "finding": "Clinic's first-party homepage names Dr. Abiola Adebola in a new-patient advertisement and describes continuity and family medicine. The dedicated provider-specific booking link did not expose its appointment type or enrolment fields; the network booking listing labels its new-patient option a virtual visit. No explicit ongoing roster-enrolment wording independently established. Do not infer attachment from generic visits or booking. CPSO September 14 snapshot confirms Dr. Adebola's primary office at the same unit; family practice and walk-in services are documented.",
+        "sources": [
+          "https://phillbrookfamilyclinic.ca/",
+          "https://verismo-libre.com/g/kN7tt8TE",
+          "https://www.verismohealth.com/locations/phillbrook-family-medical-clinic",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=283353",
+          "https://www.southwesthealthline.ca/mapService.aspx?id=191307"
+        ]
+      },
+      "uncertainty_reason": "no_current_statement",
+      "uncertainty_label": "Ongoing enrolment wording unconfirmed",
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-09",
+        "finding": "Clinic homepage advertises walk-in visits, corroborated by public familyinfo service entry; no live availability or hours asserted.",
+        "sources": [
+          "https://phillbrookfamilyclinic.ca/",
+          "https://www.familyinfo.ca/en/Services/Display/192502/in_Clinic"
+        ]
+      },
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=283353"
     }
   ]
 }
