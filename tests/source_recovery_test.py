@@ -44,3 +44,12 @@ for body,category in [
 assert c.usable_page('<h1>Patient information</h1><p>If you need support, please contact our clinic.</p>')
 assert c.usable_page('<p>Our clinic has access denied parking areas for safety. Registration remains available.</p>')
 print('PASS: challenges, login, JS shells and empty bodies diagnosed separately; no evidence or retry from inaccessible content')
+
+# A slow or failed source must record its own actual observation interval.
+start='2026-12-09T23:59:59+00:00'; finish='2026-12-10T00:00:03+00:00'
+for response in (Resp(), Resp(403)):
+ with patch.object(c,'utc_now',side_effect=[start,finish]),patch.object(c.requests,'get',return_value=response):
+  result=c.fetch_one(('https://example.org',{}))[1]
+  assert result['attempt_started_at']==start and result['attempt_finished_at']==finish
+  assert bool(result['error'])==(response.status_code==403)
+print('PASS: actual per-source start and finish clocks, including failure across midnight')
