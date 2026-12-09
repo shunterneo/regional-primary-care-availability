@@ -1071,6 +1071,29 @@
       "reviewed_on": "2026-12-04",
       "review_outcome": "Secondary provider list reviewed; no new directly verified opening",
       "reviewer_note": "Reviewed current Oxford OHT provider and resource list: Hofer, Thamesford, Oxford NPLC, Oxfordia, Al-Noman and Woodstock TVFHT. Hofer/Thamesford retained as existing secondary evidence. Oxfordia contact and Al-Noman identity discrepancies remain in separate pending discovery items. NPLC current site scope unresolved in source queue. Secondary resource list cannot establish new acceptance or closure."
+    },
+    {
+      "id": "07bf58f0fb50715754",
+      "detected_at": "2026-12-09",
+      "title": "Oxford OHT — primary care resources for unattached patients",
+      "url": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+      "source_directory": "oxford_oht",
+      "source_name": "Oxford OHT — primary care resources for unattached patients",
+      "extraction_version": "directory-v4",
+      "source_signature": "9446165d4ad80f8cd1007f2eea89e016eca11bf6b0270b4e2a759e4dc701527d",
+      "source_url": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+      "source_mode": "page",
+      "event_sequence": 3,
+      "review_status": "pending",
+      "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
+      "prior_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Find Services Home Find Services Health Services for People Without a Family Doctor or Nurse Practitioner IF YOU ARE EXPERIENCING A HEALTH EMERGENCY, CALL 911 PDF Download - Full Colour (Sept 9, 2",
+      "current_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Oxford Primary Care Network Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Find Services Home Find Services Health Services for People Without a Family Doctor or Nurse Practitioner IF YOU ARE EXPERIENCING A HEALTH EMERGENCY, CALL 911 PDF Downl",
+      "prior_content_hash": "8a062edf4de2e4ea072bccdedd6872fd00cc3cbf2b880c0b30bb2cc1821068e1",
+      "current_content_hash": "416a98557baa621ce263267f8e50f7fc441ee34195ec3ce824a731c07f7ca226",
+      "preview_unchanged": false,
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
     }
   ]
 }
