@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-08",
+  "data_as_of": "2026-12-09",
   "clinics": [
     {
       "id": "c001",
@@ -6853,8 +6853,8 @@
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=71229",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 30.2,
+      "location_quality": "Ontario Health atHome map marker for Medical Access Care Pharmacy, 729 Devonshire Avenue Unit 4; CPSO public office record 71229 confirms physician at Unit 3 of same civic address. Approximate address-matched building point, not surveyed suite entrance; 31.03 km straight-line.",
+      "community_distance_km": 31.03,
       "notes": "",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -6879,7 +6879,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=71229"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=71229",
+      "latitude": 43.143848,
+      "longitude": -80.749934,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=13720",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Ontario Health atHome map marker for Medical Access Care Pharmacy, 729 Devonshire Avenue Unit 4; CPSO public office record 71229 confirms physician at Unit 3 of same civic address. Approximate address-matched building point, not surveyed suite entrance."
     },
     {
       "id": "c135",
@@ -6903,8 +6908,8 @@
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=56952",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
-      "community_distance_km": 30.2,
+      "location_quality": "Ontario Health atHome map marker for Medical Access Care Pharmacy, 729 Devonshire Avenue Unit 4; CPSO public office record 56952 confirms physician at same civic address. Approximate address-matched building point, not surveyed suite entrance; 31.03 km straight-line.",
+      "community_distance_km": 31.03,
       "notes": "",
       "auto_updates_enabled": false,
       "audit_scope": "Office discovered by register/FHO cross-check; not evidence of an opening.",
@@ -6929,7 +6934,12 @@
       },
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=56952"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=56952",
+      "latitude": 43.143848,
+      "longitude": -80.749934,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=13720",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Ontario Health atHome map marker for Medical Access Care Pharmacy, 729 Devonshire Avenue Unit 4; CPSO public office record 56952 confirms physician at same civic address. Approximate address-matched building point, not surveyed suite entrance."
     },
     {
       "id": "c136",
@@ -8692,7 +8702,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome map marker for Pharmasave at 190 Wortley Road Suite 206; clinic contact and Healthline confirm clinic at Suite 208 of same building. Approximate address-matched building point, not surveyed suite entrance; 44.64 km straight-line.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
@@ -8703,7 +8713,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 44.64,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "Clinic policy explicitly closes new family-practice intake. Pregnancy referrals remain possible at any stage; maternity care does not imply ongoing family-practice attachment.",
@@ -8712,7 +8722,12 @@
           "https://fm.schulich.uwo.ca/webapi/practiceprofile/getpracticeprofilelocationdetails/38/pg"
         ]
       },
-      "intake_reviewed_on": "2026-12-06"
+      "intake_reviewed_on": "2026-12-06",
+      "latitude": 42.9707,
+      "longitude": -81.2519,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=15081",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Ontario Health atHome map marker for Pharmasave at 190 Wortley Road Suite 206; clinic contact and Healthline confirm clinic at Suite 208 of same building. Approximate address-matched building point, not surveyed suite entrance."
     },
     {
       "id": "c171",
@@ -8738,7 +8753,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome clinic-specific map marker and service listing both identify Core Family Health Centre at 825 Richmond Street. Approximate address-matched building point, not surveyed suite entrance; 45.74 km straight-line.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
@@ -8749,14 +8764,19 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 45.74,
       "online_review": {
         "reviewed_on": "2026-11-13",
         "finding": "The clinic's own website states that none of its physicians are currently accepting new patients. It directs people seeking a doctor or nurse practitioner to Health Care Connect, a centralized matching service, not a Core clinic waitlist. Public-source review only; no telephone confirmation.",
         "sources": [
           "https://www.corefamilyhealth.com"
         ]
-      }
+      },
+      "latitude": 42.9977,
+      "longitude": -81.2548,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=179278",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Ontario Health atHome clinic-specific map marker and service listing both identify Core Family Health Centre at 825 Richmond Street. Approximate address-matched building point, not surveyed suite entrance."
     },
     {
       "id": "c172",
@@ -8830,7 +8850,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome clinic-specific map marker and service listing both identify MedService at 905 Adelaide Street North. Approximate address-matched building point, not surveyed suite entrance; 44.88 km straight-line.",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -8841,7 +8861,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 44.88,
       "online_review": {
         "reviewed_on": "2026-11-12",
         "finding": "Clinic-owned services page describes ongoing care for rostered patients. Its contact page confirms address and phone. No current new-patient application statement found; appointment access is not intake evidence.",
@@ -8852,7 +8872,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 43.0052,
+      "longitude": -81.24,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=15234",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Ontario Health atHome clinic-specific map marker and service listing both identify MedService at 905 Adelaide Street North. Approximate address-matched building point, not surveyed suite entrance."
     },
     {
       "id": "c174",
@@ -10535,7 +10560,7 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Ontario Health atHome clinic-specific map marker at 1345 Huron Street Unit 4, corroborated by Kamva Medical first-party Highbury location listing. Approximate address-matched building point, not surveyed suite entrance; 43.45 km straight-line.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
@@ -10546,7 +10571,7 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 44.6,
+      "community_distance_km": 43.45,
       "online_review": {
         "reviewed_on": "2026-12-07",
         "finding": "Clinic's own patient intake page names Dr. Saadiyah Rao accepting for family practice at Highbury and directs applicants to download the form and deliver it in person, not walk-in booking.",
@@ -10570,7 +10595,12 @@
           "https://kamvamedical.ca/patient-intake/",
           "https://kamvamedical.ca/wp-content/uploads/2026/10/dr-saadiyah-rao-patient-intake-form-2026-10-25-revised.pdf"
         ]
-      }
+      },
+      "latitude": 43.0197,
+      "longitude": -81.2133,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=227078",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Ontario Health atHome clinic-specific map marker at 1345 Huron Street Unit 4, corroborated by Kamva Medical first-party Highbury location listing. Approximate address-matched building point, not surveyed suite entrance."
     },
     {
       "id": "c209",
@@ -13324,6 +13354,71 @@
         ]
       },
       "confidence": "High for office and care model; current patient intake unknown."
+    },
+    {
+      "id": "c259",
+      "name": "Midtown Medical Center — Dr. Andrew Kamphuis",
+      "community": "Kitchener",
+      "address": "702 King Street West, Kitchener, ON N2G 1E2",
+      "phone": "226-686-0119",
+      "providers": "Dr. Andrew Kamphuis",
+      "clinic_type": "MD",
+      "status": "not_accepting",
+      "care_model": "both",
+      "care_model_basis": "Clinic FAQ and enrolment pages confirm rostered family medicine and separately available walk-in services.",
+      "care_model_source": "https://midtown.clinic/faqs",
+      "clinic_url": "https://midtown.clinic/",
+      "evidence_url": "https://midtown.clinic/enrolment",
+      "intake_detail": "Family practice explicitly closed to new patients; existing patients retain care. No enrolment or waitlist offered. Health Care Connect is the suggested matching route. Episodic visits are open to everyone but do not establish ongoing attachment.",
+      "source_published": "",
+      "last_reviewed": "2026-12-09",
+      "review_basis": "Clinic's own enrolment and FAQ pages explicitly close family practice to new patients. Existing roster remains with Dr. Andrew Kamphuis. Walk-in visits and online appointment booking are separate, open without enrolment. CPSO September 1 snapshot corroborates office and physician; Healthline same-building pharmacy marker corroborates public civic address.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=112287",
+      "address_verified_on": "2026-12-09",
+      "address_verification_scope": "Public clinical office, corroborated by clinic contact page.",
+      "location_quality": "Address-matched Ontario Health atHome map point for same-building Pharmacy on King, not surveyed entrance; 67.92 km straight-line.",
+      "community_distance_km": 67.92,
+      "latitude": 43.4554,
+      "longitude": -80.5053,
+      "coordinate_source": "https://www.wwhealthline.ca/mapService.aspx?id=208746",
+      "coordinate_checked_on": "2026-12-09",
+      "coordinate_quality": "Ontario Health atHome public map directions destination for Pharmacy on King at 702 King Street West; same building confirmed by clinic contact page and CPSO office record.",
+      "notes": "Undated clinic notice. CPSO practice address confirmed; older corporate address in Waterloo not treated as an operating office. No new-patient family practice enrolment or telephone confirmation.",
+      "confidence": "High for explicit clinic-published closed intake and corroborated civic office; no direct telephone confirmation.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "intake_verification": {
+        "tier": "clinic_first_party",
+        "scope": "location",
+        "reviewed_on": "2026-12-09",
+        "method": "public_webpage_review",
+        "source_url": "https://midtown.clinic/enrolment",
+        "finding": "Clinic's own enrolment and FAQ pages explicitly close family practice to new patients. Existing roster remains with Dr. Andrew Kamphuis. Walk-in visits and online appointment booking are separate, open without enrolment. CPSO September 1 snapshot corroborates office and physician; Healthline same-building pharmacy marker corroborates public civic address.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-09",
+        "finding": "Clinic's own enrolment and FAQ pages explicitly close family practice to new patients. Existing roster remains with Dr. Andrew Kamphuis. Walk-in visits and online appointment booking are separate, open without enrolment. CPSO September 1 snapshot corroborates office and physician; Healthline same-building pharmacy marker corroborates public civic address.",
+        "sources": [
+          "https://midtown.clinic/enrolment",
+          "https://midtown.clinic/faqs",
+          "https://midtown.clinic/contact",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=112287",
+          "https://www.wwhealthline.ca/mapService.aspx?id=208746"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-09",
+        "finding": "Public walk-in service advertised independently of rostered family medicine; no live wait-time confirmation.",
+        "sources": [
+          "https://midtown.clinic/walk-in",
+          "https://midtown.clinic/enrolment"
+        ]
+      },
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=112287"
     }
   ]
 }
