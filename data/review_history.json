@@ -5908,5 +5908,365 @@
     "source": "https://phillbrookfamilyclinic.ca/",
     "type": "independent_public_source_audit",
     "reviewer_note": "Clinic's first-party homepage names Dr. Abiola Adebola in a new-patient advertisement and describes continuity and family medicine. The dedicated provider-specific booking link did not expose its appointment type or enrolment fields; the network booking listing labels its new-patient option a virtual visit. No explicit ongoing roster-enrolment wording independently established. Do not infer attachment from generic visits or booking. CPSO September 14 snapshot confirms Dr. Adebola's primary office at the same unit; family practice and walk-in services are documented. 47.48 km; Public Healthline map directions destination for same-unit Phillbrook Pharmacy; exact civic address and unit corroborated by CPSO and clinic."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c004",
+    "clinic_name": "London Family Health Team — Beaverbrook",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://londonfht.ca/frequently-asked-questions/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "FAQ still names Hassani and his NP at Beaverbrook; other physicians excluded, no waitlist. Named exception and other-site restrictions retained. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c065",
+    "clinic_name": "London FHT — Medway",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://londonfht.ca/frequently-asked-questions/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "FAQ still names Hassani and his NP at Beaverbrook; other physicians excluded, no waitlist. Named exception and other-site restrictions retained. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c017",
+    "clinic_name": "Bonavista Medical Centre",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Hospital directory still lists Bonavista physicians Shaikh and Mutasher; secondary source only, no attachment upgrade. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c018",
+    "clinic_name": "Dr. Clara Obanor — King George Road",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Hospital directory still lists Bonavista physicians Shaikh and Mutasher; secondary source only, no attachment upgrade. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c022",
+    "clinic_name": "Dr. Sherif Mikhail — Conestoga",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Cambridge directory still lists local providers and cautions that capacity changes are not promptly communicated. Secondary leads only; clinic-specific restrictions unchanged. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c025",
+    "clinic_name": "Shepherd Medical Centre — Dr. Hisham Ghali",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Cambridge directory still lists local providers and cautions that capacity changes are not promptly communicated. Secondary leads only; clinic-specific restrictions unchanged. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c098",
+    "clinic_name": "Dr. Martin Schuster — Family Practice",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Cambridge directory still lists local providers and cautions that capacity changes are not promptly communicated. Secondary leads only; clinic-specific restrictions unchanged. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c026",
+    "clinic_name": "St. Andrews Walk-in & Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://standrewsclinic.ca/booking/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Separate family-practice registration, meet-and-greet and subsequent enrolment steps remain explicit; walk-in booking distinct. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c027",
+    "clinic_name": "Townline Walk-in & Family Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://townlineclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Saif and Faisal named for family-practice registration; mutual agreement required following meet-and-greet. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c032",
+    "clinic_name": "Hamilton Medical Clinic — Dr. Adeniran",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://hamiltonmedclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Specific Adeniran notice still denies new intake, notwithstanding generic family-practice booking button. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c062",
+    "clinic_name": "Byron Family Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.bfmc.ca/home",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Byron expressly restricts care to registered patients and denies walk-in and new patient intake. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c071",
+    "clinic_name": "Westmount Family Physicians",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.westmountfamilyphysicians.ca/faq",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "FAQ denies new patient intake; dated holiday closures concern office hours, not permanent closure. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c072",
+    "clinic_name": "Southwest Middlesex Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://smhc.net/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Schoettle and Hafezi still named as taking new patients in joint practice; Reycraft limited to family of existing patients. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c073",
+    "clinic_name": "Dr. Michael Hofer — Family Medicine",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "OHT still lists Hofer at Norwich and Thamesford NP pathway via Health Care Connect. Secondary listing only, no capacity upgrade. Oxfordia no longer appears by name; discrepancy remains separately pending. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c252",
+    "clinic_name": "Thamesford Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "OHT still lists Hofer at Norwich and Thamesford NP pathway via Health Care Connect. Secondary listing only, no capacity upgrade. Oxfordia no longer appears by name; discrepancy remains separately pending. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c074",
+    "clinic_name": "Dr. Russell M. Hall Family Health Centre",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.norwich.ca/our-community/medical-centre",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Township explicitly retains open waitlist with resident priority, not confirmed current physician roster capacity. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c078",
+    "clinic_name": "Talbot Family Health",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://talbothealth.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Explicit non-acceptance and existing-patient-only after-hours service remain; holiday hours are temporary. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c081",
+    "clinic_name": "East Elgin Family Health Team — Straffordville",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.eefht.ca/contact-us/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Contact page confirms Aylmer and Straffordville offices and general inquiries; no new ongoing-care intake statement. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c099",
+    "clinic_name": "Forbes Park Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.forbesparkmedical.com/new-patients",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic expressly denies any physician accepting new patients; third-party reports do not supersede it. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c106",
+    "clinic_name": "PrimaCare Community FHT — Paris",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.pccfht.ca/contacts/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Contact page lists Paris and St George offices and named physicians; no permanent roster intake claim. Separate access service not attachment. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c107",
+    "clinic_name": "PrimaCare — Dr. Alice Wang",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.pccfht.ca/contacts/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Contact page lists Paris and St George offices and named physicians; no permanent roster intake claim. Separate access service not attachment. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c124",
+    "clinic_name": "Courtland Medical Clinic",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://courtlandclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Banner names Ogboghodo and Uba as accepting new patients but no explicit new ongoing roster pathway established from homepage; unknown retained. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c132",
+    "clinic_name": "Synergy Centre — Family Medicine",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://synergycentre.ca/about-us/about-us",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "About page describes multidisciplinary services and appointment-only family medicine for rostered patients; no new family medicine intake statement. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c159",
+    "clinic_name": "Old South FHO — Dr. Jonathon Griffin",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.drjonathongriffin.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Griffin expressly invites waitlist requests by calling office; no guaranteed enrolment. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c195",
+    "clinic_name": "St. Joseph’s — Trauma and Violence Specialized Primary Care",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Hospital page still describes specialized trauma/violence primary care as open to public; referral and capacity details remain uncertain, not general intake. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c199",
+    "clinic_name": "Wharnox Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://wharnox.medicalsolutionclinic.com/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Wharnox invites inquiries about availability and registration requirements, not explicit current capacity. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c220",
+    "clinic_name": "Wilkins Medical Walk In Clinic",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://wilkinswalkinclinic.com/booking/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Wilkins booking page explicitly advertises family-practice waitlist; no upgrade from waitlist. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c227",
+    "clinic_name": "Spurline Crossing Family Practice & Walk-In Clinic — Waterloo",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://spurlinemedclinic.com/about-us/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Spurline about page describes family medicine, same-day and walk-in services, and named clinicians; does not establish ongoing new roster enrolment. Unknown retained. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c230",
+    "clinic_name": "Dr. Michael Vu Family Medical Clinic",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.drmichaelvu.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Vu's own website explicitly denies new patients. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c236",
+    "clinic_name": "Medicare Pharmacy and Medical Center — Kitchener",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://medicareclinicandpharmacy.com/booking/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Four named providers advertise family-practice appointments; generic booking does not establish ongoing rostering. Unknown retained. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c245",
+    "clinic_name": "KWIC Walk-In Clinic — Manitou family practice",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.kwicwalkin.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "KWIC still expressly advertises family-practice intake with dedicated interest email; general MYLE portal is separate. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c249",
+    "clinic_name": "De dwa da dehs nye>s Aboriginal Health Centre — Brantford",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://aboriginalhealthcentre.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "DAHC still advertises primary-care requests at all sites for specified Indigenous and household-member eligibility; limited classification retained. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c253",
+    "clinic_name": "Grand River CHC — Friendship House outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Both Brantford outreach sites still explicitly drop-in only with same days and hours; no ongoing attachment invitation at these sites. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c254",
+    "clinic_name": "Grand River CHC — St. Andrew’s Church outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Both Brantford outreach sites still explicitly drop-in only with same days and hours; no ongoing attachment invitation at these sites. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c256",
+    "clinic_name": "Ottawa and River Medical Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://ottawariverclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Ottawa and River still names Okonkwo, Ajiboye and Majeed for family-practice intake; no guaranteed enrolment. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-09",
+    "clinic_id": "c257",
+    "clinic_name": "Quickcare Medical Clinic — Waterloo",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://quickcarewalkinclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Quickcare homepage describes follow-up and walk-in appointments; no explicit new ongoing roster intake. Existing hours conflict not resolved. Public web review only; clinic intake verification date not renewed by queue resolution."
   }
 ]

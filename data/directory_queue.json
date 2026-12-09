@@ -1084,7 +1084,7 @@
       "source_url": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
       "source_mode": "page",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Find Services Home Find Services Health Services for People Without a Family Doctor or Nurse Practitioner IF YOU ARE EXPERIENCING A HEALTH EMERGENCY, CALL 911 PDF Download - Full Colour (Sept 9, 2",
       "current_excerpt": "Find Services – Oxford OHT Website Home About Us Our Work Our Partner Directory Partner Spotlights Find Services Oxford Primary Care Network Resources Tillsonburg Unattached Care Clinic Cancer Screening Community Member Resources News and Events More Contact Get Involved Find Services Home Find Services Health Services for People Without a Family Doctor or Nurse Practitioner IF YOU ARE EXPERIENCING A HEALTH EMERGENCY, CALL 911 PDF Downl",
@@ -1093,7 +1093,14 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-09",
+      "review_outcome": "Independent regional directory review; no verified new clinic or intake change.",
+      "reviewer_note": "Oxford OHT lists Hofer, Thamesford NP pathway, Oxford NPLC, Al-Noman and TVFHT Woodstock. Existing leads and records account for these; no clinic-owned verification of new attachment established. Oxfordia is absent by name; unresolved discrepancy tracked separately.",
+      "review_sources": [
+        "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/"
+      ],
+      "reviewed_content_hash": "416a98557baa621ce263267f8e50f7fc441ee34195ec3ce824a731c07f7ca226"
     }
   ]
 }
