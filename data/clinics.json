@@ -23,7 +23,7 @@
       "evidence_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
       "clinic_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
       "source_published": "",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-12-10",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 48.1,
       "notes": "",
@@ -34,10 +34,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
-        "finding": "Current official page explicitly invites unattached people to submit intake form to reception or clinic intake email. No attachment guarantee or current wait time verified.",
+        "finding": "First-party page still advertises new-client applications for people without a family doctor or NP; reception submission or intake email is offered. No guarantee of attachment. Historical February 2026 wait estimate must not be represented as current.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -52,7 +52,7 @@
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
       "application_url": "https://www.grandriverchc.ca/media/x52hwhsg/pc-client-intake-form-final-feb2026.pdf",
-      "intake_reviewed_on": "2026-11-27"
+      "intake_reviewed_on": "2026-12-10"
     },
     {
       "id": "c002",
@@ -3705,7 +3705,7 @@
       "evidence_url": "https://smhc.net/",
       "clinic_url": "https://smhc.net/",
       "source_published": "",
-      "last_reviewed": "2026-12-05",
+      "last_reviewed": "2026-12-10",
       "location_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
       "community_distance_km": 61.28,
       "notes": "",
@@ -3716,10 +3716,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-05",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://smhc.net/",
-        "finding": "First-party Southwest Middlesex homepage still explicitly names Schoettle and Hafezi taking new patients; separate Reycraft notice limited to family of existing patients. No year/deadline visible; retain named-clinician accepting applications, not a blanket practice opening.",
+        "finding": "Official Mount Brydges site still states Drs. Gabriella Schoettle and Faraz Hafezi are taking new patients for comprehensive family medicine; Dr. Joshua Reycraft has separate eligibility restricted to family members of existing patients. No current wait duration or guarantee.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3740,7 +3740,8 @@
       "longitude": -81.47357,
       "coordinate_source": "https://211ontario.ca/service/97588026/thames-valley-family-health-team-southwest-middlesex-health-centre/",
       "coordinate_checked_on": "2026-12-02",
-      "coordinate_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance."
+      "coordinate_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
+      "intake_reviewed_on": "2026-12-10"
     },
     {
       "id": "c073",
@@ -6323,7 +6324,7 @@
       "evidence_url": "https://courtlandclinic.com/",
       "clinic_url": "https://courtlandclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-12-10",
       "intake_detail": "Clinic names Dr. Osaruonamen Augustine Ogboghodo and Dr. Jude Uba as accepting new patients and offers booking, family medicine and walk-in care. The page does not explicitly establish that new appointments entail ongoing roster attachment. Call 519-286-1665 to confirm family-doctor enrolment. Courtland Avenue in Kitchener, not the village of Courtland.",
       "clinic_address_verified": true,
       "address_verification_source": "https://courtlandclinic.com/",
@@ -6340,10 +6341,10 @@
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "unverified",
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://courtlandclinic.com/",
-        "finding": "Clinic names Dr. Osaruonamen Augustine Ogboghodo and Dr. Jude Uba as accepting new patients and offers booking, family medicine and walk-in care. The page does not explicitly establish that new appointments entail ongoing roster attachment. Call 519-286-1665 to confirm family-doctor enrolment. Courtland Avenue in Kitchener, not the village of Courtland.",
+        "finding": "Clinic explicitly advertises two named doctors as accepting new patients, but generic booking and combined walk-in/family medicine language do not prove new ongoing enrolment. Keep attachment status unknown until explicitly confirmed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -6367,7 +6368,7 @@
           "https://courtlandclinic.com/"
         ]
       },
-      "intake_reviewed_on": "2026-11-27"
+      "intake_reviewed_on": "2026-12-10"
     },
     {
       "id": "c125",
@@ -10124,11 +10125,11 @@
       "clinic_type": "MD",
       "status": "unknown",
       "care_model": "ongoing",
-      "intake_detail": "Clinic invites new-patient inquiries and asks people to contact the office about availability and requirements. This does not explicitly confirm a roster opening. Dr. Nzeadi’s register address has moved here from Barker Street; his separate line is 519-204-4224.",
+      "intake_detail": "Clinic invites inquiries from new patients about availability and registration requirements for ongoing family care. No explicit statement that a specific family physician currently has an open roster; an inquiry form is not guaranteed enrolment. Use clinic's public phone 226-289-7173; do not submit medical records through an unreviewed form.",
       "clinic_url": "https://wharnox.medicalsolutionclinic.com/new-patients/",
       "evidence_url": "https://wharnox.medicalsolutionclinic.com/new-patients/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-10",
       "notes": "",
       "review_basis": "Public-source office and intake review; no telephone confirmation.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
@@ -10142,10 +10143,10 @@
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://wharnox.medicalsolutionclinic.com/new-patients/",
-        "finding": "Clinic invites new-patient inquiries and asks people to contact the office about availability and requirements. This does not explicitly confirm a roster opening. Dr. Nzeadi’s register address has moved here from Barker Street; his separate line is 519-204-4224.",
+        "finding": "First-party new-patients page invites inquiries and describes continuing primary care; it does not establish open family-physician attachment. Status remains unknown.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -10160,7 +10161,8 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "intake_reviewed_on": "2026-12-10"
     },
     {
       "id": "c200",
