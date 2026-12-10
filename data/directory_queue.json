@@ -1101,6 +1101,29 @@
         "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/"
       ],
       "reviewed_content_hash": "416a98557baa621ce263267f8e50f7fc441ee34195ec3ce824a731c07f7ca226"
+    },
+    {
+      "id": "c02d5b614f89e46537",
+      "detected_at": "2026-12-10",
+      "title": "Huron Perth Ontario Health Team — attachment pathway",
+      "url": "https://hpaoht.ca/resources/register-for-a-family-doctor-or-nurse-practitioner/",
+      "source_directory": "huron_perth_oht",
+      "source_name": "Huron Perth Ontario Health Team — attachment pathway",
+      "extraction_version": "directory-v4",
+      "source_signature": "54eb85a5d6195e04129f5955d9161a18250361a340cf9dad00489f2bdf9023df",
+      "source_url": "https://hpaoht.ca/resources/register-for-a-family-doctor-or-nurse-practitioner/",
+      "source_mode": "page",
+      "event_sequence": 2,
+      "review_status": "pending",
+      "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
+      "prior_excerpt": "Register for a Family Doctor or Nurse Practitioner – Huron Perth and Area Ontario Health Team Find a Service Register for a Family Doctor or Nurse Practitioner If you live in Huron or Perth County and are looking for a family doctor or nurse practitioner, or for care closer to home (within a 30-minute drive), you can register to be matched. You do not need to leave your current provider to register. Registering is an important first ste",
+      "current_excerpt": "Register for a Family Doctor or Nurse Practitioner – Huron Perth and Area Ontario Health Team Find a Service Register for a Family Doctor or Nurse Practitioner If you live in Huron or Perth County and are looking for a family doctor or nurse practitioner, or for care closer to home (within a 30-minute drive), you can register to be matched. You do not need to leave your current provider to register. Registering is an important first ste",
+      "prior_content_hash": "8e9cca555dcafc701b5a8f4c1e421f9a8431e677db23b27e70d2c0dc72c3dd66",
+      "current_content_hash": "3a73da6b5c4c3af438f36f44293288707f0c3f5d77269a684dffb481e05a3d96",
+      "preview_unchanged": true,
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
     }
   ]
 }
