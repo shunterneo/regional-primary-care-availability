@@ -6280,5 +6280,53 @@
     "reviewer_note": "Kitchener-specific page identifies new family-practice patients, family onboarding and record transfer separately from walk-in care. Exact Unit 101 confirmed; OSM way 513341952 address-matched point 66.82 km from reference. No named roster, actual capacity or guaranteed attachment. Duplicate checks of clinic database, review and discovery queues completed; no contact or submission.",
     "evidence_tier": "clinic_first_party",
     "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c001",
+    "clinic_name": "Grand River Community Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Explicit ongoing primary-care intake remains available for unattached applicants. No guarantee or current wait time.",
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c072",
+    "clinic_name": "Southwest Middlesex Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://smhc.net/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Schoettle/Hafezi first-party comprehensive family-practice invitations remain; Reycraft only accepts family members of existing patients.",
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c124",
+    "clinic_name": "Courtland Medical Clinic",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://courtlandclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Named physicians accept new appointments; family-practice attachment is not expressly confirmed, so status remains unknown.",
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c199",
+    "clinic_name": "Wharnox Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://wharnox.medicalsolutionclinic.com/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "New patient inquiry pathway confirmed, but no positive ongoing roster capacity established; status stays unknown.",
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
   }
 ]
