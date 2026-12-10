@@ -6328,5 +6328,25 @@
     "reviewer_note": "New patient inquiry pathway confirmed, but no positive ongoing roster capacity established; status stays unknown.",
     "evidence_tier": "clinic_first_party",
     "evidence_scope": "location"
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c140",
+    "clinic_name": "Fanshawe Family Medical Centre — Dr. Dina AlKhatib",
+    "old_status": "unchanged",
+    "new_status": "unchanged",
+    "type": "geographic_verification",
+    "source": "https://mapcarta.com/fr/W749116734",
+    "reviewer_note": "Same 215 Fanshawe Park Road West building point as F.A.M.Y c244. Separate clinic and suite; no intake status change. Building centre, not entrance."
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c147",
+    "clinic_name": "Forest City FHO — Dr. Doosuur Malu",
+    "old_status": "unchanged",
+    "new_status": "unchanged",
+    "type": "geographic_verification",
+    "source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
+    "reviewer_note": "Shared 230 Victoria Street government planning point corroborates address already identified in Healthline; not unit entrance or independent operating/intake confirmation."
   }
 ]
