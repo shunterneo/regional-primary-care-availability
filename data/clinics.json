@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-09",
+  "data_as_of": "2026-12-10",
   "clinics": [
     {
       "id": "c001",
@@ -2844,7 +2844,7 @@
       "address": "50 Hopeton Street",
       "clinic_type": "MD",
       "status": "waitlist",
-      "intake_detail": "Join the family-practice waitlist in person at 50 Hopeton Street. The website\u2019s Register Patient link opens general risk-assessment forms, not the waitlist; online booking is for patients already registered with a family doctor on site. Call 519-267-0500 before visiting. No immediate roster placement is confirmed.",
+      "intake_detail": "Join the family-practice waitlist in person at 50 Hopeton Street. The website’s Register Patient link opens general risk-assessment forms, not the waitlist; online booking is for patients already registered with a family doctor on site. Call 519-267-0500 before visiting. No immediate roster placement is confirmed.",
       "phone": "519-267-0500",
       "providers": "",
       "evidence_url": "https://hopetonmedical.com/",
@@ -13486,6 +13486,76 @@
         ]
       },
       "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=283353"
+    },
+    {
+      "id": "c261",
+      "name": "Intrepid Medical Centre — Kitchener",
+      "community": "Kitchener",
+      "address": "31 Kingsbury Drive, Unit 101, Kitchener, ON N2A 0K5",
+      "clinic_type": "MD",
+      "latitude": 43.42867,
+      "longitude": -80.43535,
+      "coordinate_source": "https://mapcarta.com/W513341952",
+      "coordinate_checked_on": "2026-12-10",
+      "coordinate_quality": "Address-matched OpenStreetMap commercial building way 513341952, via Mapcarta (43.42867,-80.43535), corroborated by clinic's exact civic address and same-building Cook's Pharmacy address; building point, not surveyed entrance or suite.",
+      "location_quality": "Address-matched OpenStreetMap commercial building way 513341952, via Mapcarta (43.42867,-80.43535), corroborated by clinic's exact civic address and same-building Cook's Pharmacy address; building point, not surveyed entrance or suite.",
+      "community_distance_km": 66.82,
+      "clinic_url": "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+      "phone": "226-476-0303",
+      "providers": "Family physicians; individual roster capacity unconfirmed",
+      "source_published": "",
+      "last_reviewed": "2026-12-10",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+      "address_verified_on": "2026-12-10",
+      "address_verification_scope": "Published public clinic civic address and unit; coordinate represents building only.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "care_model": "both",
+      "care_model_basis": "The Kitchener-specific clinic page explicitly says its family physicians accept new patients, separately describes walk-in care, and describes free family registration, onboarding documentation and record transfers. The public request route offers a family-doctor option; call to confirm ongoing family-practice enrolment rather than an episodic appointment. No particular physician's capacity, local catchment restriction or immediate attachment is established.",
+      "care_model_source": "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+      "status": "accepting",
+      "intake_detail": "The clinic advertises family-practice registration, including families, separately from walk-in care. Call 226-476-0303 or use the clinic page's request route and specify ongoing family-doctor registration. Clinic states registration is free and standard consultations are OHIP insured; specific catchment and roster eligibility not stated. Application does not guarantee attachment.",
+      "application_url": "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+      "evidence_url": "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+      "notes": "No form submitted, no clinic contacted, no named physician opening claimed. Clinic page and company announcement list Unit 101 and postal code N2A 0K5; the same-building pharmacy lists N2A 2L9. Building address matches; postal-code variation retained as a location note. No live walk-in capacity or hours verified.",
+      "review_basis": "The Kitchener-specific clinic page explicitly says its family physicians accept new patients, separately describes walk-in care, and describes free family registration, onboarding documentation and record transfers. The public request route offers a family-doctor option; call to confirm ongoing family-practice enrolment rather than an episodic appointment. No particular physician's capacity, local catchment restriction or immediate attachment is established.",
+      "confidence": "High for first-party location-specific advertised family registration; actual roster capacity, named physician availability and individual eligibility unconfirmed.",
+      "intake_verification": {
+        "tier": "clinic_first_party",
+        "scope": "location",
+        "reviewed_on": "2026-12-10",
+        "method": "public_webpage_review",
+        "source_url": "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+        "finding": "The Kitchener-specific clinic page explicitly says its family physicians accept new patients, separately describes walk-in care, and describes free family registration, onboarding documentation and record transfers. The public request route offers a family-doctor option; call to confirm ongoing family-practice enrolment rather than an episodic appointment. No particular physician's capacity, local catchment restriction or immediate attachment is established.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-10",
+        "finding": "The Kitchener-specific clinic page explicitly says its family physicians accept new patients, separately describes walk-in care, and describes free family registration, onboarding documentation and record transfers. The public request route offers a family-doctor option; call to confirm ongoing family-practice enrolment rather than an episodic appointment. No particular physician's capacity, local catchment restriction or immediate attachment is established.",
+        "sources": [
+          "https://intrepidhealthgroup.com/lp-kitchener-ad/"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-10",
+        "finding": "Separate walk-in services explicitly advertised; no live availability verified.",
+        "sources": [
+          "https://intrepidhealthgroup.com/lp-kitchener-ad/"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-10",
+        "finding": "The Kitchener-specific clinic page explicitly says its family physicians accept new patients, separately describes walk-in care, and describes free family registration, onboarding documentation and record transfers. The public request route offers a family-doctor option; call to confirm ongoing family-practice enrolment rather than an episodic appointment. No particular physician's capacity, local catchment restriction or immediate attachment is established.",
+        "sources": [
+          "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+          "https://mapcarta.com/W513341952",
+          "https://www.cooksrx.ca/book-an-appointment",
+          "https://ca.linkedin.com/company/intrepid-health-group-inc"
+        ]
+      }
     }
   ]
 }
