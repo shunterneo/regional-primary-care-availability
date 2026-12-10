@@ -120,7 +120,7 @@
       "evidence_url": "https://emeraldcaremax.ca/registration/",
       "clinic_url": "https://emeraldcaremax.ca/registration/",
       "source_published": "",
-      "last_reviewed": "2026-12-07",
+      "last_reviewed": "2026-12-10",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
@@ -131,10 +131,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-07",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://emeraldcaremax.ca/registration/",
-        "finding": "Cambridge clinic registration page explicitly invites continuing family-practice patients at 140 Hespeler Rd F, separately from walk-in intake; clinic contacts applicants for next steps. Verify the correct form and capacity before sharing sensitive information.",
+        "finding": "First-party family-practice registration remains explicitly distinct from walk-in registration; the online form exists, but application does not guarantee attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -166,7 +166,7 @@
           "https://emeraldcaremax.ca/registration/"
         ]
       },
-      "intake_reviewed_on": "2026-11-30",
+      "intake_reviewed_on": "2026-12-10",
       "online_review": {
         "reviewed_on": "2026-12-07",
         "finding": "Cambridge clinic registration page explicitly invites continuing family-practice patients at 140 Hespeler Rd F, separately from walk-in intake; clinic contacts applicants for next steps. Verify the correct form and capacity before sharing sensitive information.",
@@ -598,7 +598,7 @@
       "evidence_url": "https://www.ocnplc.ca/patient-information/new-patients/",
       "clinic_url": "https://www.ocnplc.ca/patient-information/new-patients/",
       "source_published": "2026-08-25",
-      "last_reviewed": "2026-12-07",
+      "last_reviewed": "2026-12-10",
       "location_quality": "Ontario Health atHome static-map marker (42.8813,-80.7499) for Roulston's Pharmacy, 671 Broadway Unit 12, corroborated by pharmacy's own address and Oxford OHT transition notice; approximate public office marker, not entrance or surveyed point; 2.82 km straight-line from reference address.",
       "community_distance_km": 2.82,
       "notes": "December 7: dated August 25 article and current intake page now use program-wide wording; the previous Tillsonburg-specific announcement is historical evidence only. Shared Ocean form fields remain unreadable. Temporary Unit 12 address retained based on documented transition and address verification; Unit 14 not verified open.",
@@ -609,10 +609,10 @@
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-12-07",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://www.ocnplc.ca/patient-information/new-patients/",
-        "finding": "The current dedicated intake page AND the original August 25 news article now invite clinic-wide applications, without the former explicit Tillsonburg-specific sentence. Both say Ingersoll has limited capacity. The shared Ocean form opens but location fields are unreadable. Oxford OHT's September 8 notice confirms ongoing care at the temporary site for transitioned patients, not current new-patient intake at that site. Current location-specific acceptance cannot be established.",
+        "finding": "Current registration page accepts program applications but does not explicitly confirm current intake at temporary Tillsonburg site. August 25 older news says Tillsonburg; same-era Ingersoll wording conflicts with updated page. Keep location status reported/unconfirmed, not accepting.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -638,7 +638,8 @@
       "longitude": -80.7499,
       "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=226570",
       "coordinate_checked_on": "2026-12-06",
-      "coordinate_quality": "Ontario Health atHome static-map marker (42.8813,-80.7499) for Roulston's Pharmacy, 671 Broadway Unit 12, corroborated by pharmacy's own address and Oxford OHT transition notice; approximate public office marker, not entrance or surveyed point"
+      "coordinate_quality": "Ontario Health atHome static-map marker (42.8813,-80.7499) for Roulston's Pharmacy, 671 Broadway Unit 12, corroborated by pharmacy's own address and Oxford OHT transition notice; approximate public office marker, not entrance or surveyed point",
+      "intake_reviewed_on": "2026-12-10"
     },
     {
       "id": "c012",
@@ -12427,7 +12428,7 @@
       "clinic_url": "https://curexmedicalcenter.com/",
       "evidence_url": "https://curexmedicalcenter.com/contact-us/",
       "source_published": "",
-      "last_reviewed": "2026-11-20",
+      "last_reviewed": "2026-12-10",
       "review_basis": "Current public clinic website and 211 Ontario/Waterloo-Wellington Healthline confirm practice and walk-in address. Old Curex website conflicts with new patient-acceptance banner; status left unknown. No call or patient data.",
       "care_model_basis": "Waterloo-Wellington Healthline specifically calls Curex a walk-in clinic with associated family practice; current official booking page names family practice appointments.",
       "care_model_source": "https://www.wwhealthline.ca/displayservice.aspx?id=224012",
@@ -12448,10 +12449,10 @@
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "conflicting_first_party_pages",
-        "reviewed_on": "2026-11-20",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://curexmedicalcenter.com/contact-us/",
-        "finding": "Current website names physicians accepting patients but an older still-public clinic page explicitly says no family enrolment; direct clinic confirmation required.",
+        "finding": "Current site names physicians taking new patients and advertises family-practice appointments, but also advertises walk-in service. Earlier contradictory no-enrolment statement remains unresolved: don't treat appointment booking as assured roster acceptance.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12472,7 +12473,8 @@
           "https://clementine-ranunculus-845s.squarespace.com/walk-in-clinic"
         ]
       },
-      "auto_updates_enabled": false
+      "auto_updates_enabled": false,
+      "intake_reviewed_on": "2026-12-10"
     },
     {
       "id": "c243",
