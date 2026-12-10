@@ -59,7 +59,21 @@ def run():
     now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     queries=conf['queries'];take=min(conf.get('queries_per_run',12),len(queries))
     start=int(state.get('next_query_index',0))%len(queries)
-    chosen=[queries[(start+i)%len(queries)] for i in range(take)]
+    # Retry a small number of failed queries on the next scan, not immediately
+    # against a throttling feed. Preserve the configured request budget and
+    # reserve at least one slot for rotation through fresh queries.
+    retries=[]
+    for error in state.get('last_summary',{}).get('errors',[]):
+        q=error.get('query')
+        if q in queries and q not in retries and len(retries)<min(2,max(0,take-1)):
+            retries.append(q)
+    chosen=list(retries)
+    advanced=0
+    while len(chosen)<take and advanced<len(queries):
+        q=queries[(start+advanced)%len(queries)]
+        advanced+=1
+        if q not in chosen:
+            chosen.append(q)
     errors=[];found=0;queued=0;duplicates=0;geography_filtered=0
     existing_ids={x['id'] for x in queue['items']}
     for query in chosen:
@@ -85,9 +99,9 @@ def run():
     # Limit history growth without forgetting recently detected duplicates.
     cutoff=(dt.datetime.now(dt.timezone.utc)-dt.timedelta(days=180)).isoformat(timespec='seconds')
     state['seen']={k:v for k,v in state['seen'].items() if v>=cutoff}
-    state['next_query_index']=(start+take)%len(queries)
+    state['next_query_index']=(start+advanced)%len(queries)
     state['last_run']=now
-    state['last_summary']={'queries_attempted':len(chosen),'queries_failed':len(errors),'feed_items_seen':found,'new_leads_queued':queued,'duplicates_skipped':duplicates,'headlines_filtered':geography_filtered,'errors':errors[:5]}
+    state['last_summary']={'queries_attempted':len(chosen),'retried_prior_failures':len(retries),'queries_failed':len(errors),'feed_items_seen':found,'new_leads_queued':queued,'duplicates_skipped':duplicates,'headlines_filtered':geography_filtered,'errors':errors[:5]}
     STATE.write_text(json.dumps(state,indent=2,ensure_ascii=False)+'\n')
     QUEUE.write_text(json.dumps(queue,indent=2,ensure_ascii=False)+'\n')
     print('Discovery:',state['last_summary'])

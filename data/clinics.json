@@ -11539,25 +11539,25 @@
       "care_model_basis": "First-party site describes ongoing family-physician care and separately identifies walk-in care where applicable; see https://www.grandriverfamilyhealth.ca/",
       "care_model_source": "https://www.grandriverfamilyhealth.ca/",
       "status": "accepting",
-      "intake_detail": "First-party homepage distinguishes 'Register for a Family Doctor' from new-patient WALK-IN appointments and states its male multilingual family physician is accepting new patients. Visit the clinic's family-doctor registration page or call 519-340-5835; this is a request for ongoing family care, not guaranteed attachment.",
+      "intake_detail": "Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed.",
       "application_url": "https://www.grandriverfamilyhealth.ca/register-now",
       "phone": "519-340-5835",
       "providers": "Clinic site names Dr. Nizar Mohammed and other physicians; which specific physician has new family-roster capacity is unconfirmed",
       "clinic_url": "https://www.grandriverfamilyhealth.ca/",
       "evidence_url": "https://www.grandriverfamilyhealth.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-18",
-      "intake_reviewed_on": "2026-11-18",
+      "last_reviewed": "2026-12-10",
+      "intake_reviewed_on": "2026-12-10",
       "notes": "Clinic page advertises several family doctors accepting, but it does not match the current intake promise to a specific clinician; do not label every doctor accepting. Geospatial source maps adjacent 1575 Victoria Street N, not the 1585 office itself. The location is near the 75-km margin but neighbouring address point is ~71.4 km, providing substantial boundary margin.",
-      "review_basis": "Direct clinic website checked 2026-11-18; address corroboration via CPSO public physician-register office at 1585 Victoria Street North; OSM building at neighbouring 1575. CPSO capture dated June 10, 2026; clinic page undated. No phone confirmation. Patient acceptance is not guaranteed. Public office geolocation approximated from nearby published feature, not user or patient address.",
+      "review_basis": "Original clinic homepage and linked family-practice registration page read 2026-12-10; no telephone contact or form submission. Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed.",
       "confidence": "High for clinic's own family-doctor registration announcement and physical address; moderate for unspecified accepting clinician; exact suite coordinate unverified.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-10",
         "method": "public_webpage_review",
         "source_url": "https://www.grandriverfamilyhealth.ca/",
-        "finding": "First-party homepage distinguishes 'Register for a Family Doctor' from new-patient WALK-IN appointments and states its male multilingual family physician is accepting new patients. Visit the clinic's family-doctor registration page or call 519-340-5835; this is a request for ongoing family care, not guaranteed attachment.",
+        "finding": "Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11566,17 +11566,18 @@
       "address_verified_on": "2026-11-18",
       "walk_in_review": {
         "status": "advertised",
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-10",
         "finding": "Episodic / walk-in visits advertised separately from any family-practice roster; such visits are not evidence of attachment.",
         "sources": [
           "https://www.grandriverfamilyhealth.ca/"
         ]
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-18",
-        "finding": "The clinic does not publish additional residency or age restrictions on its registration page; check clinician availability with reception. Walk-in encounters are a separate pathway.",
+        "reviewed_on": "2026-12-10",
+        "finding": "Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed.",
         "sources": [
-          "https://www.grandriverfamilyhealth.ca/"
+          "https://www.grandriverfamilyhealth.ca/",
+          "https://www.grandriverfamilyhealth.ca/register-now"
         ]
       }
     },

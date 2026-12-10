@@ -42,3 +42,20 @@ with tempfile.TemporaryDirectory() as tmp:
     after=(pathlib.Path(__file__).resolve().parents[1]/'data'/'clinics.json').read_bytes()
     assert before==after,'Discovery cannot auto-edit published clinics or statuses'
 print('PASS: RSS parse, tentative discovery, evidence negation, duplicate protection, no automatic publication')
+
+# A transient failure is retried on the next run, within the existing budget.
+with tempfile.TemporaryDirectory() as tmp:
+    tmp=pathlib.Path(tmp)
+    d.CONF=tmp/'config.json';d.QUEUE=tmp/'queue.json';d.STATE=tmp/'state.json'
+    d.CONF.write_text(json.dumps({'queries_per_run':3,'queries':['a','b','c','d','e']}))
+    d.QUEUE.write_text(json.dumps({'version':1,'items':[]}))
+    d.STATE.write_text(json.dumps({'version':1,'seen':{},'next_query_index':2,'last_summary':{'errors':[{'query':'a'},{'query':'b'}]}}))
+    with patch.object(d,'fetch_feed',return_value=[]) as fetch:
+        d.run()
+        assert [call.args[0] for call in fetch.call_args_list]==[d.build_feed(q) for q in ['a','b','c']]
+    state=json.loads(d.STATE.read_text())
+    assert state['next_query_index']==3 and state['last_summary']['retried_prior_failures']==2
+    with patch.object(d,'fetch_feed',return_value=[]) as fetch:
+        d.run()
+        assert [call.args[0] for call in fetch.call_args_list]==[d.build_feed(q) for q in ['d','e','a']]
+print('PASS: deferred failed-query retries preserve request budget and rotating coverage')

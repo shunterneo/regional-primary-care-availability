@@ -6348,5 +6348,14 @@
     "type": "geographic_verification",
     "source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
     "reviewer_note": "Shared 230 Victoria Street government planning point corroborates address already identified in Healthline; not unit entrance or independent operating/intake confirmation."
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c226",
+    "clinic_name": "Grand River Family Health & Walk-In Clinic — Kitchener",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.grandriverfamilyhealth.ca/",
+    "reviewer_note": "Original clinic homepage and linked family-practice registration page read 2026-12-10; no telephone contact or form submission. Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed. Registration: https://www.grandriverfamilyhealth.ca/register-now"
   }
 ]
