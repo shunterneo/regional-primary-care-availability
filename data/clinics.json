@@ -7180,7 +7180,7 @@
       "address_verification_source": "https://drdinaalkhatib.com/",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
+      "location_quality": "Public address-matched building point shared with separately documented office c244 at same civic street address; not the suite entrance. Does not independently establish clinician's current operating or intake status.",
       "community_distance_km": 44.6,
       "notes": "",
       "auto_updates_enabled": false,
@@ -7204,7 +7204,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 43.02326,
+      "longitude": -81.29644,
+      "coordinate_source": "https://mapcarta.com/fr/W749116734",
+      "coordinate_checked_on": "2026-12-10",
+      "coordinate_quality": "Public address-matched building point shared with separately documented office c244 at same civic street address; not the suite entrance. Does not independently establish clinician's current operating or intake status."
     },
     {
       "id": "c141",
@@ -7542,7 +7547,7 @@
       "address_verification_source": "https://www.southwesthealthline.ca/displayService.aspx?id=132247",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published clinical business address; not private corporate mailing address.",
-      "location_quality": "Street address checked; map remains community-level approximate.",
+      "location_quality": "Public address-matched building point shared with separately documented office c064 at same civic street address; not the suite entrance. Does not independently establish clinician's current operating or intake status.",
       "community_distance_km": 44.6,
       "notes": "",
       "auto_updates_enabled": false,
@@ -7568,7 +7573,12 @@
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "latitude": 43.00447,
+      "longitude": -81.256931,
+      "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
+      "coordinate_checked_on": "2026-12-10",
+      "coordinate_quality": "Public address-matched building point shared with separately documented office c064 at same civic street address; not the suite entrance. Does not independently establish clinician's current operating or intake status."
     },
     {
       "id": "c148",
