@@ -6268,5 +6268,17 @@
     "source": "https://quickcarewalkinclinic.com/",
     "type": "independent_public_source_audit",
     "reviewer_note": "Quickcare homepage describes follow-up and walk-in appointments; no explicit new ongoing roster intake. Existing hours conflict not resolved. Public web review only; clinic intake verification date not renewed by queue resolution."
+  },
+  {
+    "date": "2026-12-10",
+    "clinic_id": "c261",
+    "clinic_name": "Intrepid Medical Centre — Kitchener",
+    "old_status": "not listed",
+    "new_status": "accepting",
+    "source": "https://intrepidhealthgroup.com/lp-kitchener-ad/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Kitchener-specific page identifies new family-practice patients, family onboarding and record transfer separately from walk-in care. Exact Unit 101 confirmed; OSM way 513341952 address-matched point 66.82 km from reference. No named roster, actual capacity or guaranteed attachment. Duplicate checks of clinic database, review and discovery queues completed; no contact or submission.",
+    "evidence_tier": "clinic_first_party",
+    "evidence_scope": "location"
   }
 ]
