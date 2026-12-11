@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-10",
+  "data_as_of": "2026-12-11",
   "clinics": [
     {
       "id": "c001",
@@ -1519,28 +1519,28 @@
       "community": "London",
       "address": "1807 Wonderland Road North, Suite 201",
       "clinic_type": "MD",
-      "status": "reported",
-      "intake_detail": "Active Care’s own site lists Dr. Ankit Sachdeva and Dr. Humira Nasir in Suite 201 as accepting patients. Call 519-433-2996 to confirm current family-practice capacity, eligibility and how to apply. The site links a new-patient application; it does not guarantee enrolment.",
+      "status": "accepting",
+      "intake_detail": "Applications for ongoing family practice are advertised for Dr. Ankit Sachdeva and Dr. Humira Nasir in Suite 201. Use the physician-specific registration PDF and call 519-433-2996 to confirm capacity and a secure submission route; have OHIP information available. Registration does not guarantee attachment.",
       "phone": "519-433-2996",
-      "providers": "Dr. Ankit Sachdeva; Dr. Saumya Dargar; Dr. H. Nasir",
+      "providers": "Dr. Ankit Sachdeva; Dr. Humira Nasir (advertised family-practice applications); other physicians have separate scope/capacity",
       "evidence_url": "https://activecaremedicalcentre.com/",
-      "clinic_url": "https://activecaremedicalcentre.com/",
+      "clinic_url": "https://activecaremedicalcentre.com/acmc/",
       "source_published": "",
-      "last_reviewed": "2026-12-10",
-      "location_quality": "street address verified from clinic official webpage; clinic marker still community-level",
-      "community_distance_km": 44.6,
-      "notes": "Suite 201 is a family medicine and endocrinology office. The site also flags reproductive medicine/women’s health separately and lists a physician expected to start in Suite 104 in January 2027; neither is assumed to be an open general family-practice roster at Suite 201.",
-      "review_basis": "Clinic’s official public provider listing, checked December 10, 2026. No telephone confirmation or guarantee of enrolment.",
+      "last_reviewed": "2026-12-11",
+      "location_quality": "Ontario Health atHome same-civic-address map directions for Bentley Hearing, Unit 102, at 1807 Wonderland Road North; building-level point, not a suite entrance.",
+      "community_distance_km": 50.96,
+      "notes": "The September 1, 2026 building-management announcement and current physician-selection PDF support the intake pathway. Separate planned Suite 104 pathway is not counted as currently operating. No clinic contact or form submission.",
+      "review_basis": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://activecaremedicalcentre.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-10",
+        "reviewed_on": "2026-12-11",
         "method": "public_webpage_review",
         "source_url": "https://activecaremedicalcentre.com/",
-        "finding": "Active Care’s own site lists Dr. Ankit Sachdeva and Dr. Humira Nasir in Suite 201 as accepting patients. Call 519-433-2996 to confirm current family-practice capacity, eligibility and how to apply. The site links a new-patient application; it does not guarantee enrolment.",
+        "finding": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1549,7 +1549,37 @@
       "clinic_address_verified": true,
       "address_verification_source": "https://activecaremedicalcentre.com/201-clinic/",
       "address_verified_on": "2026-11-11",
-      "address_verification_scope": "Physical clinic street address from named organization or official health-system source; not intake verification"
+      "address_verification_scope": "Physical clinic street address from named organization or official health-system source; not intake verification",
+      "latitude": 43.0206,
+      "longitude": -81.3119,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=174946",
+      "coordinate_quality": "Ontario Health atHome same-civic-address map directions for Bentley Hearing, Unit 102, at 1807 Wonderland Road North; building-level point, not a suite entrance.",
+      "coordinate_checked_on": "2026-12-11",
+      "application_url": "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+      "intake_reviewed_on": "2026-12-11",
+      "confidence": "High for advertised named family-practice application pathway; actual availability unconfirmed.",
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-11",
+        "finding": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
+        "sources": [
+          "https://activecaremedicalcentre.com/",
+          "https://activecaremedicalcentre.com/acmc/",
+          "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
+          "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-11",
+        "finding": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
+        "sources": [
+          "https://activecaremedicalcentre.com/",
+          "https://activecaremedicalcentre.com/acmc/",
+          "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
+          "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+          "https://www.southwesthealthline.ca/mapService.aspx?id=174946"
+        ]
+      },
+      "auto_updates_enabled": false
     },
     {
       "id": "c029",
@@ -13569,6 +13599,141 @@
           "https://mapcarta.com/W513341952",
           "https://www.cooksrx.ca/book-an-appointment",
           "https://ca.linkedin.com/company/intrepid-health-group-inc"
+        ]
+      }
+    },
+    {
+      "id": "c262",
+      "name": "Active Care Medical Clinic — Dr. Al-Mohammedi (planned January 2027)",
+      "community": "London",
+      "address": "1807 Wonderland Road North, Suite 104, London, ON N6G 5C2",
+      "clinic_type": "MD",
+      "care_model": "ongoing",
+      "care_model_basis": "The official clinic page explicitly names Dr. Abba Al-Mohammedi in Suite 104 starting January 2027, invites applications now, and links the physician-selection registration PDF. LDAM calls this a registration list and says appointments start January 2027. Clinic uses Abba; LDAM uses Abaa. No present clinical availability or attachment guaranteed; no exact start day or eligibility beyond the published OHIP instruction established.",
+      "care_model_source": "https://activecaremedicalcentre.com/acmc/",
+      "status": "waitlist",
+      "operating_status": "planned",
+      "intake_detail": "Advance registration list for a family physician expected to start in January 2027; not currently seeing patients at this practice. Use the physician-selection registration PDF and call shared reception at 519-433-2996 to confirm availability and secure submission. Application does not guarantee attachment.",
+      "phone": "519-433-2996",
+      "providers": "Dr. Abba Al-Mohammedi (clinic spelling); Dr. Abaa Al-Mohammedi (LDAM spelling)",
+      "evidence_url": "https://activecaremedicalcentre.com/acmc/",
+      "clinic_url": "https://activecaremedicalcentre.com/acmc/",
+      "source_published": "",
+      "last_reviewed": "2026-12-11",
+      "intake_reviewed_on": "2026-12-11",
+      "latitude": 43.0206,
+      "longitude": -81.3119,
+      "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=174946",
+      "coordinate_quality": "Ontario Health atHome same-civic-address map directions for Bentley Hearing, Unit 102, at 1807 Wonderland Road North; building-level point, not a suite entrance.",
+      "coordinate_checked_on": "2026-12-11",
+      "location_quality": "Ontario Health atHome same-civic-address map directions for Bentley Hearing, Unit 102, at 1807 Wonderland Road North; building-level point, not a suite entrance.",
+      "community_distance_km": 50.96,
+      "notes": "September 1, 2026 building-management announcement corroborates the practice expansion. Same clinic organization and registration form as c028, distinct planned clinician/suite; do not count as another active physical site.",
+      "review_basis": "The official clinic page explicitly names Dr. Abba Al-Mohammedi in Suite 104 starting January 2027, invites applications now, and links the physician-selection registration PDF. LDAM calls this a registration list and says appointments start January 2027. Clinic uses Abba; LDAM uses Abaa. No present clinical availability or attachment guaranteed; no exact start day or eligibility beyond the published OHIP instruction established.",
+      "confidence": "High for published advance registration and future suite; actual opening and attachment not confirmed.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://activecaremedicalcentre.com/acmc/",
+      "address_verified_on": "2026-12-11",
+      "address_verification_scope": "Explicit future public office address; building point only.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "application_url": "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+      "intake_verification": {
+        "tier": "clinic_first_party",
+        "scope": "named_clinician",
+        "reviewed_on": "2026-12-11",
+        "method": "public_webpage_review",
+        "source_url": "https://activecaremedicalcentre.com/acmc/",
+        "finding": "The official clinic page explicitly names Dr. Abba Al-Mohammedi in Suite 104 starting January 2027, invites applications now, and links the physician-selection registration PDF. LDAM calls this a registration list and says appointments start January 2027. Clinic uses Abba; LDAM uses Abaa. No present clinical availability or attachment guaranteed; no exact start day or eligibility beyond the published OHIP instruction established.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-11",
+        "finding": "The official clinic page explicitly names Dr. Abba Al-Mohammedi in Suite 104 starting January 2027, invites applications now, and links the physician-selection registration PDF. LDAM calls this a registration list and says appointments start January 2027. Clinic uses Abba; LDAM uses Abaa. No present clinical availability or attachment guaranteed; no exact start day or eligibility beyond the published OHIP instruction established.",
+        "sources": [
+          "https://activecaremedicalcentre.com/acmc/",
+          "https://activecaremedicalcentre.com/",
+          "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
+          "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+          "https://www.ldam.ca/find-a-doctor"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-11",
+        "finding": "The official clinic page explicitly names Dr. Abba Al-Mohammedi in Suite 104 starting January 2027, invites applications now, and links the physician-selection registration PDF. LDAM calls this a registration list and says appointments start January 2027. Clinic uses Abba; LDAM uses Abaa. No present clinical availability or attachment guaranteed; no exact start day or eligibility beyond the published OHIP instruction established.",
+        "sources": [
+          "https://activecaremedicalcentre.com/acmc/",
+          "https://activecaremedicalcentre.com/",
+          "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
+          "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+          "https://www.ldam.ca/find-a-doctor",
+          "https://www.southwesthealthline.ca/mapService.aspx?id=174946"
+        ]
+      }
+    },
+    {
+      "id": "c263",
+      "name": "Clinique Franco-Santé London — Dr. Ziad Malak",
+      "community": "London",
+      "address": "240 Wharncliffe Road North, Suite 201, London, ON N6H 4P2",
+      "clinic_type": "CHC",
+      "care_model": "ongoing",
+      "care_model_basis": "LDAM currently names Dr. Ziad Malak at Suite 201, 240 Wharncliffe Road North, and gives a French-language primary-care registration link and telephone. ONFR September 18, 2026 reports actual clinic opening at this suite and ongoing French-language care operated by CSCHN; the operator's public social feed also advertised registration for London-area French-language care, but the stable clinic-specific first-party intake page was not established. The linked Ocean landing page resolves but form fields were not readable. No guarantee of attachment or specific capacity.",
+      "care_model_source": "https://onfr.tfo.org/london-enfin-une-clinique-ou-tout-se-passe-en-francais/",
+      "status": "reported",
+      "intake_detail": "Reported accepting applications for French-language ongoing primary care for French-speaking patients in the London area. Use the LDAM-linked French registration route or call 519-260-9700 to confirm eligibility, secure application process and capacity. No specific roster capacity or attachment guaranteed.",
+      "phone": "519-260-9700",
+      "providers": "Dr. Ziad Malak (LDAM named physician); CHC team",
+      "evidence_url": "https://www.ldam.ca/find-a-doctor",
+      "clinic_url": "https://www.cschn.ca/",
+      "source_published": "",
+      "last_reviewed": "2026-12-11",
+      "intake_reviewed_on": "2026-12-11",
+      "latitude": 42.991316,
+      "longitude": -81.264656,
+      "coordinate_source": "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13734",
+      "coordinate_quality": "Existing address-matched Ontario Health atHome map point for same building at 240 Wharncliffe Road North, verified in c144/c192; not a surveyed entrance.",
+      "coordinate_checked_on": "2026-12-11",
+      "location_quality": "Existing address-matched Ontario Health atHome map point for same building at 240 Wharncliffe Road North, verified in c144/c192; not a surveyed entrance.",
+      "community_distance_km": 46.28,
+      "notes": "September 18, 2026 ONFR article confirms clinic opened in September. Operator's social feed was visible via a public web result but no stable current clinic-specific intake statement was retrieved. LDAM notice undated. Ocean form fields not read; no data entered.",
+      "review_basis": "LDAM currently names Dr. Ziad Malak at Suite 201, 240 Wharncliffe Road North, and gives a French-language primary-care registration link and telephone. ONFR September 18, 2026 reports actual clinic opening at this suite and ongoing French-language care operated by CSCHN; the operator's public social feed also advertised registration for London-area French-language care, but the stable clinic-specific first-party intake page was not established. The linked Ocean landing page resolves but form fields were not readable. No guarantee of attachment or specific capacity.",
+      "confidence": "High for operating location and French-language care; moderate for current advertised intake (regional medical association report).",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://onfr.tfo.org/london-enfin-une-clinique-ou-tout-se-passe-en-francais/",
+      "address_verified_on": "2026-12-11",
+      "address_verification_scope": "Public clinic suite and building; coordinates are building-level only.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "application_url": "https://ocean.cognisantmd.com/intake/IntakePortal.html?eReqRef=d8013a4e-a54d-4172-9cea-4a7d5888adae&locale=fr",
+      "intake_verification": {
+        "tier": "authoritative_secondary",
+        "scope": "named_clinician",
+        "reviewed_on": "2026-12-11",
+        "method": "public_webpage_review",
+        "source_url": "https://www.ldam.ca/find-a-doctor",
+        "finding": "LDAM currently names Dr. Ziad Malak at Suite 201, 240 Wharncliffe Road North, and gives a French-language primary-care registration link and telephone. ONFR September 18, 2026 reports actual clinic opening at this suite and ongoing French-language care operated by CSCHN; the operator's public social feed also advertised registration for London-area French-language care, but the stable clinic-specific first-party intake page was not established. The linked Ocean landing page resolves but form fields were not readable. No guarantee of attachment or specific capacity.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-11",
+        "finding": "LDAM currently names Dr. Ziad Malak at Suite 201, 240 Wharncliffe Road North, and gives a French-language primary-care registration link and telephone. ONFR September 18, 2026 reports actual clinic opening at this suite and ongoing French-language care operated by CSCHN; the operator's public social feed also advertised registration for London-area French-language care, but the stable clinic-specific first-party intake page was not established. The linked Ocean landing page resolves but form fields were not readable. No guarantee of attachment or specific capacity.",
+        "sources": [
+          "https://www.ldam.ca/find-a-doctor",
+          "https://onfr.tfo.org/london-enfin-une-clinique-ou-tout-se-passe-en-francais/",
+          "https://www.cschn.ca/?trk=public_profile__reactions-text"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-11",
+        "finding": "LDAM currently names Dr. Ziad Malak at Suite 201, 240 Wharncliffe Road North, and gives a French-language primary-care registration link and telephone. ONFR September 18, 2026 reports actual clinic opening at this suite and ongoing French-language care operated by CSCHN; the operator's public social feed also advertised registration for London-area French-language care, but the stable clinic-specific first-party intake page was not established. The linked Ocean landing page resolves but form fields were not readable. No guarantee of attachment or specific capacity.",
+        "sources": [
+          "https://www.ldam.ca/find-a-doctor",
+          "https://onfr.tfo.org/london-enfin-une-clinique-ou-tout-se-passe-en-francais/",
+          "https://www.cschn.ca/?trk=public_profile__reactions-text",
+          "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13734"
         ]
       }
     }

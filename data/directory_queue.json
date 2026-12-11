@@ -1141,11 +1141,21 @@
       "event_sequence": 2,
       "excerpt": "Dr. Ziad Malak",
       "source_scope": "provider directory; status must be rechecked",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
-      "intake_status": "unconfirmed",
-      "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "intake_status": "reported",
+      "radius_checked": true,
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewed_on": "2026-12-11",
+      "review_outcome": "Added c263; reported; no immediate attachment guarantee",
+      "reviewer_note": "LDAM currently names Dr. Ziad Malak at Suite 201, 240 Wharncliffe Road North, and gives a French-language primary-care registration link and telephone. ONFR September 18, 2026 reports actual clinic opening at this suite and ongoing French-language care operated by CSCHN; the operator's public social feed also advertised registration for London-area French-language care, but the stable clinic-specific first-party intake page was not established. The linked Ocean landing page resolves but form fields were not readable. No guarantee of attachment or specific capacity.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor",
+        "https://onfr.tfo.org/london-enfin-une-clinique-ou-tout-se-passe-en-francais/",
+        "https://www.cschn.ca/?trk=public_profile__reactions-text",
+        "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13734"
+      ],
+      "clinic_id": "c263"
     },
     {
       "id": "81336c32a8a3e7c12f",
@@ -1161,11 +1171,23 @@
       "event_sequence": 2,
       "excerpt": "Dr. Abaa Al-Mohammedi.",
       "source_scope": "provider directory; status must be rechecked",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
-      "intake_status": "unconfirmed",
-      "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "intake_status": "waitlist",
+      "radius_checked": true,
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewed_on": "2026-12-11",
+      "review_outcome": "Added c262; waitlist; no immediate attachment guarantee",
+      "reviewer_note": "The official clinic page explicitly names Dr. Abba Al-Mohammedi in Suite 104 starting January 2027, invites applications now, and links the physician-selection registration PDF. LDAM calls this a registration list and says appointments start January 2027. Clinic uses Abba; LDAM uses Abaa. No present clinical availability or attachment guaranteed; no exact start day or eligibility beyond the published OHIP instruction established.",
+      "review_sources": [
+        "https://activecaremedicalcentre.com/acmc/",
+        "https://activecaremedicalcentre.com/",
+        "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
+        "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+        "https://www.ldam.ca/find-a-doctor",
+        "https://www.southwesthealthline.ca/mapService.aspx?id=174946"
+      ],
+      "clinic_id": "c262"
     },
     {
       "id": "491dc3069fd21076f4",
