@@ -104,8 +104,10 @@ def parse_candidates(html, source):
             row=candidate(name,detail,link,source,'directory entry; verify original clinic intake')
             if row:out.append(row)
     elif mode=='people':
-        # London association usually places named practices in an ordered list.
-        for li in soup.select('ol li'):
+        # Public provider directories can switch between ordered and unordered
+        # lists. Capture complete entries before heading-only fallbacks.
+        for li in soup.select('ol li, ul li'):
+            if li.find(['ol','ul']):continue  # nested lists are handled at leaf level
             value=canonical(li.get_text(' ',strip=True))
             if not CARE.search(value):continue
             heading=li.find(['h3','h4','strong','b'])

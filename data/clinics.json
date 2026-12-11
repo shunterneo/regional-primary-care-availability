@@ -11149,11 +11149,11 @@
       "care_model_source": "https://www.boardwalkfamilycare.ca/",
       "notes": "Distinct Suite 205 in same Boardwalk building as other practices; don't merge with other suites.",
       "source_published": "",
-      "review_basis": "Official practice new-patient and relocation pages inspected online 2026-11-15.",
+      "review_basis": "Original public sources read December 11, 2026; Clinic new-patient page confirms temporary registration pause while managing current panels and waitlists. No telephone confirmation or form submission.",
       "location_quality": "Published clinic address matched to the same civic-address point already documented for c104; 65.12 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "confidence": "High first-party non-acceptance.",
-      "last_reviewed": "2026-11-15",
-      "intake_reviewed_on": "2026-11-15",
+      "last_reviewed": "2026-12-11",
+      "intake_reviewed_on": "2026-12-11",
       "clinic_address_verified": true,
       "address_verification_source": "https://www.boardwalkfamilycare.ca/",
       "address_verified_on": "2026-11-15",
@@ -11161,10 +11161,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-15",
+        "reviewed_on": "2026-12-11",
         "method": "public_webpage_review",
         "source_url": "https://www.boardwalkfamilycare.ca/about/new",
-        "finding": "Official new-patient page says registration is temporarily paused while physicians address existing panels and waitlists. No new applications should be advertised.",
+        "finding": "Clinic new-patient page confirms temporary registration pause while managing current panels and waitlists.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11192,11 +11192,11 @@
       "care_model_source": "https://www.skfm.ca/",
       "notes": "Separate Suite 408; not a duplicate of Boardwalk Family Care Suite 205.",
       "source_published": "",
-      "review_basis": "Official clinic capacity page inspected online 2026-11-15.",
+      "review_basis": "Original public sources read December 11, 2026; Clinic capacity page explicitly states no new patients; previous waitlist applicants will be contacted and new waitlist may reopen later. No telephone confirmation or form submission.",
       "location_quality": "Published clinic address matched to the same civic-address point already documented for c104; 65.12 km straight-line from the configured origin. Unit-specific entrance not verified.",
       "confidence": "High first-party non-acceptance.",
-      "last_reviewed": "2026-11-15",
-      "intake_reviewed_on": "2026-11-15",
+      "last_reviewed": "2026-12-11",
+      "intake_reviewed_on": "2026-12-11",
       "clinic_address_verified": true,
       "address_verification_source": "https://www.skfm.ca/",
       "address_verified_on": "2026-11-15",
@@ -11204,10 +11204,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-15",
+        "reviewed_on": "2026-12-11",
         "method": "public_webpage_review",
         "source_url": "https://www.skfm.ca/waitlist-capacity",
-        "finding": "Official capacity page states not accepting new patients or new waitlist requests. Previously submitted waitlist requests remain on file; this is not an active new application pathway.",
+        "finding": "Clinic capacity page explicitly states no new patients; previous waitlist applicants will be contacted and new waitlist may reopen later.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11733,7 +11733,7 @@
       "evidence_url": "https://mackenzieclinic.com/family-medicine",
       "clinic_url": "https://mackenzieclinic.com/family-medicine",
       "source_published": "",
-      "last_reviewed": "2026-11-18",
+      "last_reviewed": "2026-12-11",
       "location_quality": "Street and suite verified on clinic website; address-matched building coordinate, not an entrance or unit.",
       "community_distance_km": 44.5,
       "latitude": 42.9934533,
@@ -11741,15 +11741,15 @@
       "coordinate_source": "https://www.openstreetmap.org/way/140785762",
       "coordinate_checked_on": "2026-11-18",
       "notes": "Distinct office from Forest City FHO (Lower Level 99) in the same building. Family Medicine services are provided only at the London location. Notice undated.",
-      "review_basis": "First-party page inspected November 18, 2026. Ongoing family practice in London, unit 205; distinct from Forest City FHO in Lower Level 99 at the same civic address. Notice undated; no phone confirmation.",
-      "intake_reviewed_on": "2026-11-18",
+      "review_basis": "Original public sources read December 11, 2026; London family medicine page explicitly states intake closed and advises checking again later. No telephone confirmation or form submission.",
+      "intake_reviewed_on": "2026-12-11",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-11",
         "source_url": "https://mackenzieclinic.com/family-medicine",
         "method": "public_webpage_review",
-        "finding": "The clinic's family medicine page states that new-patient intake is currently closed. It advises checking the page later for changes; this is not a closure of the clinic.",
+        "finding": "London family medicine page explicitly states intake closed and advises checking again later.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12235,9 +12235,9 @@
       "clinic_url": "https://bentonmedicalclinic.com/",
       "evidence_url": "https://bentonmedicalclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-19",
-      "intake_reviewed_on": "2026-11-19",
-      "review_basis": "Current public clinic webpages and CPSO practice location; online verification only, not a call or test submission.",
+      "last_reviewed": "2026-12-11",
+      "intake_reviewed_on": "2026-12-11",
+      "review_basis": "Original public sources read December 11, 2026; Clinic homepage explicitly advertises family-practice intake; new patients are directed to call 226-240-3014 on booking page, which restricts online booking to registered patients. No guarantee of attachment. No telephone confirmation or form submission.",
       "care_model_basis": "First-party clinic page distinguishes ongoing family practice from walk-in visits.",
       "care_model_source": "https://bentonmedicalclinic.com/",
       "clinic_address_verified": true,
@@ -12254,10 +12254,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-19",
+        "reviewed_on": "2026-12-11",
         "method": "public_webpage_review",
         "source_url": "https://bentonmedicalclinic.com/",
-        "finding": "The clinic advertises new patients for its family practice separately from walk-in care. Ask the front desk or call 226-240-3014 for family-practice registration. The online appointment portal is for existing patients, not enrolment. Provider capacity and placement are not guaranteed.",
+        "finding": "Clinic homepage explicitly advertises family-practice intake; new patients are directed to call 226-240-3014 on booking page, which restricts online booking to registered patients. No guarantee of attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12270,8 +12270,8 @@
         ]
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-19",
-        "finding": "The clinic advertises new patients for its family practice separately from walk-in care. Ask the front desk or call 226-240-3014 for family-practice registration. The online appointment portal is for existing patients, not enrolment. Provider capacity and placement are not guaranteed.",
+        "reviewed_on": "2026-12-11",
+        "finding": "Clinic homepage explicitly advertises family-practice intake; new patients are directed to call 226-240-3014 on booking page, which restricts online booking to registered patients. No guarantee of attachment.",
         "sources": [
           "https://bentonmedicalclinic.com/",
           "https://bentonmedicalclinic.com/book-online/"
@@ -13288,7 +13288,7 @@
       "phone": "519-340-2164",
       "providers": "Dr. Sonika Kainth named on current homepage; earlier sources name Dr. Nnamdi Orazulike (current role unconfirmed)",
       "source_published": "",
-      "last_reviewed": "2026-12-05",
+      "last_reviewed": "2026-12-11",
       "clinic_address_verified": true,
       "address_verification_source": "https://quickcarewalkinclinic.com/contact-us/",
       "address_verified_on": "2026-11-30",
@@ -13299,20 +13299,20 @@
       "care_model_basis": "Clinic homepage identifies family practice and follow-up; walk-in provision conflicts across sources and is not treated as confirmed.",
       "care_model_source": "https://quickcarewalkinclinic.com/",
       "status": "unknown",
-      "intake_detail": "New family-practice enrolment is unconfirmed. Clinic homepage and contact page advertise Monday and Thursday opening, but Thursday closing times differ (4 p.m. versus noon). Hours are dynamic; call 519-340-2164 before visiting. Follow-up and walk-in bookings do not establish ongoing family-practice enrolment.",
+      "intake_detail": "Homepage displays Monday 9–4 only; contact page displays Monday and Thursday 9–4. Hours conflict. Call 519-340-2164 before travelling; follow-up or walk-in booking is not ongoing enrolment.",
       "evidence_url": "https://quickcarewalkinclinic.com/",
       "notes": "The December 2 discrepancy (contact page showed every day closed) was not present in the December 4 public pages. Both advertise Monday and Thursday 9 a.m.–4 p.m. at the time of review; hours may change. No telephone confirmation or clinic closure inference.",
-      "review_basis": "Public homepage and contact page reviewed December 5, 2026; conflicting Thursday hours, no confirmed roster intake.",
+      "review_basis": "Original public sources read December 11, 2026; Homepage displays Monday 9–4 only; contact page displays Monday and Thursday 9–4. Hours conflict. Call 519-340-2164 before travelling; follow-up or walk-in booking is not ongoing enrolment. No telephone confirmation or form submission.",
       "confidence": "High for documented clinic address; low for current clinician capacity, walk-in operation and hours.",
       "uncertainty_reason": "no_current_statement",
       "uncertainty_label": "Current intake and operation require confirmation",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
-        "reviewed_on": "2026-12-05",
+        "reviewed_on": "2026-12-11",
         "method": "public_webpage_review",
         "source_url": "https://quickcarewalkinclinic.com/",
-        "finding": "Direct homepage and contact page both show Monday and Thursday operation, but Thursday hours differ (homepage 9–4; contact page 9–12). Corrected guidance to phone first; no roster acceptance inferred from follow-up or walk-in booking.",
+        "finding": "Homepage displays Monday 9–4 only; contact page displays Monday and Thursday 9–4. Hours conflict. Call 519-340-2164 before travelling; follow-up or walk-in booking is not ongoing enrolment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13327,14 +13327,14 @@
         ]
       },
       "online_review": {
-        "reviewed_on": "2026-12-05",
-        "finding": "Direct homepage and contact page both show Monday and Thursday operation, but Thursday hours differ (homepage 9–4; contact page 9–12). Corrected guidance to phone first; no roster acceptance inferred from follow-up or walk-in booking.",
+        "reviewed_on": "2026-12-11",
+        "finding": "Homepage displays Monday 9–4 only; contact page displays Monday and Thursday 9–4. Hours conflict. Call 519-340-2164 before travelling; follow-up or walk-in booking is not ongoing enrolment.",
         "sources": [
           "https://quickcarewalkinclinic.com/",
           "https://quickcarewalkinclinic.com/contact-us/"
         ]
       },
-      "intake_reviewed_on": "2026-12-05"
+      "intake_reviewed_on": "2026-12-11"
     },
     {
       "id": "c258",

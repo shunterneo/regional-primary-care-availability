@@ -62,3 +62,13 @@ result_h=d.process([new_huron],{'huron_perth_oht':new_html},state_h,queue_h,[],'
 assert result_h['success']==1 and result_h['version_baselines']==1 and result_h['new_directory_leads']==0 and result_h['listing_removals_to_review']==0,result_h
 assert queue_h['items']==[] and state_h['sources']['huron_perth_oht']['last_success']=='2026-12-07'
 print('PASS: same-organization replacement endpoint migrates discovery baseline without false intake or removal notices')
+
+# An ordered-to-unordered markup switch must not strip contact details.
+people={'id':'london_association','name':'LDAM','url':'https://www.ldam.ca/find-a-doctor','mode':'people'}
+ordered='<ol><li><strong>Dr. Amara Test</strong>. 100 Main Street. Call 519-555-0100 to register.</li></ol>'
+unordered=ordered.replace('<ol>','<ul>').replace('</ol>','</ul>')
+assert d.parse_candidates(ordered,people)==d.parse_candidates(unordered,people)
+assert '519-555-0100' in d.parse_candidates(unordered,people)[0]['excerpt']
+changed=unordered.replace('519-555-0100','519-555-0101')
+assert d.fingerprint(d.parse_candidates(changed,people))!=d.fingerprint(d.parse_candidates(unordered,people))
+print('PASS: provider list markup switch preserves contact details and material changes')
