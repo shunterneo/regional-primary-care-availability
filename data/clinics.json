@@ -4111,14 +4111,14 @@
       "evidence_url": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
       "clinic_url": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-12",
       "location_quality": "Healthline address-linked directions marker for the exact 230 First Avenue Suite 109, corroborated by TVFHT clinic location page; approximate public address/building point, not surveyed entrance or suite. 38.76 km straight-line.",
       "community_distance_km": 38.76,
       "notes": "",
       "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
-      "care_model": "unverified",
-      "care_model_basis": "Unattached-care appointments are explicitly available; permanent attachment versus transitional/episodic care is not established by this page.",
-      "care_model_source": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
+      "care_model": "ongoing",
+      "care_model_basis": "TVFHT’s 2026 annual report identifies the Elgin Community Health Hub as a clinic providing ongoing patient attachment with nurse practitioners as most responsible providers. Its location page separately offers appointments to people without a provider. Neither verifies current placement or confirms a walk-in service.",
+      "care_model_source": "https://thamesvalleyfht.ca/annual-report-2026/advancing-care/",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
@@ -4137,11 +4137,12 @@
       "address_verification_scope": "Public office address independently cross-checked; intake not inferred",
       "phone_note": "Elgin Community Health Hub FHT inquiries.",
       "online_review": {
-        "reviewed_on": "2026-11-12",
-        "finding": "FHT annual report and Elgin IPCT material describe services and attachment work, but do not establish a current clinic-specific application opening. Episodic access must be distinguished from attachment.",
+        "reviewed_on": "2026-12-12",
+        "finding": "First-party annual report confirms ongoing nurse-practitioner care at this specific office. The clinic’s location page and regional intake page describe separate pathways, but do not establish a current site-specific opening.",
         "sources": [
-          "https://thamesvalleyfht.ca/annual-report-2025/our-partners-2025/elgin-community-health-hub/",
-          "https://thamesvalleyfht.ca/elgin-ipct/"
+          "https://thamesvalleyfht.ca/annual-report-2026/advancing-care/",
+          "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
+          "https://thamesvalleyfht.ca/become-a-patient/"
         ]
       },
       "uncertainty_reason": "no_current_statement",
