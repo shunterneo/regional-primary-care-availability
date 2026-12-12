@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-11",
+  "data_as_of": "2026-12-12",
   "clinics": [
     {
       "id": "c001",
@@ -991,27 +991,27 @@
       "address": "603 Colborne Street East, Unit 8, Brantford, ON N3S 7S8",
       "clinic_type": "MD",
       "status": "accepting",
-      "intake_detail": "Valleyview’s Colborne location explicitly offers a family practice registration request, separate from same-day walk-in care. Dr. Kolawole Gbolagade is named at this site; enrolment requires clinic review.",
+      "intake_detail": "The location's public website lists Dr. Kolawole Gbolagade and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-929-9819. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed.",
       "phone": "519-929-9819",
-      "providers": "Dr Kolawole Gbolagade",
+      "providers": "Dr. Kolawole Gbolagade; Dr. Oluwaseun Omotosho (listed at both Brantford locations; individual intake unconfirmed)",
       "evidence_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "clinic_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "source_published": "",
-      "last_reviewed": "2026-12-07",
-      "location_quality": "Public office address matched to Ontario 211 map point; 49.56 km straight-line; not entrance-level.",
-      "community_distance_km": 48.1,
-      "notes": "Clinic location index and contact page identify Unit 8 at 603 Colborne St E. Ontario 211 lists this office inside Maple Care Pharmacy and links to 43.138874,-80.241373; current clinic phone 519-929-9819 differs from 211's 519-929-8919. Use first-party phone. Clinic registration remains a request only, distinct from walk-in visits.",
-      "review_basis": "Independent public-source review December 7, 2026; Colborne location page identifies 603 Colborne St E Unit 8, offers a registration request for family physician care separately from walk-in and existing-patient bookings, and names Dr. Kolawole Gbolagade. Registration does not guarantee acceptance. No telephone confirmation or form submission.",
+      "last_reviewed": "2026-12-12",
+      "location_quality": "Previously verified address-matched map point; 49.56 km straight-line from configured origin, not suite entrance.",
+      "community_distance_km": 49.56,
+      "notes": "Clinic location index and contact page identify Unit 8 at 603 Colborne St E. Ontario 211 lists this office inside Maple Care Pharmacy and links to 43.138874,-80.241373; current clinic phone 519-929-9819 differs from 211's 519-929-8919. Use first-party phone. Clinic registration remains a request only, distinct from walk-in visits. December 12: both location pages and physician profile list Dr. Omotosho; no separate physician-specific application or capacity claim. ",
+      "review_basis": "The location's public website lists Dr. Kolawole Gbolagade and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-929-9819. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
       "care_model": "both",
       "care_model_basis": "Official clinic site describes both ongoing family medicine and walk-in visits; intake pertains to family practice only.",
       "care_model_source": "https://valleyviewbrantford.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-07",
+        "reviewed_on": "2026-12-12",
         "method": "public_webpage_review",
         "source_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
-        "finding": "Colborne location page identifies 603 Colborne St E Unit 8, offers a registration request for family physician care separately from walk-in and existing-patient bookings, and names Dr. Kolawole Gbolagade. Registration does not guarantee acceptance.",
+        "finding": "The location's public website lists Dr. Kolawole Gbolagade and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-929-9819. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1030,25 +1030,30 @@
         ]
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-18",
-        "finding": "Official location page offers new family-practice registration requests and names Dr. Kolawole Gbolagade. Ocean appointment booking is described for registered patients. A registration request does not guarantee enrolment.",
+        "reviewed_on": "2026-12-12",
+        "finding": "The location's public website lists Dr. Kolawole Gbolagade and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-929-9819. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
         "sources": [
-          "https://valleyviewmedical.ca/locations/brantford-colborne"
+          "https://valleyviewmedical.ca/locations/brantford-colborne",
+          "https://valleyviewmedical.ca/new-patient-form?clinic=brantford-colborne",
+          "https://valleyviewmedical.ca/staff/oluwaseun-omotosho"
         ]
       },
-      "intake_reviewed_on": "2026-12-04",
+      "intake_reviewed_on": "2026-12-12",
       "latitude": 43.138874,
       "longitude": -80.241373,
       "coordinate_source": "https://211ontario.ca/service/97799475/",
       "coordinate_quality": "Address-matched Ontario 211 public clinic map point; not a surveyed suite or entrance.",
       "coordinate_reviewed_on": "2026-12-04",
       "online_review": {
-        "reviewed_on": "2026-12-07",
-        "finding": "Colborne location page identifies 603 Colborne St E Unit 8, offers a registration request for family physician care separately from walk-in and existing-patient bookings, and names Dr. Kolawole Gbolagade. Registration does not guarantee acceptance.",
+        "reviewed_on": "2026-12-12",
+        "finding": "The location's public website lists Dr. Kolawole Gbolagade and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-929-9819. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
         "sources": [
-          "https://valleyviewmedical.ca/locations/brantford-colborne"
+          "https://valleyviewmedical.ca/locations/brantford-colborne",
+          "https://valleyviewmedical.ca/new-patient-form?clinic=brantford-colborne",
+          "https://valleyviewmedical.ca/staff/oluwaseun-omotosho"
         ]
-      }
+      },
+      "application_url": "https://valleyviewmedical.ca/new-patient-form?clinic=brantford-colborne"
     },
     {
       "id": "c020",
@@ -1057,27 +1062,27 @@
       "address": "175 Lynden Road, Unit A5-A",
       "clinic_type": "MD",
       "status": "accepting",
-      "intake_detail": "Valleyview’s Lynden Road location explicitly offers a family practice registration request, separate from walk-in care. Dr. Tunde Samuel Omisore is listed at the site; enrolment requires clinic review.",
+      "intake_detail": "The location's public website lists Dr. Tunde Samuel Omisore and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-398-7477. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. A separately branded site claims the same unit with a different number; confirm operator and registration route by phone before sharing information.",
       "phone": "519-398-7477",
-      "providers": "Dr Tunde Samuel Omisore",
+      "providers": "Dr. Tunde Samuel Omisore; Dr. Oluwaseun Omotosho (listed at both Brantford locations; individual intake unconfirmed)",
       "evidence_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
       "clinic_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
-      "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
-      "community_distance_km": 48.1,
-      "notes": "Source identity discrepancy (reviewed 2026-11-19): lyndenmedical.ca independently advertises a clinic at the exact same Unit A5-A but uses phone 905-595-6967 and names no doctors. The clinic and Brant Community Healthcare System list Dr. Tunde Omisore and phone 519-398-7477. Ontario 211 identifies the same unit and doctor but lists a conflicting number, 905-398-7477. Use the clinic's published number. Relationship between names is unverified. Do not create a duplicate office or assume the alternate site is a separate practice. Confirm the operator by phone before visiting.",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Lynden Road location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Omisore is listed at the location, not independently confirmed as accepting. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "last_reviewed": "2026-12-12",
+      "location_quality": "Previously verified address-matched map point; 52.55 km straight-line from configured origin, not suite entrance.",
+      "community_distance_km": 52.55,
+      "notes": "Source identity discrepancy (reviewed 2026-11-19): lyndenmedical.ca independently advertises a clinic at the exact same Unit A5-A but uses phone 905-595-6967 and names no doctors. The clinic and Brant Community Healthcare System list Dr. Tunde Omisore and phone 519-398-7477. Ontario 211 identifies the same unit and doctor but lists a conflicting number, 905-398-7477. Use the clinic's published number. Relationship between names is unverified. Do not create a duplicate office or assume the alternate site is a separate practice. Confirm the operator by phone before visiting. December 12: both location pages and physician profile list Dr. Omotosho; no separate physician-specific application or capacity claim. Both competing same-unit sites remain accessible; hospital still lists Valleyview. Identity discrepancy unresolved; no duplicate added.",
+      "review_basis": "The location's public website lists Dr. Tunde Samuel Omisore and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-398-7477. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. A separately branded site claims the same unit with a different number; confirm operator and registration route by phone before sharing information. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
       "care_model": "both",
       "care_model_basis": "Official clinic site describes both ongoing family medicine and walk-in visits; intake pertains to family practice only.",
       "care_model_source": "https://valleyviewbrantford.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-12",
         "method": "public_webpage_review",
         "source_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
-        "finding": "Lynden Road location page distinguishes family-practice registration requests from walk-in visits and registered-patient booking; linked Valleyview form explicitly describes joining a family practice, with clinic review required. Dr. Omisore is listed at the location, not independently confirmed as accepting.",
+        "finding": "The location's public website lists Dr. Tunde Samuel Omisore and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-398-7477. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. A separately branded site claims the same unit with a different number; confirm operator and registration route by phone before sharing information. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1101,14 +1106,16 @@
         ]
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-18",
-        "finding": "Official location page offers new family-practice registration requests and names Dr. Tunde Samuel Omisore. Ocean appointment booking is described for registered patients. A registration request does not guarantee enrolment.",
+        "reviewed_on": "2026-12-12",
+        "finding": "The location's public website lists Dr. Tunde Samuel Omisore and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-398-7477. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. A separately branded site claims the same unit with a different number; confirm operator and registration route by phone before sharing information. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
         "sources": [
-          "https://valleyviewmedical.ca/locations/brantford-lynden-road"
+          "https://valleyviewmedical.ca/locations/brantford-lynden-road",
+          "https://valleyviewmedical.ca/new-patient-form?clinic=brantford-lynden-road",
+          "https://valleyviewmedical.ca/staff/oluwaseun-omotosho"
         ]
       },
       "operator_identity_review": {
-        "reviewed_on": "2026-11-19",
+        "reviewed_on": "2026-12-12",
         "status": "unresolved_conflicting_public_claims_same_unit",
         "sources": [
           "https://lyndenmedical.ca/",
@@ -1117,7 +1124,17 @@
           "https://211ontario.ca/service/97799476/agency/valleyview-medical-centre-brantford-walk-in-and-family-medicine-clinic/"
         ]
       },
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-12",
+      "application_url": "https://valleyviewmedical.ca/new-patient-form?clinic=brantford-lynden-road",
+      "online_review": {
+        "reviewed_on": "2026-12-12",
+        "finding": "The location's public website lists Dr. Tunde Samuel Omisore and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-398-7477. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. A separately branded site claims the same unit with a different number; confirm operator and registration route by phone before sharing information. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
+        "sources": [
+          "https://valleyviewmedical.ca/locations/brantford-lynden-road",
+          "https://valleyviewmedical.ca/new-patient-form?clinic=brantford-lynden-road",
+          "https://valleyviewmedical.ca/staff/oluwaseun-omotosho"
+        ]
+      }
     },
     {
       "id": "c021",
@@ -9610,17 +9627,17 @@
       "community": "St. Thomas",
       "address": "114 Confederation Drive, Unit 2",
       "phone": "519-633-0038",
-      "providers": "Dr. Collins Egbujuo",
+      "providers": "Dr. Collins Egbujuo; Dr. Daniel Madukwe (recruitment confirmed by City; start and office reported December 8); Dr. Bijoux Mimpongo (September 1 start reported by local news; no individual intake verified)",
       "clinic_type": "MD",
-      "status": "unknown",
+      "status": "reported",
       "care_model": "ongoing",
-      "intake_detail": "CPSO identifies the family practice and phone 519-633-0038, correcting the different university number. Its separate PrimePoint pain-clinic location does not establish family-practice intake. Recruitment advertising is not a patient-opening announcement.",
+      "intake_detail": "December 8 local reporting quotes a St. Thomas councillor describing office sign-up or Health Care Connect for Dr. Daniel Madukwe, who reportedly began November 16, 2026. City council highlights independently confirm recruitment, not current roster capacity. Call 519-633-0038 to ask about ongoing family-practice applications, or register with Health Care Connect; clinic-specific eligibility, capacity, direct application link and present acceptance are unconfirmed. Do not infer intake for Dr. Egbujuo or Dr. Mimpongo.",
       "clinic_url": "",
-      "evidence_url": "https://register.cpso.on.ca/physician-info/?cpsonum=116164",
-      "source_published": "",
-      "last_reviewed": "2026-11-12",
-      "notes": "",
-      "review_basis": "Public-source office and intake review; no telephone confirmation.",
+      "evidence_url": "https://stthomas.locvox.ca/2026/12/08/new-family-doctor-daniel-madukwe-joins-a-st-thomas-practice-on-confederation-drive/",
+      "source_published": "2026-12-08",
+      "last_reviewed": "2026-12-12",
+      "notes": "City December 8 recruitment confirmation: https://www.stthomas.ca/news-and-media-releases/posts/keeping-track-council-highlights-issue-57/ ; local December 8 report and September 21 report corroborate the same practice; independent CPSO profiles for the two recruited physicians were not retrieved. Existing Dr. Egbujuo register remains the office identity source. No telephone contact or submission.",
+      "review_basis": "December 8 local reporting quotes a St. Thomas councillor describing office sign-up or Health Care Connect for Dr. Daniel Madukwe, who reportedly began November 16, 2026. City council highlights independently confirm recruitment, not current roster capacity. Call 519-633-0038 to ask about ongoing family-practice applications, or register with Health Care Connect; clinic-specific eligibility, capacity, direct application link and present acceptance are unconfirmed. Do not infer intake for Dr. Egbujuo or Dr. Mimpongo.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://register.cpso.on.ca/physician-info/?cpsonum=116164",
       "clinic_address_verified": true,
@@ -9628,29 +9645,45 @@
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Public office address, not current intake or suite entrance confirmation.",
       "auto_updates_enabled": false,
-      "location_quality": "Approximate community point; not an address-matched clinic coordinate.",
+      "location_quality": "Address-matched public same-building pharmacy directions point, not suite entrance; 37.09 km straight-line from configured origin.",
       "intake_verification": {
-        "tier": "conflicting_or_unconfirmed",
-        "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "tier": "third_party",
+        "scope": "named_clinician",
+        "reviewed_on": "2026-12-12",
         "method": "public_webpage_review",
-        "source_url": "https://register.cpso.on.ca/physician-info/?cpsonum=116164",
-        "finding": "CPSO identifies the family practice and phone 519-633-0038, correcting the different university number. Its separate PrimePoint pain-clinic location does not establish family-practice intake. Recruitment advertising is not a patient-opening announcement.",
+        "source_url": "https://stthomas.locvox.ca/2026/12/08/new-family-doctor-daniel-madukwe-joins-a-st-thomas-practice-on-confederation-drive/",
+        "finding": "December 8 local reporting quotes a St. Thomas councillor describing office sign-up or Health Care Connect for Dr. Daniel Madukwe, who reportedly began November 16, 2026. City council highlights independently confirm recruitment, not current roster capacity. Call 519-633-0038 to ask about ongoing family-practice applications, or register with Health Care Connect; clinic-specific eligibility, capacity, direct application link and present acceptance are unconfirmed. Do not infer intake for Dr. Egbujuo or Dr. Mimpongo.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "community_distance_km": 39,
+      "community_distance_km": 37.09,
       "online_review": {
-        "reviewed_on": "2026-11-12",
-        "finding": "CPSO identifies the family practice and phone 519-633-0038, correcting the different university number. Its separate PrimePoint pain-clinic location does not establish family-practice intake. Recruitment advertising is not a patient-opening announcement.",
+        "reviewed_on": "2026-12-12",
+        "finding": "December 8 local reporting quotes a St. Thomas councillor describing office sign-up or Health Care Connect for Dr. Daniel Madukwe, who reportedly began November 16, 2026. City council highlights independently confirm recruitment, not current roster capacity. Call 519-633-0038 to ask about ongoing family-practice applications, or register with Health Care Connect; clinic-specific eligibility, capacity, direct application link and present acceptance are unconfirmed. Do not infer intake for Dr. Egbujuo or Dr. Mimpongo.",
         "sources": [
-          "https://register.cpso.on.ca/physician-info/?cpsonum=116164",
-          "https://fm.schulich.uwo.ca/webapi/practiceprofile/getpracticeprofilelocationdetails/39/pg"
+          "https://www.stthomas.ca/news-and-media-releases/posts/keeping-track-council-highlights-issue-57/",
+          "https://stthomas.locvox.ca/2026/12/08/new-family-doctor-daniel-madukwe-joins-a-st-thomas-practice-on-confederation-drive/",
+          "https://stthomas.locvox.ca/2026/09/21/st-thomas-set-to-approve-132000-for-four-new-doctors/",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=116164"
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established",
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=116164"
+      "uncertainty_label": "Reported named-physician registration; direct current clinic confirmation outstanding",
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=116164",
+      "intake_reviewed_on": "2026-12-12",
+      "latitude": 42.793841,
+      "longitude": -81.166977,
+      "coordinate_source": "https://canadapharmacymap.com/pharmacy/st-thomas-on/medione-st-thomas-pharmacy/",
+      "coordinate_quality": "Public same-building pharmacy directions point (114 Confederation Drive), corroborated by Ontario Health atHome Healthline civic address; not a surveyed clinic suite entrance.",
+      "coordinate_reviewed_on": "2026-12-12",
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-12",
+        "finding": "New family physician recruitment at an existing family practice; named clinician sign-up reported by councillor, not direct evidence of current roster capacity.",
+        "sources": [
+          "https://www.stthomas.ca/news-and-media-releases/posts/keeping-track-council-highlights-issue-57/",
+          "https://stthomas.locvox.ca/2026/12/08/new-family-doctor-daniel-madukwe-joins-a-st-thomas-practice-on-confederation-drive/"
+        ]
+      }
     },
     {
       "id": "c189",
