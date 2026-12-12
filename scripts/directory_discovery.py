@@ -49,6 +49,12 @@ def fingerprint(items):
     return hashlib.sha256('\n'.join(sorted(x['key']+'|'+x['content_hash'] for x in items)).encode()).hexdigest()
 
 
+def generic_ldam_advice(source, text):
+    """Exclude only the identified general advice entries, not provider rows."""
+    return source.get('id') == 'london_association' and bool(re.match(
+        r'^(?:If you have a family member with a family physician|Register with Health Care Connect\b|If there are no family physicians listed at this time|If you continue to have difficulty finding a family doctor after an extended period of time)', canonical(text), re.I))
+
+
 def candidate(title, detail, link, source, scope):
     # Cloudflare's email-protection fragment changes between responses even
     # when visible directory information does not. It is not a clinic page.
@@ -63,6 +69,7 @@ def candidate(title, detail, link, source, scope):
             link=source['url']
     full_title=canonical(title)
     full_detail=canonical(detail)
+    if generic_ldam_advice(source, full_detail):return None
     title=full_title[:180]
     detail=full_detail[:440]
     if len(title)<5 or NOISE.fullmatch(title):return None
@@ -396,6 +403,8 @@ def process(sources,html_map,state,queue,clinics,day,fetch_errors=None):
         for key,row in old.items():
             # News windows rotate; article expiry is not a listing removal.
             if source['mode']=='news' or key in current:continue
+            # Previously extracted advice is not a removed provider.
+            if generic_ldam_advice(source, row.get('excerpt') or row.get('title','')):continue
             ident=hashlib.sha256((sid+'|removed|'+str(event_sequence)+'|'+key).encode()).hexdigest()[:18]
             if ident in existing_ids:continue
             queue['items'].append({'id':ident,'detected_at':day,'title':row['title'],

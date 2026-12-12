@@ -1560,7 +1560,7 @@
       "radius_checked": false,
       "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
       "last_reviewed": "2026-12-11",
-      "reviewer_note": "Oxford OHT current page independently reopened; Hofer, Thamesford, NPLC and Al-Noman pathways still listed. Full page change not isolated; retain pending."
+      "reviewer_note": "2026-12-12: Oxford OHT page re-opened; Al-Noman and existing NPLC pathway still present; full changed content not isolated. Pending."
     },
     {
       "id": "6f6be10eabb101ff5d",
@@ -1576,11 +1576,17 @@
       "event_sequence": 3,
       "excerpt": "If you have a family member with a family physician, ask that family physician if she or he can take you on as a patient.",
       "source_scope": "provider directory; status must be rechecked",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "generic_navigation_not_clinic",
+      "reviewer_note": "LDAM original directory independently re-read; this is general navigation advice, not a provider or clinic. No intake inference.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ]
     },
     {
       "id": "7469bdc582094b0d78",
@@ -1596,11 +1602,17 @@
       "event_sequence": 3,
       "excerpt": "Register with Health Care Connect . Those currently without a family doctor or nurse practitioner can register with this program at 1-800-445-1822 or via their website .",
       "source_scope": "provider directory; status must be rechecked",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "generic_navigation_not_clinic",
+      "reviewer_note": "LDAM original directory independently re-read; this is general navigation advice, not a provider or clinic. No intake inference.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ]
     },
     {
       "id": "b871b65d23f2534c3c",
@@ -1616,11 +1628,17 @@
       "event_sequence": 3,
       "excerpt": "If there are no family physicians listed at this time, you may call Health Care Connect 1-800-445-1822 for their assistance in helping you find a family physician.",
       "source_scope": "provider directory; status must be rechecked",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "generic_navigation_not_clinic",
+      "reviewer_note": "LDAM original directory independently re-read; this is general navigation advice, not a provider or clinic. No intake inference.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ]
     },
     {
       "id": "25351a2220840eaaea",
@@ -1636,11 +1654,17 @@
       "event_sequence": 3,
       "excerpt": "If you continue to have difficulty finding a family doctor after an extended period of time, visit http://bit.ly/ONriding to find your riding and contact your Member of Provincial Parliament.",
       "source_scope": "provider directory; status must be rechecked",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "generic_navigation_not_clinic",
+      "reviewer_note": "LDAM original directory independently re-read; this is general navigation advice, not a provider or clinic. No intake inference.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ]
     },
     {
       "id": "740156cdf1db310459",
@@ -1654,7 +1678,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Ziad Malak",
       "current_excerpt": "Dr. Ziad Malak . Clinique Franco-Santé London , . Suite 201, 240 Wharncliffe Rd, N. 519-260-9700 . To register REGISTRATION LINK . Accepting French speaking patients for French language primary care.",
@@ -1663,7 +1687,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c263. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c263"
+      ]
     },
     {
       "id": "4c41abff14a876534d",
@@ -1677,7 +1710,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Abaa Al-Mohammedi.",
       "current_excerpt": "Dr. Abaa Al-Mohammedi. Active Care Medical Centre, 104–1807 Wonderland Road North, London, ON N6G 5C2. Appointments start January 2027. To join the registration list, please complete the new patient application form and submit it to reception.201@activecaremedicalcentre.com . Patient registration link: https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
@@ -1686,7 +1719,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c262. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c262"
+      ]
     },
     {
       "id": "df1b3cf6a05f6a46ed",
@@ -1700,7 +1742,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Gerald Okafor",
       "current_excerpt": "Dr. Gerald Okafor . 25 Baseline Rd W., London ON N6J 1V1. Visit or call 226-663-4647 to register. https://app.migranium.com/intake-form/dr-gerald-npi",
@@ -1709,7 +1751,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c123. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c123"
+      ]
     },
     {
       "id": "abe41cb06f9732735f",
@@ -1723,7 +1774,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Zarmeen Qamar",
       "current_excerpt": "Dr. Zarmeen Qamar . 460 Springbank Drive, London ON N6K 0A8. email: drqamar.oldsouth@gmail.com or visit www.oldsouthfho.ca . Join the waitlist, starting January 2027. Please include full name, best callback number, and email address.",
@@ -1732,7 +1783,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c047. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c047"
+      ]
     },
     {
       "id": "6077436a2f899f27fe",
@@ -1746,7 +1806,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Jeff Spence and Dr. Shizar Goosheh",
       "current_excerpt": "Dr. Jeff Spence and Dr. Shizar Goosheh , with experienced Nurse Practitioners. 309-460 Springbank Dr, London ON N6K 0A8. Please contact office@oldsouthfho.com or call 519-858-0013",
@@ -1755,7 +1815,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c033. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c033"
+      ]
     },
     {
       "id": "8f170f47f266d1ba7d",
@@ -1769,7 +1838,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Rabiya Niaz",
       "current_excerpt": "Dr. Rabiya Niaz . 358 Oxford Street East, London ON N6A 1V7. 519-438-0002‍ ‍ https://colbornemedicare.ca",
@@ -1778,7 +1847,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c029. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c029"
+      ]
     },
     {
       "id": "de1e62385638f3fe4f",
@@ -1792,7 +1870,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Ankit Sachdeva",
       "current_excerpt": "Dr. Ankit Sachdeva . https://activecaremedicalcentre.com/201-clinic , 519-433-2996",
@@ -1801,7 +1879,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c028. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c028"
+      ]
     },
     {
       "id": "aa44a690c296cedc77",
@@ -1815,7 +1902,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Arogundade",
       "current_excerpt": "Dr. Arogundade , Wonderland South Medical Centre, 1051 Wonderland Rd South London, ON N6K 3X4, (519) 472 2060 To apply, visit https://www.wonderlandsouthmedicalcentre.ca",
@@ -1824,7 +1911,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c037. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c037"
+      ]
     },
     {
       "id": "f1a74f55fed4c26507",
@@ -1838,7 +1934,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dr. Festus Anochie",
       "current_excerpt": "Dr. Festus Anochie , 200-440 Boler Road, London Ontario N6K 4L2 Phone: 519-471-2929",
@@ -1847,7 +1943,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c030. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c030"
+      ]
     },
     {
       "id": "ce31ebab14bd3e8858",
@@ -1861,7 +1966,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Viva Medical Clinic",
       "current_excerpt": "Viva Medical Clinic , 149 Oxford Street East Phone (226) 667-8488 https://vivamedicalclinic.ca",
@@ -1870,7 +1975,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c036. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c036"
+      ]
     },
     {
       "id": "43d8f341e937c35680",
@@ -1884,7 +1998,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Hamilton Medical Clinic",
       "current_excerpt": "Hamilton Medical Clinic , 204 Hamilton Road, London, ON N5Z 1R1 (905) 595-9126 https://hamiltonmedclinic.com",
@@ -1893,7 +2007,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c032. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c032"
+      ]
     },
     {
       "id": "1842092001ad5929f6",
@@ -1907,7 +2030,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Dundas Medical Clinic",
       "current_excerpt": "Dundas Medical Clinic , 1560 Dundast St, Unit 5, London ON, N5W 3C1 548-866-0167 Register Here",
@@ -1916,7 +2039,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c031. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c031"
+      ]
     },
     {
       "id": "cdc08dbd117c55d250",
@@ -1930,7 +2062,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Serenity Medical Centre",
       "current_excerpt": "Serenity Medical Centre , 272 Oxford St W, London ON N6H 1S9 548-866-0248 (inquire at pharmacy). New physician starting November 1, 2026.",
@@ -1939,7 +2071,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c035. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c035"
+      ]
     },
     {
       "id": "85fa3471f9bb1434a7",
@@ -1953,7 +2094,7 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 3,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
       "prior_excerpt": "Saffron Medical Centre",
       "current_excerpt": "Saffron Medical Centre , 1-11 Base Line Road East, London Ontario N6C 5Z8, 519-204-0361, https://www.saffronhealth.ca/",
@@ -1962,7 +2103,16 @@
       "preview_unchanged": false,
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
+      "reviewed_on": "2026-12-12",
+      "review_outcome": "directory_details_restored_existing_record",
+      "reviewer_note": "LDAM original directory independently re-read; complete entry again visible after yesterday's name-only extraction, matches existing clinic c034. No new clinic or intake classification inferred from third-party directory. Existing evidence date retained.",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor"
+      ],
+      "clinic_ids": [
+        "c034"
+      ]
     }
   ]
 }

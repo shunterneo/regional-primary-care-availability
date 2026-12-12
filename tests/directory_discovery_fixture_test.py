@@ -72,3 +72,17 @@ assert '519-555-0100' in d.parse_candidates(unordered,people)[0]['excerpt']
 changed=unordered.replace('519-555-0100','519-555-0101')
 assert d.fingerprint(d.parse_candidates(changed,people))!=d.fingerprint(d.parse_candidates(unordered,people))
 print('PASS: provider list markup switch preserves contact details and material changes')
+
+# General LDAM advice is not a clinic; removing the parser artifact must not
+# create a false clinic removal, and genuine provider changes still alert.
+advice='<ul><li>Register with Health Care Connect. Those without a family doctor can register.</li><li>If you have a family member with a family physician, ask that physician.</li><li><strong>Dr. Amara Test</strong> Call 519-555-0100 to register.</li></ul>'
+filtered=d.parse_candidates(advice,people)
+assert len(filtered)==1 and filtered[0]['title']=='Dr. Amara Test',filtered
+legacy=d.candidate('Register with Health Care Connect','Register with Health Care Connect. Those without a family doctor can register.',people['url'],dict(people,id='other'),'directory')
+assert legacy is not None
+st={'sources':{}}; qu={'items':[]}
+d.process([people],{'london_association':advice},st,qu,[],'2026-12-11')
+st['sources']['london_association']['entries'][legacy['key']]=legacy
+result=d.process([people],{'london_association':advice.replace('519-555-0100','519-555-0101')},st,qu,[],'2026-12-12')
+assert result['listing_removals_to_review']==0 and result['new_directory_leads']==1,result
+print('PASS: known generic LDAM advice does not generate clinic additions or removals')
