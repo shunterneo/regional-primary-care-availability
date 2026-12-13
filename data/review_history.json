@@ -6767,5 +6767,26 @@
     "source": "https://ottawariverclinic.com/",
     "type": "independent_public_source_audit",
     "reviewer_note": "2026-12-12: Homepage names Okonkwo, Ajiboye and Majeed as accepting family-practice patients; existing scope retained. Public web review only; no telephone or form submission. Existing intake verification tier, scope and date unchanged; no new expiry claimed."
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c264",
+    "clinic_name": "Spruce Medical — Dr. Chinedu Kelechi Obu",
+    "old_status": "not listed",
+    "new_status": "unknown",
+    "source": "https://www.sprucemedical.ca/",
+    "reviewer_note": "Official Spruce Medical homepage identifies Unit 106, 318 Spruce Street, and expressly names Dr. Obu for ongoing family-practice intake, separately from walk-in and MYLE portal registration. 211 and Ontario Health atHome corroborate the office and walk-in service; 211's linked public address map gives 43.479143,-80.526476. Shared KWIC phone does not establish duplicate identity; separate civic address and family-practice email from Manitou office. No clinic contact or form submission.",
+    "type": "manual_verified_public_office_addition"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c264",
+    "clinic_name": "Spruce Medical — Dr. Chinedu Kelechi Obu",
+    "old_status": "unknown",
+    "new_status": "accepting",
+    "source": "https://www.sprucemedical.ca/",
+    "type": "manual_review_with_evidence_gate",
+    "reviewer_note": "Official Spruce Medical homepage identifies Unit 106, 318 Spruce Street, and expressly names Dr. Obu for ongoing family-practice intake, separately from walk-in and MYLE portal registration. 211 and Ontario Health atHome corroborate the office and walk-in service; 211's linked public address map gives 43.479143,-80.526476. Shared KWIC phone does not establish duplicate identity; separate civic address and family-practice email from Manitou office. No clinic contact or form submission. Dr. Chinedu Kelechi Obu is advertised as accepting patients for family practice. Call 519-725-1111 or email sprucemedicalfamilypractice@gmail.com to express interest only; the clinic says further booking instructions will be emailed. Do not send health information by ordinary email. The general MYLE portal also serves walk-in patients and is not an attachment application. Specific eligibility, roster availability and attachment are not guaranteed. No form submitted.",
+    "evidence_quote": "Dr. Chinedu Kelechi Obu is ACCEPTING PATIENTS for family practice."
   }
 ]

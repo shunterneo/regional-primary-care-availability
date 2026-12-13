@@ -15379,7 +15379,7 @@
       "new_hash": "52e1ade5e4c9e76024f5929c7c4b09aba2c62eccbd3fe90190179e2da1ac6889",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_excerpt": "If you haven't received a confirmation from us, it means your appointment has not yet been accepted.\nInfo@greenwichmedical.ca Pharmacy@greenwichmedical.ca Addiction@greenwichmedical.ca Call Us We are open: Monday 9:30 AM - 6:00 PM Tuesday 9:30 AM - 6:00 PM Wednesday 9:30 AM - 6:00 PM Thursday 9:30 AM - 6:00 PM Friday 9:30 AM - 6:00 PM Saturday 10:00 AM - 4:00 PM Sunday CLOSED 1-519-267-5030 Accepting new patients Join our family practice today.\nFill out the new patient registration form to start your care journey with us.\nWalk-In Today Kindly fill out this Walk-In Patient Registration Form to help us prepare for your visit Greenwich Medical Centre Care Through Every Moment.\nPhone: (519) 751-8843 Fax 1: (519) 720-0220 207 Greenwich StBrantford, ON N3S 2X7 info@greenwichmedical.ca Social Media Facebook Instagram Tiktok Menu Medical Centre Addiction Treatment Centre Pharmacy About Us Contac",
       "current_excerpt": "If you haven't received a confirmation from us, it means your appointment has not yet been accepted.\nInfo@greenwichmedical.ca Pharmacy@greenwichmedical.ca Addiction@greenwichmedical.ca Call Us We are open: Monday 9:30 AM - 6:00 PM Tuesday 9:30 AM - 6:00 PM Wednesday 9:30 AM - 6:00 PM Thursday 9:30 AM - 6:00 PM Friday 9:30 AM - 6:00 PM Saturday 10:00 AM - 4:00 PM Sunday CLOSED 1 (519) 751-8843 Accepting new patients Join our family practice today.\nFill out the new patient registration form to start your care journey with us.\nWalk-In Today Kindly fill out this Walk-In Patient Registration Form to help us prepare for your visit Greenwich Medical Centre Care Through Every Moment.\nPhone: (519) 751-8843 Fax 1: (519) 720-0220 207 Greenwich StBrantford, ON N3S 2X7 info@greenwichmedical.ca Social Media Facebook Instagram Tiktok Menu Medical Centre Addiction Treatment Centre Pharmacy About Us Contact Us Hours Monday 9:30 AM - 6:00 PM Tuesday 9:30 AM - 6:00 PM Wednesday 9:30 AM - 6:00 PM Thursday 9:30 AM - 6:00 PM Friday 9:30 AM - 6:00 PM Saturday 9:30 AM - 4:00 PM Sunday Closed ",
       "possible_claim": "possible_accepting",
@@ -15387,7 +15387,13 @@
         "Info@greenwichmedical.ca Pharmacy@greenwichmedical.ca Addiction@greenwichmedical.ca Call Us We are open: Monday 9:30 AM - 6:00 PM Tuesday 9:30 AM - 6:00 PM Wednesday 9:30 AM - 6:00 PM Thursday 9:30 AM - 6:00 PM Friday 9:30 AM - 6:00 PM Saturday 10:00 AM - 4:00 PM Sunday CLOSED 1 (519) 751-8843 Accepting new patients Join our family practice today."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-12: Appointment page still links both family and walk-in registration to same form; registration page retrieved but conflicting destination not fully resolved. No upgrade."
+      "reviewer_note": "2026-12-13: Greenwich official registration form still contains conflicting Hespeler address and phone and combines walk-in and family-practice intake. Existing unknown retained; no personal details submitted.",
+      "reviewed_on": "2026-12-13",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://greenwichmedical.ca/",
+        "https://greenwichmedical.ca/registration/"
+      ]
     },
     {
       "id": "c709214c8ae1251f90",
@@ -16145,14 +16151,20 @@
       "new_hash": "60f9a2385fbaf4bd483f3d705838ea30464f7bb2e9fc771d80b57e0816826ff5",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
       "current_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
       "possible_claim": "possible_accepting",
       "matched_excerpts": [
         "Health Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-13",
+      "review_outcome": "independent_source_review_status_retained",
+      "reviewer_note": "2026-12-13: BCHS current list still names Drs. Shaikh, Mutasher and Obanor. Regional reports retained, not upgraded to first-party confirmation.",
+      "review_sources": [
+        "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/"
+      ]
     },
     {
       "id": "a9f7444d4353aef0e3",
@@ -16581,7 +16593,7 @@
       "new_hash": "1d91811070714ed2b107d382689f3727df4d53028fa48fdf1420e6dd9c4e93f8",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_excerpt": "Family Practice Closed to New Patients | Midtown Medical Center Skip to content Book Book appointment Walk-In & Hours â¼ Walk-In Services Best Time to Visit Coverage & Closures Services â¼ Procedures Offered Women's Health TrueNorth Metabolic Trimix Skin Tags Fees & Policies â¼ Price Guide Patient Policies FAQs Refills Contact Open now Mon â Fri, 9:20am â 5:30pm Â· Walk-ins accepted daily C\nNot accepting new patients Anyone can book a visit or walk in â no enrolment needed.\nBook online â Walk in No appointment, enrolment or referral needed.\nWalk-in clinic â Find a family doctor Sign up with Health Care Connect, Ontario's official matching program.\nHealth Care Connect â Common questions Are you accepting new patients?\nThe family practice is closed to new patients.\nNo enrolment or referral is needed.\nHow do I find a family doctor?\n+ â Sign up with Health Care Connect, Onta",
       "current_excerpt": "Family Practice Closed to New Patients | Midtown Medical Center Skip to content Book Book appointment Walk-In & Hours â¼ Walk-In Services Best Time to Visit Coverage & Closures Services â¼ Procedures Offered Women's Health TrueNorth Metabolic Trimix Skin Tags Fees & Policies â¼ Price Guide Patient Policies FAQs Refills Contact Open now Mon â Fri, 9:20am â 5:30pm Â· Walk-ins accepted daily C\nNot accepting new patients Anyone can book a visit or walk in â no enrolment needed.\nBook online â Walk in No appointment, enrolment or referral needed.\nWalk-in clinic â Find a family doctor Sign up with Health Care Connect, Ontario's official matching program.\nHealth Care Connect â Common questions Are you accepting new patients?\nThe family practice is closed to new patients.\nNo enrolment or referral is needed.\nHow do I find a family doctor?\n+ â Sign up with Health Care Connect, Ontario's official program that matches people with a family doctor or nurse practitioner.\nLooking for a family doctor?\nHealth Care Connect â Patient policies â 702 King St W, Kitchener Closed Dec 12 â 18 Â· Mon â Fri Â· 9:20am â 5:30pm (226) 686-0119 info@midtown.clinic Fax (226) 686-0184 About FAQs Patient Policies Price Guide Coverage & Closures Contact Privacy Ask Midtown AI Clear AI answers can be wrong and are not medical advice .",
       "possible_claim": "conflicting_or_conditional",
@@ -16590,7 +16602,13 @@
         "Not accepting new patients Anyone can book a visit or walk in â no enrolment needed.",
         "The family practice is closed to new patients."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-13",
+      "review_outcome": "independent_source_review_status_retained",
+      "reviewer_note": "2026-12-13: Midtown official enrolment page explicitly retains family practice closure, existing patient continuity and separate episodic visits; no status change.",
+      "review_sources": [
+        "https://midtown.clinic/enrolment"
+      ]
     },
     {
       "id": "466848eb8d64c4549c",

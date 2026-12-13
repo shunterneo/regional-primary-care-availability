@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-12",
+  "data_as_of": "2026-12-13",
   "clinics": [
     {
       "id": "c001",
@@ -13768,6 +13768,75 @@
           "https://onfr.tfo.org/london-enfin-une-clinique-ou-tout-se-passe-en-francais/",
           "https://www.cschn.ca/?trk=public_profile__reactions-text",
           "https://www.lignesantesud-ouest.ca/mapService.aspx?id=13734"
+        ]
+      }
+    },
+    {
+      "id": "c264",
+      "name": "Spruce Medical — Dr. Chinedu Kelechi Obu",
+      "community": "Waterloo",
+      "address": "318 Spruce Street, Unit 106, Waterloo, ON N2L 0E9",
+      "clinic_type": "MD",
+      "care_model": "both",
+      "care_model_basis": "Official Spruce Medical homepage identifies Unit 106, 318 Spruce Street, and expressly names Dr. Obu for ongoing family-practice intake, separately from walk-in and MYLE portal registration. 211 and Ontario Health atHome corroborate the office and walk-in service; 211's linked public address map gives 43.479143,-80.526476. Shared KWIC phone does not establish duplicate identity; separate civic address and family-practice email from Manitou office. No clinic contact or form submission.",
+      "care_model_source": "https://www.sprucemedical.ca/",
+      "status": "accepting",
+      "intake_detail": "Dr. Chinedu Kelechi Obu is advertised as accepting patients for family practice. Call 519-725-1111 or email sprucemedicalfamilypractice@gmail.com to express interest only; the clinic says further booking instructions will be emailed. Do not send health information by ordinary email. The general MYLE portal also serves walk-in patients and is not an attachment application. Specific eligibility, roster availability and attachment are not guaranteed. No form submitted.",
+      "phone": "519-725-1111",
+      "providers": "Dr. Chinedu Kelechi Obu",
+      "evidence_url": "https://www.sprucemedical.ca/",
+      "clinic_url": "https://www.sprucemedical.ca/",
+      "source_published": "",
+      "last_reviewed": "2026-12-13",
+      "location_quality": "Public 211 office-building map point; not a surveyed suite entrance.",
+      "community_distance_km": 70.06,
+      "latitude": 43.479143,
+      "longitude": -80.526476,
+      "coordinate_source": "https://waterloo.211centralsouth.ca/detail/73447308/",
+      "coordinate_checked_on": "2026-12-13",
+      "coordinate_quality": "211 exact civic office linked map point, not surveyed suite entrance.",
+      "notes": "211 (May 8, 2026) lists postal code N2L 3M7 and walk-in only; clinic and Healthline identify N2L 0E9 at same unit and phone. Secondary walk-in descriptions do not establish or disprove separately advertised ongoing intake. Healthline last fully updated October 9, 2025. Walk-in hours conflict; not republished. Intake notice undated; MYLE transition is dated December 2, 2026, not intake publication. Individual CPSO profile not independently retrieved.",
+      "review_basis": "Official Spruce Medical homepage identifies Unit 106, 318 Spruce Street, and expressly names Dr. Obu for ongoing family-practice intake, separately from walk-in and MYLE portal registration. 211 and Ontario Health atHome corroborate the office and walk-in service; 211's linked public address map gives 43.479143,-80.526476. Shared KWIC phone does not establish duplicate identity; separate civic address and family-practice email from Manitou office. No clinic contact or form submission.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://www.sprucemedical.ca/",
+      "address_verified_on": "2026-12-13",
+      "address_verification_scope": "Clinic and 211 exact unit; postal code taken from clinic and Healthline.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_on": "2026-12-13",
+      "intake_verification": {
+        "tier": "clinic_first_party",
+        "scope": "named_clinician",
+        "reviewed_on": "2026-12-13",
+        "method": "reviewer_verified_public_source",
+        "source_url": "https://www.sprucemedical.ca/",
+        "finding": "Dr. Chinedu Kelechi Obu is ACCEPTING PATIENTS for family practice.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-13",
+        "finding": "Dr. Chinedu Kelechi Obu is advertised as accepting patients for family practice. Call 519-725-1111 or email sprucemedicalfamilypractice@gmail.com to express interest only; the clinic says further booking instructions will be emailed. Do not send health information by ordinary email. The general MYLE portal also serves walk-in patients and is not an attachment application. Specific eligibility, roster availability and attachment are not guaranteed. No form submitted.",
+        "sources": [
+          "https://www.sprucemedical.ca/",
+          "https://waterloo.211centralsouth.ca/detail/73447308/",
+          "https://www.wwhealthline.ca/displayservice.aspx?id=173241"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-13",
+        "finding": "Clinic and independent public service directories document episodic walk-in care, distinct from family-practice intake.",
+        "sources": [
+          "https://www.sprucemedical.ca/",
+          "https://waterloo.211centralsouth.ca/detail/73447308/",
+          "https://www.wwhealthline.ca/displayservice.aspx?id=173241"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-13",
+        "finding": "Dr. Chinedu Kelechi Obu is advertised as accepting patients for family practice. Call 519-725-1111 or email sprucemedicalfamilypractice@gmail.com to express interest only; the clinic says further booking instructions will be emailed. Do not send health information by ordinary email. The general MYLE portal also serves walk-in patients and is not an attachment application. Specific eligibility, roster availability and attachment are not guaranteed. No form submitted.",
+        "sources": [
+          "https://www.sprucemedical.ca/"
         ]
       }
     }
