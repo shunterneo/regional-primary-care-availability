@@ -426,21 +426,21 @@
       "evidence_url": "https://thamesvalleyfht.ca/become-a-patient/",
       "clinic_url": "https://thamesvalleyfht.ca/locations/london-nurse-practitioner-clinic/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Imported from the 2026-11-11 research audit; not re-confirmed by this automated build.",
+      "review_basis": "Original public source re-read 2026-12-13: Official TVFHT attachment page offers regional NP applications for unattached people or those with an out-of-area provider; site assignment not guaranteed. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/london-nurse-practitioner-clinic/",
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://thamesvalleyfht.ca/become-a-patient/",
-        "finding": "TVFHT explicitly advertises new-patient applications for its NP clinics across London, Middlesex, Elgin and Oxford. Eligible: no family doctor/NP, or an existing provider outside the area with a request for local care. Contact the Attachment Team at 519-473-0530 ext. 2197 or use its contact-request form. The program is accepting applications; the team determines site placement and capacity. This does not open every affiliated physician roster.",
+        "finding": "Official TVFHT attachment page offers regional NP applications for unattached people or those with an out-of-area provider; site assignment not guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -463,7 +463,8 @@
           "https://thamesvalleyfht.ca/become-a-patient/",
           "https://thamesvalleyfht.ca/locations/london-nurse-practitioner-clinic/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c009",
@@ -1410,21 +1411,21 @@
       "evidence_url": "https://standrewsclinic.ca/booking/",
       "clinic_url": "https://standrewsclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official St. Andrews booking page distinguishes walk-in appointments, rostered-patient appointments and family-practice registration; enrolment requires a meet-and-greet and agreement. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "review_basis": "Original public source re-read 2026-12-13: Official page explicitly separates enrolment form and meet-and-greet from walk-in and subsequent rostered appointments. No phone contact or form submission.",
       "care_model": "both",
       "care_model_basis": "Official clinic: family-practice enrolment is distinct from walk-in bookings.",
       "care_model_source": "https://standrewsclinic.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://standrewsclinic.ca/booking/",
-        "finding": "Official St. Andrews booking page distinguishes walk-in appointments, rostered-patient appointments and family-practice registration; enrolment requires a meet-and-greet and agreement.",
+        "finding": "Official page explicitly separates enrolment form and meet-and-greet from walk-in and subsequent rostered appointments.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1461,7 +1462,7 @@
           "https://standrewsclinic.ca/booking/"
         ]
       },
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c027",
@@ -1476,21 +1477,21 @@
       "evidence_url": "https://townlineclinic.com/",
       "clinic_url": "https://townlineclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-07",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "Independent public-source review December 7, 2026; Clinic homepage retains the August 2025 named-physician announcement and an explicit family-practice registration link with meet-and-greet and mutual agreement before onboarding; walk-in booking is separate. Current named physician roster capacity not guaranteed. No telephone confirmation or form submission.",
+      "review_basis": "Original public source re-read 2026-12-13: Official page still names Saif and Faisal and links family-practice registration; August 2025 announcement retained. No phone contact or form submission.",
       "care_model": "both",
       "care_model_basis": "Official clinic: separate family-practice registration and walk-in visits.",
       "care_model_source": "https://townlineclinic.com/booking/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-07",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://townlineclinic.com/",
-        "finding": "Clinic homepage retains the August 2025 named-physician announcement and an explicit family-practice registration link with meet-and-greet and mutual agreement before onboarding; walk-in booking is separate. Current named physician roster capacity not guaranteed.",
+        "finding": "Official page still names Saif and Faisal and links family-practice registration; August 2025 announcement retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1528,7 +1529,7 @@
           "https://townlineclinic.com/booking/"
         ]
       },
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c028",
@@ -1564,7 +1565,7 @@
       "audit_scope": "Public record and source-attribution audit; not a telephone/CPSO census",
       "intake_reviewed_by_phone": false,
       "clinic_address_verified": true,
-      "address_verification_source": "https://activecaremedicalcentre.com/201-clinic/",
+      "address_verification_source": "https://activecaremedicalcentre.com/acmc/",
       "address_verified_on": "2026-11-11",
       "address_verification_scope": "Physical clinic street address from named organization or official health-system source; not intake verification",
       "latitude": 43.0206,
@@ -1940,21 +1941,21 @@
       "evidence_url": "https://vivamedicalclinic.ca/",
       "clinic_url": "https://vivamedicalclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Viva official homepage explicitly names Dr. Osita Ohaeto as accepting new patients for ongoing family medicine and offers a registration route. Other doctors not confirmed. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "review_basis": "Original public source re-read 2026-12-13: Official page identifies Dr Ohaeto for ongoing care and new patient registration, distinct from Osayi's same-day appointments. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://vivamedicalclinic.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://vivamedicalclinic.ca/",
-        "finding": "Viva official homepage explicitly names Dr. Osita Ohaeto as accepting new patients for ongoing family medicine and offers a registration route. Other doctors not confirmed.",
+        "finding": "Official page identifies Dr Ohaeto for ongoing care and new patient registration, distinct from Osayi's same-day appointments.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1969,7 +1970,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/188285568",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c037",
@@ -2079,21 +2080,21 @@
       "evidence_url": "https://lihc.on.ca/programs-services/primary-care/",
       "clinic_url": "https://lihc.on.ca/programs-services/primary-care/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Imported from the 2026-11-11 research audit; not re-confirmed by this automated build.",
+      "review_basis": "Original public source re-read 2026-12-13: LIHC primary-care intake is open for eligible people facing barriers; Dundas and Huron accept intake forms, capacity by site not established. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://lihc.on.ca/programs-services/primary-care/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://lihc.on.ca/programs-services/primary-care/",
-        "finding": "London InterCommunity CHC explicitly says primary-care referrals open, with criteria for unattached London residents facing barriers.",
+        "finding": "LIHC primary-care intake is open for eligible people facing barriers; Dundas and Huron accept intake forms, capacity by site not established.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -2107,7 +2108,8 @@
       "longitude": -81.2296784,
       "coordinate_source": "https://www.openstreetmap.org/node/5372894221",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c040",
@@ -2122,21 +2124,21 @@
       "evidence_url": "https://lihc.on.ca/programs-services/primary-care/",
       "clinic_url": "https://lihc.on.ca/programs-services/primary-care/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Imported from the 2026-11-11 research audit; not re-confirmed by this automated build.",
+      "review_basis": "Original public source re-read 2026-12-13: LIHC primary-care intake is open for eligible people facing barriers; Dundas and Huron accept intake forms, capacity by site not established. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://lihc.on.ca/programs-services/primary-care/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://lihc.on.ca/programs-services/primary-care/",
-        "finding": "Same London InterCommunity CHC program provides care at multiple sites; intake program open with restrictions, site capacity not separately established.",
+        "finding": "LIHC primary-care intake is open for eligible people facing barriers; Dundas and Huron accept intake forms, capacity by site not established.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -2150,7 +2152,8 @@
       "latitude": 43.019239,
       "longitude": -81.213178,
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
-      "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding."
+      "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c041",
@@ -2165,11 +2168,11 @@
       "evidence_url": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
       "clinic_url": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "Health & Homelessness primary-care program with eligibility restrictions. No universal intake confirmation. No direct clinic phone established from its own location page. London Cares and HIV-service numbers at the same building are not substituted.",
-      "review_basis": "Independently reviewed original public source or authoritative announcement on 2026-11-11; not telephone-verified; an application is not guaranteed enrolment.",
+      "review_basis": "Original public source re-read 2026-12-13: Official Queens Avenue page provides both 2026 forms for provider referrals and self-referral to Health and Homelessness team; eligibility and placement apply. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Own program page explicitly describes voluntary attachment and provides 2026 referral/application forms.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
@@ -2177,10 +2180,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "unverified",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
-        "finding": "Health & Homelessness team accepts provider referrals and self-referrals using both its 2026 application and referral forms. For people experiencing homelessness; low-barrier care and voluntary attachment. Application does not guarantee placement.",
+        "finding": "Official Queens Avenue page provides both 2026 forms for provider referrals and self-referral to Health and Homelessness team; eligibility and placement apply.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -2199,7 +2202,8 @@
         "reviewed_on": "2026-11-12",
         "field": "phone",
         "finding": "No direct clinic phone established from its own location page. London Cares and HIV-service numbers at the same building are not substituted."
-      }
+      },
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c042",
@@ -3242,21 +3246,21 @@
       "evidence_url": "https://www.bfmc.ca/home",
       "clinic_url": "https://www.bfmc.ca/home",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Byron homepage expressly excludes walk-in and new patients; registered patients only. Holiday-hours notice is not a permanent closure. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "review_basis": "Original public source re-read 2026-12-13: Original home page explicitly restricts care to registered patients and denies new intake; historic Remembrance Day notice not a closure. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://www.bfmc.ca/home",
-        "finding": "Official Byron homepage expressly excludes walk-in and new patients; registered patients only. Holiday-hours notice is not a permanent closure.",
+        "finding": "Original home page explicitly restricts care to registered patients and denies new intake; historic Remembrance Day notice not a closure.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3272,7 +3276,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/187738618",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c063",
@@ -3490,21 +3494,21 @@
       "evidence_url": "https://www.prismahcc.ca/forproviders",
       "clinic_url": "https://www.prismahcc.ca/growfamilyhealth/register",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "Referral is required for each family member. Provider pathways: https://www.prismahcc.ca/forproviders . Historical waitlist notice: https://www.prismahcc.ca/growfamilyhealth . Registration information: https://www.prismahcc.ca/growfamilyhealth/register .",
-      "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
+      "review_basis": "Original public source re-read 2026-12-13: Official provider page accepts referrals from physicians, midwives and NPs for primary care for families with children age five and under and postpartum care; no general enrolment or wraparound services. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "program",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://www.prismahcc.ca/forproviders",
-        "finding": "Grow Family Health accepts clinician referrals for families with children aged 5 and under and postpartum/infant care. Its Grow homepage, updated November 2025, says former GROW/Dr. Sivasekaram patients applying after January 1, 2026 join a waitlist. Confirm current eligibility and placement; broader support services are curtailed.",
+        "finding": "Official provider page accepts referrals from physicians, midwives and NPs for primary care for families with children age five and under and postpartum care; no general enrolment or wraparound services.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3528,7 +3532,8 @@
           "https://www.prismahcc.ca/growfamilyhealth",
           "https://www.prismahcc.ca/growfamilyhealth/register"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c068",
@@ -3753,21 +3758,21 @@
       "evidence_url": "https://smhc.net/",
       "clinic_url": "https://smhc.net/",
       "source_published": "",
-      "last_reviewed": "2026-12-10",
+      "last_reviewed": "2026-12-13",
       "location_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
       "community_distance_km": 61.28,
       "notes": "",
-      "review_basis": "Current first-party page independently reviewed December 5, 2026; named clinicians only; no telephone confirmation or guaranteed enrolment.",
+      "review_basis": "Original public source re-read 2026-12-13: Original page still names Schoettle and Hafezi as accepting for joint practice. No dated deadline; Reycraft's limited route not generalized. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-10",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://smhc.net/",
-        "finding": "Official Mount Brydges site still states Drs. Gabriella Schoettle and Faraz Hafezi are taking new patients for comprehensive family medicine; Dr. Joshua Reycraft has separate eligibility restricted to family members of existing patients. No current wait duration or guarantee.",
+        "finding": "Original page still names Schoettle and Hafezi as accepting for joint practice. No dated deadline; Reycraft's limited route not generalized.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3789,7 +3794,7 @@
       "coordinate_source": "https://211ontario.ca/service/97588026/thames-valley-family-health-team-southwest-middlesex-health-centre/",
       "coordinate_checked_on": "2026-12-02",
       "coordinate_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
-      "intake_reviewed_on": "2026-12-10"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c073",
@@ -4067,21 +4072,21 @@
       "evidence_url": "https://talbothealth.ca/",
       "clinic_url": "https://talbothealth.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-06",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 39,
       "notes": "",
-      "review_basis": "Original public clinic source re-read December 6, 2026. Clinic homepage explicitly says it is not accepting new patients; after-hours walk-in care is restricted to its existing patients. No telephone confirmation.",
+      "review_basis": "Original public source re-read 2026-12-13: Original page explicitly denies new patients and directs to Health Care Connect; no permanent closure inferred. No phone contact or form submission.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://talbothealth.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-06",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://talbothealth.ca/",
-        "finding": "Clinic homepage explicitly says it is not accepting new patients; after-hours walk-in care is restricted to its existing patients.",
+        "finding": "Original page explicitly denies new patients and directs to Health Care Connect; no permanent closure inferred.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -4096,7 +4101,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/778995341",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-06"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c079",
@@ -5161,16 +5166,16 @@
       "status": "not_accepting",
       "evidence_url": "https://www.forbesparkmedical.com/new-patients",
       "intake_detail": "Not accepting new patients. The clinic explicitly states that none of its physicians are accepting patients at this time.",
-      "last_reviewed": "2026-12-01",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Forbes Park new-patient page expressly states no physicians are accepting patients. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "last_reviewed": "2026-12-13",
+      "review_basis": "Original public source re-read 2026-12-13: Original page explicitly says no physicians accepting, superseding contrary regional directory. No phone contact or form submission.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://www.forbesparkmedical.com/new-patients",
-        "finding": "Official Forbes Park new-patient page expressly states no physicians are accepting patients.",
+        "finding": "Original page explicitly says no physicians accepting, superseding contrary regional directory.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5179,7 +5184,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/180347923",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c100",
@@ -5802,16 +5807,16 @@
       "status": "limited",
       "evidence_url": "https://haldimandfht.ca/",
       "intake_detail": "NP intake advertised for unattached residents of Haldimand, Mississaugas of the Credit or Six Nations. Call the team to confirm placement and site.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Individual public-source review; no telephone confirmation or guaranteed attachment.",
+      "last_reviewed": "2026-12-13",
+      "review_basis": "Original public source re-read 2026-12-13: Official Haldimand FHT homepage advertises NP applications for unattached Haldimand, MCFN or SNFN residents via Hagersville, Caledonia or Dunnville; placement not guaranteed. No phone contact or form submission.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://haldimandfht.ca/",
-        "finding": "NP intake advertised for unattached residents of Haldimand, Mississaugas of the Credit or Six Nations. Call the team to confirm placement and site.",
+        "finding": "Official Haldimand FHT homepage advertises NP applications for unattached Haldimand, MCFN or SNFN residents via Hagersville, Caledonia or Dunnville; placement not guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5819,7 +5824,8 @@
       "longitude": -80.044058,
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Government planning point matched to clinic address; not entrance or suite",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c113",
@@ -6151,16 +6157,16 @@
       "status": "limited",
       "evidence_url": "https://www.soahac.on.ca/locations/waterloo-wellington",
       "intake_detail": "Applications: Indigenous primary care service; contact the clinic about eligibility and intake. Organization explicitly advertises new clients in Cambridge; confirm primary-care placement.\nEligibility / service area: Indigenous primary care; confirm individual eligibility and location-specific placement with SOAHAC.\nPriorities: A current intake priority order was not established by the reviewed source.\nWaiting time: No current wait-time estimate verified.",
-      "last_reviewed": "2026-11-12",
-      "review_basis": "Individual public-source review; no telephone confirmation or guaranteed attachment.",
+      "last_reviewed": "2026-12-13",
+      "review_basis": "Original public source re-read 2026-12-13: SOAHAC location page explicitly identifies Cambridge as accepting new clients and lists primary care at Waterloo Wellington; eligibility and individual placement not guaranteed. No phone contact or form submission.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://www.soahac.on.ca/locations/waterloo-wellington",
-        "finding": "Indigenous primary care service; contact the clinic about eligibility and intake. Organization explicitly advertises new clients in Cambridge; confirm primary-care placement.",
+        "finding": "SOAHAC location page explicitly identifies Cambridge as accepting new clients and lists primary care at Waterloo Wellington; eligibility and individual placement not guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -6168,7 +6174,8 @@
       "longitude": -80.330639,
       "coordinate_source": "https://www.openstreetmap.org/way/663880906",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c120",
@@ -8208,9 +8215,9 @@
       "clinic_url": "https://www.drjonathongriffin.ca/",
       "evidence_url": "https://www.drjonathongriffin.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-13",
       "notes": "",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Named physician's official clinic homepage invites requests to join his waitlist by contacting the office; no immediate attachment or timing guaranteed. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "review_basis": "Original public source re-read 2026-12-13: Physician homepage still invites requests to join waitlist; not immediate enrolment. No phone contact or form submission.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
       "clinic_address_verified": true,
@@ -8222,10 +8229,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://www.drjonathongriffin.ca/",
-        "finding": "Named physician's official clinic homepage invites requests to join his waitlist by contacting the office; no immediate attachment or timing guaranteed.",
+        "finding": "Physician homepage still invites requests to join waitlist; not immediate enrolment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -8242,7 +8249,7 @@
           "https://www.drjonathongriffin.ca/"
         ]
       },
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c160",
@@ -10060,9 +10067,9 @@
       "clinic_url": "https://www.uwo.ca/health/employee-clinic/index.html",
       "evidence_url": "https://www.uwo.ca/health/employee-clinic/index.html",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-13",
       "notes": "",
-      "review_basis": "Public-source office and intake review; no telephone confirmation.",
+      "review_basis": "Original public source re-read 2026-12-13: Western employee clinic page explicitly offers ongoing primary care and application for eligible main-campus employees and immediate family without a local physician; restrictions retained. No phone contact or form submission.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://www.uwo.ca/health/employee-clinic/index.html",
       "clinic_address_verified": true,
@@ -10074,10 +10081,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://www.uwo.ca/health/employee-clinic/index.html",
-        "finding": "Patient applications are offered to eligible Western main-campus employees working more than 24 hours/week with no defined contract end date, and their spouse/children under 25, who have no family physician within 20 km of London. This is ongoing primary care with restricted eligibility; acceptance is not guaranteed.",
+        "finding": "Western employee clinic page explicitly offers ongoing primary care and application for eligible main-campus employees and immediate family without a local physician; restrictions retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -10089,7 +10096,8 @@
           "https://www.uwo.ca/health/employee-clinic/index.html",
           "https://fm.schulich.uwo.ca/webapi/practiceprofile/getpracticeprofilelocationdetails/38/pg"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c197",
@@ -10348,9 +10356,9 @@
       "clinic_url": "https://www.uwo.ca/health/physical-health/index.html",
       "evidence_url": "https://www.uwo.ca/health/physical-health/index.html",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-13",
       "notes": "",
-      "review_basis": "Public-source office and intake review; no telephone confirmation.",
+      "review_basis": "Original public source re-read 2026-12-13: Western student health page invites students to register their clinic profile and access primary-care physician/nurse appointments; restricted student care, not community attachment. No phone contact or form submission.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://www.uwo.ca/health/physical-health/index.html",
       "clinic_address_verified": true,
@@ -10362,10 +10370,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://www.uwo.ca/health/physical-health/index.html",
-        "finding": "Student primary care for registered full-time and part-time Western/affiliated-college students. Call or visit to register before booking. This is student-restricted care, distinct from the employee/family clinic and from unrestricted community attachment.",
+        "finding": "Western student health page invites students to register their clinic profile and access primary-care physician/nurse appointments; restricted student care, not community attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -10377,7 +10385,8 @@
           "https://www.uwo.ca/health/physical-health/index.html",
           "https://www.uwo.ca/campus_life/family/healthcare.html"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c203",
@@ -10486,9 +10495,9 @@
       "evidence_url": "https://haldimandfht.ca/",
       "intake_detail": "NP applications advertised for residents of Haldimand, Mississaugas of the Credit or Six Nations who do not have a family doctor. Caledonia is an application contact for the same team pathway listed at Hagersville; placement at this specific site is not guaranteed.",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-13",
       "notes": "Public online review; no telephone confirmation or guaranteed enrolment.",
-      "review_basis": "Clinic-owned public pages reviewed individually.",
+      "review_basis": "Original public source re-read 2026-12-13: Official Haldimand FHT homepage advertises NP applications for unattached Haldimand, MCFN or SNFN residents via Hagersville, Caledonia or Dunnville; placement not guaranteed. No phone contact or form submission.",
       "care_model_basis": "Clinic describes family primary care and follow-up services.",
       "care_model_source": "https://haldimandfht.ca/",
       "clinic_address_verified": true,
@@ -10500,10 +10509,10 @@
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://haldimandfht.ca/",
-        "finding": "NP applications advertised for residents of Haldimand, Mississaugas of the Credit or Six Nations who do not have a family doctor. Caledonia is an application contact for the same team pathway listed at Hagersville; placement at this specific site is not guaranteed.",
+        "finding": "Official Haldimand FHT homepage advertises NP applications for unattached Haldimand, MCFN or SNFN residents via Hagersville, Caledonia or Dunnville; placement not guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -10514,7 +10523,8 @@
           "https://haldimandfht.ca/",
           "https://www.hnhbhealthline.ca/displayService.aspx?id=183823"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c206",
@@ -11810,7 +11820,7 @@
       "evidence_url": "https://www.drmichaelvu.ca/",
       "clinic_url": "https://www.drmichaelvu.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Official site address-query map centre; not suite entrance.",
       "community_distance_km": 44,
       "latitude": 43.024041,
@@ -11818,15 +11828,15 @@
       "coordinate_source": "https://www.drmichaelvu.ca/",
       "coordinate_checked_on": "2026-11-18",
       "notes": "",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official Dr. Michael Vu homepage states no new patients and care is by appointment; no walk-ins. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
-      "intake_reviewed_on": "2026-12-01",
+      "review_basis": "Original public source re-read 2026-12-13: Physician homepage expressly denies new intake and asks to check back. No phone contact or form submission.",
+      "intake_reviewed_on": "2026-12-13",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-13",
         "source_url": "https://www.drmichaelvu.ca/",
         "method": "public_webpage_review",
-        "finding": "Official Dr. Michael Vu homepage states no new patients and care is by appointment; no walk-ins.",
+        "finding": "Physician homepage expressly denies new intake and asks to check back.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12269,9 +12279,9 @@
       "clinic_url": "https://bentonmedicalclinic.com/",
       "evidence_url": "https://bentonmedicalclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-11",
-      "intake_reviewed_on": "2026-12-11",
-      "review_basis": "Original public sources read December 11, 2026; Clinic homepage explicitly advertises family-practice intake; new patients are directed to call 226-240-3014 on booking page, which restricts online booking to registered patients. No guarantee of attachment. No telephone confirmation or form submission.",
+      "last_reviewed": "2026-12-13",
+      "intake_reviewed_on": "2026-12-13",
+      "review_basis": "Original public source re-read 2026-12-13: Original homepage explicitly advertises family-practice acceptance separately from walk-in; front desk registration inquiry. No phone contact or form submission.",
       "care_model_basis": "First-party clinic page distinguishes ongoing family practice from walk-in visits.",
       "care_model_source": "https://bentonmedicalclinic.com/",
       "clinic_address_verified": true,
@@ -12288,10 +12298,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-11",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://bentonmedicalclinic.com/",
-        "finding": "Clinic homepage explicitly advertises family-practice intake; new patients are directed to call 226-240-3014 on booking page, which restricts online booking to registered patients. No guarantee of attachment.",
+        "finding": "Original homepage explicitly advertises family-practice acceptance separately from walk-in; front desk registration inquiry.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12565,8 +12575,8 @@
       "clinic_url": "https://fredmedclinic.ca/",
       "evidence_url": "https://fredmedclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-20",
-      "review_basis": "Current first-party website directly documents ongoing group family practice and explicit closed intake. 2026-27 posted holiday schedule supports site being maintained, but notice publication date itself is not provided. Same-address commercial plaza OSM point used, not an entrance.",
+      "last_reviewed": "2026-12-13",
+      "review_basis": "Original public source re-read 2026-12-13: Official Frederick Street homepage explicitly denies new patients and waitlist at Frederick Mall. Temporary holiday hours do not imply permanent closure. No phone contact or form submission.",
       "care_model_basis": "The clinic itself describes four family physicians providing ongoing practice; does not advertise public walk-in enrollment.",
       "care_model_source": "https://fredmedclinic.ca/",
       "clinic_address_verified": true,
@@ -12582,10 +12592,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-20",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://fredmedclinic.ca/",
-        "finding": "Official homepage explicitly states no new patients and no waiting list; this describes family practice, not walk-in.",
+        "finding": "Official Frederick Street homepage explicitly denies new patients and waitlist at Frederick Mall. Temporary holiday hours do not imply permanent closure.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12605,7 +12615,8 @@
           "https://fredmedclinic.ca/our-staff/"
         ]
       },
-      "auto_updates_enabled": false
+      "auto_updates_enabled": false,
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "name": "F.A.M.Y Medical — Dr. Yostos and Dr. Andraous",
@@ -12878,7 +12889,7 @@
       "evidence_url": "https://aboriginalhealthcentre.com/",
       "clinic_url": "https://aboriginalhealthcentre.com/brantford/",
       "source_published": "",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-12-13",
       "location_quality": "Public Healthline address-matched service map point; not a surveyed entrance.",
       "community_distance_km": 47.98,
       "latitude": 43.14,
@@ -12887,7 +12898,7 @@
       "coordinate_checked_on": "2026-11-27",
       "coordinate_quality": "Address-matched public Healthline office map point",
       "notes": "Official intake notice undated. Older Healthline listing gives general eligibility and documentation information; current first-party eligibility wording controls. No named provider availability. No form fields inspected.",
-      "review_basis": "Official homepage explicitly welcomes new primary-care patients at all locations and states eligibility; official Brantford location page identifies 36 King Street as primary care, separate from 72 Brant Avenue mental health. Official primary-care service page describes MD/NP team and ongoing disease management. Ontario Health atHome listing corroborates address and care model (updated October 28, 2025). Address-matched Healthline directions link gives coordinates 43.1400,-80.2675; map point, not surveyed entrance. No telephone contact or form submission.",
+      "review_basis": "Original public source re-read 2026-12-13: Original page continues all-location primary-care intake with Indigenous/direct household eligibility; limited classification retained. No phone contact or form submission.",
       "confidence": "High for care model, location and advertised eligibility-limited application pathway; actual capacity unknown.",
       "clinic_address_verified": true,
       "address_verification_source": "https://aboriginalhealthcentre.com/brantford/",
@@ -12905,15 +12916,15 @@
           "https://www.hnhbhealthline.ca/displayService.aspx?id=182578"
         ]
       },
-      "intake_reviewed_on": "2026-11-27",
+      "intake_reviewed_on": "2026-12-13",
       "application_url": "https://aboriginalhealthcentre.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://aboriginalhealthcentre.com/",
-        "finding": "The centre advertises new primary-care patient requests at all locations. Eligibility: people identifying as First Nations (status or non-status), Métis or Inuit, or a direct household member of a current DAHC patient. Submit the New Patient Request form on the official homepage or call the Brantford primary-care office. Application does not guarantee enrolment, a named clinician, or immediate attachment. Specific roster capacity and further eligibility are unconfirmed.",
+        "finding": "Original page continues all-location primary-care intake with Indigenous/direct household eligibility; limited classification retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13248,7 +13259,7 @@
       "phone": "647-360-2218",
       "providers": "Dr. Obiora Nelson Okonkwo, Dr. Adesola Ajiboye, Dr. Fouad Majeed",
       "source_published": "",
-      "last_reviewed": "2026-11-30",
+      "last_reviewed": "2026-12-13",
       "clinic_address_verified": true,
       "address_verification_source": "https://ottawariverclinic.com/contact-us/",
       "address_verified_on": "2026-11-30",
@@ -13263,15 +13274,15 @@
       "application_url": "https://ottawariverclinic.com/booking/",
       "evidence_url": "https://ottawariverclinic.com/",
       "notes": "Clinic's current homepage/contact page list Unit 109; 211 (March 23, 2026) and Healthline (May 11, 2026) list Unit 110 and document walk-in only. Same phone, website and civic address; do not duplicate. Confirm suite with clinic. No clinic contact or form submission. CPSO registration not independently confirmed in this review.",
-      "review_basis": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated. Suite discrepancy documented separately; no intake conflict established.",
+      "review_basis": "Original public source re-read 2026-12-13: Original homepage lists Okonkwo, Majeed and Ajiboye with family-practice booking route. Existing qualified acceptance preserved. No phone contact or form submission.",
       "confidence": "High for clinic-published named ongoing-care application; roster capacity, suite and registration details require confirmation.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-11-30",
+        "reviewed_on": "2026-12-13",
         "method": "public_webpage_review",
         "source_url": "https://ottawariverclinic.com/",
-        "finding": "Clinic homepage explicitly names three family physicians taking new patients and directs them to the separate family practice booking route. Booking page distinguishes family practice and walk-in appointments. No guarantee of roster attachment or appointment availability. Published coverage includes OHIP, WSIB and Blue Cross IFHP; individual enrolment eligibility not stated.",
+        "finding": "Original homepage lists Okonkwo, Majeed and Ajiboye with family-practice booking route. Existing qualified acceptance preserved.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13303,7 +13314,8 @@
           "https://www.wwhealthline.ca/displayService.aspx?id=221696",
           "https://mapcarta.com/W144058437"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-13"
     },
     {
       "id": "c257",

@@ -31,3 +31,9 @@ with tempfile.TemporaryDirectory() as temp:
  before=json.loads((pathlib.Path(__file__).resolve().parents[1]/'data'/'clinics.json').read_text())
  assert before['clinics'][0]['id']=='c001','fixture checks the unchanged published source database'
  print('PASS: first scan baselines, changed intake creates one review proposal, timeout does not create a closure or alter status')
+
+# Regression: the Active Care suite-201 address evidence points to the operator's current clinic page, not the retired endpoint.
+_inventory=json.loads((pathlib.Path(__file__).resolve().parents[1]/'data'/'clinics.json').read_text())
+_active=next(x for x in _inventory['clinics'] if x['id']=='c028')
+assert _active.get('address_verification_source') != 'https://activecaremedicalcentre.com/201-clinic/'
+assert _active.get('address_verification_source','').startswith('https://activecaremedicalcentre.com/')

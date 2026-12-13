@@ -6788,5 +6788,355 @@
     "type": "manual_review_with_evidence_gate",
     "reviewer_note": "Official Spruce Medical homepage identifies Unit 106, 318 Spruce Street, and expressly names Dr. Obu for ongoing family-practice intake, separately from walk-in and MYLE portal registration. 211 and Ontario Health atHome corroborate the office and walk-in service; 211's linked public address map gives 43.479143,-80.526476. Shared KWIC phone does not establish duplicate identity; separate civic address and family-practice email from Manitou office. No clinic contact or form submission. Dr. Chinedu Kelechi Obu is advertised as accepting patients for family practice. Call 519-725-1111 or email sprucemedicalfamilypractice@gmail.com to express interest only; the clinic says further booking instructions will be emailed. Do not send health information by ordinary email. The general MYLE portal also serves walk-in patients and is not an attachment application. Specific eligibility, roster availability and attachment are not guaranteed. No form submitted.",
     "evidence_quote": "Dr. Chinedu Kelechi Obu is ACCEPTING PATIENTS for family practice."
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c008",
+    "clinic_name": "Thames Valley FHT — Springbank NP Clinic",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://thamesvalleyfht.ca/become-a-patient/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official TVFHT attachment page offers regional NP applications for unattached people or those with an out-of-area provider; site assignment not guaranteed. No phone contact or form submission. Previous review: 2026-11-12 Tier: program_general; scope: organization. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c026",
+    "clinic_name": "St. Andrews Walk-in & Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://standrewsclinic.ca/booking/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official page explicitly separates enrolment form and meet-and-greet from walk-in and subsequent rostered appointments. No phone contact or form submission. Previous review: 2026-12-01 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c027",
+    "clinic_name": "Townline Walk-in & Family Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://townlineclinic.com/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official page still names Saif and Faisal and links family-practice registration; August 2025 announcement retained. No phone contact or form submission. Previous review: 2026-12-07 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c036",
+    "clinic_name": "Viva Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://vivamedicalclinic.ca/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official page identifies Dr Ohaeto for ongoing care and new patient registration, distinct from Osayi's same-day appointments. No phone contact or form submission. Previous review: 2026-12-01 Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c039",
+    "clinic_name": "London InterCommunity Health Centre — Dundas",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://lihc.on.ca/programs-services/primary-care/",
+    "reviewer_note": "Original public source re-read 2026-12-13: LIHC primary-care intake is open for eligible people facing barriers; Dundas and Huron accept intake forms, capacity by site not established. No phone contact or form submission. Previous review: 2026-11-11 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c040",
+    "clinic_name": "London InterCommunity Health Centre — Huron",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://lihc.on.ca/programs-services/primary-care/",
+    "reviewer_note": "Original public source re-read 2026-12-13: LIHC primary-care intake is open for eligible people facing barriers; Dundas and Huron accept intake forms, capacity by site not established. No phone contact or form submission. Previous review: 2026-11-11 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c041",
+    "clinic_name": "Thames Valley FHT — Queens Avenue Health & Homelessness",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official Queens Avenue page provides both 2026 forms for provider referrals and self-referral to Health and Homelessness team; eligibility and placement apply. No phone contact or form submission. Previous review: 2026-11-12 Tier: clinic_first_party; scope: unverified. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c062",
+    "clinic_name": "Byron Family Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.bfmc.ca/home",
+    "reviewer_note": "Original public source re-read 2026-12-13: Original home page explicitly restricts care to registered patients and denies new intake; historic Remembrance Day notice not a closure. No phone contact or form submission. Previous review: 2026-12-01 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c067",
+    "clinic_name": "Prisma Health Care Collaborative — Grow Family Health",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.prismahcc.ca/forproviders",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official provider page accepts referrals from physicians, midwives and NPs for primary care for families with children age five and under and postpartum care; no general enrolment or wraparound services. No phone contact or form submission. Previous review: 2026-11-11 Tier: clinic_first_party; scope: program. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c072",
+    "clinic_name": "Southwest Middlesex Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://smhc.net/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Original page still names Schoettle and Hafezi as accepting for joint practice. No dated deadline; Reycraft's limited route not generalized. No phone contact or form submission. Previous review: 2026-12-10 Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c078",
+    "clinic_name": "Talbot Family Health",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://talbothealth.ca/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Original page explicitly denies new patients and directs to Health Care Connect; no permanent closure inferred. No phone contact or form submission. Previous review: 2026-12-06 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c099",
+    "clinic_name": "Forbes Park Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.forbesparkmedical.com/new-patients",
+    "reviewer_note": "Original public source re-read 2026-12-13: Original page explicitly says no physicians accepting, superseding contrary regional directory. No phone contact or form submission. Previous review: 2026-12-01 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c112",
+    "clinic_name": "Haldimand FHT — Hagersville",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://haldimandfht.ca/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official Haldimand FHT homepage advertises NP applications for unattached Haldimand, MCFN or SNFN residents via Hagersville, Caledonia or Dunnville; placement not guaranteed. No phone contact or form submission. Previous review: 2026-11-12 Tier: program_general; scope: organization. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c119",
+    "clinic_name": "SOAHAC — Waterloo Wellington",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.soahac.on.ca/locations/waterloo-wellington",
+    "reviewer_note": "Original public source re-read 2026-12-13: SOAHAC location page explicitly identifies Cambridge as accepting new clients and lists primary care at Waterloo Wellington; eligibility and individual placement not guaranteed. No phone contact or form submission. Previous review: 2026-11-12 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c159",
+    "clinic_name": "Old South FHO — Dr. Jonathon Griffin",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.drjonathongriffin.ca/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Physician homepage still invites requests to join waitlist; not immediate enrolment. No phone contact or form submission. Previous review: 2026-12-01 Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c196",
+    "clinic_name": "Western University — Employee & Family Health Clinic",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.uwo.ca/health/employee-clinic/index.html",
+    "reviewer_note": "Original public source re-read 2026-12-13: Western employee clinic page explicitly offers ongoing primary care and application for eligible main-campus employees and immediate family without a local physician; restrictions retained. No phone contact or form submission. Previous review: 2026-11-12 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c202",
+    "clinic_name": "Western University — Student Health & Wellness",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.uwo.ca/health/physical-health/index.html",
+    "reviewer_note": "Original public source re-read 2026-12-13: Western student health page invites students to register their clinic profile and access primary-care physician/nurse appointments; restricted student care, not community attachment. No phone contact or form submission. Previous review: 2026-11-12 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c205",
+    "clinic_name": "Haldimand FHT — Caledonia",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://haldimandfht.ca/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official Haldimand FHT homepage advertises NP applications for unattached Haldimand, MCFN or SNFN residents via Hagersville, Caledonia or Dunnville; placement not guaranteed. No phone contact or form submission. Previous review: 2026-11-12 Tier: program_general; scope: organization. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c230",
+    "clinic_name": "Dr. Michael Vu Family Medical Clinic",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.drmichaelvu.ca/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Physician homepage expressly denies new intake and asks to check back. No phone contact or form submission. Previous review: 2026-12-01 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c238",
+    "clinic_name": "Benton Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://bentonmedicalclinic.com/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Original homepage explicitly advertises family-practice acceptance separately from walk-in; front desk registration inquiry. No phone contact or form submission. Previous review: 2026-12-11 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c243",
+    "clinic_name": "Frederick Street Medical Clinic — Kitchener",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://fredmedclinic.ca/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Official Frederick Street homepage explicitly denies new patients and waitlist at Frederick Mall. Temporary holiday hours do not imply permanent closure. No phone contact or form submission. Previous review: 2026-11-20 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c249",
+    "clinic_name": "De dwa da dehs nye>s Aboriginal Health Centre — Brantford",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://aboriginalhealthcentre.com/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Original page continues all-location primary-care intake with Indigenous/direct household eligibility; limited classification retained. No phone contact or form submission. Previous review: 2026-11-27 Tier: clinic_first_party; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c256",
+    "clinic_name": "Ottawa and River Medical Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://ottawariverclinic.com/",
+    "reviewer_note": "Original public source re-read 2026-12-13: Original homepage lists Okonkwo, Majeed and Ajiboye with family-practice booking route. Existing qualified acceptance preserved. No phone contact or form submission. Previous review: 2026-11-30 Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_reconfirmation"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c004",
+    "clinic_name": "London Family Health Team — Beaverbrook",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://londonfht.ca/frequently-asked-questions/",
+    "reviewer_note": "2026-12-13: FAQ still names Hassani and his NP for Beaverbrook applications and excludes other physicians/no waitlist. General banner does not establish other site capacity. No intake status change. Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c065",
+    "clinic_name": "London FHT — Medway",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://londonfht.ca/frequently-asked-questions/",
+    "reviewer_note": "2026-12-13: FAQ still names Hassani and his NP for Beaverbrook applications and excludes other physicians/no waitlist. General banner does not establish other site capacity. No intake status change. Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c022",
+    "clinic_name": "Dr. Sherif Mikhail — Conestoga",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "reviewer_note": "2026-12-13: Read current full provider table: Mikhail, Ghali and Schuster remain listed. Third-party report only, clinic discretion applies; Forbes contradicts it and remains not accepting. No intake status change. Tier: third_party; scope: unverified. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c025",
+    "clinic_name": "Shepherd Medical Centre — Dr. Hisham Ghali",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "reviewer_note": "2026-12-13: Read current full provider table: Mikhail, Ghali and Schuster remain listed. Third-party report only, clinic discretion applies; Forbes contradicts it and remains not accepting. No intake status change. Tier: third_party; scope: unverified. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c098",
+    "clinic_name": "Dr. Martin Schuster — Family Practice",
+    "old_status": "reported",
+    "new_status": "reported",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "reviewer_note": "2026-12-13: Read current full provider table: Mikhail, Ghali and Schuster remain listed. Third-party report only, clinic discretion applies; Forbes contradicts it and remains not accepting. No intake status change. Tier: authoritative_secondary; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c132",
+    "clinic_name": "Synergy Centre — Family Medicine",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://synergycentre.ca/about-us/about-us",
+    "reviewer_note": "2026-12-13: Official about page identifies rostered family medicine appointments; no family intake invitation established; dentistry not attachment. No intake status change. Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c140",
+    "clinic_name": "Fanshawe Family Medical Centre — Dr. Dina AlKhatib",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://drdinaalkhatib.com/",
+    "reviewer_note": "2026-12-13: Original page distinguishes existing Dr AlKhatib patients' booking from walk-in access; no ongoing new-patient pathway demonstrated. Temporary holiday access changes do not establish roster change. No intake status change. Tier: unverified; scope: location. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c195",
+    "clinic_name": "St. Joseph’s — Trauma and Violence Specialized Primary Care",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+    "reviewer_note": "2026-12-13: Hospital access page still states specialized program open to public, but no exact referral criteria/capacity; existing limited classification and caveats retained. No intake status change. Tier: program_general; scope: program. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c236",
+    "clinic_name": "Medicare Pharmacy and Medical Center — Kitchener",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://medicareclinicandpharmacy.com/booking/",
+    "reviewer_note": "2026-12-13: Original booking page says four doctors accept family-practice appointments; no distinct roster enrolment established. Unknown retained. No intake status change. Tier: conflicting_or_unconfirmed; scope: unverified. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c253",
+    "clinic_name": "Grand River CHC — Friendship House outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "reviewer_note": "2026-12-13: Operator page continues explicitly describing two outreach drop-ins, not ongoing attachment; holiday notice refers to modified hours. No intake status change. Tier: unverified; scope: unverified. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c254",
+    "clinic_name": "Grand River CHC — St. Andrew’s Church outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "reviewer_note": "2026-12-13: Operator page continues explicitly describing two outreach drop-ins, not ongoing attachment; holiday notice refers to modified hours. No intake status change. Tier: unverified; scope: unverified. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_review_no_change"
+  },
+  {
+    "date": "2026-12-13",
+    "clinic_id": "c028",
+    "clinic_name": "Active Care Medical Centre — Dr. Ankit Sachdeva",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://activecaremedicalcentre.com/acmc/",
+    "reviewer_note": "Replaced obsolete /201-clinic/ address reference with operator-linked current clinic page, which explicitly gives 1807 Wonderland Road N suite 201. Old URL preserved in this history note; no change to intake. Tier: clinic_first_party; scope: named_clinician. No telephone confirmation or guaranteed attachment.",
+    "type": "manual_source_link_correction"
   }
 ]
