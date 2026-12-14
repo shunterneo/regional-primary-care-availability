@@ -188,21 +188,21 @@
       "evidence_url": "https://londonfht.ca/frequently-asked-questions/",
       "clinic_url": "https://londonfht.ca/family-physicians/",
       "source_published": "2026-08-26",
-      "last_reviewed": "2026-12-10",
+      "last_reviewed": "2026-12-14",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 44.6,
       "notes": "Conflict sources: https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/ and https://londonfht.ca/our-locations/. Clinic's own FAQ and physician directory specifically name Dr Behzad Hassani and NP Mahsa Haghighi as accepting applications at Beaverbrook; other LFHT physicians are stated not accepting. General locations page contradicts the August 26 announcement. Do not apply site-wide accepting status.",
-      "review_basis": "FAQ explicitly names Hassani and NP and provides application route; general locations page conflicts. Named exception retained only; Stoney Creek remains unconfirmed. Public-source review only; no telephone confirmation.",
+      "review_basis": "Original public source re-read 2026-12-14: Named physician and NP route remains explicit in FAQ; dated August 26 announcement names Beaverbrook and Stoney Creek. General location page still contradicts; only named Beaverbrook pathway retained. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://londonfht.ca/family-physicians/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-10",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://londonfht.ca/frequently-asked-questions/",
-        "finding": "London FHT's older August 26 clinician-specific Beaverbrook application notice remains, while general Locations page states team-wide not accepting. Keep named exception only; conflict requires direct confirmation.",
+        "finding": "Named physician and NP route remains explicit in FAQ; dated August 26 announcement names Beaverbrook and Stoney Creek. General location page still contradicts; only named Beaverbrook pathway retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -226,7 +226,7 @@
           "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/"
         ]
       },
-      "intake_reviewed_on": "2026-11-27"
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c005",
@@ -479,21 +479,21 @@
       "evidence_url": "https://elmdalehealth.com/",
       "clinic_url": "https://elmdalehealth.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-14",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 39,
       "notes": "The accepting physician is not named. This registration notice should not be attributed to every physician in the building.",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); The official Elmdale homepage invites unattached people in Elgin County to register online with a family physician; linked Elmdale form repeats eligibility and no guarantee. Separate from TMC+; no in-person registration. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "review_basis": "Original public source re-read 2026-12-14: Elmdale homepage still explicitly invites those without an Elgin County physician to register online; separate from TMC+ and no in-person registration. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model": "ongoing",
       "care_model_basis": "Official website and linked form invite registration with a family physician for ongoing care.",
       "care_model_source": "https://elmdalehealth.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://elmdalehealth.com/",
-        "finding": "The official Elmdale homepage invites unattached people in Elgin County to register online with a family physician; linked Elmdale form repeats eligibility and no guarantee. Separate from TMC+; no in-person registration.",
+        "finding": "Elmdale homepage still explicitly invites those without an Elgin County physician to register online; separate from TMC+ and no in-person registration.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -523,7 +523,7 @@
         "finding": "Registration is explicitly online-only; no dedicated intake phone published. A building tenant’s number is not a building-wide registration number."
       },
       "application_url": "https://docs.google.com/forms/d/e/1FAIpQLScE26mW_eBPBVAEl8xY1t2sPs3pPlJdHx3GN4sEr2MlXXZpBw/viewform",
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c010",
@@ -757,21 +757,21 @@
       "evidence_url": "https://trustycare.ca/registration/",
       "clinic_url": "https://trustycare.ca/team/dr-claire-louise-young-md/",
       "source_published": "2026-09",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-12-14",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 30.2,
       "notes": "",
-      "review_basis": "Public online source reviewed November 27, 2026; no telephone confirmation or guarantee of enrolment.",
+      "review_basis": "Original public source re-read 2026-12-14: Clinic registration page and Dr Young profile explicitly describe ongoing family-practice registration, with limited places. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://trustycare.ca/team/dr-claire-louise-young-md/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://trustycare.ca/registration/",
-        "finding": "The clinic publishes its family-practice registration route. Dr. Young’s clinic profile says she is accepting, with limited spaces.",
+        "finding": "Clinic registration page and Dr Young profile explicitly describe ongoing family-practice registration, with limited places.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -785,7 +785,8 @@
       "longitude": -80.7337207,
       "coordinate_source": "https://www.openstreetmap.org/way/279556329",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c015",
@@ -1985,21 +1986,21 @@
       "evidence_url": "https://www.wonderlandsouthmedicalcentre.ca/",
       "clinic_url": "https://www.wonderlandsouthmedicalcentre.ca",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-14",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "December 1 original public webpage independently re-read via web retrieval (indexed copy may predate review); Official clinic homepage identifies Dr. Kay Arogundade as a new family physician and invites applicants to complete the new-patient form and drop it off. This is an application, not guaranteed enrolment. Intake notice publication date not newly established. No telephone contact, form submission or guarantee.",
+      "review_basis": "Original public source re-read 2026-12-14: Clinic homepage names Dr Arogundade and provides new-patient application instructions with in-person drop-off. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.wonderlandsouthmedicalcentre.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://www.wonderlandsouthmedicalcentre.ca/",
-        "finding": "Official clinic homepage identifies Dr. Kay Arogundade as a new family physician and invites applicants to complete the new-patient form and drop it off. This is an application, not guaranteed enrolment.",
+        "finding": "Clinic homepage names Dr Arogundade and provides new-patient application instructions with in-person drop-off.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -2014,7 +2015,7 @@
       "coordinate_source": "https://www.openstreetmap.org/node/1993162158",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-01"
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c038",
@@ -3246,21 +3247,21 @@
       "evidence_url": "https://www.bfmc.ca/home",
       "clinic_url": "https://www.bfmc.ca/home",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-14",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-13: Original home page explicitly restricts care to registered patients and denies new intake; historic Remembrance Day notice not a closure. No phone contact or form submission.",
+      "review_basis": "Original public source re-read 2026-12-14: Official clinic homepage explicitly denies new patients and restricts care to registered patients. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://www.bfmc.ca/home",
-        "finding": "Original home page explicitly restricts care to registered patients and denies new intake; historic Remembrance Day notice not a closure.",
+        "finding": "Official clinic homepage explicitly denies new patients and restricts care to registered patients.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3276,7 +3277,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/187738618",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c063",
@@ -3758,21 +3759,21 @@
       "evidence_url": "https://smhc.net/",
       "clinic_url": "https://smhc.net/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-14",
       "location_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
       "community_distance_km": 61.28,
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-13: Original page still names Schoettle and Hafezi as accepting for joint practice. No dated deadline; Reycraft's limited route not generalized. No phone contact or form submission.",
+      "review_basis": "Original public source re-read 2026-12-14: Clinic names Schoettle and Hafezi taking new patients for joint family practice; separate Reycraft route limited to family of existing patients. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://smhc.net/",
-        "finding": "Original page still names Schoettle and Hafezi as accepting for joint practice. No dated deadline; Reycraft's limited route not generalized.",
+        "finding": "Clinic names Schoettle and Hafezi taking new patients for joint family practice; separate Reycraft route limited to family of existing patients.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3794,7 +3795,7 @@
       "coordinate_source": "https://211ontario.ca/service/97588026/thames-valley-family-health-team-southwest-middlesex-health-centre/",
       "coordinate_checked_on": "2026-12-02",
       "coordinate_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c073",
@@ -5166,16 +5167,16 @@
       "status": "not_accepting",
       "evidence_url": "https://www.forbesparkmedical.com/new-patients",
       "intake_detail": "Not accepting new patients. The clinic explicitly states that none of its physicians are accepting patients at this time.",
-      "last_reviewed": "2026-12-13",
-      "review_basis": "Original public source re-read 2026-12-13: Original page explicitly says no physicians accepting, superseding contrary regional directory. No phone contact or form submission.",
+      "last_reviewed": "2026-12-14",
+      "review_basis": "Original public source re-read 2026-12-14: Official clinic page explicitly denies new-patient intake for all physicians. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://www.forbesparkmedical.com/new-patients",
-        "finding": "Original page explicitly says no physicians accepting, superseding contrary regional directory.",
+        "finding": "Official clinic page explicitly denies new-patient intake for all physicians.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5184,7 +5185,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/180347923",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c100",
@@ -7496,8 +7497,8 @@
       "evidence_url": "https://www.dralexadeyemi.ca/",
       "intake_detail": "Physician’s own site continues to invite applications for long-term family medicine at 230 Victoria Street, London. Spaces are limited; the office must confirm acceptance. Application does not establish a physician–patient relationship. Use the practice website’s Apply to become a patient link or call 226-270-9077 for inquiry. Individual eligibility and actual capacity are unconfirmed.",
       "source_published": "",
-      "last_reviewed": "2026-12-05",
-      "review_basis": "The current physician-owned homepage explicitly links to an application for ongoing family medicine and states that spaces are limited and the office confirms acceptance. No form submitted; current page is undated.",
+      "last_reviewed": "2026-12-14",
+      "review_basis": "Original public source re-read 2026-12-14: Physician homepage invites applications specifically for long-term family medicine; limited capacity and office acceptance required. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "clinic_address_verified": true,
       "address_verification_source": "https://advancedpracticefho.com/contact-us",
       "address_verified_on": "2026-11-18",
@@ -7511,10 +7512,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-05",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://www.dralexadeyemi.ca/",
-        "finding": "The current physician-owned homepage explicitly links to an application for ongoing family medicine and states that spaces are limited and the office confirms acceptance. No form submitted; current page is undated.",
+        "finding": "Physician homepage invites applications specifically for long-term family medicine; limited capacity and office acceptance required.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -7529,7 +7530,8 @@
         "sources": [
           "https://www.dralexadeyemi.ca/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c146",
@@ -8215,9 +8217,9 @@
       "clinic_url": "https://www.drjonathongriffin.ca/",
       "evidence_url": "https://www.drjonathongriffin.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-14",
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-13: Physician homepage still invites requests to join waitlist; not immediate enrolment. No phone contact or form submission.",
+      "review_basis": "Original public source re-read 2026-12-14: Physician homepage explicitly invites requests to join wait list; no direct attachment. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
       "clinic_address_verified": true,
@@ -8229,10 +8231,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://www.drjonathongriffin.ca/",
-        "finding": "Physician homepage still invites requests to join waitlist; not immediate enrolment.",
+        "finding": "Physician homepage explicitly invites requests to join wait list; no direct attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -8249,7 +8251,7 @@
           "https://www.drjonathongriffin.ca/"
         ]
       },
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c160",
@@ -10402,9 +10404,9 @@
       "clinic_url": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
       "evidence_url": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-14",
       "notes": "",
-      "review_basis": "Public-source office and intake review; no telephone confirmation.",
+      "review_basis": "Original public source re-read 2026-12-14: Fowler Kennedy student health page and Fanshawe College health services page identify student-only medical appointments at J1004; college April 15 and June 8 notices explicitly describe ongoing care. Not unrestricted attachment. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
       "clinic_address_verified": true,
@@ -10416,22 +10418,24 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
-        "finding": "Registered Fanshawe students can access general and ongoing primary care by appointment. Same-day urgent appointments depend on availability. This student service is distinct from community sport-medicine referrals and does not establish unrestricted family-practice enrolment.",
+        "finding": "Fowler Kennedy student health page and Fanshawe College health services page identify student-only medical appointments at J1004; college April 15 and June 8 notices explicitly describe ongoing care. Not unrestricted attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "community_distance_km": 44.6,
       "online_review": {
-        "reviewed_on": "2026-11-12",
-        "finding": "Registered Fanshawe students can access general and ongoing primary care by appointment. Same-day urgent appointments depend on availability. This student service is distinct from community sport-medicine referrals and does not establish unrestricted family-practice enrolment.",
+        "reviewed_on": "2026-12-14",
+        "finding": "Fowler Kennedy student health page and Fanshawe College health services page identify student-only medical appointments at J1004; college April 15 and June 8 notices explicitly describe ongoing care. Not unrestricted attachment.",
         "sources": [
           "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
-          "https://www.fanshawec.ca/students/support/health-wellness/services"
+          "https://www.fanshawec.ca/students/support/health-wellness/services",
+          "https://www.fanshawec.ca/current-students/news/campus-health-services-fanshawe-students"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-14"
     },
     {
       "id": "c204",
@@ -11335,8 +11339,8 @@
       "evidence_url": "https://aafiyat.ca/dr-ejaz-ahmed/",
       "clinic_url": "https://aafiyat.ca/kitchener/",
       "source_published": "",
-      "last_reviewed": "2026-12-04",
-      "intake_reviewed_on": "2026-12-04",
+      "last_reviewed": "2026-12-14",
+      "intake_reviewed_on": "2026-12-14",
       "location_quality": "Address-matched public OpenStreetMap unit-level pharmacy point at same 815 Weber Street East, Unit 5; not a surveyed family-clinic entrance. Approx. 67.2 km straight line from 96 Tillson Avenue; safely within 75 km.",
       "latitude": 43.43813,
       "longitude": -80.45972,
@@ -11344,15 +11348,15 @@
       "coordinate_quality": "Nearby pharmacy point at the same public commercial building and unit, not a clinic-specific surveyed entrance",
       "coordinate_checked_on": "2026-11-16",
       "notes": "Opened October 8, 2026 at the Weber Street address. On December 14 the clinic’s page still listed that address and described a move to 150 Duke Street West. The map point refers to the original Weber Street address, not verified current operations. No change to intake status.",
-      "review_basis": "Named clinician page still explicitly accepts new family practice patients at Kitchener. Official location page still describes planned Duke Street move and tells patients to confirm address on booking; move not verified. Existing accepting and temporary address retained.",
+      "review_basis": "Original public source re-read 2026-12-14: Named physician profile and clinic booking page explicitly advertise Dr Ahmed accepting new family-practice patients in Kitchener, separate from walk-ins. Current appointment address remains unconfirmed because move to Duke Street is still described as planned. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "confidence": "The clinic advertises registration with a named family physician. The current appointment address is unconfirmed; confirm with the clinic before visiting.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-04",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://aafiyat.ca/dr-ejaz-ahmed/",
-        "finding": "Named clinician page still explicitly accepts new family practice patients at Kitchener. Official location page still describes planned Duke Street move and tells patients to confirm address on booking; move not verified. Existing accepting and temporary address retained.",
+        "finding": "Named physician profile and clinic booking page explicitly advertise Dr Ahmed accepting new family-practice patients in Kitchener, separate from walk-ins. Current appointment address remains unconfirmed because move to Duke Street is still described as planned.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11820,7 +11824,7 @@
       "evidence_url": "https://www.drmichaelvu.ca/",
       "clinic_url": "https://www.drmichaelvu.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-14",
       "location_quality": "Official site address-query map centre; not suite entrance.",
       "community_distance_km": 44,
       "latitude": 43.024041,
@@ -11828,15 +11832,15 @@
       "coordinate_source": "https://www.drmichaelvu.ca/",
       "coordinate_checked_on": "2026-11-18",
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-13: Physician homepage expressly denies new intake and asks to check back. No phone contact or form submission.",
-      "intake_reviewed_on": "2026-12-13",
+      "review_basis": "Original public source re-read 2026-12-14: Official physician homepage explicitly denies new patients. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
+      "intake_reviewed_on": "2026-12-14",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-14",
         "source_url": "https://www.drmichaelvu.ca/",
         "method": "public_webpage_review",
-        "finding": "Physician homepage expressly denies new intake and asks to check back.",
+        "finding": "Official physician homepage explicitly denies new patients.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12889,7 +12893,7 @@
       "evidence_url": "https://aboriginalhealthcentre.com/",
       "clinic_url": "https://aboriginalhealthcentre.com/brantford/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-14",
       "location_quality": "Public Healthline address-matched service map point; not a surveyed entrance.",
       "community_distance_km": 47.98,
       "latitude": 43.14,
@@ -12898,7 +12902,7 @@
       "coordinate_checked_on": "2026-11-27",
       "coordinate_quality": "Address-matched public Healthline office map point",
       "notes": "Official intake notice undated. Older Healthline listing gives general eligibility and documentation information; current first-party eligibility wording controls. No named provider availability. No form fields inspected.",
-      "review_basis": "Original public source re-read 2026-12-13: Original page continues all-location primary-care intake with Indigenous/direct household eligibility; limited classification retained. No phone contact or form submission.",
+      "review_basis": "Original public source re-read 2026-12-14: Official centre homepage invites new primary-care patients at all sites subject to Indigenous or current-patient household eligibility. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "confidence": "High for care model, location and advertised eligibility-limited application pathway; actual capacity unknown.",
       "clinic_address_verified": true,
       "address_verification_source": "https://aboriginalhealthcentre.com/brantford/",
@@ -12916,15 +12920,15 @@
           "https://www.hnhbhealthline.ca/displayService.aspx?id=182578"
         ]
       },
-      "intake_reviewed_on": "2026-12-13",
+      "intake_reviewed_on": "2026-12-14",
       "application_url": "https://aboriginalhealthcentre.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-14",
         "method": "public_webpage_review",
         "source_url": "https://aboriginalhealthcentre.com/",
-        "finding": "Original page continues all-location primary-care intake with Indigenous/direct household eligibility; limited classification retained.",
+        "finding": "Official centre homepage invites new primary-care patients at all sites subject to Indigenous or current-patient household eligibility.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },

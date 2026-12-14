@@ -26,6 +26,15 @@ def prepare(state,queue,day,force=False):
     iso=date.isocalendar();week=f'{iso.year}-W{iso.week:02d}'
     if state.get('last_week')==week:return 0
     i=(iso.week-1)%len(REGIONS);region,locations=REGIONS[i]
+    # A still-pending census of exactly the same scope is the actionable task.
+    # Preserve the original request and record the repeated scheduled observation.
+    for pending in queue['items']:
+        if (pending.get('review_status')=='pending' and pending.get('region')==region
+                and pending.get('locations')==locations and pending.get('url')==URLS['CPSO']
+                and pending.get('second_url')==URLS['CNO']):
+            pending.setdefault('repeat_scheduled_weeks',[]).append(week)
+            state['last_week']=week;state['last_run']=day
+            return 0
     ident=hashlib.sha256(('cpso-cno-'+week).encode()).hexdigest()[:18]
     if ident not in {x['id'] for x in queue['items']}:
         queue['items'].append({'id':ident,'detected_at':day,'title':'Monthly-cycle registry cross-check — '+region,

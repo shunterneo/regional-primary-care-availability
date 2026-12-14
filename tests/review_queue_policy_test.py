@@ -38,3 +38,18 @@ assert record_change(queue, event("fresh", "2026-11-23T00:00:00Z",
                                  url="https://fresh.example/")) is True
 assert len([e for e in queue["items"] if e["review_status"] == "pending"]) == 3
 print("PASS: historic transitions retained, duplicate source notices consolidated, no resolved review reopened")
+
+# A monthly rotation must not spawn another identical unresolved registry census.
+from registry_audit import prepare
+registry_state={}; registry_queue={'items':[]}
+assert prepare(registry_state,registry_queue,'2026-11-16')==1
+assert prepare(registry_state,registry_queue,'2026-12-14')==0
+assert len(registry_queue['items'])==1
+assert registry_queue['items'][0]['review_status']=='pending'
+assert registry_queue['items'][0]['repeat_scheduled_weeks']==['2026-W51']
+assert prepare(registry_state,registry_queue,'2026-12-14')==0
+assert prepare(registry_state,registry_queue,'2026-12-21')==1
+# A genuinely completed census must not suppress the next cycle.
+registry_queue['items'][0]['review_status']='reviewed'
+assert prepare(registry_state,registry_queue,'2027-01-11')==1
+print('PASS: repeat registry census observations retained without duplicate pending tasks')
