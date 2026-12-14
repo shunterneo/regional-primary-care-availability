@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-13",
+  "data_as_of": "2026-12-14",
   "clinics": [
     {
       "id": "c001",
@@ -13849,6 +13849,109 @@
         "finding": "Dr. Chinedu Kelechi Obu is advertised as accepting patients for family practice. Call 519-725-1111 or email sprucemedicalfamilypractice@gmail.com to express interest only; the clinic says further booking instructions will be emailed. Do not send health information by ordinary email. The general MYLE portal also serves walk-in patients and is not an attachment application. Specific eligibility, roster availability and attachment are not guaranteed. No form submitted.",
         "sources": [
           "https://www.sprucemedical.ca/"
+        ]
+      }
+    },
+    {
+      "id": "c265",
+      "name": "Paris Medical Centre",
+      "community": "Paris",
+      "address": "1070 Rest Acres Road, Paris, ON N3L 0B5",
+      "clinic_type": "MD",
+      "care_model": "both",
+      "care_model_basis": "Ontario 211 service record last verified August 20, 2026 explicitly distinguishes registered family practice and public walk-in. CPSO lists Dr. Ali Sabah Abdulhussein (family medicine) at the same primary office and phone; Ontario government lists Paris Medical FHG at that civic address. 211 linked map gives 43.177487,-80.383953.",
+      "care_model_source": "https://211north.ca/record/79834170/",
+      "status": "unknown",
+      "intake_detail": "Current family-practice enrolment is unconfirmed. Call 519-442-9999 to inquire about roster applications and eligibility. Public 211 lists registered-patient family practice and public walk-in care separately. No verified application link or current capacity; walk-in access is not attachment.",
+      "phone": "519-442-9999",
+      "providers": "Dr. Ali Sabah Abdulhussein (CPSO family medicine; primary office listed)",
+      "evidence_url": "https://211north.ca/record/79834170/",
+      "clinic_url": "https://211north.ca/record/79834170/",
+      "source_published": "2026-08-20",
+      "last_reviewed": "2026-12-14",
+      "location_quality": "Address-matched public Ontario 211 linked office map point; not a surveyed entrance.",
+      "community_distance_km": 44.3,
+      "latitude": 43.177487,
+      "longitude": -80.383953,
+      "coordinate_source": "https://211north.ca/record/79834170/",
+      "coordinate_checked_on": "2026-12-14",
+      "coordinate_quality": "Public Ontario 211 civic office map point",
+      "notes": "CPSO register snapshot September 3, 2026 uses N3L 0K6; 211 and Ontario FHG list use N3L 0B5. Clinic-owned site https://parismedicalcentre.ca/ could not be retrieved; undated third-party acceptance text not used. Do not publish hours from conflicting directory versions.",
+      "review_basis": "Ontario 211 service record last verified August 20, 2026 explicitly distinguishes registered family practice and public walk-in. CPSO lists Dr. Ali Sabah Abdulhussein (family medicine) at the same primary office and phone; Ontario government lists Paris Medical FHG at that civic address. 211 linked map gives 43.177487,-80.383953.",
+      "confidence": "High for office and combined care model; current intake and individual roster capacity unconfirmed.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://211north.ca/record/79834170/",
+      "address_verified_on": "2026-12-14",
+      "address_verification_scope": "Public clinic civic address; no private or patient addresses.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "online_review": {
+        "reviewed_on": "2026-12-14",
+        "finding": "Ontario 211 service record last verified August 20, 2026 explicitly distinguishes registered family practice and public walk-in. CPSO lists Dr. Ali Sabah Abdulhussein (family medicine) at the same primary office and phone; Ontario government lists Paris Medical FHG at that civic address. 211 linked map gives 43.177487,-80.383953. Current family-practice enrolment is unconfirmed. Call 519-442-9999 to inquire about roster applications and eligibility. Public 211 lists registered-patient family practice and public walk-in care separately. No verified application link or current capacity; walk-in access is not attachment.",
+        "sources": [
+          "https://211north.ca/record/79834170/",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=120157",
+          "https://www.ontario.ca/page/primary-care-payment-models-ontario"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-14",
+        "finding": "211 documents a public walk-in clinic distinct from registered family-practice care; current hours and eligibility should be confirmed.",
+        "sources": [
+          "https://211north.ca/record/79834170/"
+        ]
+      }
+    },
+    {
+      "id": "c266",
+      "name": "Northwood Medical Centre — walk-in",
+      "community": "Woodstock",
+      "address": "35 Springbank Avenue North, Woodstock, ON N4S 7P6",
+      "clinic_type": "MD",
+      "care_model": "walk_in_only",
+      "care_model_basis": "Oxford OHT, Ontario 211 and Southwest Healthline identify walk-in service at 35 Springbank Ave N; CPSO lists Dr. Norman Yu at the same office. 211 map links to 43.134876,-80.729800. Only documented walk-in care is classified, ongoing practice not established.",
+      "care_model_source": "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/",
+      "status": "unknown",
+      "intake_detail": "Documented episodic walk-in service for minor illnesses and injuries; Ontario 211 specifies a valid OHIP card. Contact 519-537-6147 to confirm current service and hours. No evidence of ongoing family-doctor or NP attachment; no roster application link.",
+      "phone": "519-537-6147",
+      "providers": "Dr. Norman Bau-Min Yu (CPSO office listed; specialty not reported)",
+      "evidence_url": "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/",
+      "clinic_url": "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/",
+      "source_published": "2026-08-28",
+      "last_reviewed": "2026-12-14",
+      "location_quality": "Address-matched public Ontario 211 linked office map point; not a surveyed entrance.",
+      "community_distance_km": 29.96,
+      "latitude": 43.134876,
+      "longitude": -80.7298,
+      "coordinate_source": "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/",
+      "coordinate_checked_on": "2026-12-14",
+      "coordinate_quality": "Public Ontario 211 civic office map point",
+      "notes": "211 last verified August 28, 2026; Healthline last completely updated April 28, 2026. OHT also lists the clinic. No current hours asserted or telephone confirmation. CPSO specialty not reported; registration does not establish ongoing attachment.",
+      "review_basis": "Oxford OHT, Ontario 211 and Southwest Healthline identify walk-in service at 35 Springbank Ave N; CPSO lists Dr. Norman Yu at the same office. 211 map links to 43.134876,-80.729800. Only documented walk-in care is classified, ongoing practice not established.",
+      "confidence": "High for office and documented episodic care; ongoing attachment unverified.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/",
+      "address_verified_on": "2026-12-14",
+      "address_verification_scope": "Public clinic civic address; no private or patient addresses.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "online_review": {
+        "reviewed_on": "2026-12-14",
+        "finding": "Oxford OHT, Ontario 211 and Southwest Healthline identify walk-in service at 35 Springbank Ave N; CPSO lists Dr. Norman Yu at the same office. 211 map links to 43.134876,-80.729800. Only documented walk-in care is classified, ongoing practice not established. Documented episodic walk-in service for minor illnesses and injuries; Ontario 211 specifies a valid OHIP card. Contact 519-537-6147 to confirm current service and hours. No evidence of ongoing family-doctor or NP attachment; no roster application link.",
+        "sources": [
+          "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/",
+          "https://www.southwesthealthline.ca/displayService.aspx?id=13931",
+          "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=67879"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-14",
+        "finding": "OHT, 211 and Healthline document episodic walk-in service, no appointment required per 211; current hours unconfirmed.",
+        "sources": [
+          "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/"
         ]
       }
     }
