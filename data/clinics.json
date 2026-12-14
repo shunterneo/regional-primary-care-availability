@@ -11328,7 +11328,7 @@
       "care_model_basis": "Clinic's named physician page explicitly identifies Dr. Ejaz Ahmed as a family physician who accepts new FAMILY PRACTICE patients, and separately advertises walk-in appointments by WhatsApp. Walk-in care is not evidence of attachment.",
       "care_model_source": "https://aafiyat.ca/dr-ejaz-ahmed/",
       "status": "accepting",
-      "intake_detail": "Named family physician Dr. Ejaz Ahmed currently advertises enrolment of NEW FAMILY PRACTICE patients, separate from walk-in visits. Call, text or WhatsApp 519-704-2444 to begin registration; staff arrange the first visit. Clinic advertises family care for children and adults; any residence/catchment, capacity and OHIP eligibility details beyond those stated must be confirmed. Calling or booking does not guarantee attachment.",
+      "intake_detail": "Confirm the office address before travelling. Aafiyat still lists 815 Weber Street East, Unit 5, and announces a move to 150 Duke Street West. The clinic says it will confirm the address when you book; the move has not been independently confirmed. Named family physician Dr. Ejaz Ahmed currently advertises enrolment of NEW FAMILY PRACTICE patients, separate from walk-in visits. Call, text or WhatsApp 519-704-2444 to begin registration; staff arrange the first visit. Clinic advertises family care for children and adults; any residence/catchment, capacity and OHIP eligibility details beyond those stated must be confirmed. Calling or booking does not guarantee attachment.",
       "application_url": "https://aafiyat.ca/book/",
       "phone": "519-704-2444",
       "providers": "Dr. Ejaz Ahmed (CPSO number 282218 stated by clinic; registration not independently confirmed)",
@@ -11343,9 +11343,9 @@
       "coordinate_source": "https://www.openstreetmap.org/node/10865896539",
       "coordinate_quality": "Nearby pharmacy point at the same public commercial building and unit, not a clinic-specific surveyed entrance",
       "coordinate_checked_on": "2026-11-16",
-      "notes": "Clinic reports opening October 8, 2026 at this address. Planned move to 150 Duke Street West in late November/early December 2026; new address is future-only and must NOT replace the current one until the clinic confirms relocation. No publication date was shown on the current intake page. Physician registration number is clinic-reported, not independently verified.",
+      "notes": "Opened October 8, 2026 at the Weber Street address. On December 14 the clinic’s page still listed that address and described a move to 150 Duke Street West. The map point refers to the original Weber Street address, not verified current operations. No change to intake status.",
       "review_basis": "Named clinician page still explicitly accepts new family practice patients at Kitchener. Official location page still describes planned Duke Street move and tells patients to confirm address on booking; move not verified. Existing accepting and temporary address retained.",
-      "confidence": "High for first-party named family-practice application and stated address; independent CPSO confirmation unavailable; relocation is announced but not yet effective.",
+      "confidence": "The clinic advertises registration with a named family physician. The current appointment address is unconfirmed; confirm with the clinic before visiting.",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
@@ -13952,6 +13952,57 @@
         "finding": "OHT, 211 and Healthline document episodic walk-in service, no appointment required per 211; current hours unconfirmed.",
         "sources": [
           "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/"
+        ]
+      }
+    },
+    {
+      "id": "c267",
+      "name": "Trust Care Medical Clinic",
+      "community": "Kitchener",
+      "address": "450 Westheights Drive, Unit 18-B, Kitchener, ON N2N 2B9",
+      "clinic_type": "Family physician clinic",
+      "care_model": "ongoing",
+      "care_model_basis": "Clinic’s family-practice description and new-patient waitlist. General appointment booking does not show drop-in access or roster attachment.",
+      "care_model_source": "https://trustcarekw.ca/",
+      "status": "waitlist",
+      "intake_detail": "The clinic offers a waitlist application for ongoing family practice. Apply through the clinic’s new-patient form, not its appointment booking link. The clinic asks applicants to allow 2–4 weeks for a reply by email or phone and not to call about application status. This is a response estimate, not a wait time to see a doctor. No specific clinician, available spot or enrolment is confirmed.",
+      "application_url": "https://trustcarekw.ca/accepting-new-patients/",
+      "phone": "519-279-4185",
+      "providers": "Family physicians at this office; accepting clinician not identified",
+      "evidence_url": "https://trustcarekw.ca/accepting-new-patients/",
+      "clinic_url": "https://trustcarekw.ca/",
+      "source_published": "",
+      "last_reviewed": "2026-12-14",
+      "intake_reviewed_on": "2026-12-14",
+      "location_quality": "Public clinic civic address and suite checked; exact map point not independently verified.",
+      "community_distance_km": null,
+      "notes": "Distinct from Trusty Care in Woodstock. No form submission or phone confirmation.",
+      "review_basis": "The clinic’s home page calls this a patient waitlist; its application says acceptance is not guaranteed. Its contact page and the CPSO register agree on Unit 18-B and the clinic phone.",
+      "confidence": "Clinic identity and posted waitlist verified; capacity and timing of attachment are unknown.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://trustcarekw.ca/contact/",
+      "address_verified_on": "2026-12-14",
+      "address_verification_scope": "Public civic clinic address and suite corroborated in the CPSO register.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "intake_verification": {
+        "tier": "clinic_first_party",
+        "scope": "location",
+        "reviewed_on": "2026-12-14",
+        "method": "public_webpage_review",
+        "source_url": "https://trustcarekw.ca/accepting-new-patients/",
+        "finding": "Waitlist for ongoing family practice; application is not enrolment.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-14",
+        "finding": "The clinic’s home page calls this a patient waitlist; its application says acceptance is not guaranteed. Its contact page and the CPSO register agree on Unit 18-B and the clinic phone.",
+        "sources": [
+          "https://trustcarekw.ca/",
+          "https://trustcarekw.ca/accepting-new-patients/",
+          "https://trustcarekw.ca/contact/",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=117301"
         ]
       }
     }
