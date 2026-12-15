@@ -7638,5 +7638,35 @@
     "type": "manual_intake_reconfirmation",
     "scope": "location",
     "tier": "clinic_first_party"
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c268",
+    "clinic_name": "Westheights Family Practice",
+    "old_status": "not listed",
+    "new_status": "unknown",
+    "source": "https://westheightsfp.wixsite.com/whfp/the-practice",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic and both CPSO profiles agree on Unit 15-B at 450 Westheights Drive. OSM plaza point 63.27 km. Ongoing appointment-only practice; no advertised intake. Distinct from Trust Care Unit 18-B."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c269",
+    "clinic_name": "Princeton Medical Centre — walk-in",
+    "old_status": "not listed",
+    "new_status": "unknown",
+    "source": "https://princetonmedicalcentre.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic and CPSO agree on Unit 20B, 600 Hespeler Rd. Address-matched commercial plaza point 67.86 km, not suite entrance. Generic new-patient banner is not proof of ongoing attachment; documented walk-in only."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c267",
+    "clinic_name": "Trust Care Medical Clinic",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://mapcarta.com/W156269015",
+    "type": "manual_coordinate_verification",
+    "reviewer_note": "Address-matched OSM Driftwood Plaza point, 450 Westheights Drive, 63.27 km. Unit 18-B verified on clinic contact page. No intake change."
   }
 ]
