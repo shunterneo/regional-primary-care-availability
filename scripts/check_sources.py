@@ -151,70 +151,91 @@ def fetch_one(pair):
     return url,{**result,'attempt_started_at':started,'attempt_finished_at':utc_now()}
 
 
+def recover_network_batch(items, results, fetch=fetch_one):
+    """One bounded second pass after a widespread transport outage.
+    Do not retry blocked pages, TLS, HTTP throttling or content failures here.
+    Keep failed first-pass diagnostics even if the later observation succeeds.
+    """
+    failures=[(idx,pair) for idx,pair in enumerate(items)
+              if results[idx][1].get('error_category')=='transient_network']
+    if len(failures)<5:return results,0,0
+    recovered=0
+    for idx,pair in failures[:30]:
+        original=results[idx][1]
+        url,result=fetch(pair)
+        result['batch_recovery_initial_failure']={k:original.get(k) for k in
+            ('error','error_category','attempt_started_at','attempt_finished_at')}
+        results[idx]=(url,result)
+        recovered+=int(not result.get('error'))
+    return results,min(len(failures),30),recovered
+
+
 def run():
     run_started=utc_now()
     items=list(urlmap.items())
     collapsed=consolidate_pending(queue)
     changed=0;new_cases=0;failed=0;baseline=0;ok=0;version_baselines=0
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        for url,result in pool.map(fetch_one,items):
-            now=result['attempt_finished_at']
-            interval={'last_attempt_started_at':result['attempt_started_at'],'last_attempt_finished_at':now}
-            prev=state['sources'].get(url,{})
-            if result['error']:
-                failed+=1
-                state['sources'][url]={**prev,**interval,'last_attempt':now,'last_error':result['error'],'error_category':result['error_category'],'http_status':result.get('http_status'),'auto_observation':{}}
-                continue
-            ok+=1
-            newhash=result['hash'];oldhash=prev.get('hash')
-            result_version=result['extraction_version']
-            same_version=prev.get('extraction_version')==result_version
-            owners=urlmap[url]['clinics']
-            verified=bool(not result.get('review_only') and len(owners)==1 and first_party(next(c for c in clinics if c['id']==owners[0]),url,owners,result['final_url']))
-            prior_obs=prev.get('auto_observation',{}) if verified else {}
-            # A failed, ambiguous or redirected page breaks the consecutive evidence chain.
-            scope_hash=scope_fingerprint(next(c for c in clinics if c['id']==owners[0])) if verified else None
-            observation=observe(prior_obs,result['explicit_candidate'] if verified else None,now,scope_hash=scope_hash)
-            if result['review_observation'].get('official_language_edition'):
-                prior_issue=prev.get('review_observation',{}).get('original_endpoint_issue')
-                if not prior_issue and prev.get('last_error'):
-                    prior_issue={k:prev.get(k) for k in ('last_error','error_category','http_status','last_attempt')}
-                if prior_issue:result['review_observation']['original_endpoint_issue']=prior_issue
-            migrated={}
-            if oldhash and not same_version:
-                migrated['previous_extraction']={'version':prev.get('extraction_version','legacy-excerpt-v1'),
-                  'hash':oldhash,'last_success':prev.get('last_success')}
-            state['sources'][url]={**prev,**migrated,**interval,'hash':newhash,'extraction_version':result_version,
-              'review_observation':{**result['review_observation'],'observed_at':now},'excerpt':result['excerpt'][:1400],
-              'possible_claim':result['assessment']['classification'],'assessment_version':REVIEW_CLASSIFIER_VERSION,'last_attempt':now,'last_success':now,
-              'last_error':None,'error_category':None,'http_status':None,'format':result['format'],'final_url':result['final_url'],'official_first_party':verified,'auto_observation':observation,'check_method':result.get('method',result['review_observation'].get('method','static_public_source'))}
-            if not oldhash:
-                baseline+=1;continue
-            # An extraction upgrade is a new baseline, not a real source change.
-            # Preserve the preceding version/hash rather than comparing unlike
-            # observations or inventing an intake-change alert.
-            if not same_version:
-                version_baselines+=1;continue
-            if oldhash!=newhash:
-                changed+=1
-                created=record_change(queue, {
-                  # Returning to an earlier content hash is a new transition,
-                  # even if a review item for that content was already resolved.
-                  # Unchanged repeated scans are deduplicated by the state hash.
-                  'id':hashlib.sha256(json.dumps([url,oldhash,newhash,now,len(queue['items'])]).encode()).hexdigest()[:18],
-                  'detected_at':now,'url':url,'clinic_ids':urlmap[url]['clinics'],
-                  'source_kind':urlmap[url]['kind'],'old_hash':oldhash,'new_hash':newhash,
-                  'extraction_version':result_version,
-                  'assessment_version':REVIEW_CLASSIFIER_VERSION,
-                  'review_status':'pending',
-                  'prior_excerpt':prev.get('excerpt','')[:900],
-                  'current_excerpt':result['excerpt'][:1400],
-                  'possible_claim':result['assessment']['classification'],
-                  'matched_excerpts':result['assessment']['excerpts'],
-                  'note':'Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.'})
-                new_cases+=int(created)
+        results=list(pool.map(fetch_one,items))
+    results,recovery_attempts,recovered=recover_network_batch(items,results)
+    for url,result in results:
+        now=result['attempt_finished_at']
+        interval={'last_attempt_started_at':result['attempt_started_at'],'last_attempt_finished_at':now,'batch_recovery_initial_failure':result.get('batch_recovery_initial_failure')}
+        prev=state['sources'].get(url,{})
+        if result['error']:
+            failed+=1
+            state['sources'][url]={**prev,**interval,'last_attempt':now,'last_error':result['error'],'error_category':result['error_category'],'http_status':result.get('http_status'),'auto_observation':{}}
+            continue
+        ok+=1
+        newhash=result['hash'];oldhash=prev.get('hash')
+        result_version=result['extraction_version']
+        same_version=prev.get('extraction_version')==result_version
+        owners=urlmap[url]['clinics']
+        verified=bool(not result.get('review_only') and len(owners)==1 and first_party(next(c for c in clinics if c['id']==owners[0]),url,owners,result['final_url']))
+        prior_obs=prev.get('auto_observation',{}) if verified else {}
+        # A failed, ambiguous or redirected page breaks the consecutive evidence chain.
+        scope_hash=scope_fingerprint(next(c for c in clinics if c['id']==owners[0])) if verified else None
+        observation=observe(prior_obs,result['explicit_candidate'] if verified else None,now,scope_hash=scope_hash)
+        if result['review_observation'].get('official_language_edition'):
+            prior_issue=prev.get('review_observation',{}).get('original_endpoint_issue')
+            if not prior_issue and prev.get('last_error'):
+                prior_issue={k:prev.get(k) for k in ('last_error','error_category','http_status','last_attempt')}
+            if prior_issue:result['review_observation']['original_endpoint_issue']=prior_issue
+        migrated={}
+        if oldhash and not same_version:
+            migrated['previous_extraction']={'version':prev.get('extraction_version','legacy-excerpt-v1'),
+              'hash':oldhash,'last_success':prev.get('last_success')}
+        state['sources'][url]={**prev,**migrated,**interval,'hash':newhash,'extraction_version':result_version,
+          'review_observation':{**result['review_observation'],'observed_at':now},'excerpt':result['excerpt'][:1400],
+          'possible_claim':result['assessment']['classification'],'assessment_version':REVIEW_CLASSIFIER_VERSION,'last_attempt':now,'last_success':now,
+          'last_error':None,'error_category':None,'http_status':None,'format':result['format'],'final_url':result['final_url'],'official_first_party':verified,'auto_observation':observation,'check_method':result.get('method',result['review_observation'].get('method','static_public_source'))}
+        if not oldhash:
+            baseline+=1;continue
+        # An extraction upgrade is a new baseline, not a real source change.
+        # Preserve the preceding version/hash rather than comparing unlike
+        # observations or inventing an intake-change alert.
+        if not same_version:
+            version_baselines+=1;continue
+        if oldhash!=newhash:
+            changed+=1
+            created=record_change(queue, {
+              # Returning to an earlier content hash is a new transition,
+              # even if a review item for that content was already resolved.
+              # Unchanged repeated scans are deduplicated by the state hash.
+              'id':hashlib.sha256(json.dumps([url,oldhash,newhash,now,len(queue['items'])]).encode()).hexdigest()[:18],
+              'detected_at':now,'url':url,'clinic_ids':urlmap[url]['clinics'],
+              'source_kind':urlmap[url]['kind'],'old_hash':oldhash,'new_hash':newhash,
+              'extraction_version':result_version,
+              'assessment_version':REVIEW_CLASSIFIER_VERSION,
+              'review_status':'pending',
+              'prior_excerpt':prev.get('excerpt','')[:900],
+              'current_excerpt':result['excerpt'][:1400],
+              'possible_claim':result['assessment']['classification'],
+              'matched_excerpts':result['assessment']['excerpts'],
+              'note':'Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.'})
+            new_cases+=int(created)
     state['last_run_started_at']=run_started
-    state['last_run']=utc_now();state['last_summary']={'urls':len(items),'success':ok,'failed':failed,'new_baselines':baseline,'extraction_version_baselines':version_baselines,'extraction_version':REVIEW_VERSION,'source_changes_detected':changed,'source_changes_queued':new_cases,'pending_duplicates_consolidated':collapsed}
+    state['last_run']=utc_now();state['last_summary']={'urls':len(items),'success':ok,'failed':failed,'new_baselines':baseline,'extraction_version_baselines':version_baselines,'extraction_version':REVIEW_VERSION,'source_changes_detected':changed,'source_changes_queued':new_cases,'pending_duplicates_consolidated':collapsed,'network_recovery_attempts':recovery_attempts,'network_recovered':recovered}
     state_path.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     queue_path.write_text(json.dumps(queue,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     print('Source monitor:',state['last_summary'])

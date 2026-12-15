@@ -53,3 +53,19 @@ for response in (Resp(), Resp(403)):
   assert result['attempt_started_at']==start and result['attempt_finished_at']==finish
   assert bool(result['error'])==(response.status_code==403)
 print('PASS: actual per-source start and finish clocks, including failure across midnight')
+
+# Widespread transport failures receive a bounded second pass; other errors do not.
+items=[(f'https://example.org/{i}',{}) for i in range(33)]
+results=[(u,{'error':'network unavailable','error_category':'transient_network'}) for u,_ in items]
+results[-1]=(items[-1][0],{'error':'blocked','error_category':'blocked_access'})
+with patch.object(c,'fetch_one') as fetch:
+ fetch.side_effect=lambda pair:(pair[0],{'error':None})
+ updated,attempts,recovered=c.recover_network_batch(items,results,fetch)
+ assert attempts==30 and recovered==30 and fetch.call_count==30
+ assert updated[0][1]['batch_recovery_initial_failure']['error_category']=='transient_network'
+ assert updated[-1][1]['error_category']=='blocked_access'
+small=results[30:]
+with patch.object(c,'fetch_one') as fetch:
+ assert c.recover_network_batch(items[30:],small,fetch)[1:]==(0,0)
+ assert not fetch.called
+print('PASS: bounded network outage recovery without retrying access denials')
