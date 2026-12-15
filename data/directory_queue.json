@@ -2113,6 +2113,64 @@
       "clinic_ids": [
         "c034"
       ]
+    },
+    {
+      "id": "371ac88b41dbe406fc",
+      "detected_at": "2026-12-15",
+      "title": "Dr. Edward Armogan",
+      "url": "https://www.ldam.ca/find-a-doctor",
+      "source_directory": "london_association",
+      "source_name": "London & District Academy of Medicine — accepting physicians",
+      "extraction_version": "directory-v4",
+      "source_signature": "c04447bc23f449d1c2b47172c040f2b08aca1461168e26b12b9ce3489d90e4a3",
+      "source_url": "https://www.ldam.ca/find-a-doctor",
+      "source_mode": "people",
+      "event_sequence": 5,
+      "excerpt": "Dr. Edward Armogan . 570 Wonderland Rd N London ON N6H 3E3. 519-668-6074",
+      "source_scope": "provider directory; status must be rechecked",
+      "review_status": "pending",
+      "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+    },
+    {
+      "id": "1bbe13e62f4ef3eb8a",
+      "detected_at": "2026-12-15",
+      "title": "Dr. Obi Ohakanu",
+      "url": "https://www.ldam.ca/find-a-doctor",
+      "source_directory": "london_association",
+      "source_name": "London & District Academy of Medicine — accepting physicians",
+      "extraction_version": "directory-v4",
+      "source_signature": "c04447bc23f449d1c2b47172c040f2b08aca1461168e26b12b9ce3489d90e4a3",
+      "source_url": "https://www.ldam.ca/find-a-doctor",
+      "source_mode": "people",
+      "event_sequence": 5,
+      "excerpt": "Dr. Obi Ohakanu . Serenity Medical Centre, 272 Oxford Street West, London ON N6H 1S9. Call 519-963-4115 or register at https://drobiclinic.ca/registration.html",
+      "source_scope": "provider directory; status must be rechecked",
+      "review_status": "pending",
+      "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+    },
+    {
+      "id": "946ac8acd0ba011cad",
+      "detected_at": "2026-12-15",
+      "title": "Serenity Medical Centre",
+      "url": "https://www.ldam.ca/find-a-doctor",
+      "source_directory": "london_association",
+      "source_name": "London & District Academy of Medicine — accepting physicians",
+      "extraction_version": "directory-v4",
+      "source_signature": "c04447bc23f449d1c2b47172c040f2b08aca1461168e26b12b9ce3489d90e4a3",
+      "source_url": "https://www.ldam.ca/find-a-doctor",
+      "source_mode": "people",
+      "event_sequence": 5,
+      "review_status": "pending",
+      "proposed_action": "Check whether directory listing was removed or renamed",
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "Removal from one webpage is NEVER proof that intake closed or that the clinic closed."
     }
   ]
 }

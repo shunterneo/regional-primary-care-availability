@@ -15901,7 +15901,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "e278419719f16ccdcb6b022e9e68b795e2a9216b6b04f3b82f5c95dcf677eb1e",
-      "new_hash": "afe8cea8898618e841801247aaa609ac6f7d5c9fa2538115ac2890e90efdbc69",
+      "new_hash": "183dfa95cd462bd77cec5458dd1d07733067de46d64410a6f8e67e73b66ec9eb",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -15933,10 +15933,21 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "70bfe84338cf958061",
+          "detected_at": "2026-12-15T10:52:40+00:00",
+          "old_hash": "afe8cea8898618e841801247aaa609ac6f7d5c9fa2538115ac2890e90efdbc69",
+          "new_hash": "183dfa95cd462bd77cec5458dd1d07733067de46d64410a6f8e67e73b66ec9eb",
+          "prior_excerpt": "Computer modelling can help predict what a study should measure, how many people it needs and who to enrol.",
+          "current_excerpt": "Computer modelling can help predict what a study should measure, how many people it needs and who to enrol.",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-14T04:25:34+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-15T10:52:40+00:00",
+      "observations_count": 4
     },
     {
       "id": "e47ce19a6c8466ce01",
@@ -17160,6 +17171,705 @@
       "review_sources": [
         "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/"
       ]
+    },
+    {
+      "id": "f62dd84a0f48f5a2a4",
+      "detected_at": "2026-12-15T10:49:55+00:00",
+      "url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
+      "clinic_ids": [
+        "c001"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "4c31224d50f5cba2764cf10c39c6832ce1750a9ed2ea1edcb84343a41a439232",
+      "new_hash": "a0b81431b7a8de1900bf5541701d4cc1e3b68fbf904ad94bfc7fe9c0b4414e48",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Seeking a Family Doctor or Nurse Practitioner | Grand River Community Health Centre This website uses cookies to enhance usability and provide you with a more personal experience.\nSkip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nHow to Register Please complete our New Client Intake Form and submit it to reception during our operating hours.\nYou can also email the completed form to intake@grchc.ca .\nIf you prefer a paper copy, you are welcome to visit the Centre and ask our reception team for a New Client Intake Package.\nNew Client Intake Form",
+      "current_excerpt": "Seeking a Family Doctor or Nurse Practitioner | Grand River Community Health Centre This website uses cookies to enhance usability and provide you with a more personal experience.\nSkip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nHow to Register Please complete our New Client Intake Form and submit it to reception during our operating hours.\nYou can also email the completed form to intake@grchc.ca .\nIf you prefer a paper copy, you are welcome to visit the Centre and ask our reception team for a New Client Intake Package.\nNew Client Intake Form Additional Registration Option You can also register with Health Care Connect by calling 1-800-445-1822 or registering online through — https://hcc3.hcc.moh.gov.on.ca Completing both the GRCHC intake form and Health Care Connect registration may help you connect with a Family Doctor or Nurse Practitioner faster.\nGrand River Community Health Centre 363 Colborne Street Brantford, ON N3S 3N2 Your Health Seeking a Family Doctor or Nurse Practitioner Toggle Menu Html.Raw(currentTopLevel.Value (\"subN",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "4586791e7c6652ddc6",
+      "detected_at": "2026-12-15T10:49:55+00:00",
+      "url": "https://thamesvalleyfht.ca/become-a-patient/",
+      "clinic_ids": [
+        "c008",
+        "c013"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "56787b21c0372301fbe512f50f47a067c88b0f3a9369e9d795d76efe52fb1843",
+      "new_hash": "72571cc3f1d735d3c9e156cba8fb5208f7b9aff2fdaca047f4ef15028fd5167e",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Become a Patient of Thames Valley FHT - Thames Valley FHT 2026-08-27T21:26:41+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals \nIf you do not currently have a family doctor or nurse practitioner – or you do, but they are in a community outside our area, and you wish to be accepted locally – we can help!\nThames Valley Family Health Team (TVFHT) is currently accepting new patients for our nurse practitioner clinics in London, Middlesex, Elgin, and Oxford.\nA family doctor or nurse practitioner can help you: Manage ongoing health conditions Access preventive care and screenings Renew prescriptions Coordinate specialist refe",
+      "current_excerpt": "Become a Patient of Thames Valley FHT - Thames Valley FHT 2026-12-15T04:30:12+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals \nIf you do not currently have a family doctor or nurse practitioner – or you do, but they are in a community outside our area, and you wish to be accepted locally – we can help!\nThames Valley Family Health Team (TVFHT) is currently accepting new patients for our nurse practitioner clinics in London, Middlesex, Elgin, and Oxford.\nA family doctor or nurse practitioner can help you: Manage ongoing health conditions Access preventive care and screenings Renew prescriptions Coordinate specialist referrals Support your mental and physical health Provide care for you and your family throughout every stage of life Having a trusted healthcare provider can lead to better health outcomes and a better healthcare experience.\nGet started with our Attachment Team The Attachment Team at TVFHT can help you: Register as a patient with TVFHT Answer questions about getting started with a primary care provider Explain what to expect during the process and next steps To help us get you started, contact us a",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "Thames Valley Family Health Team (TVFHT) is currently accepting new patients for our nurse practitioner clinics in London, Middlesex, Elgin, and Oxford."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "fe413923ca5e50ae6c",
+      "detected_at": "2026-12-15T10:49:56+00:00",
+      "url": "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+      "clinic_ids": [
+        "c017",
+        "c018"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "0eef1ba9cd9d958dd54c9cdc62c8bd125b7c1cbc64c20c57f7a3fcece9a2dc90",
+      "new_hash": "82d4bb402ae46889f74393f4a40ea245a055ef48f9e41eb966c094de661080b8",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
+      "current_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "Health Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "42f11462acb6722a57",
+      "detected_at": "2026-12-15T10:49:57+00:00",
+      "url": "https://www.doctors4cambridge.com/contact.htm",
+      "clinic_ids": [
+        "c022",
+        "c025",
+        "c098"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "6b64f75ffdcb494072279ae11ade91329c7140c8347e39cc70c7336a82c2777a",
+      "new_hash": "590a05b45cfb41568c86ad9ba5a2024c726f196fa027176dcb364ad6f102d453",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.\nPlease note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients.\nDoctors, Nurse Practitioners and Clinic Address Website Telephone Grandview Medical Centre FHT, welcomes two new physicians Dr.\n343 to register Langs North Dumfries Community Health Centre (for residents of North Dumfries) 2938 Greenfield Road, Ayr Please call 519-653-1470 Ext.\n343 to register Dr.\nSunil Bhatia Saginaw Medical Centre 525 Saginaw Pkwy, Cambridge Please email [email protected] to request a Patient Registration Form Townline Walk-in & Medical Clinic 940 Jamieson Pkwy Register to become a patient with Dr.\nUnit B2 Register to become a patient with Dr.\n",
+      "current_excerpt": "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.\nPlease note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients.\nDoctors, Nurse Practitioners and Clinic Address Website Telephone Grandview Medical Centre FHT, welcomes two new physicians Dr.\n343 to register Langs North Dumfries Community Health Centre (for residents of North Dumfries) 2938 Greenfield Road, Ayr Please call 519-653-1470 Ext.\n343 to register Dr.\nSunil Bhatia Saginaw Medical Centre 525 Saginaw Pkwy, Cambridge Please email [email protected] to request a Patient Registration Form Townline Walk-in & Medical Clinic 940 Jamieson Pkwy Register to become a patient with Dr.\nUnit B2 Register to become a patient with Dr.\nFares Hayek Coronation Family Physicians 182 Pinebush Road www.coronationfamilyphysicians.ca Dr.\nUnit B7A Please call to register (519) 740-1700 Dr.\nemeraldcaremax.ca/registration/ (519) 267-5030 Waterloo Region Nurse Practitioner Led Clinic 13 Water St.\nUnit #1 , Cambridge (519) 740-6437 Forbes Park Medical Centre 26 Forbes Street Please visit clinic to pick up application Physician details To view details for licensed physicians practising in Ontario, such as language spoken, visit the physici",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.",
+        "Please note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "aecf0939d7af3d07c1",
+      "detected_at": "2026-12-15T10:50:40+00:00",
+      "url": "https://www.ldam.ca/find-a-doctor",
+      "clinic_ids": [
+        "c029",
+        "c030",
+        "c031",
+        "c035",
+        "c123",
+        "c263"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "870c6f8ace9924465bb828129584d31c17677e854716004bdf2c61ed2a2cab76",
+      "new_hash": "78cfe91ffbd2a27e230267e659bc7566ecac5cc09943b846201b71f73c4be300",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Skip to Content Home About About Us Advocacy Awards & Bursaries Careers FAQ Get Involved News Events Academy Events External Events Find A Doctor Current Members Member Resources Newsroom Directory Classifieds Resources Community Resources Physician Resources Membership Renewal/Sign Up Membership Benefits Membership Application Contact Open Menu Close Menu Home About About Us Advocacy Awards & Bur\nRegister with Health Care Connect .\nThose currently without a family doctor or nurse practitioner can register with this program at 1-800-445-1822 or via their website .\nAs a courtesy to our members, we maintain a list of family doctors in the London area who have let us know that they may be accepting new patients (when available).\nYou can search for family physicians on the College of Physicians and Surgeons of Ontario website ; you can even search for physicians who speak a particular langua",
+      "current_excerpt": "Skip to Content Home About About Us Advocacy Awards & Bursaries Careers FAQ Get Involved News Events Academy Events External Events Find A Doctor Current Members Member Resources Newsroom Directory Classifieds Resources Community Resources Physician Resources Membership Renewal/Sign Up Membership Benefits Membership Application Contact Open Menu Close Menu Home About About Us Advocacy Awards & Bur\nRegister with Health Care Connect .\nThose currently without a family doctor or nurse practitioner can register with this program at 1-800-445-1822 or via their website .\nAs a courtesy to our members, we maintain a list of family doctors in the London area who have let us know that they may be accepting new patients (when available).\nYou can search for family physicians on the College of Physicians and Surgeons of Ontario website ; you can even search for physicians who speak a particular language.\nNote that this website does not differentiate physicians accepting new patients from those who are not.\nIf there are no family physicians listed at this time, you may call Health Care Connect 1-800-445-1822 for their assistance in helping you find a family physician.\nIf you continue to have difficulty finding a family doctor after an extended period of time, visit http://bit.ly/ONriding to find your riding and contact your Member of Provincial Parliament.\nCurrently Accepting New Patients: Dr",
+      "possible_claim": "conflicting_or_conditional",
+      "matched_excerpts": [
+        "As a courtesy to our members, we maintain a list of family doctors in the London area who have let us know that they may be accepting new patients (when available).",
+        "Note that this website does not differentiate physicians accepting new patients from those who are not.",
+        "Currently Accepting New Patients: Dr."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "bff7642f59ededae06",
+      "detected_at": "2026-12-15T10:50:43+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
+      "clinic_ids": [
+        "c041"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "b8695e2d2d733fba3ff3f95746f4e333c6851f55fed25e67afb0249b6c5c43bb",
+      "new_hash": "dd2a762c2fe8c112f606267d9d21c141f21761c08b36afc9df2916ea1d9ccba3",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "London - 602 Queens Avenue - Thames Valley FHT 2026-11-11T21:18:10+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Upda\nThey focus on voluntary attachment with respect for patient choice.",
+      "current_excerpt": "London - 602 Queens Avenue - Thames Valley FHT 2026-11-11T21:18:10+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Upda\nThey focus on voluntary attachment with respect for patient choice.",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "70770498cfa446993a",
+      "detected_at": "2026-12-15T10:50:44+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/strathroy-family-health-organization-ailsa-craig-site/",
+      "clinic_ids": [
+        "c051"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "4d6fb6caed2b6e38d2729820cb3ad960978a6a9467f4f587efdd276922c3a3df",
+      "new_hash": "a1ed018e0dd9b9318ef6db5e66f9f36c4d9db11380c46a11cecf9e955b8ca708",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Ailsa Craig - Thames Valley FHT 2025-02-28T19:34:49+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Re",
+      "current_excerpt": "Ailsa Craig - Thames Valley FHT 2025-02-28T19:34:49+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Re",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "4485d93c4eea614b75",
+      "detected_at": "2026-12-15T10:51:13+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/middlesex-centre-regional-medical-clinic/",
+      "clinic_ids": [
+        "c059"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "9d48db1f1e4861c1ae674b47ee71f5ae01f3c8f5d6f2953fe9b366eed76a9743",
+      "new_hash": "0c864d5183921c2dfd42cf6a1beacafa2b88cb71354c28ce5d489e096bf52579",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Ilderton - Middlesex Centre Family Medicine Clinic - Thames Valley FHT 2026-10-23T13:29:49+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health P",
+      "current_excerpt": "Ilderton - Middlesex Centre Family Medicine Clinic - Thames Valley FHT 2026-10-23T13:29:49+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health P",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "d1a85e828fb932e80f",
+      "detected_at": "2026-12-15T10:51:13+00:00",
+      "url": "https://www.bfmc.ca/home",
+      "clinic_ids": [
+        "c062"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "cb8b6d451025f329e2e23b93c92afde5be83e79698197d11417334d642cfb6e9",
+      "new_hash": "a0f465e2b5d4d158822fe917c70fdd993675e56b70e3959e91a5cf27d67724f3",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Byron Family Medical Search this site Embedded Files Skip to main content Skip to navigation Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map More Home News Hours For Patients Virtual Visits About Us Contact Us Map Wednesday, November 11, 2026 - Remembrance Day The Byron\nIf you have an urgent issue that cannot wait until Tuesday, please call 519-685-8500 and ask the LHSC switchboard to connect you with the Byron Family Medical Centre on-call physician.\nWhen callin g it is very important to specify that you wish to speak with the on-call physician from the BYRON Family Medical Centre so that you are directed to the appropriate on-call team.\nPlease note that we are not a walk-in clinic and are not accepting new patients at this time.\nWe only see registered patien",
+      "current_excerpt": "Byron Family Medical Search this site Embedded Files Skip to main content Skip to navigation Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map Byron Family Medical Home News Hours For Patients Virtual Visits About Us Contact Us Map More Home News Hours For Patients Virtual Visits About Us Contact Us Map Wednesday, November 11, 2026 - Remembrance Day The Byron\nIf you have an urgent issue that cannot wait until Tuesday, please call 519-685-8500 and ask the LHSC switchboard to connect you with the Byron Family Medical Centre on-call physician.\nWhen callin g it is very important to specify that you wish to speak with the on-call physician from the BYRON Family Medical Centre so that you are directed to the appropriate on-call team.\nPlease note that we are not a walk-in clinic and are not accepting new patients at this time.\nWe only see registered patients of our centre.",
+      "possible_claim": "possible_closed",
+      "matched_excerpts": [
+        "Please note that we are not a walk-in clinic and are not accepting new patients at this time."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "6e824f6cb736ffc0c8",
+      "detected_at": "2026-12-15T10:51:13+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/forest-city-family-health-organization/",
+      "clinic_ids": [
+        "c063"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "91b6b251d0f8acff8bd7bf770f662ea2a084e285faa32a40a7cd9b03e3ae0728",
+      "new_hash": "ba6cc1baca275f5b5902b0a3ce5a826898401010bb9a14164189d774cf1f3352",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "- Thames Valley FHT 2026-01-15T18:20:17+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Register for a",
+      "current_excerpt": "- Thames Valley FHT 2026-01-15T18:20:17+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Register for a",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "27f886403086dd631f",
+      "detected_at": "2026-12-15T10:51:14+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/chelsey-park-medical-centre/",
+      "clinic_ids": [
+        "c066"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "54147376876b8a71fd008340dae24fd5aeaff39ab8258f51ffca5999a651913e",
+      "new_hash": "ec300ad0d758fedcd05f4228c882e8cee7f370782af0b5d800464f74403a72f3",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "London - Oxford Medical Group - Thames Valley FHT 2023-08-17T13:57:23+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & U",
+      "current_excerpt": "London - Oxford Medical Group - Thames Valley FHT 2023-08-17T13:57:23+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & U",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "534263a5de952bf1a6",
+      "detected_at": "2026-12-15T10:51:14+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/oxford-st-josephs-family-health-organization/",
+      "clinic_ids": [
+        "c068"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "62369901f0b2ddd1b6938eb8e4f1de3825405d6844a0b852b77daecaf7c66858",
+      "new_hash": "26c38ca2272a5d3c3e665bf88d7065e3907f62d70ae34edeb54aa8e6f107b0e4",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Joseph's Family Medical Centre - Thames Valley FHT 2023-08-15T15:44:15+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & ",
+      "current_excerpt": "Joseph's Family Medical Centre - Thames Valley FHT 2023-08-15T15:44:15+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & ",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "1466f58583305a7609",
+      "detected_at": "2026-12-15T10:51:14+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/victoria-family-health-centre-london-health-sciences-centre/",
+      "clinic_ids": [
+        "c069"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "3dc5469700e46ea919b15e0a17e3a111de32d1a9ba62d6e055c3c662dd7b090f",
+      "new_hash": "dc4361d957c4ab36b67f77b230c5bd23cc87b3b6895048c90c34cfe7cbb3cb3d",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "London - Victoria Family Medical Centre - Thames Valley FHT 2023-08-15T15:44:04+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professional",
+      "current_excerpt": "London - Victoria Family Medical Centre - Thames Valley FHT 2023-08-15T15:44:04+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professional",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "b7d19c8ad3cf3e3d18",
+      "detected_at": "2026-12-15T10:51:16+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/elmwood-family-health-organization/",
+      "clinic_ids": [
+        "c077"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "30d854dfaf823f8006614884013e4f9b6e55430e57aa27141db97f855bc32989",
+      "new_hash": "a8708352927549a17a313c155446b18ce4c7ceb0940d5700add5d7e5b6298ce1",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Thomas - Elmwood Family Health Centre, Elgin Mall - Thames Valley FHT 2025-02-28T19:39:26+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Pr",
+      "current_excerpt": "Thomas - Elmwood Family Health Centre, Elgin Mall - Thames Valley FHT 2025-02-28T19:39:26+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Pr",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "90dc4e35d26dbdef5b",
+      "detected_at": "2026-12-15T10:51:17+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
+      "clinic_ids": [
+        "c079"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "29462430df40b7975c7365be82f2c22bb9bffcadb03cc32b24cb160dabd0ecd2",
+      "new_hash": "ae7be6a0ed513535db636fbb51c17fb84392450698dcc7ec28136faf62056469",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Thomas - Elgin Community Health Hub - Thames Valley FHT 2025-09-12T14:28:21+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals Ne\nDo you currently not have a family doctor or nurse practitioner?",
+      "current_excerpt": "Thomas - Elgin Community Health Hub - Thames Valley FHT 2025-09-12T14:28:21+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals Ne\nDo you currently not have a family doctor or nurse practitioner?",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "48fe1c51ee2615e526",
+      "detected_at": "2026-12-15T10:51:17+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/windemere-family-medical-centre/",
+      "clinic_ids": [
+        "c080"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "d9e399b1f452cba8b043aea7142e15c7b94f64c767a0f72d266c35bab42a3b12",
+      "new_hash": "99b30a0216a031da2cf1e63ddad3371033ab01b19afb4ba189a08907f156ad27",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Thomas - Windemere Family Medical Centre - Thames Valley FHT 2025-03-12T15:57:07+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professiona\nTo book an appointment with your doctor or nurse practitioner Call 519-631-5670 After hours clinic* Monday to Thursday 5:00-7:30 pm – must call at 4:00 pm to register Saturday 9:30-11:30 am – must call at 8:15 am to register * for patients of Windemere Family Medical Centre only To book an appointment with another health professional Book online at: https://ocean.cognisantmd.com/online-booking/6e9",
+      "current_excerpt": "Thomas - Windemere Family Medical Centre - Thames Valley FHT 2025-03-12T15:57:07+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professiona\nTo book an appointment with your doctor or nurse practitioner Call 519-631-5670 After hours clinic* Monday to Thursday 5:00-7:30 pm – must call at 4:00 pm to register Saturday 9:30-11:30 am – must call at 8:15 am to register * for patients of Windemere Family Medical Centre only To book an appointment with another health professional Book online at: https://ocean.cognisantmd.com/online-booking/6e9",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "9d32b9429b10a0d9e0",
+      "detected_at": "2026-12-15T10:51:17+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/strathroy-medical-clinic/",
+      "clinic_ids": [
+        "c085"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "21f2d98e49398aedabe8463220c44b347a6fcd9f437c4c03d315fa7ac3288f5c",
+      "new_hash": "516cc189dff689bf98db5e5eedd824a2cbf5277f469bf1c6cb28421ca6c84b31",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "- Thames Valley FHT 2025-02-28T19:36:00+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Register for a\n74 Front Street East Strathroy , ON N7G 1Y7 Get Directions Phone: 519-245-0430 for family doctor or NP | For Family Health Team inquiries, call 226-726-8440 ext.",
+      "current_excerpt": "- Thames Valley FHT 2025-02-28T19:36:00+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Register for a\n74 Front Street East Strathroy , ON N7G 1Y7 Get Directions Phone: 519-245-0430 for family doctor or NP | For Family Health Team inquiries, call 226-726-8440 ext.",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "ab3e2571619ce7b8e3",
+      "detected_at": "2026-12-15T10:51:17+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/strathroy-caradoc-family-health-organization/",
+      "clinic_ids": [
+        "c086"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "4e2b54ae97e1367e3e5045bef52aa7b30d74d692fa42d08aa7f3fcd9311a2965",
+      "new_hash": "534473b1d7d903708c8f1c68c6450cd79d20795fec688e5e296c4aa89b452d97",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Strathroy Caradoc Family Health Organization - Thames Valley FHT 2026-05-22T12:43:35+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Profess\n4 Urgent After Hours Clinic (Monday-Thursday 5:00 pm-8:00 pm; Saturday 9:00 am-noon) by appointment only (prebook a spot during daytime hours) To find out about clinic closures, phone outages, etc., please visit their Facebook page: search for Strathroy Caradoc Family Health Organization or click here .",
+      "current_excerpt": "Strathroy Caradoc Family Health Organization - Thames Valley FHT 2026-05-22T12:43:35+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Profess\n4 Urgent After Hours Clinic (Monday-Thursday 5:00 pm-8:00 pm; Saturday 9:00 am-noon) by appointment only (prebook a spot during daytime hours) To find out about clinic closures, phone outages, etc., please visit their Facebook page: search for Strathroy Caradoc Family Health Organization or click here .",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "b2c75cfb86553ba943",
+      "detected_at": "2026-12-15T10:51:18+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/strathroy-family-health-organization/",
+      "clinic_ids": [
+        "c087"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "a0f3335892dea18165bcbea5a4383bc26a6c455e0c0f82b8b999d337ad683c80",
+      "new_hash": "977fb692c737e49538834b37df44475f2c593ac25701fd911cfdf4ddcd461e6c",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Strathroy - West Middlesex Health Centre - Thames Valley FHT 2026-05-05T00:23:25+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professiona",
+      "current_excerpt": "Strathroy - West Middlesex Health Centre - Thames Valley FHT 2026-05-05T00:23:25+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professiona",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "1bdb97f4cba5a8b9ef",
+      "detected_at": "2026-12-15T10:51:24+00:00",
+      "url": "https://www.forbesparkmedical.com/new-patients",
+      "clinic_ids": [
+        "c099"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "2b5e6faf5f2b24ea1fe29c86c298f97ad0db9081a61bb28e8ec850b94cac8ff9",
+      "new_hash": "df32b83efe5cbba1738767c1902fe7b8e728ae2ee3293855c5c785cab916586e",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time.",
+      "current_excerpt": "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time.",
+      "possible_claim": "possible_closed",
+      "matched_excerpts": [
+        "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "9a819c5f1959f3018e",
+      "detected_at": "2026-12-15T10:51:29+00:00",
+      "url": "https://synergycentre.ca/about-us/about-us",
+      "clinic_ids": [
+        "c132"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "cb7ad8f9521c26cc05a2b4fde6e933b4563f342bcc2a74e9e49831e09f4b68ce",
+      "new_hash": "fe3924d3fb1bd9af4206c35db35b7167b79d11adf8f3ef62ca5fc08c861408da",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "About & Contact Us - Synergy Centre - London Welcome Services Services Cosmetic & Family Dentistry Beauty Within Medical Aesthetics Aesthetics & Skincare Registered-Massage-Therapy Chiropractic & Acupuncture Physiotherapy Laser Therapy Pharmacy Foot Care Natural Health Psychotherapy Family Medicine Liver Health Assessment Orthotics & Compression Therapy About Us About Us Privacy Policy Join Our Te\nThe lower level of Synergy Centre contains a peaceful oasis where patients can relax and enjoy a massage from one of our Registered Massage Therapists, or address any of their Physiotherapy or Chiropractic needs.\nThe dental area has both open areas and a closed room for complete privacy.\nOUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients.\nSYNERGY CENTRE MAIN DESK HOURS Monday - Friday: 9am - 5pm The Centre is closed for Statutory a",
+      "current_excerpt": "About & Contact Us - Synergy Centre - London Welcome Services Services Cosmetic & Family Dentistry Beauty Within Medical Aesthetics Aesthetics & Skincare Registered-Massage-Therapy Chiropractic & Acupuncture Physiotherapy Laser Therapy Pharmacy Foot Care Natural Health Psychotherapy Family Medicine Liver Health Assessment Orthotics & Compression Therapy About Us About Us Privacy Policy Join Our Te\nThe lower level of Synergy Centre contains a peaceful oasis where patients can relax and enjoy a massage from one of our Registered Massage Therapists, or address any of their Physiotherapy or Chiropractic needs.\nThe dental area has both open areas and a closed room for complete privacy.\nOUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients.\nSYNERGY CENTRE MAIN DESK HOURS Monday - Friday: 9am - 5pm The Centre is closed for Statutory and Recognized Holidays.\nPHARMACY HOURS Monday - Friday: 9am - 6pm Saturday: 9am - 12pm Sundays & Holidays: Closed Email pharma questions during or after hours to: pharmacy@sclondon.ca FAMILY MEDICINE HOURS By Appointment Only Monday – Friday: 9am – 5pm Some triaged appointments may fall outside of these parameters for our rostered patients AESTHETIC & LASER HOURS By Appointment ONLY Monday, Tuesday, Wednesday, Thursday: \nWelcome About Us About & Contact Us Synergy Centre 519-266–3600 1635 Hyde P",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "bf71b274050d40dad7",
+      "detected_at": "2026-12-15T10:51:34+00:00",
+      "url": "https://drdinaalkhatib.com/",
+      "clinic_ids": [
+        "c140"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "467aa86fd8afe012934a7c25646dd6f9818cdfc6b6fa1f0ceba2820868e5ff76",
+      "new_hash": "f7b218bde91f5cf8051600c80a70295ba32bf8aa69965ca78c174bfadcf94962",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "AlKhatib walk-ins during regular hours, no appointment needed, simply come to the clinic and let us know Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 15 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 16 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 17 5pm to 7:30pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 (5-7:00) Thursday, Decem",
+      "current_excerpt": "AlKhatib walk-ins during regular hours, no appointment needed, simply come to the clinic and let us know Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 15 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 16 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 17 5pm to 7:30pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 (5-7:00) Thursday, December 10 (5-7:30) Saturday, December 12 (9-12:00) Thursday, December 17 (5-7:30) Thursday, December 24 (5-7:30) Christmas Eve hours Monday, 28th STAT_ CLINIC CLOSED Tuesday, December 29 (4-7:30) Wednesday, December 30 (4-7:30) Thursday, December 31 (4-7:30) New Year’s Eve hours January 2027 Thursday, January 7 (5-7:30) Saturday, January 9 (9",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "f0a814907cd2d1f2df",
+      "detected_at": "2026-12-15T10:51:36+00:00",
+      "url": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+      "clinic_ids": [
+        "c153",
+        "c154",
+        "c155",
+        "c156",
+        "c157",
+        "c158",
+        "c160",
+        "c161",
+        "c162",
+        "c163",
+        "c164",
+        "c165"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "7e3ce79d591abb6e0ad31d9e775c78eff4fc856f001a96d24daad9df99f2503a",
+      "new_hash": "f59765f9dcc50b9dcf0754ea7acba8bfbf3a74d09090fcf332d32f70db3887a3",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "- Thames Valley FHT 2026-05-08T16:50:44+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Register for a\nSuite 308 London , ON N6J 0A8 Get Directions Phone: 519-433-3180 (Family Health Team inquiries only) | family doctor phone numbers are listed below To make an appointment with your doctor, please call your doctor’s office: Dr.",
+      "current_excerpt": "- Thames Valley FHT 2026-05-08T16:50:44+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public Accountability Protecting Your Privacy Procurement Our Health Professionals News & Updates Programs Register for a\nSuite 308 London , ON N6J 0A8 Get Directions Phone: 519-433-3180 (Family Health Team inquiries only) | family doctor phone numbers are listed below To make an appointment with your doctor, please call your doctor’s office: Dr.",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "d021bb68fbc5ccc7c9",
+      "detected_at": "2026-12-15T10:51:36+00:00",
+      "url": "https://www.drjonathongriffin.ca/",
+      "clinic_ids": [
+        "c159"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "0eabef0779ef37bbb4f6c1ba171eb06fe092473d60dd41e337183abd9e5c9344",
+      "new_hash": "2f3ae0f0761d1186b1251ddea742add954ffd018f22f881105ef11f3d8eae9bb",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "We are currently adding patients to our wait list.\nOffice Hours: Monday - 8:30am-4:00pm Tuesday - 8:30am-4:00pm Wednesday - 8:30am-4:00pm Thursday - 8:30am-4:00pm Friday - 8:30am-12:30pm Saturday/Sunday - closed **Office hours subject to change After Hours Clinic: (for urgent medical concerns) Monday - 5:00pm-8:00pm Tuesday - 5:00pm-8:00pm Wednesday - 5:00pm-8:00pm Thursday - 5:00pm-8:00pm Friday- closed Saturday- 8:30am-5:30pm Sunday - closed Sta\nGriffin and the Nurse Practitioner is unable to see you.",
+      "current_excerpt": "We are currently adding patients to our wait list.\nOffice Hours: Monday - 8:30am-4:00pm Tuesday - 8:30am-4:00pm Wednesday - 8:30am-4:00pm Thursday - 8:30am-4:00pm Friday - 8:30am-12:30pm Saturday/Sunday - closed **Office hours subject to change After Hours Clinic: (for urgent medical concerns) Monday - 5:00pm-8:00pm Tuesday - 5:00pm-8:00pm Wednesday - 5:00pm-8:00pm Thursday - 5:00pm-8:00pm Friday- closed Saturday- 8:30am-5:30pm Sunday - closed Sta\nGriffin and the Nurse Practitioner is unable to see you.",
+      "possible_claim": "possible_waitlist",
+      "matched_excerpts": [
+        "We are currently adding patients to our wait list."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "9938d20f2e89c4f2a2",
+      "detected_at": "2026-12-15T10:51:47+00:00",
+      "url": "https://stthomas.locvox.ca/2026/12/08/new-family-doctor-daniel-madukwe-joins-a-st-thomas-practice-on-confederation-drive/",
+      "clinic_ids": [
+        "c188"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "20d461242f72c1396dcf76e48abe054ee1d50c957575ae00033f654bdf7c903b",
+      "new_hash": "4403cbd2ca1cf0d93f9580966059e7fc710d48f40ae18757f3bed6404d77006f",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "New Family Doctor Joins St.\nThomas History Inside the Newsroom Free Weekly Newsletter About LocVox About LocVox Editorial Standards Corrections Ethics Contact Set as Homepage Privacy LocVox Original December 8, 2026 · 7:19 am ET New Family Doctor Daniel Madukwe Joins a St.\nThomas has another family doctor.\nHe then spent several years as a family doctor in the UK’s National Health Service, including extended-hours and after-hours work.\nThomas Elgin General Hospital and local doctors run it together, and it has worked since 2008 to bring family doctors to the area.\nIts strategic plan, written in 2025, estimates that about 20,000 Elgin County residents have no family doctor.\nBy the same plan’s count, 34 family doctors had received the $33,000 grant since it began.\nIf you do not have a family doctor, call the practice at 519-633-0038 to ask whether Dr.\nMadukwe is taking new patients and how ",
+      "current_excerpt": "New Family Doctor Joins St.\nThomas History Inside the Newsroom Free Weekly Newsletter About LocVox About LocVox Editorial Standards Corrections Ethics Contact Set as Homepage Privacy LocVox Original December 8, 2026 · 7:19 am ET New Family Doctor Daniel Madukwe Joins a St.\nThomas has another family doctor.\nHe then spent several years as a family doctor in the UK’s National Health Service, including extended-hours and after-hours work.\nThomas Elgin General Hospital and local doctors run it together, and it has worked since 2008 to bring family doctors to the area.\nIts strategic plan, written in 2025, estimates that about 20,000 Elgin County residents have no family doctor.\nBy the same plan’s count, 34 family doctors had received the $33,000 grant since it began.\nIf you do not have a family doctor, call the practice at 519-633-0038 to ask whether Dr.\nMadukwe is taking new patients and how to apply.\nYou can also register with Health Care Connect , Ontario’s program that searches for a family doctor or nurse practitioner taking new patients near you.\nRegister online, or call 811 (TTY 711) any hour of any day.\nWeather: Data Source: Environment and Climate Change Canada Customize Reject All Accept All ✖ ► Necessary Cookies Always Active Necessary cookies enable essential site features like secure log-ins and consent preference adjustments.\nNone Reject All Save My Preferences Accept A",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "Madukwe is taking new patients and how to apply.",
+        "You can also register with Health Care Connect , Ontario’s program that searches for a family doctor or nurse practitioner taking new patients near you."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "9d30de445241a5cb0e",
+      "detected_at": "2026-12-15T10:51:49+00:00",
+      "url": "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+      "clinic_ids": [
+        "c195"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "fb7de67ab1ed7677ba4a63dff7dfd5b3d945509fde4442ff5474c8669e833986",
+      "new_hash": "c2f0de155f2f054295e8700f3bd3f18f8587adb4c1913091d6e93b7488b0ca30",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "The program aims to expand research capacity and training opportunities, creating a sustainable and replicable model for trauma and violence informed specialized primary care across the province.",
+      "current_excerpt": "The program aims to expand research capacity and training opportunities, creating a sustainable and replicable model for trauma and violence informed specialized primary care across the province.",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "939dde6585a0e36466",
+      "detected_at": "2026-12-15T10:51:58+00:00",
+      "url": "https://wharnox.medicalsolutionclinic.com/new-patients/",
+      "clinic_ids": [
+        "c199"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "eac98efda8615918e159d9c109396921d6ecd1e9eea81814493bf042ee70cff0",
+      "new_hash": "31a2e21a4ca5ec357da262fd400b1d5bd7df6487336407d0b7ce14d7751957e0",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "New Patients | Register with a Family Doctor in London, ON | Wharnox 2022-07-21T07:35:31+00:00 2026-12-09T08:02:51+00:00 205 Oxford Street East London ON, N6A 5G6 Canada 226-289-7173 Wharncliffe Medical Solutions Clinic Click Here Mon -Fri: 9:00 AM - 5:00 PM Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact New Patients Home New Patients New Register patients Register Your Patients’ Medical Information Today We welcome inquiries from new patients.\nPlease contact our office to learn about availability and registration requirements.\nQuick Link Home About Us Contact Services Pharmacy FAQ New Patients Privacy Policy Open – Closed Time Monday 9.00 - 17.",
+      "current_excerpt": "New Patients | Register with a Family Doctor in London, ON | Wharnox 2022-07-21T07:35:31+00:00 2026-12-09T08:02:51+00:00 205 Oxford Street East London ON, N6A 5G6 Canada 226-289-7173 Wharncliffe Medical Solutions Clinic Click Here Mon -Fri: 9:00 AM - 5:00 PM Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact New Patients Home New Patients New Register patients Register Your Patients’ Medical Information Today We welcome inquiries from new patients.\nPlease contact our office to learn about availability and registration requirements.\nQuick Link Home About Us Contact Services Pharmacy FAQ New Patients Privacy Policy Open – Closed Time Monday 9.00 - 17.00 Tuesday 9.00 - 17.00 Wednesday 9.00 - 17.00 Thursday 9.00 - 17.00 Friday 9.00 - 17.00 Saturday close - close Sunday close - close © 2026 Wharnox Medical Clinic .\nDesigned & Developed by Assist My Day IMPORTANT NOTICE This website is for patient information and new patient applications only.",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "32ce0174c5e24bad94",
+      "detected_at": "2026-12-15T10:51:54+00:00",
+      "url": "https://healthycaledonia.ca/enrol",
+      "clinic_ids": [
+        "c206"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "b3ebbf34b6a10f54c7f2375224972c6ecc48b4ddd5aff4b29622412944bbf072",
+      "new_hash": "d70f27f0654a367f1e294ed8c8eacf4c0dcfd0398bdf6fd8fba4a01bd5a704d2",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "We're currently accepting new patients on a waitlist, while prioritizing patients based on need.\nPatients enrolled with us are seen by any member of our compassionate and collaborative medical team.\nStep 1: Submit intake form The intake form must be submitted for each member of your family intending to join the practice.\nThe forms are not used to screen your admissibility: all individuals with a valid Ontario health card are eligible to enrol in our practice.\nInterested in enrolling?\nComplete form current waitlist time 6â12 mo.\nStep 2: Allow for processing Due to high demand for our family doctors in Caledonia, we have a waitlist.\nWhen we are ready to enrol you as a patient, and only with your permission, we will request a copy of your health records from your former physician.\nFor information about enrolling to become a patient at Haldimand Medical Clinic, visit the new patient page .",
+      "current_excerpt": "We're currently accepting new patients on a waitlist, while prioritizing patients based on need.\nPatients enrolled with us are seen by any member of our compassionate and collaborative medical team.\nStep 1: Submit intake form The intake form must be submitted for each member of your family intending to join the practice.\nThe forms are not used to screen your admissibility: all individuals with a valid Ontario health card are eligible to enrol in our practice.\nInterested in enrolling?\nComplete form current waitlist time 6â12 mo.\nStep 2: Allow for processing Due to high demand for our family doctors in Caledonia, we have a waitlist.\nWhen we are ready to enrol you as a patient, and only with your permission, we will request a copy of your health records from your former physician.\nFor information about enrolling to become a patient at Haldimand Medical Clinic, visit the new patient page .",
+      "possible_claim": "conflicting_or_conditional",
+      "matched_excerpts": [
+        "We're currently accepting new patients on a waitlist, while prioritizing patients based on need.",
+        "Complete form current waitlist time 6â12 mo.",
+        "Step 2: Allow for processing Due to high demand for our family doctors in Caledonia, we have a waitlist."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "2a6fa522c5a4e62159",
+      "detected_at": "2026-12-15T10:52:00+00:00",
+      "url": "https://www.duttondunwich.on.ca/your-government/news/post/continuing-primary-healthcare-for-our-community",
+      "clinic_ids": [
+        "c223"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "5b1761019967a987a25d70ef7b2306e40da7fee5761c8ac7dde478aa959f74ec",
+      "new_hash": "b164490939685100a5e357436d34d78357dfb88a02832aaebae843460d0b2658",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Events Calendar Home / Your Government / News / Continuing Primary Healthcare for Our Community / News Back to all News More News December 11 2026 Santa's Express with the Dutton Dunwich Firefighters December 11 2026 Municipal Holiday Hours December 2 2026 Elgin Area Primary Water Supply System Back to all News Continuing Primary Healthcare for Our Community Media Release October 14 2026 Public An\nSharman is currently going to continue at the medical centre and a decision will be made regarding his retirement.\nKamar has made the decision to relocate his medical practice to London.\nKamar will be contacting patients currently attached to his practice roster and providing them with the option to: Follow Dr.\nIn addition, the Municipality will be immediately commencing efforts to recruit a new physician to replace Dr.\nThe Municipality is also pleased to announce that the West Elgin CHC has hi",
+      "current_excerpt": "Events Calendar Home / Your Government / News / Continuing Primary Healthcare for Our Community / News Back to all News More News December 14 2026 Watershed Conditons: Flood Outlook December 11 2026 Santa's Express with the Dutton Dunwich Firefighters December 11 2026 Municipal Holiday Hours Back to all News Continuing Primary Healthcare for Our Community Media Release October 14 2026 Public Annou\nSharman is currently going to continue at the medical centre and a decision will be made regarding his retirement.\nKamar has made the decision to relocate his medical practice to London.\nKamar will be contacting patients currently attached to his practice roster and providing them with the option to: Follow Dr.\nIn addition, the Municipality will be immediately commencing efforts to recruit a new physician to replace Dr.\nThe Municipality is also pleased to announce that the West Elgin CHC has hired a new Nurse Practitioner and Registered Practical Nurse who are accepting new clients.\nNew clients are also being accepted at the site in West Lorne.",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "The Municipality is also pleased to announce that the West Elgin CHC has hired a new Nurse Practitioner and Registered Practical Nurse who are accepting new clients."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "37267cd2587bf3b57f",
+      "detected_at": "2026-12-15T10:52:41+00:00",
+      "url": "https://www.drmichaelvu.ca/",
+      "clinic_ids": [
+        "c230"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "c530880b477bf0767ecd799834b9f2adadf5f1fe6bc4c0091992f8e02d127245",
+      "new_hash": "1215f1b2514a2672ee1f0bcee4d849fee06c1c5997426d55bc259f76df581f48",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "At this time, we are not accepting new patients.\nVu has been certified by the College of Family Physicians of Canada (CFPC) and licensed by the College of Physicians and Surgeons of Ontario (CPSO) since 2024.\nIn 2025, he completed a certificate in Acceptance and Commitment (ACT) Therapy from Wilfred Laurier University.\nContact Us Address: 1329 Fuller Street Suite 2 London, Ontario, N5Y 4R1 Contact: Phone: (519) 455-2200 Fax: (519) 471-8725 Clinic Hours: Monday - Friday: 10:00 AM - 3:30 PM Saturday - Sunday: Closed Closed for lunch: 1:00 PM - 2:00 PM By appointment only.",
+      "current_excerpt": "At this time, we are not accepting new patients.\nVu has been certified by the College of Family Physicians of Canada (CFPC) and licensed by the College of Physicians and Surgeons of Ontario (CPSO) since 2024.\nIn 2025, he completed a certificate in Acceptance and Commitment (ACT) Therapy from Wilfred Laurier University.\nContact Us Address: 1329 Fuller Street Suite 2 London, Ontario, N5Y 4R1 Contact: Phone: (519) 455-2200 Fax: (519) 471-8725 Clinic Hours: Monday - Friday: 10:00 AM - 3:30 PM Saturday - Sunday: Closed Closed for lunch: 1:00 PM - 2:00 PM By appointment only.",
+      "possible_claim": "possible_closed",
+      "matched_excerpts": [
+        "At this time, we are not accepting new patients."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "2524e29066caef5b7d",
+      "detected_at": "2026-12-15T10:53:29+00:00",
+      "url": "https://aboriginalhealthcentre.com/",
+      "clinic_ids": [
+        "c249"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "24a7e29ea94206b835e936e8ef9ba5dee1ca67e94199dca7896801a9815d25b1",
+      "new_hash": "6daa2824b840f2bc224bba13f3b98bbf571c345dde674e8615969de8dd0f790f",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more.\nPlease note: new patients must identify as Indigenous including First Nations (Status/Non-Status), Métis, or Inuit or or direct household member of an current patient at DAHC.\nIf you’d like to become a patient, please complete the “New Patient Request” form below.\nCookie Settings Accept All Manage consent Close Privacy Overview This website uses cookies to improve your experience while you navigate through the website.\nSAVE & ACCEPT De dwa da dehs nye>s Aboriginal Health Centre De dwa da dehs nye>s Aboriginal Health Centre Join the Team we're hiring This-is-our-shot CCA-Acredited By Canadian Centre for Accreditation De dwa da dehs nye>s Aboriginal Health Centre",
+      "current_excerpt": "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more.\nPlease note: new patients must identify as Indigenous including First Nations (Status/Non-Status), Métis, or Inuit or or direct household member of an current patient at DAHC.\nIf you’d like to become a patient, please complete the “New Patient Request” form below.\nCookie Settings Accept All Manage consent Close Privacy Overview This website uses cookies to improve your experience while you navigate through the website.\nSAVE & ACCEPT De dwa da dehs nye>s Aboriginal Health Centre De dwa da dehs nye>s Aboriginal Health Centre Join the Team we're hiring This-is-our-shot CCA-Acredited By Canadian Centre for Accreditation De dwa da dehs nye>s Aboriginal Health Centre",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "9750b0cda7097876c9",
+      "detected_at": "2026-12-15T10:53:30+00:00",
+      "url": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+      "clinic_ids": [
+        "c253",
+        "c254"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "751e54c01fcbb3bf655c1fd72e7aab8a0a633bd963547cdd29ef2adc39ea3ae4",
+      "new_hash": "948194ea8fc23aaa1211ae4d155e9e271e2e31048436dd18e36af325e8e22512",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Skip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nOutreach Teams: Nurse Practitioner Registered Nurse Outreach and Service Navigation Worker Together, these teams deliver a wide range of services including medical assessments, mental health support, harm reduction, sexual health care, wound care, immunizations, and connections to community resources.\nIt is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a prim",
+      "current_excerpt": "Skip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nOutreach Teams: Nurse Practitioner Registered Nurse Outreach and Service Navigation Worker Together, these teams deliver a wide range of services including medical assessments, mental health support, harm reduction, sexual health care, wound care, immunizations, and connections to community resources.\nIt is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse ",
+      "possible_claim": "possible_limited",
+      "matched_excerpts": [
+        "It is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse"
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "1be1bcbf46a31bdea1",
+      "detected_at": "2026-12-15T10:53:55+00:00",
+      "url": "https://www.grandriverchc.ca/your-health/new-clients/",
+      "clinic_ids": [],
+      "source_kind": "clinic discovery",
+      "old_hash": "4c31224d50f5cba2764cf10c39c6832ce1750a9ed2ea1edcb84343a41a439232",
+      "new_hash": "a0b81431b7a8de1900bf5541701d4cc1e3b68fbf904ad94bfc7fe9c0b4414e48",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Seeking a Family Doctor or Nurse Practitioner | Grand River Community Health Centre This website uses cookies to enhance usability and provide you with a more personal experience.\nSkip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nHow to Register Please complete our New Client Intake Form and submit it to reception during our operating hours.\nYou can also email the completed form to intake@grchc.ca .\nIf you prefer a paper copy, you are welcome to visit the Centre and ask our reception team for a New Client Intake Package.\nNew Client Intake Form",
+      "current_excerpt": "Seeking a Family Doctor or Nurse Practitioner | Grand River Community Health Centre This website uses cookies to enhance usability and provide you with a more personal experience.\nSkip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nHow to Register Please complete our New Client Intake Form and submit it to reception during our operating hours.\nYou can also email the completed form to intake@grchc.ca .\nIf you prefer a paper copy, you are welcome to visit the Centre and ask our reception team for a New Client Intake Package.\nNew Client Intake Form Additional Registration Option You can also register with Health Care Connect by calling 1-800-445-1822 or registering online through — https://hcc3.hcc.moh.gov.on.ca Completing both the GRCHC intake form and Health Care Connect registration may help you connect with a Family Doctor or Nurse Practitioner faster.\nGrand River Community Health Centre 363 Colborne Street Brantford, ON N3S 3N2 Your Health Seeking a Family Doctor or Nurse Practitioner Toggle Menu Html.Raw(currentTopLevel.Value (\"subN",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "409056a2d162fc8fc8",
+      "detected_at": "2026-12-15T10:53:55+00:00",
+      "url": "https://thamesvalleyfht.ca/2026/11/11/nurse-practitioner-week-2026/",
+      "clinic_ids": [],
+      "source_kind": "clinic discovery",
+      "old_hash": "aadef3ae6558320e69124b6615e092ad6a62aa93681a042c9d1137ddd6a34568",
+      "new_hash": "69dfac0fb486006989e9c17b24f1f0436c274dcca14b929cd1a4dbf35b241988",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_excerpt": "Opening the Door to Primary Care: Celebrating the Impact of Nurse Practitioners at TVFHT - Thames Valley FHT 2026-11-11T15:44:12+00:00 2026-11-11T15:44:15+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public\nRay, a TVFHT patient, puts it this way: being cared for by a nurse practitioner is like “talking to your sister.” Opening the door to primary care At TVFHT, more people are being connected to NP-led, team-based care.\nA number of TVFHT clinics feature NPs in the Most Responsible Provider (MRP) role, meaning patients receive their care primarily from a nurse practitioner.\nThat work is helping to reduce the number of people in our community waiting for attachment, and shrink the Health Care Connec",
+      "current_excerpt": "Opening the Door to Primary Care: Celebrating the Impact of Nurse Practitioners at TVFHT - Thames Valley FHT 2026-11-11T15:44:12+00:00 2026-11-11T15:44:15+00:00 Virtual Urgent Care available for children/youth: LEARN MORE BOOK ONLINE Skip to content Main Menu EN FR Patient Survey Greenspace Home About Our Locations Mission, Vision & Values Board of Directors and Leadership Accessibility Our Public\nRay, a TVFHT patient, puts it this way: being cared for by a nurse practitioner is like “talking to your sister.” Opening the door to primary care At TVFHT, more people are being connected to NP-led, team-based care.\nA number of TVFHT clinics feature NPs in the Most Responsible Provider (MRP) role, meaning patients receive their care primarily from a nurse practitioner.\nThat work is helping to reduce the number of people in our community waiting for attachment, and shrink the Health Care Connect waitlist.\nFor patients, having access to a nurse practitioner as their primary care provider means having someone who knows their health history, helps coordinate their care, supports prevention, and works alongside them to achieve their health goals.\nThe model shares responsibility across nurse practitioners, physicians, interdisciplinary health professionals, administrative staff, and community partners.\nTo support this work, TVFHT recently created a Nurse Practitioner Transformation Lead ro",
+      "possible_claim": "possible_waitlist",
+      "matched_excerpts": [
+        "That work is helping to reduce the number of people in our community waiting for attachment, and shrink the Health Care Connect waitlist."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
     }
   ]
 }
