@@ -7668,5 +7668,275 @@
     "source": "https://mapcarta.com/W156269015",
     "type": "manual_coordinate_verification",
     "reviewer_note": "Address-matched OSM Driftwood Plaza point, 450 Westheights Drive, 63.27 km. Unit 18-B verified on clinic contact page. No intake change."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c035",
+    "clinic_name": "Serenity Medical Centre — Dr. Obi Ohakanu",
+    "old_status": "reported",
+    "new_status": "accepting",
+    "source": "https://drobiclinic.ca/registration",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Named physician's own registration page explicitly invites applications to join his family medicine practice at Serenity Medical Centre, 272 Oxford Street West, London. Public reception number 519-963-4115. Online or blank paper registration available. No guaranteed attachment or appointment, no telephone confirmation. Tier clinic_first_party; scope named_clinician. Existing address and coordinates retained."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c001",
+    "clinic_name": "Grand River Community Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official intake page explicitly invites unattached people to join and offers a new-client intake form and reception submission. No telephone confirmation. Tier clinic_first_party; scope location."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c008",
+    "clinic_name": "Thames Valley FHT — Springbank NP Clinic",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://thamesvalleyfht.ca/become-a-patient/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official regional attachment page explicitly offers ongoing NP applications; site-specific placement not guaranteed. No telephone confirmation. Tier program_general; scope organization."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c013",
+    "clinic_name": "Thames Valley Family Health Team — Woodstock",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://thamesvalleyfht.ca/become-a-patient/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official regional attachment page explicitly offers NP applications in Oxford; Woodstock placement not guaranteed. No telephone confirmation. Tier program_general; scope organization."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c062",
+    "clinic_name": "Byron Family Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.bfmc.ca/home",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official Byron homepage explicitly denies new patients and walk-in care. No telephone confirmation. Tier clinic_first_party; scope location."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c099",
+    "clinic_name": "Forbes Park Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.forbesparkmedical.com/new-patients",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official clinic page denies intake for every physician. No telephone confirmation. Tier clinic_first_party; scope location."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c159",
+    "clinic_name": "Old South FHO — Dr. Jonathon Griffin",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.drjonathongriffin.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Named physician page explicitly invites waitlist requests; not immediate attachment. No telephone confirmation. Tier clinic_first_party; scope named_clinician."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c206",
+    "clinic_name": "Haldimand Medical Clinic — team family practice",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://healthycaledonia.ca/enrol",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official clinic enrolment page confirms a waitlist, valid Ontario health card, need priority and published 6–12 month estimate; not a guarantee. No telephone confirmation. Tier clinic_first_party; scope location."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c230",
+    "clinic_name": "Dr. Michael Vu Family Medical Clinic",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.drmichaelvu.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official physician homepage explicitly denies new-patient intake. No telephone confirmation. Tier clinic_first_party; scope location."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c249",
+    "clinic_name": "De dwa da dehs nye>s Aboriginal Health Centre — Brantford",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://aboriginalhealthcentre.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original public source reviewed December 15, 2026. Official centre homepage invites primary-care requests at all locations for eligible Indigenous people or direct household members of existing patients. No telephone confirmation. Tier clinic_first_party; scope location."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c079",
+    "clinic_name": "Thames Valley FHT — Elgin Community Health Hub",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original Elgin Hub page describes appointments without a provider, including non-TVFHT patients; no specific roster placement established. Unknown retained. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c140",
+    "clinic_name": "Fanshawe Family Medical Centre — Dr. Dina AlKhatib",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://drdinaalkhatib.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Physician homepage describes registered-patient appointments and after-hours arrangements; no roster application established. Unknown retained. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c153",
+    "clinic_name": "Old South FHO — Dr. Emmanuel Adejokun",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c154",
+    "clinic_name": "Old South FHO — Dr. Parvin Akter",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c155",
+    "clinic_name": "Old South FHO — Dr. Willoon Cheng",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c156",
+    "clinic_name": "Old South FHO — Dr. Ali Chasm Khavari",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c157",
+    "clinic_name": "Old South FHO — Dr. Cameron Coatsworth",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c158",
+    "clinic_name": "Old South FHO — Dr. Greg Gillis",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c160",
+    "clinic_name": "Old South FHO — Dr. Dan Kreuzer",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c161",
+    "clinic_name": "Old South FHO — Dr. Tariq Nizami",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c162",
+    "clinic_name": "Old South FHO — Dr. Aisha Rashid",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c163",
+    "clinic_name": "Old South FHO — Dr. Daryoush Safdari",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c164",
+    "clinic_name": "Old South FHO — Dr. Devon Shewfelt",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c165",
+    "clinic_name": "Old South FHO — Dr. Kelsey Watson",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original FHT location page lists physicians and their office numbers and existing-patient after-hours access. No new roster offer for the linked physician records; no status change. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c199",
+    "clinic_name": "Wharnox Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://wharnox.medicalsolutionclinic.com/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original clinic page invites inquiries about availability, not an explicit open roster. Unknown retained. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c253",
+    "clinic_name": "Grand River CHC — Friendship House outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original outreach page confirms barrier-focused drop-in and exclusions for people with existing providers, students without local access and people not facing barriers. Not ongoing attachment. Verification expiry unchanged; no new claim."
+  },
+  {
+    "date": "2026-12-15",
+    "clinic_id": "c254",
+    "clinic_name": "Grand River CHC — St. Andrew’s Church outreach drop-in",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Original outreach page confirms barrier-focused drop-in and exclusions for people with existing providers, students without local access and people not facing barriers. Not ongoing attachment. Verification expiry unchanged; no new claim."
   }
 ]

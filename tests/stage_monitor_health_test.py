@@ -31,6 +31,16 @@ class StageHealthTests(unittest.TestCase):
     self.assertFalse(m.assess_all(**f)['healthy'])
   self.assertTrue(m.assess_all(**fixture())['healthy'])
 
+ def test_source_attempts_bound_to_actual_batch_not_completion_only(self):
+  f=fixture();f['source_state']['last_run_started_at']='2026-11-16T00:50:00+00:00'
+  f['source_state']['sources'][E].update(last_attempt='2026-11-16T00:51:00+00:00',last_success='2026-11-16T00:51:00+00:00')
+  self.assertTrue(m.assess_all(**f)['healthy'])
+  f['source_state']['sources'][E].update(last_attempt='2026-11-16T00:49:59+00:00',last_success='2026-11-16T00:49:59+00:00')
+  self.assertFalse(m.assess_all(**f)['healthy'])
+  f['source_state']['sources'][E].update(last_attempt=STAMP,last_success=STAMP)
+  f['source_state']['last_run_started_at']='broken'
+  self.assertFalse(m.assess_all(**f)['healthy'])
+
  def test_archived_batch_extras_not_equated_to_active_counts(self):
   f=fixture();f['source_state']['last_summary'].update(urls=3,success=3)
   f['source_state']['sources']['https://archived.example/']={'last_attempt':STAMP,'last_success':STAMP,'last_error':None}

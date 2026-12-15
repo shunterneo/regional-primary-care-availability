@@ -306,27 +306,27 @@ def _strict_batch(stage,state,expected,now,directories=False):
     # with a recorded start, bind each precise attempt to the actual interval.
     # Older data has no start clock; retain the conservative calendar-day check.
     bounds=None
-    if directories and isinstance(state,dict) and 'last_run_started_at' in state:
+    if isinstance(state,dict) and 'last_run_started_at' in state:
         start=clock(state['last_run_started_at'],now)
-        end=_directory_clock(state,'last_run',now)
+        end=_directory_clock(state,'last_run',now) if directories else clock(state.get('last_run'),now)
         if (start['precision']!='timestamp' or end['precision']!='timestamp' or
                 start['status'] in ('missing','invalid','future') or end['status'] in ('missing','invalid','future')):
-            issues.append('Directory batch start/completion clocks invalid')
+            issues.append(('Directory' if directories else 'Source')+' batch start/completion clocks invalid')
         else:
             bounds=tuple(dt.datetime.fromisoformat(value.replace('Z','+00:00')).astimezone(UTC)
-                         for value in (state['last_run_started_at'],state['last_run_at']))
+                         for value in (state['last_run_started_at'],state['last_run_at'] if directories else state['last_run']))
             if bounds[0]>bounds[1]:
-                issues.append('Directory batch completion precedes start');bounds=None
+                issues.append(('Directory' if directories else 'Source')+' batch completion precedes start');bounds=None
     for ident,meta in expected.items():
         rec=sources.get(ident)
         if not isinstance(rec,dict):continue
         attempt=clock(rec.get('last_attempt'),now)
         if bounds is not None:
-            exact=_directory_clock(rec,'last_attempt',now)
-            if 'last_attempt_at' not in rec or exact['precision']!='timestamp' or exact['status'] in ('missing','invalid','future'):
+            exact=_directory_clock(rec,'last_attempt',now) if directories else clock(rec.get('last_attempt'),now)
+            if exact['precision']!='timestamp' or exact['status'] in ('missing','invalid','future'):
                 missing+=1
             else:
-                stamp=dt.datetime.fromisoformat(rec['last_attempt_at'].replace('Z','+00:00')).astimezone(UTC)
+                stamp=dt.datetime.fromisoformat(exact['value'].replace('Z','+00:00')).astimezone(UTC)
                 if not bounds[0]<=stamp<=bounds[1]:outdated+=1
         elif attempt['status']=='missing':missing+=1
         elif (attempt.get('age_hours_min') is not None and run.get('age_hours_max') is not None

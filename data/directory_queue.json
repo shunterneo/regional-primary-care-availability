@@ -1560,7 +1560,7 @@
       "radius_checked": false,
       "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure.",
       "last_reviewed": "2026-12-11",
-      "reviewer_note": "2026-12-12: Oxford OHT page re-opened; Al-Noman and existing NPLC pathway still present; full changed content not isolated. Pending.\n2026-12-13: Original Oxford OHT directory reopened; Al-Noman listed at 300 Main Unit 4 through Health Care Connect. No complete material change isolation; pending.\n2026-12-14: Oxford OHT page retrieved; Al-Noman and Health Care Connect pathway remain listed, but full changed content not isolated. Pending."
+      "reviewer_note": "2026-12-12: Oxford OHT page re-opened; Al-Noman and existing NPLC pathway still present; full changed content not isolated. Pending.\n2026-12-13: Original Oxford OHT directory reopened; Al-Noman listed at 300 Main Unit 4 through Health Care Connect. No complete material change isolation; pending.\n2026-12-14: Oxford OHT page retrieved; Al-Noman and Health Care Connect pathway remain listed, but full changed content not isolated. Pending.\n2026-12-15: Oxford OHT page reopened; full material change not isolated, independent Al-Noman identity still unresolved."
     },
     {
       "id": "6f6be10eabb101ff5d",
@@ -2132,7 +2132,8 @@
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewer_note": "2026-12-15: LDAM and public CPSO record 62095 corroborate 570 Wonderland Road North and 519-668-6074, but no physician-owned ongoing intake page found. Pending; no confirmed opening."
     },
     {
       "id": "1bbe13e62f4ef3eb8a",
@@ -2148,11 +2149,18 @@
       "event_sequence": 5,
       "excerpt": "Dr. Obi Ohakanu . Serenity Medical Centre, 272 Oxford Street West, London ON N6H 1S9. Call 519-963-4115 or register at https://drobiclinic.ca/registration.html",
       "source_scope": "provider directory; status must be rechecked",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify practice identity, street address, provider, care model, 75km boundary, and direct official intake",
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "A third-party directory or news title is a research lead, not current acceptance evidence."
+      "note": "A third-party directory or news title is a research lead, not current acceptance evidence.",
+      "reviewer_note": "2026-12-15: Official physician registration explicitly open and identifies Serenity Medical Centre address and practice number; existing c035 updated rather than duplicated.",
+      "reviewed_on": "2026-12-15",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor",
+        "https://drobiclinic.ca/registration"
+      ]
     },
     {
       "id": "946ac8acd0ba011cad",
@@ -2166,11 +2174,18 @@
       "source_url": "https://www.ldam.ca/find-a-doctor",
       "source_mode": "people",
       "event_sequence": 5,
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Check whether directory listing was removed or renamed",
       "intake_status": "unconfirmed",
       "radius_checked": false,
-      "note": "Removal from one webpage is NEVER proof that intake closed or that the clinic closed."
+      "note": "Removal from one webpage is NEVER proof that intake closed or that the clinic closed.",
+      "reviewer_note": "2026-12-15: LDAM renamed entry from Serenity to named physician at identical address. Official physician registration confirms ongoing operation. Not a closure; existing c035 updated.",
+      "reviewed_on": "2026-12-15",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.ldam.ca/find-a-doctor",
+        "https://drobiclinic.ca/registration"
+      ]
     },
     {
       "id": "manual-20261215-oncare-tillsonburg",
@@ -2181,12 +2196,18 @@
       "source_name": "OnCare clinic website",
       "source_url": "https://oncareclinic.ca/tillsonburg/",
       "source_mode": "locations",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "proposed_action": "Verify operating clinic at 165 Broadway St and actual named clinicians via independent municipal/211/CPSO sources; confirm working intake and correct office contact before publication.",
       "intake_status": "unconfirmed",
       "radius_checked": false,
       "excerpt": "Clinic site advertises family-practice registration but lists all days closed and both named physicians not accepting; no published clinic telephone on booking page.",
-      "note": "Do not publish as an active clinic or accepting patients without corroboration. Network contact page shows placeholder phone; no registration or contact attempted."
+      "note": "Do not publish as an active clinic or accepting patients without corroboration. Network contact page shows placeholder phone; no registration or contact attempted.",
+      "reviewer_note": "2026-12-15: Duplicate of discovery lead oncare-tillsonburg-review-20261116: same operator, location and unresolved contradiction, with same verification requirement. Consolidated into original pending lead; no clinic listing or intake confirmed.",
+      "reviewed_on": "2026-12-15",
+      "review_outcome": "duplicate_consolidated",
+      "review_sources": [
+        "https://oncareclinic.ca/tillsonburg/"
+      ]
     }
   ]
 }

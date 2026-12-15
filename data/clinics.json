@@ -23,21 +23,21 @@
       "evidence_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
       "clinic_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
       "source_published": "",
-      "last_reviewed": "2026-12-10",
+      "last_reviewed": "2026-12-15",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 48.1,
       "notes": "",
-      "review_basis": "Current official page explicitly invites unattached people to submit intake form to reception or clinic intake email. No attachment guarantee or current wait time verified. Public-source review only; no telephone confirmation.",
+      "review_basis": "Original public source reviewed December 15, 2026. Official intake page explicitly invites unattached people to join and offers a new-client intake form and reception submission. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-10",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
-        "finding": "First-party page still advertises new-client applications for people without a family doctor or NP; reception submission or intake email is offered. No guarantee of attachment. Historical February 2026 wait estimate must not be represented as current.",
+        "finding": "Official intake page explicitly invites unattached people to join and offers a new-client intake form and reception submission.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -52,7 +52,7 @@
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
       "application_url": "https://www.grandriverchc.ca/media/x52hwhsg/pc-client-intake-form-final-feb2026.pdf",
-      "intake_reviewed_on": "2026-12-10"
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c002",
@@ -426,21 +426,21 @@
       "evidence_url": "https://thamesvalleyfht.ca/become-a-patient/",
       "clinic_url": "https://thamesvalleyfht.ca/locations/london-nurse-practitioner-clinic/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-15",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-13: Official TVFHT attachment page offers regional NP applications for unattached people or those with an out-of-area provider; site assignment not guaranteed. No phone contact or form submission.",
+      "review_basis": "Original public source reviewed December 15, 2026. Official regional attachment page explicitly offers ongoing NP applications; site-specific placement not guaranteed. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/london-nurse-practitioner-clinic/",
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://thamesvalleyfht.ca/become-a-patient/",
-        "finding": "Official TVFHT attachment page offers regional NP applications for unattached people or those with an out-of-area provider; site assignment not guaranteed.",
+        "finding": "Official regional attachment page explicitly offers ongoing NP applications; site-specific placement not guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -464,7 +464,7 @@
           "https://thamesvalleyfht.ca/locations/london-nurse-practitioner-clinic/"
         ]
       },
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c009",
@@ -704,21 +704,21 @@
       "evidence_url": "https://thamesvalleyfht.ca/become-a-patient/",
       "clinic_url": "https://thamesvalleyfht.ca/locations/woodstock-medical-clinic-site-1/",
       "source_published": "",
-      "last_reviewed": "2026-12-06",
+      "last_reviewed": "2026-12-15",
       "location_quality": "Government planning point for the office civic address; not suite entrance; 29.96 km straight-line.",
       "community_distance_km": 29.96,
       "notes": "Woodstock FHT office: 519-537-6701. NP attachment team (applications): 519-473-0530 ext. 2197.",
-      "review_basis": "TVFHT’s own undated Become a Patient page invites applications for ongoing NP care across London, Middlesex, Elgin and Oxford. Oxford County NPLC’s registration page specifically directs Woodstock residents to the NP attachment pathway at 959 Dundas Street, and Oxford OHT lists the same suite. Contact the Attachment Team via the official form or 519-473-0530 ext. 2197. Applicants must lack a local provider (unattached or provider outside area); site allocation and capacity are not guaranteed. This is not evidence of family-physician roster openings. Retain limited/program-level classification because current local roster space is unconfirmed.",
+      "review_basis": "Original public source reviewed December 15, 2026. Official regional attachment page explicitly offers NP applications in Oxford; Woodstock placement not guaranteed. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/woodstock-medical-clinic-site-1/",
       "intake_verification": {
         "tier": "program_general",
         "scope": "organization",
-        "reviewed_on": "2026-12-06",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://thamesvalleyfht.ca/become-a-patient/",
-        "finding": "TVFHT’s own undated Become a Patient page invites applications for ongoing NP care across London, Middlesex, Elgin and Oxford. Oxford County NPLC’s registration page specifically directs Woodstock residents to the NP attachment pathway at 959 Dundas Street, and Oxford OHT lists the same suite. Contact the Attachment Team via the official form or 519-473-0530 ext. 2197. Applicants must lack a local provider (unattached or provider outside area); site allocation and capacity are not guaranteed. This is not evidence of family-physician roster openings. Retain limited/program-level classification because current local roster space is unconfirmed.",
+        "finding": "Official regional attachment page explicitly offers NP applications in Oxford; Woodstock placement not guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -742,7 +742,8 @@
           "https://thamesvalleyfht.ca/locations/woodstock-medical-clinic-site-1/"
         ]
       },
-      "application_url": "https://thamesvalleyfht.ca/become-a-patient/"
+      "application_url": "https://thamesvalleyfht.ca/become-a-patient/",
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c014",
@@ -1880,32 +1881,32 @@
     },
     {
       "id": "c035",
-      "name": "Serenity Medical Centre",
+      "name": "Serenity Medical Centre — Dr. Obi Ohakanu",
       "community": "London",
       "address": "272 Oxford Street West",
       "clinic_type": "MD",
-      "status": "reported",
-      "intake_detail": "London medical association lists 548-866-0248 for pharmacy inquiries. No clinic-confirmed opening or named physician intake.",
-      "phone": "548-866-0248",
-      "providers": "Dr. Istiphanus Obinna Ohakanu (practice location confirmed; intake not confirmed)",
-      "evidence_url": "https://www.ldam.ca/find-a-doctor",
-      "clinic_url": "https://www.ldam.ca/find-a-doctor",
+      "status": "accepting",
+      "intake_detail": "Named physician's own registration page explicitly invites applications to join his family medicine practice at Serenity Medical Centre, 272 Oxford Street West, London. Public reception number 519-963-4115. Online or blank paper registration available. No guaranteed attachment or appointment, no telephone confirmation.",
+      "phone": "519-963-4115",
+      "providers": "Dr. Istiphanus Obinna Ohakanu",
+      "evidence_url": "https://drobiclinic.ca/registration",
+      "clinic_url": "https://drobiclinic.ca/registration",
       "source_published": "",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-12-15",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
-      "notes": "CPSO lists 519-963-4115 as Dr. Ohakanu’s practice phone. The association separately lists 548-866-0248 for pharmacy inquiries. It does not name the physician in its new-provider notice.",
-      "review_basis": "Medical association and public CPSO record checked November 27. No telephone confirmation or guaranteed enrolment.",
+      "notes": "CPSO lists 519-963-4115 as Dr. Ohakanu’s practice phone. The association separately lists 548-866-0248 for pharmacy inquiries. It does not name the physician in its new-provider notice. December 15: LDAM now names Dr. Ohakanu and clinic-owned registration confirms practice phone; older pharmacy contact superseded for physician registration.",
+      "review_basis": "Independent public webpage review December 15; no form submitted or phone confirmation.",
       "care_model": "ongoing",
-      "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
-      "care_model_source": "https://www.ldam.ca/find-a-doctor",
+      "care_model_basis": "Named physician's own practice registration invites applications to join ongoing family medicine practice.",
+      "care_model_source": "https://drobiclinic.ca/registration",
       "intake_verification": {
-        "tier": "third_party",
-        "scope": "unverified",
-        "reviewed_on": "2026-11-27",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
-        "source_url": "https://www.ldam.ca/find-a-doctor",
-        "finding": "CPSO lists Dr. Ohakanu at 272 Oxford Street West with a practice phone of 519-963-4115. The medical association lists a different pharmacy inquiry number. Neither links the named doctor to new-patient acceptance; status remains reported.",
+        "source_url": "https://drobiclinic.ca/registration",
+        "finding": "Named physician's own registration page explicitly invites applications to join his family medicine practice at Serenity Medical Centre, 272 Oxford Street West, London. Public reception number 519-963-4115. Online or blank paper registration available. No guaranteed attachment or appointment, no telephone confirmation.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1921,13 +1922,15 @@
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
       "online_review": {
-        "reviewed_on": "2026-11-27",
-        "finding": "CPSO lists Dr. Ohakanu at 272 Oxford Street West with a practice phone of 519-963-4115. The medical association lists a different pharmacy inquiry number. Neither links the named doctor to new-patient acceptance; status remains reported.",
+        "reviewed_on": "2026-12-15",
+        "finding": "Named physician's own registration page explicitly invites applications to join his family medicine practice at Serenity Medical Centre, 272 Oxford Street West, London. Public reception number 519-963-4115. Online or blank paper registration available. No guaranteed attachment or appointment, no telephone confirmation.",
         "sources": [
+          "https://drobiclinic.ca/registration",
           "https://www.ldam.ca/find-a-doctor",
           "https://register.cpso.on.ca/physician-info/?cpsonum=158817"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c036",
@@ -3247,21 +3250,21 @@
       "evidence_url": "https://www.bfmc.ca/home",
       "clinic_url": "https://www.bfmc.ca/home",
       "source_published": "",
-      "last_reviewed": "2026-12-14",
+      "last_reviewed": "2026-12-15",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-14: Official clinic homepage explicitly denies new patients and restricts care to registered patients. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
+      "review_basis": "Original public source reviewed December 15, 2026. Official Byron homepage explicitly denies new patients and walk-in care. No telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://www.bfmc.ca/home",
-        "finding": "Official clinic homepage explicitly denies new patients and restricts care to registered patients.",
+        "finding": "Official Byron homepage explicitly denies new patients and walk-in care.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3277,7 +3280,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/187738618",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-14"
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c063",
@@ -5167,16 +5170,16 @@
       "status": "not_accepting",
       "evidence_url": "https://www.forbesparkmedical.com/new-patients",
       "intake_detail": "Not accepting new patients. The clinic explicitly states that none of its physicians are accepting patients at this time.",
-      "last_reviewed": "2026-12-14",
-      "review_basis": "Original public source re-read 2026-12-14: Official clinic page explicitly denies new-patient intake for all physicians. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
+      "last_reviewed": "2026-12-15",
+      "review_basis": "Original public source reviewed December 15, 2026. Official clinic page denies intake for every physician. No telephone confirmation.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://www.forbesparkmedical.com/new-patients",
-        "finding": "Official clinic page explicitly denies new-patient intake for all physicians.",
+        "finding": "Official clinic page denies intake for every physician.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5185,7 +5188,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/180347923",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-14"
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c100",
@@ -8217,9 +8220,9 @@
       "clinic_url": "https://www.drjonathongriffin.ca/",
       "evidence_url": "https://www.drjonathongriffin.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-14",
+      "last_reviewed": "2026-12-15",
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-14: Physician homepage explicitly invites requests to join wait list; no direct attachment. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
+      "review_basis": "Original public source reviewed December 15, 2026. Named physician page explicitly invites waitlist requests; not immediate attachment. No telephone confirmation.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
       "clinic_address_verified": true,
@@ -8231,10 +8234,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://www.drjonathongriffin.ca/",
-        "finding": "Physician homepage explicitly invites requests to join wait list; no direct attachment.",
+        "finding": "Named physician page explicitly invites waitlist requests; not immediate attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -8251,7 +8254,7 @@
           "https://www.drjonathongriffin.ca/"
         ]
       },
-      "intake_reviewed_on": "2026-12-14"
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c160",
@@ -10544,9 +10547,9 @@
       "evidence_url": "https://healthycaledonia.ca/enrol",
       "intake_detail": "Clinic invites new-patient waitlist forms for each family member with a valid Ontario health card. It prioritizes based on need and publishes a 6–12 month estimate; this is not a guaranteed current wait. This team has a separate intake route from Dr. Ogbunando at the same street address.",
       "source_published": "",
-      "last_reviewed": "2026-11-12",
+      "last_reviewed": "2026-12-15",
       "notes": "Contact page gives 289-210-7090; other page headers retain 289-757-2287. Use current contact-page number. Do not infer openings for every physician sharing the building.",
-      "review_basis": "Clinic-owned public pages reviewed individually.",
+      "review_basis": "Original public source reviewed December 15, 2026. Official clinic enrolment page confirms a waitlist, valid Ontario health card, need priority and published 6–12 month estimate; not a guarantee. No telephone confirmation.",
       "care_model_basis": "Clinic describes family primary care and follow-up services.",
       "care_model_source": "https://healthycaledonia.ca/",
       "clinic_address_verified": true,
@@ -10558,10 +10561,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-12",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://healthycaledonia.ca/enrol",
-        "finding": "Clinic invites new-patient waitlist forms for each family member with a valid Ontario health card. It prioritizes based on need and publishes a 6–12 month estimate; this is not a guaranteed current wait. This team has a separate intake route from Dr. Ogbunando at the same street address.",
+        "finding": "Official clinic enrolment page confirms a waitlist, valid Ontario health card, need priority and published 6–12 month estimate; not a guarantee.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -10578,7 +10581,8 @@
       "longitude": -79.9489812,
       "coordinate_source": "https://www.openstreetmap.org/node/836851104",
       "coordinate_quality": "Previously sourced public civic-address point for the same building; not a surveyed clinic entrance or suite.",
-      "coordinate_reviewed_on": "2026-11-29"
+      "coordinate_reviewed_on": "2026-11-29",
+      "intake_reviewed_on": "2026-12-15"
     },
     {
       "id": "c207",
@@ -11824,7 +11828,7 @@
       "evidence_url": "https://www.drmichaelvu.ca/",
       "clinic_url": "https://www.drmichaelvu.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-14",
+      "last_reviewed": "2026-12-15",
       "location_quality": "Official site address-query map centre; not suite entrance.",
       "community_distance_km": 44,
       "latitude": 43.024041,
@@ -11832,15 +11836,15 @@
       "coordinate_source": "https://www.drmichaelvu.ca/",
       "coordinate_checked_on": "2026-11-18",
       "notes": "",
-      "review_basis": "Original public source re-read 2026-12-14: Official physician homepage explicitly denies new patients. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
-      "intake_reviewed_on": "2026-12-14",
+      "review_basis": "Original public source reviewed December 15, 2026. Official physician homepage explicitly denies new-patient intake. No telephone confirmation.",
+      "intake_reviewed_on": "2026-12-15",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-15",
         "source_url": "https://www.drmichaelvu.ca/",
         "method": "public_webpage_review",
-        "finding": "Official physician homepage explicitly denies new patients.",
+        "finding": "Official physician homepage explicitly denies new-patient intake.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12893,7 +12897,7 @@
       "evidence_url": "https://aboriginalhealthcentre.com/",
       "clinic_url": "https://aboriginalhealthcentre.com/brantford/",
       "source_published": "",
-      "last_reviewed": "2026-12-14",
+      "last_reviewed": "2026-12-15",
       "location_quality": "Public Healthline address-matched service map point; not a surveyed entrance.",
       "community_distance_km": 47.98,
       "latitude": 43.14,
@@ -12902,7 +12906,7 @@
       "coordinate_checked_on": "2026-11-27",
       "coordinate_quality": "Address-matched public Healthline office map point",
       "notes": "Official intake notice undated. Older Healthline listing gives general eligibility and documentation information; current first-party eligibility wording controls. No named provider availability. No form fields inspected.",
-      "review_basis": "Original public source re-read 2026-12-14: Official centre homepage invites new primary-care patients at all sites subject to Indigenous or current-patient household eligibility. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
+      "review_basis": "Original public source reviewed December 15, 2026. Official centre homepage invites primary-care requests at all locations for eligible Indigenous people or direct household members of existing patients. No telephone confirmation.",
       "confidence": "High for care model, location and advertised eligibility-limited application pathway; actual capacity unknown.",
       "clinic_address_verified": true,
       "address_verification_source": "https://aboriginalhealthcentre.com/brantford/",
@@ -12920,15 +12924,15 @@
           "https://www.hnhbhealthline.ca/displayService.aspx?id=182578"
         ]
       },
-      "intake_reviewed_on": "2026-12-14",
+      "intake_reviewed_on": "2026-12-15",
       "application_url": "https://aboriginalhealthcentre.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-15",
         "method": "public_webpage_review",
         "source_url": "https://aboriginalhealthcentre.com/",
-        "finding": "Official centre homepage invites new primary-care patients at all sites subject to Indigenous or current-patient household eligibility.",
+        "finding": "Official centre homepage invites primary-care requests at all locations for eligible Indigenous people or direct household members of existing patients.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
