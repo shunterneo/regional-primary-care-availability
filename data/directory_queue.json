@@ -2171,6 +2171,22 @@
       "intake_status": "unconfirmed",
       "radius_checked": false,
       "note": "Removal from one webpage is NEVER proof that intake closed or that the clinic closed."
+    },
+    {
+      "id": "manual-20261215-oncare-tillsonburg",
+      "detected_at": "2026-12-15",
+      "title": "OnCare Medical Clinic — Tillsonburg (unverified lead)",
+      "url": "https://oncareclinic.ca/tillsonburg/",
+      "source_directory": "manual_public_source_review",
+      "source_name": "OnCare clinic website",
+      "source_url": "https://oncareclinic.ca/tillsonburg/",
+      "source_mode": "locations",
+      "review_status": "pending",
+      "proposed_action": "Verify operating clinic at 165 Broadway St and actual named clinicians via independent municipal/211/CPSO sources; confirm working intake and correct office contact before publication.",
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "excerpt": "Clinic site advertises family-practice registration but lists all days closed and both named physicians not accepting; no published clinic telephone on booking page.",
+      "note": "Do not publish as an active clinic or accepting patients without corroboration. Network contact page shows placeholder phone; no registration or contact attempted."
     }
   ]
 }
