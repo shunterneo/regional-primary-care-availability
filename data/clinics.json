@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-14",
+  "data_as_of": "2026-12-15",
   "clinics": [
     {
       "id": "c001",
@@ -13978,9 +13978,9 @@
       "source_published": "",
       "last_reviewed": "2026-12-14",
       "intake_reviewed_on": "2026-12-14",
-      "location_quality": "Public clinic civic address and suite checked; exact map point not independently verified.",
-      "community_distance_km": null,
-      "notes": "Distinct from Trusty Care in Woodstock. No form submission or phone confirmation.",
+      "location_quality": "Public clinic civic-address plaza point; Unit 18-B verified by clinic.",
+      "community_distance_km": 63.27,
+      "notes": "Distinct from Trusty Care in Woodstock. No form submission or phone confirmation. Address-matched Driftwood Plaza coordinate checked Dec 15, 2026; not a suite entrance.",
       "review_basis": "The clinic’s home page calls this a patient waitlist; its application says acceptance is not guaranteed. Its contact page and the CPSO register agree on Unit 18-B and the clinic phone.",
       "confidence": "Clinic identity and posted waitlist verified; capacity and timing of attachment are unknown.",
       "clinic_address_verified": true,
@@ -14007,6 +14007,120 @@
           "https://trustcarekw.ca/accepting-new-patients/",
           "https://trustcarekw.ca/contact/",
           "https://register.cpso.on.ca/physician-info/?cpsonum=117301"
+        ]
+      },
+      "latitude": 43.41783,
+      "longitude": -80.53539,
+      "coordinate_source": "https://mapcarta.com/W156269015",
+      "coordinate_quality": "Address-matched OSM retail plaza point, not suite entrance.",
+      "coordinate_reviewed_on": "2026-12-15",
+      "coordinate_checked_on": "2026-12-15"
+    },
+    {
+      "id": "c268",
+      "name": "Westheights Family Practice",
+      "community": "Kitchener",
+      "address": "450 Westheights Drive, Unit 15-B, Kitchener, ON N2N 2B9",
+      "clinic_type": "MD",
+      "care_model": "ongoing",
+      "care_model_basis": "Clinic explicitly describes appointment-only family practice, not a walk-in clinic; urgent slots and FHO after-hours cover existing patients.",
+      "care_model_source": "https://westheightsfp.wixsite.com/whfp/the-practice",
+      "intake_detail": "No current new-patient enrolment or waitlist announcement found. Call the published clinic phone to inquire about ongoing attachment; contact form is for appointments/general inquiries, not verified enrolment. Eligibility and capacity unknown.",
+      "phone": "226-499-6991",
+      "providers": "Dr. Waseema Rehman; Dr. Emil Khalil",
+      "evidence_url": "https://westheightsfp.wixsite.com/whfp/the-practice",
+      "clinic_url": "https://westheightsfp.wixsite.com/whfp",
+      "latitude": 43.41783,
+      "longitude": -80.53539,
+      "coordinate_source": "https://mapcarta.com/W156269015",
+      "coordinate_quality": "Address-matched OSM retail plaza point; not a suite entrance.",
+      "location_quality": "Public civic-address plaza point; suite verified by clinic and CPSO.",
+      "address_verification_source": "https://westheightsfp.wixsite.com/whfp/contact",
+      "review_basis": "Clinic contact and practice pages and both CPSO records agree on Unit 15-B; distinct from Trust Care Unit 18-B. CPSO snapshots dated Oct 29 and Dec 2, 2026; clinic notice undated. Plaza civic address matches OSM.",
+      "confidence": "High for existence, address and ongoing care; unknown intake.",
+      "notes": "CPSO lists a different individual phone for Dr. Rehman; published clinic phone matches Dr. Khalil. No intake inferred from registration. Pediatric specialist is not an additional family-doctor pathway.",
+      "status": "unknown",
+      "source_published": "",
+      "last_reviewed": "2026-12-15",
+      "community_distance_km": 63.27,
+      "coordinate_checked_on": "2026-12-15",
+      "coordinate_reviewed_on": "2026-12-15",
+      "clinic_address_verified": true,
+      "address_verified_on": "2026-12-15",
+      "address_verification_scope": "Public clinic civic address and suite; not a patient address.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "online_review": {
+        "reviewed_on": "2026-12-15",
+        "finding": "Clinic contact and practice pages and both CPSO records agree on Unit 15-B; distinct from Trust Care Unit 18-B. CPSO snapshots dated Oct 29 and Dec 2, 2026; clinic notice undated. Plaza civic address matches OSM. No current new-patient enrolment or waitlist announcement found. Call the published clinic phone to inquire about ongoing attachment; contact form is for appointments/general inquiries, not verified enrolment. Eligibility and capacity unknown.",
+        "sources": [
+          "https://westheightsfp.wixsite.com/whfp/the-practice",
+          "https://westheightsfp.wixsite.com/whfp/contact",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=97651",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=99482",
+          "https://mapcarta.com/W156269015"
+        ]
+      },
+      "walk_in_review": {
+        "status": "not_available",
+        "reviewed_on": "2026-12-15",
+        "finding": "Clinic explicitly describes appointment-only family practice, not a walk-in clinic; urgent slots and FHO after-hours cover existing patients.",
+        "sources": [
+          "https://westheightsfp.wixsite.com/whfp/the-practice"
+        ]
+      }
+    },
+    {
+      "id": "c269",
+      "name": "Princeton Medical Centre — walk-in",
+      "community": "Cambridge",
+      "address": "600 Hespeler Road, Unit 20B, Cambridge, ON N1R 6J8",
+      "clinic_type": "MD",
+      "care_model": "walk_in_only",
+      "care_model_basis": "Official homepage calls this a walk-in clinic and services page lists walk-in family-medicine services; no explicit ongoing roster enrolment pathway found. Only documented episodic care classified.",
+      "care_model_source": "https://princetonmedicalcentre.com/",
+      "intake_detail": "Walk-in services advertised. Generic new-patient banner does not identify ongoing attachment. Call published clinic phone for service information; no verified roster application or eligibility criteria.",
+      "phone": "519-267-0216",
+      "providers": "Dr. Ngoc Binh Van",
+      "evidence_url": "https://princetonmedicalcentre.com/",
+      "clinic_url": "https://princetonmedicalcentre.com/",
+      "latitude": 43.4037,
+      "longitude": -80.3286,
+      "coordinate_source": "https://www.bizaddress.net/600-hespeler-rd-cambridge-on-n1r-8h2-canada",
+      "coordinate_quality": "Third-party civic-address commercial plaza point, not suite entrance.",
+      "location_quality": "Address-matched commercial plaza point; suite independently confirmed by CPSO and clinic.",
+      "address_verification_source": "https://princetonmedicalcentre.com/contact-us",
+      "review_basis": "Official clinic address and CPSO snapshot of Oct 27, 2026 agree on civic address and Unit 20B. Clinic describes walk-in service, not explicit attachment; generic banner undated.",
+      "confidence": "High for practice existence and advertised walk-in; moderate for plaza coordinate; ongoing attachment unverified.",
+      "notes": "CPSO lists postal code N1R 8H2 and a different physician phone (519-267-2588); use clinic-published N1R 6J8 and clinic phone. Registry is not intake evidence. Do not treat third-party acceptance listing as proof.",
+      "status": "unknown",
+      "source_published": "",
+      "last_reviewed": "2026-12-15",
+      "community_distance_km": 67.86,
+      "coordinate_checked_on": "2026-12-15",
+      "coordinate_reviewed_on": "2026-12-15",
+      "clinic_address_verified": true,
+      "address_verified_on": "2026-12-15",
+      "address_verification_scope": "Public clinic civic address and suite; not a patient address.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "online_review": {
+        "reviewed_on": "2026-12-15",
+        "finding": "Official clinic address and CPSO snapshot of Oct 27, 2026 agree on civic address and Unit 20B. Clinic describes walk-in service, not explicit attachment; generic banner undated. Walk-in services advertised. Generic new-patient banner does not identify ongoing attachment. Call published clinic phone for service information; no verified roster application or eligibility criteria.",
+        "sources": [
+          "https://princetonmedicalcentre.com/",
+          "https://princetonmedicalcentre.com/contact-us",
+          "https://princetonmedicalcentre.com/services",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=93752",
+          "https://www.bizaddress.net/600-hespeler-rd-cambridge-on-n1r-8h2-canada"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-15",
+        "finding": "Official homepage calls this a walk-in clinic and services page lists walk-in family-medicine services; no explicit ongoing roster enrolment pathway found. Only documented episodic care classified.",
+        "sources": [
+          "https://princetonmedicalcentre.com/"
         ]
       }
     }
