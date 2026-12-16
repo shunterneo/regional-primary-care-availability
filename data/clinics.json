@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-15",
+  "data_as_of": "2026-12-16",
   "clinics": [
     {
       "id": "c001",
@@ -14125,6 +14125,72 @@
         "finding": "Official homepage calls this a walk-in clinic and services page lists walk-in family-medicine services; no explicit ongoing roster enrolment pathway found. Only documented episodic care classified.",
         "sources": [
           "https://princetonmedicalcentre.com/"
+        ]
+      }
+    },
+    {
+      "id": "c270",
+      "name": "Masonville Medical Walk-In Clinic",
+      "community": "London",
+      "address": "1673 Richmond Street, Unit 4, London, ON N6G 2N3",
+      "clinic_type": "MD",
+      "care_model": "walk_in_only",
+      "care_model_basis": "Clinic and Verismo network confirm office and phone; Southwest Healthline (updated April 7, 2026) confirms Unit 4 and episodic walk-in care. Clinic uses family-medicine branding and a family-doctor booking label but no explicit ongoing attachment or enrolment route was found. Only walk-in care is established; ongoing care model and intake unconfirmed. Address-matched published civic street point is not a surveyed entrance; independently corroborated office address, safely within radius.",
+      "care_model_source": "https://www.southwesthealthline.ca/displayService.aspx?id=225677",
+      "status": "unknown",
+      "intake_detail": "Documented walk-in medical services for minor illness or injury; most services OHIP-covered per Healthline. Call 905-291-1549 or visit for episodic care; no referral required per Healthline. No verified ongoing family-practice registration or waitlist; general booking does not establish attachment. Ongoing eligibility and capacity unknown.",
+      "phone": "905-291-1549",
+      "providers": "Clinic lists physicians Ziad Malek, Salman Karim, Jyotsna Shailendra Ziradkar and Shailendra Ziradkar; ongoing roster roles unverified",
+      "evidence_url": "https://masonvilleclinic.com/",
+      "clinic_url": "https://masonvilleclinic.com/",
+      "source_published": "",
+      "last_reviewed": "2026-12-16",
+      "latitude": 43.025612,
+      "longitude": -81.283234,
+      "coordinate_source": "https://geocoder.ca/43.025612%2C-81.283234",
+      "coordinate_checked_on": "2026-12-16",
+      "coordinate_reviewed_on": "2026-12-16",
+      "coordinate_quality": "Address-matched public civic street geocode, not surveyed clinic entrance; crowdsourced source.",
+      "location_quality": "Address-matched public civic street point, not suite entrance; clinic and Healthline corroborate office.",
+      "community_distance_km": 48.97,
+      "clinic_address_verified": true,
+      "address_verification_source": "https://www.southwesthealthline.ca/displayService.aspx?id=225677",
+      "address_verified_on": "2026-12-16",
+      "address_verification_scope": "Public civic address and Unit 4 corroborated by Healthline and clinic street address.",
+      "review_basis": "Clinic and Verismo network confirm office and phone; Southwest Healthline (updated April 7, 2026) confirms Unit 4 and episodic walk-in care. Clinic uses family-medicine branding and a family-doctor booking label but no explicit ongoing attachment or enrolment route was found. Only walk-in care is established; ongoing care model and intake unconfirmed. Address-matched published civic street point is not a surveyed entrance; independently corroborated office address, safely within radius.",
+      "confidence": "High for clinic existence and documented walk-in; moderate for civic point; ongoing model and intake unconfirmed.",
+      "notes": "Healthline and first-party hours differ; call before attending. CPSO lists Dr. Salwa Adnan Saadaldeen at the same suite with a different phone, but her relationship to the current operator or current roster is unverified; no separate record or physician opening inferred. Third-party acceptance claim not used. Intake and clinic website publication dates undated; no phone contact or form submission.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "online_review": {
+        "reviewed_on": "2026-12-16",
+        "finding": "Clinic and Verismo network confirm office and phone; Southwest Healthline (updated April 7, 2026) confirms Unit 4 and episodic walk-in care. Clinic uses family-medicine branding and a family-doctor booking label but no explicit ongoing attachment or enrolment route was found. Only walk-in care is established; ongoing care model and intake unconfirmed. Address-matched published civic street point is not a surveyed entrance; independently corroborated office address, safely within radius. Documented walk-in medical services for minor illness or injury; most services OHIP-covered per Healthline. Call 905-291-1549 or visit for episodic care; no referral required per Healthline. No verified ongoing family-practice registration or waitlist; general booking does not establish attachment. Ongoing eligibility and capacity unknown. Healthline and first-party hours differ; call before attending. CPSO lists Dr. Salwa Adnan Saadaldeen at the same suite with a different phone, but her relationship to the current operator or current roster is unverified; no separate record or physician opening inferred. Third-party acceptance claim not used. Intake and clinic website publication dates undated; no phone contact or form submission.",
+        "sources": [
+          "https://masonvilleclinic.com/",
+          "https://masonvilleclinic.com/contact-us/",
+          "https://www.southwesthealthline.ca/displayService.aspx?id=225677",
+          "https://geocoder.ca/43.025612%2C-81.283234",
+          "https://masonvilleclinic.com/booking/",
+          "https://www.verismohealth.com/locations/city/london",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=78074"
+        ]
+      },
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-16",
+        "finding": "First-party site advertises walk-in appointments and Healthline confirms minor illness/injury episodic care. No ongoing enrolment inferred.",
+        "sources": [
+          "https://masonvilleclinic.com/",
+          "https://www.southwesthealthline.ca/displayService.aspx?id=225677"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-16",
+        "finding": "Family medicine branding and family-doctor booking are not explicit ongoing attachment or new roster enrolment. Care model beyond episodic services unconfirmed.",
+        "sources": [
+          "https://masonvilleclinic.com/",
+          "https://masonvilleclinic.com/booking/",
+          "https://www.southwesthealthline.ca/displayService.aspx?id=225677"
         ]
       }
     }
