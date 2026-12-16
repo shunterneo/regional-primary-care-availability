@@ -134,8 +134,8 @@
       "source_signature": "c04447bc23f449d1c2b47172c040f2b08aca1461168e26b12b9ce3489d90e4a3",
       "baseline_reason": null,
       "event_sequence": 5,
-      "last_attempt_at": "2026-12-16T07:01:37+00:00",
-      "last_success_at": "2026-12-16T07:01:37+00:00"
+      "last_attempt_at": "2026-12-16T21:46:14+00:00",
+      "last_success_at": "2026-12-16T21:46:14+00:00"
     },
     "brant_hospital": {
       "entries": {
@@ -198,8 +198,8 @@
       "source_signature": "9488ff977bf146dd47ad1ac08a60a563d6d61883050d4067f655558f468895d9",
       "baseline_reason": null,
       "event_sequence": 0,
-      "last_attempt_at": "2026-12-16T07:01:37+00:00",
-      "last_success_at": "2026-12-16T07:01:37+00:00"
+      "last_attempt_at": "2026-12-16T21:46:14+00:00",
+      "last_success_at": "2026-12-16T21:46:14+00:00"
     },
     "cambridge_recruitment": {
       "entries": {
@@ -334,8 +334,8 @@
       "source_signature": "766bb5b31d9eccb36294cfa0b4de1299babd9578dc9f11b5b9bb413cc42bad8c",
       "baseline_reason": null,
       "event_sequence": 2,
-      "last_attempt_at": "2026-12-16T07:01:39+00:00",
-      "last_success_at": "2026-12-16T07:01:39+00:00"
+      "last_attempt_at": "2026-12-16T21:46:14+00:00",
+      "last_success_at": "2026-12-16T21:46:14+00:00"
     },
     "sw_healthline": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=London",
@@ -447,17 +447,17 @@
         }
       },
       "last_attempt": "2026-12-16",
-      "last_success": "2026-12-15",
-      "last_error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075&region=London (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315e670e0>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)')); preserved previous results",
-      "error_category": "transient_network",
+      "last_success": "2026-12-16",
+      "last_error": null,
+      "error_category": null,
       "entry_count": 12,
       "fingerprint": "be9da9a4be1a1b8063c0c4214372087b210e7f53a85a15ec8d9e1fd9d8a62669",
       "extraction_version": "directory-v4",
       "source_signature": "cff9151f0dce91ac3594b9c4ffeb73924d71c075519541a7d7edda93a387393c",
       "baseline_reason": null,
       "event_sequence": 1,
-      "last_attempt_at": "2026-12-16T07:01:55+00:00",
-      "last_success_at": "2026-12-15T23:03:03+00:00"
+      "last_attempt_at": "2026-12-16T21:46:15+00:00",
+      "last_success_at": "2026-12-16T21:46:15+00:00"
     },
     "woodstock_news": {
       "entries": {},
@@ -471,8 +471,8 @@
       "source_signature": "1f6bc0a89f81db77b6e5171baa4671ea74310947e19f2401ac2a685dd256bb6c",
       "baseline_reason": null,
       "event_sequence": 0,
-      "last_attempt_at": "2026-12-16T07:01:55+00:00",
-      "last_success_at": "2026-12-16T07:01:55+00:00"
+      "last_attempt_at": "2026-12-16T21:46:15+00:00",
+      "last_success_at": "2026-12-16T21:46:15+00:00"
     },
     "oxford_oht": {
       "entries": {
@@ -495,8 +495,8 @@
       "source_signature": "9446165d4ad80f8cd1007f2eea89e016eca11bf6b0270b4e2a759e4dc701527d",
       "baseline_reason": null,
       "event_sequence": 4,
-      "last_attempt_at": "2026-12-16T07:01:56+00:00",
-      "last_success_at": "2026-12-16T07:01:56+00:00"
+      "last_attempt_at": "2026-12-16T21:46:16+00:00",
+      "last_success_at": "2026-12-16T21:46:16+00:00"
     },
     "healthline_oxford": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=Oxford",
@@ -552,17 +552,17 @@
         }
       },
       "last_attempt": "2026-12-16",
-      "last_success": "2026-12-15",
-      "last_error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075&region=Oxford (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315ec4380>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)')); preserved previous results",
-      "error_category": "transient_network",
+      "last_success": "2026-12-16",
+      "last_error": null,
+      "error_category": null,
       "entry_count": 5,
       "fingerprint": "fae7ddee9a65b08dcf94a06e294c133682725b73ff9943b2a2e5f9a88a7a5ea7",
       "extraction_version": "directory-v4",
       "source_signature": "5b69167263f68a7652858ac72f5135abe21bf69d23baa2c4579dd287c6d8569d",
       "baseline_reason": null,
       "event_sequence": 0,
-      "last_attempt_at": "2026-12-16T07:02:11+00:00",
-      "last_success_at": "2026-12-15T23:03:04+00:00"
+      "last_attempt_at": "2026-12-16T21:46:16+00:00",
+      "last_success_at": "2026-12-16T21:46:16+00:00"
     },
     "healthline_elgin": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=Elgin",
@@ -618,17 +618,17 @@
         }
       },
       "last_attempt": "2026-12-16",
-      "last_success": "2026-12-15",
-      "last_error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075&region=Elgin (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315e666f0>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)')); preserved previous results",
-      "error_category": "transient_network",
+      "last_success": "2026-12-16",
+      "last_error": null,
+      "error_category": null,
       "entry_count": 5,
       "fingerprint": "c119069a84cd6a8712fc7db169451597b8f6adc91c9d1e30350eb317b2423ec4",
       "extraction_version": "directory-v4",
       "source_signature": "61918fbf0f1e58c75e168793a96e30f2e107b5909cfda4cff7781fcbcc164b08",
       "baseline_reason": null,
       "event_sequence": 0,
-      "last_attempt_at": "2026-12-16T07:02:26+00:00",
-      "last_success_at": "2026-12-15T23:03:04+00:00"
+      "last_attempt_at": "2026-12-16T21:46:17+00:00",
+      "last_success_at": "2026-12-16T21:46:17+00:00"
     },
     "healthline_southwest": {
       "original_url": "https://www.southwesthealthline.ca/listServices.aspx?id=10075&region=SouthWestOntario",
@@ -836,17 +836,17 @@
         }
       },
       "last_attempt": "2026-12-16",
-      "last_success": "2026-12-15",
-      "last_error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315ec5040>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)')); preserved previous results",
-      "error_category": "transient_network",
+      "last_success": "2026-12-16",
+      "last_error": null,
+      "error_category": null,
       "entry_count": 24,
       "fingerprint": "fdeff59e442f85388e20e7dab1d8bac847fbab669acdac6fd41eb59b9ebd9227",
       "extraction_version": "directory-v4",
       "source_signature": "c3a49794e018a5e9e1551746a5e045d7efe50fe9bcebf7a099fe571943c8fcae",
       "baseline_reason": null,
       "event_sequence": 1,
-      "last_attempt_at": "2026-12-16T07:02:41+00:00",
-      "last_success_at": "2026-12-15T23:03:04+00:00"
+      "last_attempt_at": "2026-12-16T21:46:17+00:00",
+      "last_success_at": "2026-12-16T21:46:17+00:00"
     },
     "norfolk_fht_resources": {
       "entries": {
@@ -860,17 +860,17 @@
         }
       },
       "last_attempt": "2026-12-16",
-      "last_success": "2026-12-15",
-      "last_error": "Access challenge or denial; no bypass attempted; preserved previous results",
-      "error_category": "blocked_page",
+      "last_success": "2026-12-16",
+      "last_error": null,
+      "error_category": null,
       "entry_count": 1,
       "fingerprint": "87e9cd69679fa80bdd4c3d98a6193dcf5eeeac51bd234eef511c68ba5a5d0948",
       "extraction_version": "directory-v4",
       "source_signature": "c294e8b8de013daa139eb1cfd56dffa4029ea9f4d346e728a32350b91fa3773c",
       "baseline_reason": null,
       "event_sequence": 4,
-      "last_attempt_at": "2026-12-16T07:02:41+00:00",
-      "last_success_at": "2026-12-15T23:03:04+00:00"
+      "last_attempt_at": "2026-12-16T21:46:17+00:00",
+      "last_success_at": "2026-12-16T21:46:17+00:00"
     },
     "huron_perth_oht": {
       "entries": {
@@ -884,17 +884,17 @@
         }
       },
       "last_attempt": "2026-12-16",
-      "last_success": "2026-12-15",
-      "last_error": "Access challenge or denial; no bypass attempted; preserved previous results",
-      "error_category": "blocked_page",
+      "last_success": "2026-12-16",
+      "last_error": null,
+      "error_category": null,
       "entry_count": 1,
       "fingerprint": "c1fe551275d59a72839c41c995bc2c8ffe7a4ed19148543e15af457692c5862a",
       "extraction_version": "directory-v4",
       "source_signature": "54eb85a5d6195e04129f5955d9161a18250361a340cf9dad00489f2bdf9023df",
       "baseline_reason": null,
       "event_sequence": 2,
-      "last_attempt_at": "2026-12-16T07:02:41+00:00",
-      "last_success_at": "2026-12-15T23:03:06+00:00"
+      "last_attempt_at": "2026-12-16T21:46:18+00:00",
+      "last_success_at": "2026-12-16T21:46:18+00:00"
     },
     "elmdale_family_physician": {
       "entries": {
@@ -917,53 +917,22 @@
       "source_signature": "877ab2466b9135ecd457572a8975a6e14fae8348b593d04e4624f8c46e7012d4",
       "baseline_reason": null,
       "event_sequence": 0,
-      "last_attempt_at": "2026-12-16T07:02:41+00:00",
-      "last_success_at": "2026-12-16T07:02:41+00:00"
+      "last_attempt_at": "2026-12-16T21:46:19+00:00",
+      "last_success_at": "2026-12-16T21:46:19+00:00"
     }
   },
   "last_run": "2026-12-16",
   "last_summary": {
     "sources": 12,
-    "success": 6,
-    "failed": 6,
+    "success": 12,
+    "failed": 0,
     "baselines": 0,
     "version_baselines": 0,
     "zero_result_news": 1,
     "new_directory_leads": 0,
     "listing_removals_to_review": 0,
-    "errors": [
-      {
-        "source": "sw_healthline",
-        "category": "transient_network",
-        "error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075&region=London (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315e670e0>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)'))"
-      },
-      {
-        "source": "healthline_oxford",
-        "category": "transient_network",
-        "error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075&region=Oxford (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315ec4380>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)'))"
-      },
-      {
-        "source": "healthline_elgin",
-        "category": "transient_network",
-        "error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075&region=Elgin (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315e666f0>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)'))"
-      },
-      {
-        "source": "healthline_southwest",
-        "category": "transient_network",
-        "error": "HTTPSConnectionPool(host='www.lignesantesud-ouest.ca', port=443): Max retries exceeded with url: /listServices.aspx?id=10075 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lignesantesud-ouest.ca', port=443) at 0x767315ec5040>, 'Connection to www.lignesantesud-ouest.ca timed out. (connect timeout=7)'))"
-      },
-      {
-        "source": "norfolk_fht_resources",
-        "category": "blocked_page",
-        "error": "Access challenge or denial; no bypass attempted"
-      },
-      {
-        "source": "huron_perth_oht",
-        "category": "blocked_page",
-        "error": "Access challenge or denial; no bypass attempted"
-      }
-    ]
+    "errors": []
   },
-  "last_run_at": "2026-12-16T07:02:42+00:00",
-  "last_run_started_at": "2026-12-16T07:01:37+00:00"
+  "last_run_at": "2026-12-16T21:46:19+00:00",
+  "last_run_started_at": "2026-12-16T21:46:14+00:00"
 }
