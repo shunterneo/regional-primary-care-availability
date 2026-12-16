@@ -170,6 +170,14 @@ def recover_network_batch(items, results, fetch=fetch_one):
     return results,min(len(failures),30),recovered
 
 
+def prior_evidence_for_scan(previous, result, verified):
+    # A transport failure before a successful batch retry still breaks the
+    # consecutive observation chain. Never carry old evidence across it.
+    if not verified or result.get('batch_recovery_initial_failure'):
+        return {}
+    return previous.get('auto_observation', {})
+
+
 def run():
     run_started=utc_now()
     items=list(urlmap.items())
@@ -192,7 +200,7 @@ def run():
         same_version=prev.get('extraction_version')==result_version
         owners=urlmap[url]['clinics']
         verified=bool(not result.get('review_only') and len(owners)==1 and first_party(next(c for c in clinics if c['id']==owners[0]),url,owners,result['final_url']))
-        prior_obs=prev.get('auto_observation',{}) if verified else {}
+        prior_obs=prior_evidence_for_scan(prev, result, verified)
         # A failed, ambiguous or redirected page breaks the consecutive evidence chain.
         scope_hash=scope_fingerprint(next(c for c in clinics if c['id']==owners[0])) if verified else None
         observation=observe(prior_obs,result['explicit_candidate'] if verified else None,now,scope_hash=scope_hash)

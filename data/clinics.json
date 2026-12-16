@@ -1424,10 +1424,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-16",
         "method": "public_webpage_review",
         "source_url": "https://standrewsclinic.ca/booking/",
-        "finding": "Official page explicitly separates enrolment form and meet-and-greet from walk-in and subsequent rostered appointments.",
+        "finding": "Original booking page requires family enrolment form and meet-and-greet before subsequent rostered appointments; separate walk-in route. Acceptance retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1490,10 +1490,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-16",
         "method": "public_webpage_review",
         "source_url": "https://townlineclinic.com/",
-        "finding": "Official page still names Saif and Faisal and links family-practice registration; August 2025 announcement retained.",
+        "finding": "Homepage retains family patient registration invitation with August 2025 physician announcement; separate family and walk-in buttons. Existing acceptance retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -2184,10 +2184,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "unverified",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-16",
         "method": "public_webpage_review",
         "source_url": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
-        "finding": "Official Queens Avenue page provides both 2026 forms for provider referrals and self-referral to Health and Homelessness team; eligibility and placement apply.",
+        "finding": "Original Health & Homelessness page confirms voluntary attachment and two 2026 referral/application forms for referrals or self-referrals; existing limited program retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3773,10 +3773,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-16",
         "method": "public_webpage_review",
         "source_url": "https://smhc.net/",
-        "finding": "Clinic names Schoettle and Hafezi taking new patients for joint family practice; separate Reycraft route limited to family of existing patients.",
+        "finding": "Original page explicitly names Schoettle and Hafezi taking patients for joint family practice. Named-clinician acceptance retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11020,7 +11020,7 @@
       "clinic_type": "MD",
       "care_model": "ongoing",
       "status": "accepting",
-      "intake_detail": "Clinic explicitly invites people seeking a new family doctor to register by calling 519-340-3043 or visiting in person. No clinician-specific opening or attachment guaranteed. Specific notices say walk-ins are no longer accepted despite generic site language and older 211 walk-in listing. Use phone or in-person registration; generic booking is not proof of attachment.",
+      "intake_detail": "Clinic explicitly invites people seeking a new family doctor to register by calling 519-340-3043 or visiting in person. No clinician-specific opening or attachment guaranteed. Specific notices say walk-ins are no longer accepted despite generic site language and older 211 walk-in listing. Use phone or in-person registration; generic booking is not proof of attachment. Holiday closure December 23, 2026 to January 3, 2027; reopens January 4, 2027.",
       "clinic_url": "https://kwhlclinic.com/",
       "evidence_url": "https://kwhlclinic.com/",
       "application_url": "https://kwhlclinic.com/",
@@ -11040,10 +11040,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-04",
+        "reviewed_on": "2026-12-16",
         "method": "public_webpage_review",
         "source_url": "https://kwhlclinic.com/",
-        "finding": "Address-matched Ontario 211 map at 1360 Weber St E links to 43.43387,-80.44015. Clinic's current site explicitly welcomes registration for a new family doctor by phone or in person and says walk-ins are no longer accepted, despite generic walk-in wording and Ontario 211's March 23, 2026 walk-in listing. No clinician-specific capacity or attachment guarantee.",
+        "finding": "Homepage explicitly invites family-doctor registration by phone or in person and says no walk-ins. Holiday closure Dec 23-Jan 3, reopens Jan 4. Acceptance retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11572,10 +11572,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-07",
+        "reviewed_on": "2026-12-16",
         "method": "public_webpage_review",
         "source_url": "https://kwbrucemedical.ca/patient-registration/",
-        "finding": "Clinic registration page at 809 Victoria St N explicitly says physicians accepting from February 23, 2026 and lists Family Doctor as a service. It is an application, not proof of immediate attachment.",
+        "finding": "Original location-specific registration form states physicians accepting from February 23 2026 and includes Family Doctor selection. Existing qualified acceptance retained.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },

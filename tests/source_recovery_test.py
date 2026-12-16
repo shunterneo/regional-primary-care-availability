@@ -69,3 +69,10 @@ with patch.object(c,'fetch_one') as fetch:
  assert c.recover_network_batch(items[30:],small,fetch)[1:]==(0,0)
  assert not fetch.called
 print('PASS: bounded network outage recovery without retrying access denials')
+
+# A recovered transport failure must not bridge a consecutive evidence chain.
+prior={'auto_observation': {'count': 2, 'candidate': 'accepting'}}
+assert c.prior_evidence_for_scan(prior, {}, True)==prior['auto_observation']
+assert c.prior_evidence_for_scan(prior, {}, False)=={}
+assert c.prior_evidence_for_scan(prior, {'batch_recovery_initial_failure': {'error_category': 'transient_network'}}, True)=={}
+print('PASS: recovered network failures reset prior consecutive evidence')
