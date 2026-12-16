@@ -11,16 +11,37 @@
     "5ebc6bc3d748fc97": "2026-11-14T18:45:12+00:00",
     "253e6898ec23d54a": "2026-12-03T15:54:58+00:00"
   },
-  "last_run": "2026-12-15T23:02:56+00:00",
+  "last_run": "2026-12-16T06:59:10+00:00",
   "last_summary": {
     "queries_attempted": 20,
     "retried_prior_failures": 0,
-    "queries_failed": 0,
-    "feed_items_seen": 26,
+    "queries_failed": 20,
+    "feed_items_seen": 0,
     "new_leads_queued": 0,
     "duplicates_skipped": 0,
-    "headlines_filtered": 26,
-    "errors": []
+    "headlines_filtered": 0,
+    "errors": [
+      {
+        "query": "site:doctors4cambridge.com new physicians family clinic",
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adoctors4cambridge.com+new+physicians+family+clini"
+      },
+      {
+        "query": "site:oxfordoht.ca new primary care nurse practitioner clinic Oxford County",
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aoxfordoht.ca+new+primary+care+nurse+practitioner+"
+      },
+      {
+        "query": "site:stthomas.ca family physician recruited new clinic",
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Astthomas.ca+family+physician+recruited+new+clinic"
+      },
+      {
+        "query": "site:thamesvalleyfht.ca new nurse practitioner patient attachment",
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athamesvalleyfht.ca+new+nurse+practitioner+patient"
+      },
+      {
+        "query": "site:grandriverchc.ca new primary care intake Brantford",
+        "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Agrandriverchc.ca+new+primary+care+intake+Brantfor"
+      }
+    ]
   },
-  "next_query_index": 21
+  "next_query_index": 0
 }
