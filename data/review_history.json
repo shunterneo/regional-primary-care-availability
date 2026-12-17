@@ -8318,5 +8318,125 @@
     "source": "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
     "type": "independent_public_source_audit",
     "reviewer_note": "Both first-party pages now advertise five named physicians, previously six on December 5. Dr. Zena Bedessee remains listed but is no longer identified as accepting; individual intake is unknown, not explicitly closed. Retain location-level accepting applications. No phone confirmation or guaranteed attachment. Address-matched point remains 69.28 km."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c026",
+    "clinic_name": "St. Andrews Walk-in & Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://standrewsclinic.ca/booking/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Family enrolment form and meet-and-greet explicitly separate from walk-in and existing roster appointments. Scope: location; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c027",
+    "clinic_name": "Townline Walk-in & Family Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://townlineclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Named Saif and Faisal family registration and mutual agreement pathway retained. Scope: location; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c062",
+    "clinic_name": "Byron Family Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.bfmc.ca/home",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Explicit nonacceptance and registered-patient-only statement retained; holiday hours Dec 24 noon closure, Dec 25–28 closed, Dec 29–30 regular, Dec 31 noon closure, Jan 1 closed. Scope: location; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c072",
+    "clinic_name": "Southwest Middlesex Health Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://smhc.net/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Schoettle and Hafezi taking new patients; Reycraft restricted to relatives of existing patients. Scope: named_clinician; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c099",
+    "clinic_name": "Forbes Park Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.forbesparkmedical.com/new-patients",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Explicit no physicians accepting statement retained. Scope: location; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c159",
+    "clinic_name": "Old South FHO — Dr. Jonathon Griffin",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.drjonathongriffin.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Physician explicitly invites calls to join waitlist. Scope: named_clinician; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c199",
+    "clinic_name": "Wharnox Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://wharnox.medicalsolutionclinic.com/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Invites inquiries but directs callers to establish availability; no confirmed roster. Scope: location; tier: conflicting_or_unconfirmed. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c200",
+    "clinic_name": "Wharncliffe Medical Solutions Clinic",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://wharncliffe.medicalsolutionclinic.com/new-patients/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Registration upload remains available without explicit current roster capacity. Scope: location; tier: conflicting_or_unconfirmed. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c230",
+    "clinic_name": "Dr. Michael Vu Family Medical Clinic",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.drmichaelvu.ca/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Physician explicitly denies new intake. Scope: location; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c236",
+    "clinic_name": "Medicare Pharmacy and Medical Center — Kitchener",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://medicareclinicandpharmacy.com/booking/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Four doctors advertise family appointments, not explicit ongoing enrolment; unknown retained. Scope: unverified; tier: conflicting_or_unconfirmed. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c238",
+    "clinic_name": "Benton Medical Clinic",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://bentonmedicalclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Explicit family-practice acceptance and front desk route separate from walk-in. Scope: location; tier: clinic_first_party. No expiry renewal in this review."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c256",
+    "clinic_name": "Ottawa and River Medical Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://ottawariverclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Three named physicians explicitly accept new family patients via family appointment route. Scope: named_clinician; tier: clinic_first_party. No expiry renewal in this review."
   }
 ]
