@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-16",
+  "data_as_of": "2026-12-17",
   "clinics": [
     {
       "id": "c001",
@@ -1146,27 +1146,27 @@
       "address": "182 Pinebush Road, Suite 201, Cambridge, ON N1R 8J8",
       "clinic_type": "MD",
       "status": "accepting",
-      "intake_detail": "Both clinic pages list six physicians accepting applications for ongoing family practice. Check the clinic’s registration page for the current roster or call 519-621-2424. Applying does not guarantee enrolment or an appointment.",
+      "intake_detail": "Five named physicians currently advertise applications for ongoing family practice. Apply via the clinic registration page or call 519-621-2424. Dr. Zena Bedessee is no longer advertised as accepting; her availability is unconfirmed. Specific eligibility and roster capacity require confirmation; application does not guarantee enrolment or an appointment.",
       "phone": "519-621-2424",
-      "providers": "Six clinic-advertised physicians: Fares Hayek, Amir Mardi, Bhavana Nautiyal, Zena Bedessee, Susheel Gantareddy and Gulshan Tasleem",
+      "providers": "Five clinic-advertised physicians accepting applications: Fares Hayek, Amir Mardi, Bhavana Nautiyal, Susheel Gantareddy and Gulshan Tasleem. Dr. Zena Bedessee: intake unconfirmed.",
       "evidence_url": "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
       "clinic_url": "https://www.coronationfamilyphysicians.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-05",
+      "last_reviewed": "2026-12-17",
       "location_quality": "Previously address-matched OpenStreetMap building point; recalculated 69.28 km straight-line from configured origin, not an entrance or suite.",
       "community_distance_km": 69.28,
-      "notes": "The homepage and registration page agree on the six named physicians advertised as accepting applications. Individual capacity was not independently confirmed. One physical practice, not multiple locations.",
-      "review_basis": "Both indexed clinic-owned pages agree on six named physicians advertising ongoing family-practice applications at 182 Pinebush Road, Suite 201. No phone confirmation or application submission; individual capacity and enrolment remain unconfirmed.",
+      "notes": "Both clinic pages agree on five advertised physicians. December 5 review listed six; Dr. Zena Bedessee is now unmarked. No explicit individual closure statement. Secondary December 4 listing naming six is outdated. One physical practice.",
+      "review_basis": "Both current clinic-owned pages now list five named family physicians accepting applications, down from six on December 5. Dr. Zena Bedessee remains listed as a physician but is no longer marked accepting; her current intake is unconfirmed, not explicitly closed. Application does not guarantee attachment or an appointment. Undated notices indexed December 17; no telephone confirmation.",
       "care_model": "ongoing",
       "care_model_basis": "First-party clinic homepage describes comprehensive family medicine, continuity with individual family physicians, and same-day/after-hours care for existing patients. Dedicated family physician registration is distinct from episodic appointments.",
       "care_model_source": "https://www.coronationfamilyphysicians.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-05",
+        "reviewed_on": "2026-12-17",
         "method": "public_webpage_review",
         "source_url": "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
-        "finding": "Both indexed clinic-owned pages agree on six named physicians advertising ongoing family-practice applications at 182 Pinebush Road, Suite 201. No phone confirmation or application submission; individual capacity and enrolment remain unconfirmed.",
+        "finding": "Both current clinic-owned pages now list five named family physicians accepting applications, down from six on December 5. Dr. Zena Bedessee remains listed as a physician but is no longer marked accepting; her current intake is unconfirmed, not explicitly closed. Application does not guarantee attachment or an appointment. Undated notices indexed December 17; no telephone confirmation.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1183,19 +1183,19 @@
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
       "online_review": {
-        "reviewed_on": "2026-12-05",
-        "finding": "Both indexed clinic-owned pages agree on six named physicians advertising ongoing family-practice applications at 182 Pinebush Road, Suite 201. No phone confirmation or application submission; individual capacity and enrolment remain unconfirmed.",
+        "reviewed_on": "2026-12-17",
+        "finding": "Both current clinic-owned pages now list five named family physicians accepting applications, down from six on December 5. Dr. Zena Bedessee remains listed as a physician but is no longer marked accepting; her current intake is unconfirmed, not explicitly closed. Application does not guarantee attachment or an appointment. Undated notices indexed December 17; no telephone confirmation.",
         "sources": [
           "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
           "https://www.coronationfamilyphysicians.ca/"
         ]
       },
       "application_url": "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
-      "intake_reviewed_on": "2026-12-05",
+      "intake_reviewed_on": "2026-12-17",
       "auto_updates_enabled": false,
       "ongoing_care_review": {
-        "reviewed_on": "2026-12-05",
-        "finding": "Both clinic pages list the same six family physicians taking applications for ongoing care. Current capacity and placement are not confirmed.",
+        "reviewed_on": "2026-12-17",
+        "finding": "Both current clinic-owned pages now list five named family physicians accepting applications, down from six on December 5. Dr. Zena Bedessee remains listed as a physician but is no longer marked accepting; her current intake is unconfirmed, not explicitly closed. Application does not guarantee attachment or an appointment. Undated notices indexed December 17; no telephone confirmation.",
         "sources": [
           "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
           "https://www.coronationfamilyphysicians.ca/"
