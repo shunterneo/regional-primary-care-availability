@@ -8308,5 +8308,15 @@
     "source": "https://kwbrucemedical.ca/patient-registration/",
     "type": "independent_public_source_audit",
     "reviewer_note": "Original location-specific registration form states physicians accepting from February 23 2026 and includes Family Doctor selection. Existing qualified acceptance retained. Intake evidence reconfirmed. Scope: location. Tier: clinic_first_party. No telephone confirmation or guaranteed attachment."
+  },
+  {
+    "date": "2026-12-17",
+    "clinic_id": "c021",
+    "clinic_name": "Coronation Family Physicians",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Both first-party pages now advertise five named physicians, previously six on December 5. Dr. Zena Bedessee remains listed but is no longer identified as accepting; individual intake is unknown, not explicitly closed. Retain location-level accepting applications. No phone confirmation or guaranteed attachment. Address-matched point remains 69.28 km."
   }
 ]
