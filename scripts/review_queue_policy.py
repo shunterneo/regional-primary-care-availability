@@ -15,6 +15,8 @@ def _transition(item):
         "detected_at": item.get("detected_at"),
         "old_hash": item.get("old_hash"),
         "new_hash": item.get("new_hash"),
+        "prior_component_hashes": item.get("prior_component_hashes"),
+        "current_component_hashes": item.get("current_component_hashes"),
         "prior_excerpt": item.get("prior_excerpt"),
         "current_excerpt": item.get("current_excerpt"),
         "possible_claim": item.get("possible_claim"),
@@ -41,7 +43,7 @@ def consolidate_pending(queue):
         primary = rows[0]
         for duplicate in rows[1:]:
             primary.setdefault("transition_history", []).append(_transition(duplicate))
-            for field in ("new_hash", "current_excerpt", "possible_claim",
+            for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
                           "matched_excerpts", "assessment_version", "extraction_version"):
                 if field in duplicate:
                     primary[field] = copy.deepcopy(duplicate[field])
@@ -63,7 +65,7 @@ def record_change(queue, new_item):
     primary = min(matches, key=lambda x: (x.get("detected_at", ""), x.get("id", "")))
     # Record transition even if a page alternates between earlier versions.
     primary.setdefault("transition_history", []).append(_transition(new_item))
-    for field in ("new_hash", "current_excerpt", "possible_claim",
+    for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
                   "matched_excerpts", "assessment_version", "extraction_version"):
         if field in new_item:
             primary[field] = copy.deepcopy(new_item[field])

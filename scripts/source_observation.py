@@ -74,4 +74,7 @@ def document_context(content, final_url, format='html'):
                             ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
     return {'version': REVIEW_VERSION, 'hash': digest, 'text': text,
             'text_length': len(text), 'link_count': len(links),
+            'component_hashes': {key: hashlib.sha256(json.dumps(digest_input[key], sort_keys=True,
+                ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+                for key in ('text', 'link_targets', 'media_targets', 'visibility_hints', 'final_url', 'base_url', 'format')},
             'scope': 'raw public source change only; no intake verification'}

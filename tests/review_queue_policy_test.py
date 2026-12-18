@@ -53,3 +53,13 @@ assert prepare(registry_state,registry_queue,'2026-12-21')==1
 registry_queue['items'][0]['review_status']='reviewed'
 assert prepare(registry_state,registry_queue,'2027-01-11')==1
 print('PASS: repeat registry census observations retained without duplicate pending tasks')
+
+# Retain component evidence for each transition without hiding any changed hash.
+queue2={'items':[]}
+a=event('a','2026-12-18T01:00:00Z'); a['current_component_hashes']={'text':'one'}
+b=event('b','2026-12-18T02:00:00Z'); b['prior_component_hashes']={'text':'one'}; b['current_component_hashes']={'text':'two'}
+assert record_change(queue2,a)
+assert not record_change(queue2,b)
+assert a['current_component_hashes']=={'text':'two'}
+assert a['transition_history'][0]['prior_component_hashes']=={'text':'one'}
+assert a['transition_history'][0]['current_component_hashes']=={'text':'two'}

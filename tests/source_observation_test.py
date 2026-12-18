@@ -164,5 +164,14 @@ class ContextObservationTests(unittest.TestCase):
                     monitor.run()
                 self.assertEqual(len(queue['items']), 3)
 
+    def test_component_digests_explain_changes_without_suppressing_alerts(self):
+        first = document_context('<p>Family practice accepts applications.</p><a href="/a">Apply</a>', URL)
+        second = document_context('<p>Family practice accepts applications.</p><a href="/b">Apply</a>', URL)
+        self.assertNotEqual(first['hash'], second['hash'])
+        self.assertEqual(first['component_hashes']['text'], second['component_hashes']['text'])
+        self.assertNotEqual(first['component_hashes']['link_targets'], second['component_hashes']['link_targets'])
+        third = document_context('<p>Family practice not accepting applications.</p><a href="/b">Apply</a>', URL)
+        self.assertNotEqual(second['component_hashes']['text'], third['component_hashes']['text'])
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

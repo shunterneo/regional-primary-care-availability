@@ -236,6 +236,8 @@ def run():
               'extraction_version':result_version,
               'assessment_version':REVIEW_CLASSIFIER_VERSION,
               'review_status':'pending',
+              'prior_component_hashes':prev.get('review_observation',{}).get('component_hashes'),
+              'current_component_hashes':result['review_observation'].get('component_hashes'),
               'prior_excerpt':prev.get('excerpt','')[:900],
               'current_excerpt':result['excerpt'][:1400],
               'possible_claim':result['assessment']['classification'],
