@@ -8878,5 +8878,85 @@
     "source": "https://register.cpso.on.ca/Advanced-Search01/",
     "type": "pending_source_review_attempt",
     "reviewer_note": "Queue a94c6cfb6cb7ecdcea; CPSO read-only offline interface; CNO registry inaccessible, census pending. Source scope: lead/directory only; tier: public-source review only, no verification-tier change. Additional sources: https://registry.cno.org/. No telephone confirmation, guaranteed attachment or expiry renewal."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c033",
+    "clinic_name": "Old South FHO — Dr. Spence & Dr. Goosheh",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.oldsouthfho.ca/new-patients",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Old South FHO explicitly identifies Drs. Shizar Goosheh and Jeff Spence as accepting primary-care patients. Both individual profiles confirm Suite 309, 460 Springbank Drive and 519-858-0013. Contact the office for registration; attachment is not guaranteed. Scope: named_clinician; tier: clinic_first_party; public webpage review only."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c047",
+    "clinic_name": "Old South FHO — Dr. Zarmeen Qamar",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://www.oldsouthfho.ca/doctor-profile-1-5-1",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Named clinician profile still says practice opening January 2027 and invites email waitlist requests. General FHO page lists acceptance, but specific future-opening restriction controls; not immediate clinical availability. Scope: named_clinician; tier: clinic_first_party; public webpage review only."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c065",
+    "clinic_name": "London FHT — Medway",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://londonfht.ca/frequently-asked-questions/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "LFHT FAQ explicitly says physicians other than the named Beaverbrook route are not accepting and no waitlist; Medway not included in named pathway. Scope: named_clinician; tier: clinic_first_party; public webpage review only."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c257",
+    "clinic_name": "Quickcare Medical Clinic — Waterloo",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://quickcarewalkinclinic.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Homepage and contact page both display Tuesday 9 a.m.–5 p.m. only, all other days closed (dynamic hours, reviewed December 18). Call 519-340-2164 before travelling. Follow-up and walk-in appointments do not establish ongoing family-practice enrolment. Scope: location; tier: conflicting_or_unconfirmed; public webpage review only."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c012",
+    "clinic_name": "Oxfordia Medical Centre — Dr. Hamza Aman",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://oxfordiamedical.com/",
+    "type": "pending_source_review_attempt",
+    "reviewer_note": "Clinic site inaccessible; no renewal. Prior verification date preserved; expiry remains enforced."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c034",
+    "clinic_name": "Saffron Medical Centre",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.saffronhealth.ca/services/family-medical-centre/",
+    "type": "pending_source_review_attempt",
+    "reviewer_note": "Family-practice marketing text advertises acceptance but linked booking page unreadable; current specific enrolment route not verified. Prior verification date preserved; expiry remains enforced."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c171",
+    "clinic_name": "Core Family Health Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.corefamilyhealth.com",
+    "type": "pending_source_review_attempt",
+    "reviewer_note": "Original clinic website inaccessible; no renewal. Prior verification date preserved; expiry remains enforced."
+  },
+  {
+    "date": "2026-12-18",
+    "clinic_id": "c182",
+    "clinic_name": "Polari Health — Family Practice",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://polarihealth.com/family-practice/",
+    "type": "pending_source_review_attempt",
+    "reviewer_note": "Original family practice page returns JavaScript shell; no renewal. Prior verification date preserved; expiry remains enforced."
   }
 ]
