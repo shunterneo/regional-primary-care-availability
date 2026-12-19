@@ -188,7 +188,7 @@
       "evidence_url": "https://londonfht.ca/frequently-asked-questions/",
       "clinic_url": "https://londonfht.ca/family-physicians/",
       "source_published": "2026-08-26",
-      "last_reviewed": "2026-12-14",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 44.6,
       "notes": "Conflict sources: https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/ and https://londonfht.ca/our-locations/. Clinic's own FAQ and physician directory specifically name Dr Behzad Hassani and NP Mahsa Haghighi as accepting applications at Beaverbrook; other LFHT physicians are stated not accepting. General locations page contradicts the August 26 announcement. Do not apply site-wide accepting status.",
@@ -199,10 +199,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://londonfht.ca/frequently-asked-questions/",
-        "finding": "Named physician and NP route remains explicit in FAQ; dated August 26 announcement names Beaverbrook and Stoney Creek. General location page still contradicts; only named Beaverbrook pathway retained.",
+        "finding": "FAQ explicitly identifies Hassani and NP at Beaverbrook; other physicians closed, no waitlist. Existing scoped Beaverbrook and Medway classifications supported, not organization-wide.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -226,7 +226,7 @@
           "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/"
         ]
       },
-      "intake_reviewed_on": "2026-12-14"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c005",
@@ -1413,7 +1413,7 @@
       "evidence_url": "https://standrewsclinic.ca/booking/",
       "clinic_url": "https://standrewsclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
@@ -1424,10 +1424,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://standrewsclinic.ca/booking/",
-        "finding": "Original booking page requires family enrolment form and meet-and-greet before subsequent rostered appointments; separate walk-in route. Acceptance retained.",
+        "finding": "Booking page explicitly requires family registration and meet-and-greet before roster enrolment, separate from walk-in; retained accepting applications.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1464,7 +1464,7 @@
           "https://standrewsclinic.ca/booking/"
         ]
       },
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c027",
@@ -1479,7 +1479,7 @@
       "evidence_url": "https://townlineclinic.com/",
       "clinic_url": "https://townlineclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
@@ -1490,10 +1490,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://townlineclinic.com/",
-        "finding": "Homepage retains family patient registration invitation with August 2025 physician announcement; separate family and walk-in buttons. Existing acceptance retained.",
+        "finding": "Homepage invites named Saif and Faisal family-practice registration separately from walk-in. August 2025 announcement still visible; no guarantee.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1531,7 +1531,7 @@
           "https://townlineclinic.com/booking/"
         ]
       },
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c028",
@@ -1750,7 +1750,7 @@
       "evidence_url": "https://hamiltonmedclinic.com/",
       "clinic_url": "https://hamiltonmedclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-06",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "Generic family-practice invitation remains on the website, but the explicit named-physician closure notice is more specific.",
@@ -1762,10 +1762,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-06",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://hamiltonmedclinic.com/",
-        "finding": "Clinic homepage explicitly says Dr. Adeniran no longer accepts new patients; care for existing and former Dr. Ukpong patients continues. No conclusion about other physicians.",
+        "finding": "Clinic explicitly denies new intake for Adeniran; continuing care for former Ukpong patients. Not a clinic closure.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1780,7 +1780,7 @@
       "coordinate_source": "https://www.openstreetmap.org/node/2016930355",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-06"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c033",
@@ -1945,7 +1945,7 @@
       "evidence_url": "https://vivamedicalclinic.ca/",
       "clinic_url": "https://vivamedicalclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
@@ -1956,10 +1956,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://vivamedicalclinic.ca/",
-        "finding": "Official page identifies Dr Ohaeto for ongoing care and new patient registration, distinct from Osayi's same-day appointments.",
+        "finding": "Homepage explicitly names Ohaeto accepting and links intake, separate from Osayi existing-patient appointments.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1974,7 +1974,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/188285568",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c037",
@@ -3250,7 +3250,7 @@
       "evidence_url": "https://www.bfmc.ca/home",
       "clinic_url": "https://www.bfmc.ca/home",
       "source_published": "",
-      "last_reviewed": "2026-12-15",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
@@ -3261,10 +3261,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://www.bfmc.ca/home",
-        "finding": "Official Byron homepage explicitly denies new patients and walk-in care.",
+        "finding": "Homepage explicitly denies intake and walk-ins; temporary Christmas closures are not permanent closure.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3280,7 +3280,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/187738618",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-15"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c063",
@@ -3390,7 +3390,7 @@
       "evidence_url": "https://londonfht.ca/frequently-asked-questions/",
       "clinic_url": "https://londonfht.ca/family-physicians/",
       "source_published": "",
-      "last_reviewed": "2026-12-18",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Public business address point for the same 1205 Oxford Street West building; London FHT and Healthline confirm the clinical civic address. Not the clinic entrance.",
       "community_distance_km": 44.6,
       "notes": "",
@@ -3401,10 +3401,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-18",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://londonfht.ca/frequently-asked-questions/",
-        "finding": "LFHT FAQ explicitly says physicians other than the named Beaverbrook route are not accepting and no waitlist; Medway not included in named pathway.",
+        "finding": "FAQ explicitly identifies Hassani and NP at Beaverbrook; other physicians closed, no waitlist. Existing scoped Beaverbrook and Medway classifications supported, not organization-wide.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3424,7 +3424,7 @@
           "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/"
         ]
       },
-      "intake_reviewed_on": "2026-12-18",
+      "intake_reviewed_on": "2026-12-19",
       "latitude": 42.9765267,
       "longitude": -81.3228982,
       "coordinate_source": "https://opengovca.com/place/ChIJtzWr_GvwLogRrJxtkqXl6xs",
@@ -3762,7 +3762,7 @@
       "evidence_url": "https://smhc.net/",
       "clinic_url": "https://smhc.net/",
       "source_published": "",
-      "last_reviewed": "2026-12-14",
+      "last_reviewed": "2026-12-19",
       "location_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
       "community_distance_km": 61.28,
       "notes": "",
@@ -3773,10 +3773,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://smhc.net/",
-        "finding": "Original page explicitly names Schoettle and Hafezi taking patients for joint family practice. Named-clinician acceptance retained.",
+        "finding": "Homepage names Schoettle and Hafezi jointly taking new patients; not walk-in.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3798,7 +3798,7 @@
       "coordinate_source": "https://211ontario.ca/service/97588026/thames-valley-family-health-team-southwest-middlesex-health-centre/",
       "coordinate_checked_on": "2026-12-02",
       "coordinate_quality": "211 office map link for 22262 Mill Road; clinic homepage corroborates civic address. Building/address-level point; not a surveyed entrance.",
-      "intake_reviewed_on": "2026-12-14"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c073",
@@ -4076,7 +4076,7 @@
       "evidence_url": "https://talbothealth.ca/",
       "clinic_url": "https://talbothealth.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-19",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 39,
       "notes": "",
@@ -4087,10 +4087,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://talbothealth.ca/",
-        "finding": "Original page explicitly denies new patients and directs to Health Care Connect; no permanent closure inferred.",
+        "finding": "Official site explicitly denies new patients; Christmas office closures temporary.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -4105,7 +4105,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/778995341",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c079",
@@ -5170,16 +5170,16 @@
       "status": "not_accepting",
       "evidence_url": "https://www.forbesparkmedical.com/new-patients",
       "intake_detail": "Not accepting new patients. The clinic explicitly states that none of its physicians are accepting patients at this time.",
-      "last_reviewed": "2026-12-15",
+      "last_reviewed": "2026-12-19",
       "review_basis": "Original public source reviewed December 15, 2026. Official clinic page denies intake for every physician. No telephone confirmation.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://www.forbesparkmedical.com/new-patients",
-        "finding": "Official clinic page denies intake for every physician.",
+        "finding": "Official new-patient page says no physicians accepting, superseding regional report.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5188,7 +5188,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/180347923",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-15"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c100",
@@ -8220,7 +8220,7 @@
       "clinic_url": "https://www.drjonathongriffin.ca/",
       "evidence_url": "https://www.drjonathongriffin.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-15",
+      "last_reviewed": "2026-12-19",
       "notes": "",
       "review_basis": "Original public source reviewed December 15, 2026. Named physician page explicitly invites waitlist requests; not immediate attachment. No telephone confirmation.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
@@ -8234,10 +8234,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://www.drjonathongriffin.ca/",
-        "finding": "Named physician page explicitly invites waitlist requests; not immediate attachment.",
+        "finding": "Physician website explicitly invites waitlist requests, not immediate attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -8254,7 +8254,7 @@
           "https://www.drjonathongriffin.ca/"
         ]
       },
-      "intake_reviewed_on": "2026-12-15"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c160",
@@ -13267,7 +13267,7 @@
       "phone": "647-360-2218",
       "providers": "Dr. Obiora Nelson Okonkwo, Dr. Adesola Ajiboye, Dr. Fouad Majeed",
       "source_published": "",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-19",
       "clinic_address_verified": true,
       "address_verification_source": "https://ottawariverclinic.com/contact-us/",
       "address_verified_on": "2026-11-30",
@@ -13287,10 +13287,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://ottawariverclinic.com/",
-        "finding": "Original homepage lists Okonkwo, Majeed and Ajiboye with family-practice booking route. Existing qualified acceptance preserved.",
+        "finding": "Homepage explicitly names Okonkwo, Ajiboye and Majeed and family-practice booking route. Retain scoped acceptance.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13323,7 +13323,7 @@
           "https://mapcarta.com/W144058437"
         ]
       },
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c257",
@@ -13470,7 +13470,7 @@
       "evidence_url": "https://midtown.clinic/enrolment",
       "intake_detail": "Family practice explicitly closed to new patients; existing patients retain care. No enrolment or waitlist offered. Health Care Connect is the suggested matching route. Episodic visits are open to everyone but do not establish ongoing attachment.",
       "source_published": "",
-      "last_reviewed": "2026-12-09",
+      "last_reviewed": "2026-12-19",
       "review_basis": "Clinic's own enrolment and FAQ pages explicitly close family practice to new patients. Existing roster remains with Dr. Andrew Kamphuis. Walk-in visits and online appointment booking are separate, open without enrolment. CPSO September 1 snapshot corroborates office and physician; Healthline same-building pharmacy marker corroborates public civic address.",
       "clinic_address_verified": true,
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=112287",
@@ -13490,10 +13490,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-09",
+        "reviewed_on": "2026-12-19",
         "method": "public_webpage_review",
         "source_url": "https://midtown.clinic/enrolment",
-        "finding": "Clinic's own enrolment and FAQ pages explicitly close family practice to new patients. Existing roster remains with Dr. Andrew Kamphuis. Walk-in visits and online appointment booking are separate, open without enrolment. CPSO September 1 snapshot corroborates office and physician; Healthline same-building pharmacy marker corroborates public civic address.",
+        "finding": "Enrolment page explicitly denies new family-practice patients; walk-in and booking without enrolment remain available.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13517,7 +13517,8 @@
           "https://midtown.clinic/enrolment"
         ]
       },
-      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=112287"
+      "professional_register_url": "https://register.cpso.on.ca/physician-info/?cpsonum=112287",
+      "intake_reviewed_on": "2026-12-19"
     },
     {
       "id": "c260",
