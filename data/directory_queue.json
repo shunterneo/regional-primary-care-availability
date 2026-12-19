@@ -2208,6 +2208,30 @@
       "review_sources": [
         "https://oncareclinic.ca/tillsonburg/"
       ]
+    },
+    {
+      "id": "manual-20261219-khan-belmont",
+      "detected_at": "2026-12-19",
+      "title": "Dr. Beenish Murad Khan — registry-listed family physician",
+      "url": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+      "source_directory": "manual_public_source_review",
+      "source_name": "CPSO and regional physician recruitment",
+      "source_url": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+      "source_mode": "people",
+      "review_status": "pending",
+      "proposed_action": "Confirm current suite occupancy, public ongoing care model and direct current intake notice, if any. Do not infer enrolment from CPSO or older regional directories.",
+      "intake_status": "unconfirmed",
+      "radius_checked": true,
+      "clinic_id": "c272",
+      "excerpt": "CPSO public physician profile snapshot December 14, 2026 lists family medicine, independent practice and this exact primary business and professional corporation office with telephone. Greater Kitchener Waterloo Physician Recruitment (last updated November 13, 2025) corroborates named doctor, suite and phone. Doctor List gives the same public phone. These are evidence of a registry-listed family medicine office, not proof of current roster care or intake. Building directory gives a conflicting 524 Belmont address and lists other occupants in Suite 108; current actual suite occupancy and ongoing care model require manual confirmation. No first-party physician practice page was verified.",
+      "note": "Registry-listed unknown intake record added; no active intake claim. Registry-listed public office only; not confirmed active ongoing care or walk-in. CPSO snapshot 2026-12-14, recruitment page last updated 2025-11-13. Building site undated and internally lists multiple Suite 108 occupants; do not merge other providers or assert occupancy. Healthline public map for Unit 211 at same 525 civic building encodes 43.4478,-80.5148, not Suite 108 entrance. No clinic contact or form submission.",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+        "https://kwphysicians.com/needadoctor/",
+        "https://www.doctorlist.ca/im-searching-for-a-healthcare-provider/",
+        "https://belgagemedicalarts.com/",
+        "https://www.wwhealthline.ca/mapService.aspx?id=208569"
+      ]
     }
   ]
 }

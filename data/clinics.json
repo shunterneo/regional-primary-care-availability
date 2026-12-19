@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-18",
+  "data_as_of": "2026-12-19",
   "clinics": [
     {
       "id": "c001",
@@ -14270,6 +14270,82 @@
           "https://magnoliahealthcenter.ca/",
           "https://kwphysicians.com/needadoctor/",
           "https://www.doctorlist.ca/im-searching-for-a-healthcare-provider/"
+        ]
+      }
+    },
+    {
+      "id": "c272",
+      "name": "Dr. Beenish Murad Khan — registry-listed family physician",
+      "community": "Kitchener",
+      "address": "525 Belmont Avenue West, Suite 108, Kitchener, ON N2M 5E2",
+      "clinic_type": "MD",
+      "care_model": "unverified",
+      "care_model_basis": "CPSO public physician profile snapshot December 14, 2026 lists family medicine, independent practice and this exact primary business and professional corporation office with telephone. Greater Kitchener Waterloo Physician Recruitment (last updated November 13, 2025) corroborates named doctor, suite and phone. Doctor List gives the same public phone. These are evidence of a registry-listed family medicine office, not proof of current roster care or intake. Building directory gives a conflicting 524 Belmont address and lists other occupants in Suite 108; current actual suite occupancy and ongoing care model require manual confirmation. No first-party physician practice page was verified.",
+      "care_model_source": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+      "operating_status": "registry_listed",
+      "status": "unknown",
+      "intake_detail": "Unknown/unconfirmed. Older regional recruitment and Doctor List listings suggest telephone inquiries at 519-578-0480; no direct current ongoing family-practice enrolment or eligibility notice, waitlist or secure application verified. Confirm the office and care model before attending. No guaranteed attachment.",
+      "phone": "519-578-0480",
+      "providers": "Dr. Beenish Murad Khan",
+      "evidence_url": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+      "clinic_url": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+      "source_published": "2026-12-14",
+      "last_reviewed": "2026-12-19",
+      "location_quality": "Same public civic building Healthline map point; not surveyed suite entrance; suite occupancy conflict documented.",
+      "community_distance_km": 66.91,
+      "latitude": 43.4478,
+      "longitude": -80.5148,
+      "coordinate_source": "https://www.wwhealthline.ca/mapService.aspx?id=208569",
+      "coordinate_quality": "Ontario Health atHome linked directions to another tenant at identical civic address, not a surveyed suite entrance.",
+      "coordinate_checked_on": "2026-12-19",
+      "coordinate_reviewed_on": "2026-12-19",
+      "notes": "Registry-listed public office only; not confirmed active ongoing care or walk-in. CPSO snapshot 2026-12-14, recruitment page last updated 2025-11-13. Building site undated and internally lists multiple Suite 108 occupants; do not merge other providers or assert occupancy. Healthline public map for Unit 211 at same 525 civic building encodes 43.4478,-80.5148, not Suite 108 entrance. No clinic contact or form submission.",
+      "review_basis": "CPSO public physician profile snapshot December 14, 2026 lists family medicine, independent practice and this exact primary business and professional corporation office with telephone. Greater Kitchener Waterloo Physician Recruitment (last updated November 13, 2025) corroborates named doctor, suite and phone. Doctor List gives the same public phone. These are evidence of a registry-listed family medicine office, not proof of current roster care or intake. Building directory gives a conflicting 524 Belmont address and lists other occupants in Suite 108; current actual suite occupancy and ongoing care model require manual confirmation. No first-party physician practice page was verified.",
+      "confidence": "High for registered specialty and registry-listed office; moderate for physical office due to conflicting building directory; current care model and intake unverified.",
+      "clinic_address_verified": false,
+      "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+      "address_verified_on": "2026-12-19",
+      "address_verification_scope": "Registry-listed public office corroborated by older regional directory; current suite occupancy not independently confirmed.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "intake_verification": {
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location",
+        "reviewed_on": "2026-12-19",
+        "method": "public_webpage_review",
+        "source_url": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+        "finding": "Unknown/unconfirmed. Older regional recruitment and Doctor List listings suggest telephone inquiries at 519-578-0480; no direct current ongoing family-practice enrolment or eligibility notice, waitlist or secure application verified. Confirm the office and care model before attending. No guaranteed attachment.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-19",
+        "finding": "CPSO public physician profile snapshot December 14, 2026 lists family medicine, independent practice and this exact primary business and professional corporation office with telephone. Greater Kitchener Waterloo Physician Recruitment (last updated November 13, 2025) corroborates named doctor, suite and phone. Doctor List gives the same public phone. These are evidence of a registry-listed family medicine office, not proof of current roster care or intake. Building directory gives a conflicting 524 Belmont address and lists other occupants in Suite 108; current actual suite occupancy and ongoing care model require manual confirmation. No first-party physician practice page was verified. Unknown/unconfirmed. Older regional recruitment and Doctor List listings suggest telephone inquiries at 519-578-0480; no direct current ongoing family-practice enrolment or eligibility notice, waitlist or secure application verified. Confirm the office and care model before attending. No guaranteed attachment. Registry-listed public office only; not confirmed active ongoing care or walk-in. CPSO snapshot 2026-12-14, recruitment page last updated 2025-11-13. Building site undated and internally lists multiple Suite 108 occupants; do not merge other providers or assert occupancy. Healthline public map for Unit 211 at same 525 civic building encodes 43.4478,-80.5148, not Suite 108 entrance. No clinic contact or form submission.",
+        "sources": [
+          "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+          "https://kwphysicians.com/needadoctor/",
+          "https://www.doctorlist.ca/im-searching-for-a-healthcare-provider/",
+          "https://belgagemedicalarts.com/",
+          "https://www.wwhealthline.ca/mapService.aspx?id=208569"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-19",
+        "finding": "Family medicine registry and older recruitment listing; current actual ongoing attachment care and intake remain unverified.",
+        "sources": [
+          "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+          "https://kwphysicians.com/needadoctor/",
+          "https://www.doctorlist.ca/im-searching-for-a-healthcare-provider/",
+          "https://belgagemedicalarts.com/"
+        ]
+      },
+      "walk_in_review": {
+        "status": "uncertain",
+        "reviewed_on": "2026-12-19",
+        "finding": "No current walk-in services confirmed; no inference from registry.",
+        "sources": [
+          "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+          "https://kwphysicians.com/needadoctor/"
         ]
       }
     }
