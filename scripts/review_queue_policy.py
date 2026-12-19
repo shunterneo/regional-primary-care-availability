@@ -25,6 +25,16 @@ def _transition(item):
     }
 
 
+def _retain_initial_transition(primary):
+    """Preserve the earliest transition before updating its current fields.
+
+    Older cases may already contain transitions; never reconstruct a lost
+    original from the current observation.
+    """
+    if not primary.get("transition_history"):
+        primary.setdefault("initial_transition", _transition(primary))
+
+
 def consolidate_pending(queue):
     """Collapse unresolved duplicates without deleting evidence or prior decisions.
 
@@ -42,6 +52,7 @@ def consolidate_pending(queue):
         rows.sort(key=lambda x: (x.get("detected_at", ""), x.get("id", "")))
         primary = rows[0]
         for duplicate in rows[1:]:
+            _retain_initial_transition(primary)
             primary.setdefault("transition_history", []).append(_transition(duplicate))
             for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
                           "matched_excerpts", "assessment_version", "extraction_version"):
@@ -64,6 +75,7 @@ def record_change(queue, new_item):
         return True
     primary = min(matches, key=lambda x: (x.get("detected_at", ""), x.get("id", "")))
     # Record transition even if a page alternates between earlier versions.
+    _retain_initial_transition(primary)
     primary.setdefault("transition_history", []).append(_transition(new_item))
     for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
                   "matched_excerpts", "assessment_version", "extraction_version"):

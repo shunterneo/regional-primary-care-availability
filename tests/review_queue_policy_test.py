@@ -63,3 +63,18 @@ assert not record_change(queue2,b)
 assert a['current_component_hashes']=={'text':'two'}
 assert a['transition_history'][0]['prior_component_hashes']=={'text':'one'}
 assert a['transition_history'][0]['current_component_hashes']=={'text':'two'}
+
+# A merged case must retain the very first transition, not merely the later ones.
+assert active["initial_transition"]["id"] == "one"
+assert active["initial_transition"]["new_hash"] == "one"
+assert active["initial_transition"]["current_excerpt"] == "Public page changed to one"
+assert a["initial_transition"]["current_component_hashes"] == {"text":"one"}
+assert not record_change(queue2, event("c","2026-12-19T01:00:00Z"))
+assert a["initial_transition"]["new_hash"] == "a"
+# Existing legacy cases already missing the original cannot have it fabricated.
+legacy=event("legacy","2026-12-18T01:00:00Z")
+legacy["transition_history"]=[{"id":"old-merge","new_hash":"old-merge"}]
+legacy["new_hash"]="old-merge"
+record_change({"items":[legacy]},event("later","2026-12-19T01:00:00Z"))
+assert "initial_transition" not in legacy
+print("PASS: preserve original transition before consolidation; no fabricated legacy history")
