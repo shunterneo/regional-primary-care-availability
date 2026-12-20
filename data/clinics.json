@@ -11515,12 +11515,12 @@
       "name": "St. George Medical Center — Kitchener (Dr. Oladapo Ogunkoya)",
       "community": "Kitchener",
       "address": "1193 Fischer-Hallman Road, Unit 310, Kitchener, ON N2R 0H3",
-      "latitude": 43.40251,
-      "longitude": -80.49735,
-      "coordinate_source": "https://gist.github.com/john-clarke/968ecd34ef043e3a5d6a88d0c7d75719",
-      "coordinate_quality": "adjacent 1201 Fischer-Hallman public commercial location, NOT surveyed clinic entrance",
-      "coordinate_checked_on": "2026-11-18",
-      "location_quality": "Public clinic address corroborated against independent location records; map coordinate is adjacent 1201 Fischer-Hallman public commercial location, NOT surveyed clinic entrance. 62.45 km great-circle distance at that point. Surrounding public office is independently confirmed within the 75-km boundary.",
+      "latitude": 43.4028,
+      "longitude": -80.4975,
+      "coordinate_source": "https://www.wwhealthline.ca/mapService.aspx?id=221612",
+      "coordinate_quality": "Ontario Health atHome directions point for ProResp at 1193 Fischer Hallman Rd Unit 340; same civic building, not clinic suite or entrance.",
+      "coordinate_checked_on": "2026-12-20",
+      "location_quality": "Address-matched public building point, 62.48 km straight-line; not a surveyed entrance.",
       "clinic_type": "Family physician and walk-in",
       "care_model": "both",
       "care_model_basis": "First-party site describes ongoing family-physician care and separately identifies walk-in care where applicable; see https://www.stgeorgemc.ca/kitchener/family-practice",
@@ -11565,7 +11565,8 @@
         "sources": [
           "https://www.stgeorgemc.ca/kitchener/family-practice"
         ]
-      }
+      },
+      "community_distance_km": 62.48
     },
     {
       "id": "c225",
@@ -11636,12 +11637,7 @@
       "name": "Grand River Family Health & Walk-In Clinic — Kitchener",
       "community": "Kitchener",
       "address": "1585 Victoria Street North, Kitchener, ON N2B 3E6",
-      "latitude": 43.47289,
-      "longitude": -80.43621,
-      "coordinate_source": "https://www.openstreetmap.org/way/233699213",
-      "coordinate_quality": "adjacent 1575 Victoria Street North building point, NOT exact 1585 clinic entrance",
-      "coordinate_checked_on": "2026-11-18",
-      "location_quality": "Public clinic address corroborated against independent location records; map coordinate is adjacent 1575 Victoria Street North building point, NOT exact 1585 clinic entrance. 71.42 km great-circle distance at that point. Surrounding public office is independently confirmed within the 75-km boundary.",
+      "location_quality": "Clinic coordinate quarantined: previously sourced adjacent building is not the published civic address; exact radius unverified.",
       "clinic_type": "Family physician practice and walk-in clinic",
       "care_model": "both",
       "care_model_basis": "First-party site describes ongoing family-physician care and separately identifies walk-in care where applicable; see https://www.grandriverfamilyhealth.ca/",
@@ -11687,6 +11683,17 @@
           "https://www.grandriverfamilyhealth.ca/",
           "https://www.grandriverfamilyhealth.ca/register-now"
         ]
+      },
+      "coordinate_quarantine": {
+        "reviewed_on": "2026-12-20",
+        "reason": "Prior point is adjacent 1575 Victoria St N, not the clinic's 1585 civic address; exact point not established.",
+        "previous": {
+          "latitude": 43.47289,
+          "longitude": -80.43621,
+          "coordinate_source": "https://www.openstreetmap.org/way/233699213",
+          "coordinate_quality": "adjacent 1575 Victoria Street North building point, NOT exact 1585 clinic entrance",
+          "coordinate_checked_on": "2026-11-18"
+        }
       }
     },
     {

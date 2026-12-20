@@ -94,7 +94,7 @@ def make_docx():
     doc.add_paragraph(HCC_TEXT)
     doc.add_paragraph('Ontario guidance checked November 16, 2026: '+HCC_URL)
     doc.add_paragraph(f'Quality audit: {quality_summary["records_examined"]} clinic/service records were checked for structural and source-integrity issues; {quality_summary["records_with_review_flags"]} have follow-up flags (including missing clinical intake evidence or office contact information). This does NOT mean all clinics were independently verified. See the downloadable audit CSV for the record-level review.').italic=True
-    doc.add_paragraph('Care classification is separate from intake status. A walk-in appointment does not mean a physician or NP is accepting new patients for ongoing care. Combined clinics appear in ongoing-care listings with a separate dated walk-in review. Walk-in evidence does not establish availability today. This is an incomplete walk-in inventory. The website offers community and clinic-location views. Sourced building/planning points are distinguished from approximate community locations; neither identifies entrances or suites.')
+    doc.add_paragraph('Care classification is separate from intake status. A walk-in appointment does not mean a physician or NP is accepting new patients for ongoing care. Combined clinics appear in ongoing-care listings with a separate dated walk-in review. Walk-in evidence does not establish availability today. This is an incomplete walk-in inventory. The website offers community and clinic-location views. Clinic map uses only sourced in-radius building/planning points; unresolved locations remain listed but have no clinic pin. Community overview is approximate. Neither identifies entrances or suites.')
     p=doc.add_paragraph('Directory key: ')
     for st in ORDER:
         if counts[st]:
@@ -154,7 +154,7 @@ def make_pdf():
     body=ParagraphStyle('Body',fontName=regular_name,fontSize=9,leading=12.5,textColor=dark,spaceAfter=6)
     small=ParagraphStyle('Small',fontName=regular_name,fontSize=8.3,leading=11,textColor=muted,spaceAfter=3)
     story=[Paragraph('Primary care availability',title),Paragraph(f'75 km around Tillsonburg  |  Generated {today.isoformat()}  |  {len(clinics)} listings, {report["communities"]} communities',body),
-        Paragraph('<b>Research directory, not live enrolment confirmation.</b> Intake advertisements do not guarantee attachment. The green category requires a dated clinic-specific public notice; unverified and stale intake claims are downgraded automatically. Map positions are approximate community centres, not exact offices.',body)]
+        Paragraph('<b>Research directory, not live enrolment confirmation.</b> Intake advertisements do not guarantee attachment. The green category requires a dated clinic-specific public notice; unverified and stale intake claims are downgraded automatically. Clinic map shows sourced in-radius building/planning points, not exact entrances; unresolved locations have no clinic pin. Community overview remains approximate.',body)]
     sections=[('ONGOING FAMILY DOCTOR / NURSE PRACTITIONER CARE',lambda c:ongoing_eligible(c),True),
               ('WALK-IN ONLY — NO ATTACHMENT IMPLIED',lambda c:c['care_model']=='walk_in_only',False),
               ('SERVICE TYPE UNVERIFIED',lambda c:c['care_model']=='unverified',False)]

@@ -48,6 +48,14 @@ ids.reset.handlers.click();assert.equal(ids.results.children.length,N);
 context.features.setFilter('town',['Tillsonburg']);assert.equal(ids.results.children.length,countTown('Tillsonburg'));
 assert(!/home.address|residential address geocod|Google Map/i.test(ids.last.innerText));
 ids.reset.handlers.click();ids.mapMode.handlers.change({target:{value:'clinics'}});assert(ids.mapDetail.textContent.includes('sourced clinic points'));assert(ids.map.children.some(n=>n.tag==='g'));context.features.setFilter('town',['Tillsonburg']);assert(ids.mapDetail.textContent.includes('filtered listings'));ids.mapMode.handlers.change({target:{value:'towns'}});ids.reset.handlers.click();
+// Clinic map never draws a clinic pin for a missing, invalid or out-of-radius location.
+ids.reset.handlers.click();ids.mapMode.handlers.change({target:{value:'clinics'}});
+assert(!ids.map.children.some(g=>g.tag==='g'&&g.children.some(n=>n.tag==='polygon')));
+const noPoint=DATA.clinics.find(c=>!Number.isFinite(c.latitude));assert(noPoint);
+ids.search.handlers.input({target:{value:noPoint.name}});
+assert(ids.results.innerText.includes(noPoint.name),'Unresolved listing stays accessible');
+assert(!ids.map.children.some(g=>g.tag==='g'&&(g.attrs['aria-label']||'').includes(noPoint.name)),'No fallback clinic pin');
+ids.reset.handlers.click();ids.mapMode.handlers.change({target:{value:'towns'}});
 // Surrounding-area filtering uses clinic points, never a fallback town point or network service.
 context.features.setFilter('town',['Tillsonburg']);assert(!ids.surrounding.disabled);
 ids.surrounding.checked=true;ids.surrounding.handlers.change();

@@ -10042,5 +10042,39 @@
     "source": "https://www.southwesthealthline.ca/mapService.aspx?id=12340",
     "type": "coordinate_provenance_review",
     "reviewer_note": "Ontario Health atHome Healthline directions destination for Aylmer Ultrasound, 418 Talbot St W Unit 6, same published civic address and unit; building point only, not evidence of physician occupancy. Full precision distance 24.496368541401196 km; inside 75 km."
+  },
+  {
+    "date": "2026-12-20",
+    "clinic_id": "c224",
+    "clinic_name": "St. George Medical Center — Kitchener (Dr. Oladapo Ogunkoya)",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "type": "coordinate_provenance_review",
+    "source": "https://www.wwhealthline.ca/mapService.aspx?id=221612",
+    "reviewer_note": "Replaced adjacent 1201 address with Ontario Health atHome directions destination for ProResp at exact 1193 Fischer Hallman Rd, different suite. Same building, not entrance; distance 62.47770341626444 km.",
+    "previous_coordinate": {
+      "latitude": 43.40251,
+      "longitude": -80.49735,
+      "coordinate_source": "https://gist.github.com/john-clarke/968ecd34ef043e3a5d6a88d0c7d75719",
+      "coordinate_quality": "adjacent 1201 Fischer-Hallman public commercial location, NOT surveyed clinic entrance",
+      "coordinate_checked_on": "2026-11-18"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "clinic_id": "c226",
+    "clinic_name": "Grand River Family Health & Walk-In Clinic — Kitchener",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "type": "coordinate_quarantine",
+    "source": "https://www.openstreetmap.org/way/233699213",
+    "reviewer_note": "Prior point is adjacent 1575 Victoria St N, not the clinic's 1585 civic address; exact point not established.",
+    "previous_coordinate": {
+      "latitude": 43.47289,
+      "longitude": -80.43621,
+      "coordinate_source": "https://www.openstreetmap.org/way/233699213",
+      "coordinate_quality": "adjacent 1575 Victoria Street North building point, NOT exact 1585 clinic entrance",
+      "coordinate_checked_on": "2026-11-18"
+    }
   }
 ]
