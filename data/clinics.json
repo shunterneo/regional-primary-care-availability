@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-19",
+  "data_as_of": "2026-12-20",
   "clinics": [
     {
       "id": "c001",
@@ -1832,29 +1832,29 @@
       "community": "London",
       "address": "11 Base Line Road East, Unit 1",
       "clinic_type": "MD",
-      "status": "accepting",
-      "intake_detail": "Clinic advertises new-patient family-practice registration. Its linked booking page directs new patients to book a Meet & Greet with Dr. Soe or Dr. Kiani; Dr. Goldie Steven is listed for existing patients only. Appointment-slot availability was not checked. A booking or application does not guarantee enrolment. Call 519-204-0361 for clarification.",
+      "status": "waitlist",
+      "intake_detail": "Join the family-practice waitlist by asking reception in person or calling 519-204-0361. Clinic article also refers to an online waitlist form, but a dedicated form was not independently verified. All ages welcome; valid Ontario health card requested for registration; no referral required. Roster capacity and individual physician availability unconfirmed. Walk-in appointments are separate.",
       "phone": "519-204-0361",
-      "providers": "Dr. Soe and Dr. Kiani are named for new-patient Meet & Greet bookings; Dr. Goldie Steven is listed for existing patients only.",
-      "evidence_url": "https://www.saffronhealth.ca/services/family-medical-centre/",
+      "providers": "Dr. Soe and Dr. Kiani were named in November 13 meet-and-greet booking review; current individual intake not reconfirmed.",
+      "evidence_url": "https://www.saffronhealth.ca/family-doctor-accepting-new-patients-london-ontario/",
       "clinic_url": "https://www.saffronhealth.ca/",
       "source_published": "",
-      "last_reviewed": "2026-11-13",
+      "last_reviewed": "2026-12-20",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
-      "notes": "New-patient instructions on the clinic-linked Avaros booking page were reviewed without entering personal information or booking an appointment. Rehabilitation booking is separate.",
-      "review_basis": "Clinic-owned source and relevant linked route reviewed online November 13, 2026. No telephone confirmation; no application or appointment submitted.",
-      "care_model": "ongoing",
-      "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
-      "care_model_source": "https://www.saffronhealth.ca/",
+      "notes": "Recent clinic article indexed as published about December 14, 2026; exact publication date not displayed in article. Older generic acceptance page remains available. Avaros portal text unreadable December 20; do not treat as confirmed enrolment. No clinic contact or forms submitted.",
+      "review_basis": "Clinic-owned recent article explicitly describes a waitlist for ongoing family practice, with contact when physician capacity permits. General family-medicine page still advertises acceptance, and the older named meet-and-greet booking route could not be independently read today. Treat as location-level waitlist; do not claim individual physician acceptance or immediate roster availability.",
+      "care_model": "both",
+      "care_model_basis": "Clinic article explicitly distinguishes ongoing family practice from public walk-in care while waiting for attachment.",
+      "care_model_source": "https://www.saffronhealth.ca/family-doctor-accepting-new-patients-london-ontario/",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-13",
+        "reviewed_on": "2026-12-20",
         "method": "public_webpage_review",
-        "source_url": "https://www.saffronhealth.ca/services/family-medical-centre/",
-        "finding": "Clinic advertises new-patient family-practice registration. Its linked booking page directs new patients to book a Meet & Greet with Dr. Soe or Dr. Kiani; Dr. Goldie Steven is listed for existing patients only. Appointment-slot availability was not checked. A booking or application does not guarantee enrolment. Call 519-204-0361 for clarification.",
+        "source_url": "https://www.saffronhealth.ca/family-doctor-accepting-new-patients-london-ontario/",
+        "finding": "Clinic-owned recent article explicitly describes a waitlist for ongoing family practice, with contact when physician capacity permits. General family-medicine page still advertises acceptance, and the older named meet-and-greet booking route could not be independently read today. Treat as location-level waitlist; do not claim individual physician acceptance or immediate roster availability.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1870,14 +1870,30 @@
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
       "online_review": {
-        "reviewed_on": "2026-11-13",
-        "finding": "Clinic advertises new-patient family-practice registration. Its linked booking page directs new patients to book a Meet & Greet with Dr. Soe or Dr. Kiani; Dr. Goldie Steven is listed for existing patients only. Appointment-slot availability was not checked. A booking or application does not guarantee enrolment. Call 519-204-0361 for clarification.",
+        "reviewed_on": "2026-12-20",
+        "finding": "Clinic-owned recent article explicitly describes a waitlist for ongoing family practice, with contact when physician capacity permits. General family-medicine page still advertises acceptance, and the older named meet-and-greet booking route could not be independently read today. Treat as location-level waitlist; do not claim individual physician acceptance or immediate roster availability.",
         "sources": [
+          "https://www.saffronhealth.ca/family-doctor-accepting-new-patients-london-ontario/",
           "https://www.saffronhealth.ca/services/family-medical-centre/",
           "https://app.avaros.ca/av/weblink/saffronhealth"
         ]
       },
-      "application_url": "https://app.avaros.ca/av/weblink/saffronhealth"
+      "intake_reviewed_on": "2026-12-20",
+      "walk_in_review": {
+        "status": "advertised",
+        "reviewed_on": "2026-12-20",
+        "finding": "Clinic distinguishes public walk-in care while waiting for attachment.",
+        "sources": [
+          "https://www.saffronhealth.ca/family-doctor-accepting-new-patients-london-ontario/"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-20",
+        "finding": "Clinic describes long-term family medicine and explicit waitlist.",
+        "sources": [
+          "https://www.saffronhealth.ca/family-doctor-accepting-new-patients-london-ontario/"
+        ]
+      }
     },
     {
       "id": "c035",
@@ -14348,6 +14364,81 @@
           "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
           "https://kwphysicians.com/needadoctor/"
         ]
+      }
+    },
+    {
+      "id": "c273",
+      "name": "Charing Cross Medical",
+      "community": "Brantford",
+      "address": "124 Charing Cross Street, Brantford, ON N3R 2J1",
+      "clinic_type": "MD",
+      "care_model": "ongoing",
+      "care_model_basis": "Official clinic homepage describes ongoing rostered family medicine; after-hours service is for registered patients at a separate address. Public walk-in at this office is not established; older third-party walk-in descriptions do not establish current model.",
+      "care_model_source": "https://charingcrossmedical.com/",
+      "status": "accepting",
+      "intake_detail": "Clinic advertises applications for people without a family physician or primary care provider, subject to capacity. Call 519-304-8550 for current registration instructions. No individual accepting physician, timeline or guaranteed attachment. Existing-patient Ocean booking is not an enrolment pathway.",
+      "phone": "519-304-8550",
+      "providers": "Dr. Ivan Shcherbatykh and Dr. Julia Shcherbatykh (clinic and CPSO; individual intake not established)",
+      "evidence_url": "https://charingcrossmedical.com/",
+      "clinic_url": "https://charingcrossmedical.com/",
+      "source_published": "",
+      "last_reviewed": "2026-12-20",
+      "location_quality": "Address-linked Healthline map point for pharmacy in same public civic building; not clinic suite entrance.",
+      "community_distance_km": 49.54,
+      "latitude": 43.1587,
+      "longitude": -80.2641,
+      "coordinate_source": "https://www.hnhbhealthline.ca/mapService.aspx?id=185882",
+      "coordinate_checked_on": "2026-12-20",
+      "coordinate_quality": "Healthline directions link encodes 43.1587,-80.2641 for pharmacy at 124 Charing Cross St Unit 122; same building, not surveyed clinic entrance.",
+      "notes": "Homepage includes 2026–2027 holiday schedule; intake notice itself undated. CPSO snapshots dated March 9 and April 9, 2026 corroborate office, not intake; suite descriptions differ, so use clinic's civic address and ground-middle-unit directions. Older walk-in descriptions conflict with current registered-patient after-hours instructions. No clinic contact or form submitted.",
+      "review_basis": "Reviewed clinic-owned contact and home pages, both physicians' registry records, and address-linked Healthline pharmacy map. Exact public civic address, within 75 km; no duplicate in main inventory or review/discovery/directory queues.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://charingcrossmedical.com/location-and-contact/",
+      "address_verified_on": "2026-12-20",
+      "address_verification_scope": "Clinic states civic address and ground middle unit; CPSO corroborates civic address.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "confidence": "High for advertised practice-level application pathway; current roster capacity and specific physician intake unconfirmed.",
+      "online_review": {
+        "reviewed_on": "2026-12-20",
+        "finding": "Clinic homepage explicitly invites applications from people without a family physician or primary care provider, conditional on capacity; telephone reception for registration. Separate online booking is for existing rostered patients. No physician-specific intake established.",
+        "sources": [
+          "https://charingcrossmedical.com/",
+          "https://charingcrossmedical.com/location-and-contact/",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=88370",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=93327",
+          "https://www.hnhbhealthline.ca/mapService.aspx?id=185882"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-20",
+        "finding": "Clinic explicitly describes rostered family medicine and distinct existing-patient booking.",
+        "sources": [
+          "https://charingcrossmedical.com/",
+          "https://charingcrossmedical.com/location-and-contact/"
+        ]
+      },
+      "walk_in_review": {
+        "status": "uncertain",
+        "reviewed_on": "2026-12-20",
+        "finding": "Current clinic homepage describes after-hours access for rostered patients at another location; older third-party listings describe walk-in but public episodic access here unconfirmed.",
+        "sources": [
+          "https://charingcrossmedical.com/",
+          "https://charingcrossmedical.com/after-hours-clinic/",
+          "https://bleen.ca/uno/clinic/crossmfpwic"
+        ]
+      },
+      "application_url": "https://charingcrossmedical.com/",
+      "intake_reviewed_on": "2026-12-20",
+      "intake_verification": {
+        "tier": "clinic_first_party",
+        "scope": "location",
+        "reviewed_on": "2026-12-20",
+        "method": "public_webpage_review",
+        "source_url": "https://charingcrossmedical.com/",
+        "finding": "Clinic homepage explicitly invites applications from people without a family physician or primary care provider, conditional on capacity; telephone reception for registration. Separate online booking is for existing rostered patients. No physician-specific intake established.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
       }
     }
   ]

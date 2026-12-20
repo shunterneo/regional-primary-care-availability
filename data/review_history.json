@@ -9698,5 +9698,35 @@
     "source": "https://polarihealth.com/family-practice/",
     "type": "pending_source_review_attempt",
     "reviewer_note": "JavaScript shell only; no renewal. Prior evidence date preserved; expiry remains enforced."
+  },
+  {
+    "date": "2026-12-20",
+    "clinic_id": "c273",
+    "clinic_name": "Charing Cross Medical",
+    "old_status": "not listed",
+    "new_status": "unknown",
+    "source": "https://charingcrossmedical.com/location-and-contact/",
+    "type": "manual_verified_add",
+    "reviewer_note": "Reviewed clinic-owned contact and home pages, both physicians' registry records, and address-linked Healthline pharmacy map. Exact public civic address, within 75 km; no duplicate in main inventory or review/discovery/directory queues."
+  },
+  {
+    "date": "2026-12-20",
+    "clinic_id": "c273",
+    "clinic_name": "Charing Cross Medical",
+    "old_status": "unknown",
+    "new_status": "accepting",
+    "source": "https://charingcrossmedical.com/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic homepage explicitly invites applications from people without a family physician or primary care provider, conditional on capacity; telephone reception for registration. Separate online booking is for existing rostered patients. No physician-specific intake established."
+  },
+  {
+    "date": "2026-12-20",
+    "clinic_id": "c034",
+    "clinic_name": "Saffron Medical Centre",
+    "old_status": "accepting",
+    "new_status": "waitlist",
+    "source": "https://www.saffronhealth.ca/family-doctor-accepting-new-patients-london-ontario/",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Clinic-owned recent article explicitly describes a waitlist for ongoing family practice, with contact when physician capacity permits. General family-medicine page still advertises acceptance, and the older named meet-and-greet booking route could not be independently read today. Treat as location-level waitlist; do not claim individual physician acceptance or immediate roster availability."
   }
 ]
