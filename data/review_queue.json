@@ -21281,7 +21281,7 @@
       "new_hash": "1c7101c05fa6a1f3948722037ef1d1c685636c4a547ec0b230aca8c8db944743",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": null,
       "current_component_hashes": {
         "text": "1f14650c73b9b7ea4f79aa09dc539a3e0538c86a99559ae6a37b10591bdac0c5",
@@ -21299,7 +21299,12 @@
         "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-19: Homepage still invites new patient requests; location-specific eligibility and change not fully isolated."
+      "reviewer_note": "2026-12-20: Provider homepage confirms the new-patient request is limited to Indigenous people or direct household members of existing DAHC patients. c249 already reflects that scope; no general intake, capacity or enrolment guarantee.",
+      "reviewed_on": "2026-12-20",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://aboriginalhealthcentre.com/"
+      ]
     },
     {
       "id": "f95417d83a4ce8b077",
