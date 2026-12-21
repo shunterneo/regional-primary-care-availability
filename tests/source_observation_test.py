@@ -173,5 +173,19 @@ class ContextObservationTests(unittest.TestCase):
         third = document_context('<p>Family practice not accepting applications.</p><a href="/b">Apply</a>', URL)
         self.assertNotEqual(second['component_hashes']['text'], third['component_hashes']['text'])
 
+    def test_regulator_banner_diagnostic_preserves_all_raw_alerts(self):
+        url = 'https://register.cpso.on.ca/physician-info/?cpsonum=12345'
+        before = '<p>Member status: Active. Office: 123 Main Street.</p>'
+        banner = '<p>CPSO will be closed from Thursday, December 24 to Friday, January 1. We will reopen on Monday, January 4, at 8:00 a.m.</p>'
+        first = document_context(before, url)
+        second = document_context(banner + before, url)
+        key = 'cpso_text_without_2026_admin_holiday'
+        self.assertNotEqual(first['hash'], second['hash'])
+        self.assertEqual(first['component_hashes'][key], second['component_hashes'][key])
+        changed = document_context(banner + before.replace('123 Main', '125 Main'), url)
+        self.assertNotEqual(second['component_hashes'][key], changed['component_hashes'][key])
+        self.assertNotIn(key, document_context(banner + before, URL)['component_hashes'])
+        self.assertNotEqual(second['component_hashes'][key], document_context(banner.replace('CPSO will', 'Clinic will') + before, url)['component_hashes'][key])
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

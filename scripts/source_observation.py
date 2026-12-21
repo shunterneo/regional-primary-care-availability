@@ -8,7 +8,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
@@ -72,9 +72,19 @@ def document_context(content, final_url, format='html'):
                     'link_targets': links, 'media_targets': media, 'visibility_hints': visibility}
     digest = hashlib.sha256(json.dumps(digest_input, sort_keys=True,
                             ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+    # The regulator's shared holiday banner is not a physician-practice claim.
+    # Keep the complete raw digest and every review alert. A separate full-text
+    # fingerprint makes exact banner-only text differences identifiable in later
+    # review, without relying on truncated excerpts or ignoring visibility/links.
+    components = {key: hashlib.sha256(json.dumps(digest_input[key], sort_keys=True,
+        ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+        for key in ('text', 'link_targets', 'media_targets', 'visibility_hints', 'final_url', 'base_url', 'format')}
+    if format == 'html' and urlsplit(final_url).hostname == 'register.cpso.on.ca' and urlsplit(final_url).path.rstrip('/') == '/physician-info':
+        notice = 'CPSO will be closed from Thursday, December 24 to Friday, January 1.'
+        reopen = 'We will reopen on Monday, January 4, at 8:00 a.m.'
+        cleaned = normalize_text(text.replace(notice + ' ' + reopen, '').replace(notice, ''))
+        components['cpso_text_without_2026_admin_holiday'] = hashlib.sha256(cleaned.encode()).hexdigest()
     return {'version': REVIEW_VERSION, 'hash': digest, 'text': text,
             'text_length': len(text), 'link_count': len(links),
-            'component_hashes': {key: hashlib.sha256(json.dumps(digest_input[key], sort_keys=True,
-                ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
-                for key in ('text', 'link_targets', 'media_targets', 'visibility_hints', 'final_url', 'base_url', 'format')},
+            'component_hashes': components,
             'scope': 'raw public source change only; no intake verification'}
