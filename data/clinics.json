@@ -1915,24 +1915,24 @@
       "intake_detail": "Named physician's own registration page explicitly invites applications to join his family medicine practice at Serenity Medical Centre, 272 Oxford Street West, London. Public reception number 519-963-4115. Online or blank paper registration available. No guaranteed attachment or appointment, no telephone confirmation.",
       "phone": "519-963-4115",
       "providers": "Dr. Istiphanus Obinna Ohakanu",
-      "evidence_url": "https://drobiclinic.ca/registration",
+      "evidence_url": "https://drobiclinic.ca/registration.html",
       "clinic_url": "https://drobiclinic.ca/registration",
       "source_published": "",
-      "last_reviewed": "2026-12-15",
+      "last_reviewed": "2026-12-21",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "CPSO lists 519-963-4115 as Dr. Ohakanu’s practice phone. The association separately lists 548-866-0248 for pharmacy inquiries. It does not name the physician in its new-provider notice. December 15: LDAM now names Dr. Ohakanu and clinic-owned registration confirms practice phone; older pharmacy contact superseded for physician registration.",
-      "review_basis": "Independent public webpage review December 15; no form submitted or phone confirmation.",
+      "review_basis": "Original clinic-owned source reviewed 2026-12-21. Physician-owned registration page explicitly invites individuals and families to apply for ongoing family medicine at Serenity Medical Centre. Online or paper route; no guaranteed enrolment.",
       "care_model": "ongoing",
       "care_model_basis": "Named physician's own practice registration invites applications to join ongoing family medicine practice.",
       "care_model_source": "https://drobiclinic.ca/registration",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-21",
         "method": "public_webpage_review",
-        "source_url": "https://drobiclinic.ca/registration",
-        "finding": "Named physician's own registration page explicitly invites applications to join his family medicine practice at Serenity Medical Centre, 272 Oxford Street West, London. Public reception number 519-963-4115. Online or blank paper registration available. No guaranteed attachment or appointment, no telephone confirmation.",
+        "source_url": "https://drobiclinic.ca/registration.html",
+        "finding": "Physician-owned registration page explicitly invites individuals and families to apply for ongoing family medicine at Serenity Medical Centre. Online or paper route; no guaranteed enrolment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1956,7 +1956,7 @@
           "https://register.cpso.on.ca/physician-info/?cpsonum=158817"
         ]
       },
-      "intake_reviewed_on": "2026-12-15"
+      "intake_reviewed_on": "2026-12-21"
     },
     {
       "id": "c036",
@@ -3278,24 +3278,24 @@
       "intake_detail": "Byron's own website says it is not accepting new patients and only sees registered patients.",
       "phone": "519-472-9670",
       "providers": "",
-      "evidence_url": "https://www.bfmc.ca/home",
+      "evidence_url": "https://www.bfmc.ca/for-patients",
       "clinic_url": "https://www.bfmc.ca/home",
       "source_published": "",
-      "last_reviewed": "2026-12-19",
+      "last_reviewed": "2026-12-21",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Original public source reviewed December 15, 2026. Official Byron homepage explicitly denies new patients and walk-in care. No telephone confirmation.",
+      "review_basis": "Original clinic-owned source reviewed 2026-12-21. Official patient information and hours pages explicitly state not accepting new patients and not walk-in; holiday hours are temporary.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-19",
+        "reviewed_on": "2026-12-21",
         "method": "public_webpage_review",
-        "source_url": "https://www.bfmc.ca/home",
-        "finding": "Homepage explicitly denies intake and walk-ins; temporary Christmas closures are not permanent closure.",
+        "source_url": "https://www.bfmc.ca/for-patients",
+        "finding": "Official patient information and hours pages explicitly state not accepting new patients and not walk-in; holiday hours are temporary.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3311,7 +3311,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/187738618",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-19"
+      "intake_reviewed_on": "2026-12-21"
     },
     {
       "id": "c063",

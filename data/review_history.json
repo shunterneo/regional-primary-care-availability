@@ -11195,5 +11195,284 @@
     "new_status": "unknown",
     "source": "https://www.southwesthealthline.ca/mapService.aspx?id=162119",
     "reviewer_note": "Healthline SOAHAC map matches 77 Anishinaabeg Drive and operator site. Directions URL provides coordinate; full precision distance 66.92768345239935 km; inside 75 km."
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_queue_resolution",
+    "queue_item_id": "4c29a47d9847f9c37d",
+    "source": "https://drobiclinic.ca/registration.html",
+    "reviewer_note": "LDAM-linked registration.html redirects to same physician-owned registration page; readable page explicitly invites ongoing family medicine applications at Serenity, 272 Oxford West. Retain accepting.",
+    "clinic_id": "c035"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_queue_resolution",
+    "queue_item_id": "1c77feba52ee0d4d1f",
+    "source": "https://www.bfmc.ca/for-patients",
+    "reviewer_note": "Homepage holiday schedule is temporary; alternate official patient and hours pages expressly deny new patients. Retain not accepting; no permanent closure.",
+    "clinic_id": "c062"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_queue_pending",
+    "queue_item_id": "46e7bc463351c74ec4",
+    "source": "https://henrymedicalcentre.com/home-v1/",
+    "reviewer_note": "Reread main homepage and alternate home-v1 page, undated contradictory new-patient statements persist. Existing unknown retained.",
+    "clinic_id": "c258"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_queue_pending",
+    "queue_item_id": "fadd8973cd410b13a1",
+    "source": "https://stthomas.locvox.ca/2026/12/08/new-family-doctor-daniel-madukwe-joins-a-st-thomas-practice-on-confederation-drive/",
+    "reviewer_note": "Dec 8 news article states Nov 16 start and reports office/Health Care Connect route; no independent clinician-owned roster invitation retrieved. Not confirmed opening.",
+    "clinic_id": "c188"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_queue_pending",
+    "queue_item_id": "manual-20261219-khan-belmont",
+    "source": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+    "reviewer_note": "Dec 20 CPSO read-only snapshot confirms 525 Belmont Ave West Suite 108 and telephone; registration evidence only, no intake established."
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_queue_pending",
+    "queue_item_id": "a94c6cfb6cb7ecdcea",
+    "source": "https://registry.cno.org/",
+    "reviewer_note": "CNO public information page retrieved; linked registry itself inaccessible. CPSO and CNO census not completed."
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_queue_pending",
+    "queue_item_id": "b6daf7b87b0ff0ca41",
+    "source": "https://registry.cno.org/",
+    "reviewer_note": "CNO public information page retrieved; linked registry itself inaccessible. CPSO and CNO census not completed."
+  },
+  {
+    "date": "2026-12-21",
+    "clinic_id": "c035",
+    "clinic_name": "Serenity Medical Centre — Dr. Obi Ohakanu",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://drobiclinic.ca/registration.html",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Physician-owned registration page explicitly invites individuals and families to apply for ongoing family medicine at Serenity Medical Centre. Online or paper route; no guaranteed enrolment.",
+    "previous_intake_verification": {
+      "tier": "clinic_first_party",
+      "scope": "named_clinician",
+      "reviewed_on": "2026-12-15",
+      "method": "public_webpage_review",
+      "source_url": "https://drobiclinic.ca/registration",
+      "finding": "Named physician's own registration page explicitly invites applications to join his family medicine practice at Serenity Medical Centre, 272 Oxford Street West, London. Public reception number 519-963-4115. Online or blank paper registration available. No guaranteed attachment or appointment, no telephone confirmation.",
+      "telephone_confirmed": false,
+      "enrolment_guaranteed": false
+    },
+    "tier": "clinic_first_party",
+    "scope": "named_clinician"
+  },
+  {
+    "date": "2026-12-21",
+    "clinic_id": "c062",
+    "clinic_name": "Byron Family Medical Centre",
+    "old_status": "not_accepting",
+    "new_status": "not_accepting",
+    "source": "https://www.bfmc.ca/for-patients",
+    "type": "independent_public_source_audit",
+    "reviewer_note": "Official patient information and hours pages explicitly state not accepting new patients and not walk-in; holiday hours are temporary.",
+    "previous_intake_verification": {
+      "tier": "clinic_first_party",
+      "scope": "location",
+      "reviewed_on": "2026-12-19",
+      "method": "public_webpage_review",
+      "source_url": "https://www.bfmc.ca/home",
+      "finding": "Homepage explicitly denies intake and walk-ins; temporary Christmas closures are not permanent closure.",
+      "telephone_confirmed": false,
+      "enrolment_guaranteed": false
+    },
+    "tier": "clinic_first_party",
+    "scope": "location"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "independent_failed_source_access_audit",
+    "source": "https://github.com/shunterneo/regional-primary-care-availability/actions/runs/50905658668",
+    "reviewer_note": "All 29 active failed automated source URLs were investigated via independent public retrieval or authoritative indexed alternatives. Automated failures remain recorded; alternatives are not automatic intake verification.",
+    "observations": [
+      {
+        "url": "https://thamesvalleyfht.ca/become-a-patient/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/become-a-patient/",
+        "finding": "Original public page independently readable; regional NP applications, not individual site capacity."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/london-602-queens-avenue/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/strathroy-family-health-organization-ailsa-craig-site/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/strathroy-family-health-organization-ailsa-craig-site/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/middlesex-centre-regional-medical-clinic/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/middlesex-centre-regional-medical-clinic/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/forest-city-family-health-organization/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/forest-city-family-health-organization/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/chelsey-park-medical-centre/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/chelsey-park-medical-centre/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/oxford-st-josephs-family-health-organization/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/oxford-st-josephs-family-health-organization/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/victoria-family-health-centre-london-health-sciences-centre/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/victoria-family-health-centre-london-health-sciences-centre/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/elmwood-family-health-organization/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/elmwood-family-health-organization/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/elgin-community-health-hub/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/windemere-family-medical-centre/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/windemere-family-medical-centre/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://starfht.ca/clinics_offices/avon-family-medicine-centre/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://starfht.ca/our-locations/",
+        "finding": "Original office page independently readable; operator location directory corroborates addresses; no new roster capacity inferred."
+      },
+      {
+        "url": "https://starfht.ca/clinics_offices/oloane-medical-clinic/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://starfht.ca/our-locations/",
+        "finding": "Original office page independently readable; operator location directory corroborates addresses; no new roster capacity inferred."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/strathroy-medical-clinic/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/strathroy-medical-clinic/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/strathroy-caradoc-family-health-organization/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/strathroy-caradoc-family-health-organization/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/strathroy-family-health-organization/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/strathroy-family-health-organization/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://starfht.ca/clinics_offices/tavistock-community-health-inc/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://starfht.ca/our-locations/",
+        "finding": "Original office page independently readable; operator location directory corroborates addresses; no new roster capacity inferred."
+      },
+      {
+        "url": "https://wchc.on.ca/registered-client-services/accepting-new-patients/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://wchc.on.ca/registered-client-services/accepting-new-patients/",
+        "finding": "Original public page independently readable; application invitation describes processing and prioritization; no site-specific capacity established."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/2026/11/11/nurse-practitioner-week-2026/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/2026/11/11/nurse-practitioner-week-2026/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://211ontario.ca/service/79833710/port-dover-family-health-family-health-services/",
+        "automated_failure": "render_required",
+        "alternative": "https://211ontario.ca/service/79833710/port-dover-family-health-family-health-services/",
+        "finding": "Direct 211 page inaccessible; indexed 211 text reports registered-patient care and not accepting, third-party only."
+      },
+      {
+        "url": "https://oxfordiamedical.com/",
+        "automated_failure": "render_required",
+        "alternative": "https://www.cityofwoodstock.ca/news/posts/new-family-physician-opens-oxfordia-medical-centre-in-woodstock/",
+        "finding": "Original inaccessible; October municipal announcement establishes practice, not current intake or correct suite/phone."
+      },
+      {
+        "url": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
+        "finding": "Original public page independently readable; location/program information only, no location-specific intake renewal from this access check."
+      },
+      {
+        "url": "https://polarihealth.com/family-practice/",
+        "automated_failure": "render_required",
+        "alternative": "https://polarihealth.com/family-practice/",
+        "finding": "Original renders only JS shell; indexed clinic text two months old advertises family practice. No new verification."
+      },
+      {
+        "url": "https://www.portdoverdoctoroffice.ca/newpatients/",
+        "automated_failure": "transient_network",
+        "alternative": "https://www.portdoverdoctoroffice.ca/newpatients/",
+        "finding": "Direct intake inaccessible; older indexed clinic page invites inquiries, not confirmed roster."
+      },
+      {
+        "url": "https://wellclinics.ca/accepting-new-patients/ontario/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://wellclinics.ca/accepting-new-patients/ontario/",
+        "finding": "Original public page independently readable; network intake is not proof of individual site availability; London location lists services and appointments."
+      },
+      {
+        "url": "https://www.coronationfamilyphysicians.ca/accepting-new-patients",
+        "automated_failure": "render_required",
+        "alternative": "https://www.coronationfamilyphysicians.ca/",
+        "finding": "Direct intake page has no readable lines, but fresh indexed first-party text names five physicians; no direct verification date renewed."
+      },
+      {
+        "url": "https://wellclinics.ca/ontario/london/london-whmc/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://wellclinics.ca/ontario/london/london-whmc/",
+        "finding": "Original public page independently readable; network intake is not proof of individual site availability; London location lists services and appointments."
+      },
+      {
+        "url": "https://211north.ca/record/79834170/",
+        "automated_failure": "blocked_access",
+        "alternative": "https://211north.ca/record/79834170/",
+        "finding": "Direct 211 page independently readable; walk-in open to public, family practice registered patients only; dated third-party record."
+      },
+      {
+        "url": "https://211ontario.ca/service/69407841/northwood-medical-centre-walk-in-clinic/",
+        "automated_failure": "render_required",
+        "alternative": "https://211north.ca/record/69407841/",
+        "finding": "Alternative 211 listing confirms Woodstock walk-in service, not attachment; dated third-party report."
+      }
+    ]
   }
 ]

@@ -20648,7 +20648,7 @@
       "new_hash": "701058cb79845c64201f8d089049c617c06d07d89905393aa7080106b2ec4697",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_excerpt": "New patient registration | Dr Obi Ohakanu’s Clinic Skip to content Dr Obi Ohakanu Family Medicine Our practice Our services Noticeboard Patient guide Health library Contact Call 519-963-4115 Fax 519-805-3270 Registration is open Join our practice.\nNew patient registration Include a phone number or email so reception can contact you.\nStart registration The form opens in Microsoft Forms.\nHow we use your registration information Prefer paper?\nDownload the blank registration form (PDF) .\nRegistered with the College of Physicians and Surgeons of Ontario.",
       "current_excerpt": "Family Doctor in London, Ontario – New Patient Registration | Dr Obi Ohakanu Skip to content Dr Obi Ohakanu Family Medicine Practice Our practice Our services Noticeboard Patient guide Health library Contact Call 519-963-4115 Fax 519-805-3270 Registration is open Register as a new patient We are currently accepting new patient applications from individuals and families in London.\nNew patient registration Include a phone number or email so reception can contact you.\nStart registration The form opens in Microsoft Forms.\nHow we use your registration information Prefer paper?\nDownload the blank registration form (PDF) .\nRegistered with the College of Physicians and Surgeons of Ontario.",
       "possible_claim": "possible_accepting",
@@ -20656,7 +20656,12 @@
         "Family Doctor in London, Ontario – New Patient Registration | Dr Obi Ohakanu Skip to content Dr Obi Ohakanu Family Medicine Practice Our practice Our services Noticeboard Patient guide Health library Contact Call 519-963-4115 Fax 519-805-3270 Registration is open Register as a new patient We are currently accepting new patient applications from individuals and families in London."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-18: Original physician registration URL inaccessible; no renewal.\n2026-12-19: Named physician registration page inaccessible; no renewal.\n2026-12-20: Direct physician registration unavailable; no renewal.\n2026-12-21: Original registration URL inaccessible. LDAM points to /registration.html; no renewal on third-party evidence."
+      "reviewer_note": "2026-12-18: Original physician registration URL inaccessible; no renewal.\n2026-12-19: Named physician registration page inaccessible; no renewal.\n2026-12-20: Direct physician registration unavailable; no renewal.\n2026-12-21: Original registration URL inaccessible. LDAM points to /registration.html; no renewal on third-party evidence.\n2026-12-21: LDAM-linked registration.html redirects to same physician-owned registration page; readable page explicitly invites ongoing family medicine applications at Serenity, 272 Oxford West. Retain accepting.",
+      "reviewed_on": "2026-12-21",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://drobiclinic.ca/registration.html"
+      ]
     },
     {
       "id": "65c8b171b593f44a54",
@@ -21814,7 +21819,7 @@
         "Phone # (519)752-9999 HENRY MEDICAL CENTRE Home Online Appointment Booking Physicians Staff JOINT INJECTION CLINIC WOMEN HEALTH CLINIC Gentle Procedures Clinic Forms Referral Form Injection Clinic New Patient Intake Form Contact Us We are accepting New Patients Register Now Make an Appointment Our Services Services Covered by OHIP Following primary health care services are provided."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: independent review of main and alternate undated clinic homepages found contradictory intake wording. Conflict documented in c258 and review history. Current roster capacity remains unknown; no dedicated family-practice application verified. Keep pending for clarification, not closure.",
+      "reviewer_note": "2026-12-21: independent review of main and alternate undated clinic homepages found contradictory intake wording. Conflict documented in c258 and review history. Current roster capacity remains unknown; no dedicated family-practice application verified. Keep pending for clarification, not closure.\n2026-12-21: Reread main homepage and alternate home-v1 page, undated contradictory new-patient statements persist. Existing unknown retained.",
       "reviewed_on": "2026-12-21",
       "review_outcome": "pending_conflicting_first_party_evidence",
       "review_sources": [
@@ -22934,7 +22939,7 @@
       "new_hash": "b224744324d56ebb2f150e63b5ca1e475fa5803640fcbcc1a9fa968c4a035ede",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "84ef9d0b6a392eb187e494539fbedd6ec0d56cc98b6b47080800348540471905",
         "link_targets": "bb53015a8be83a75392fdb79736db2b3654aa09951be74b980c77af939b834a1",
@@ -22959,7 +22964,13 @@
       "matched_excerpts": [
         "Please note that we are not a walk-in clinic and are not accepting new patients at this time."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-21: Homepage holiday schedule is temporary; alternate official patient and hours pages expressly deny new patients. Retain not accepting; no permanent closure.",
+      "reviewed_on": "2026-12-21",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.bfmc.ca/for-patients"
+      ]
     },
     {
       "id": "d9f9c5ea443ae21341",
@@ -24438,7 +24449,8 @@
         "Madukwe is taking new patients and how to apply.",
         "You can also register with Health Care Connect , Ontario’s program that searches for a family doctor or nurse practitioner taking new patients near you."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-21: Dec 8 news article states Nov 16 start and reports office/Health Care Connect route; no independent clinician-owned roster invitation retrieved. Not confirmed opening."
     },
     {
       "id": "c9a580ff365e4c7b91",
