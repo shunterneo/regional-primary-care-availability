@@ -2233,6 +2233,29 @@
         "https://www.wwhealthline.ca/mapService.aspx?id=208569"
       ],
       "reviewer_note": "2026-12-19: CPSO snapshot December 19 14:07 confirms Suite 108, 525 Belmont Ave West, phone and family medicine specialty; third-party acceptance assertion is not first-party. Actual occupancy and ongoing roster intake still unconfirmed.\n2026-12-20: CPSO read-only snapshot dated Dec 19 confirms 525 Belmont Ave W Suite 108 and phone; not evidence of intake."
+    },
+    {
+      "id": "c7c18447ee184c4b63",
+      "detected_at": "2026-12-21",
+      "title": "Dundas Medical Clinic",
+      "url": "https://www.ldam.ca/find-a-doctor",
+      "source_directory": "london_association",
+      "source_name": "London & District Academy of Medicine — accepting physicians",
+      "extraction_version": "directory-v4",
+      "source_signature": "c04447bc23f449d1c2b47172c040f2b08aca1461168e26b12b9ce3489d90e4a3",
+      "source_url": "https://www.ldam.ca/find-a-doctor",
+      "source_mode": "people",
+      "event_sequence": 6,
+      "review_status": "pending",
+      "proposed_action": "Check modified directory text; confirm clinic-specific ongoing patient intake if applicable",
+      "prior_excerpt": "Dundas Medical Clinic , 1560 Dundast St, Unit 5, London ON, N5W 3C1 548-866-0167 Register Here",
+      "current_excerpt": "Dundas Medical Clinic , Unit 5, 1560 Dundas Street, London, ON N5W 3C1 Phone: 548-866-0167 . Registration is open now, and appointments may be available as soon as the next business day, subject to availability and clinic confirmation. Registration form: https://docs.google.com/forms/d/e/1FAIpQLSf1p8Hrnnowl_ep2Z_2Yq5bB_8jSnNVlwuMrA5acWGifI3vqA/viewform",
+      "prior_content_hash": "142dba884bc2d0251fa95d9961d6543824db9740e103d53c5871854ce1b73357",
+      "current_content_hash": "0025ac1d870d7603357913f9bd118902a97c2e92fa354c18bf7cd5c760f92b2c",
+      "preview_unchanged": false,
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "Content change is NOT evidence of intake opening, closure or permanent practice closure."
     }
   ]
 }
