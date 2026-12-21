@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-20",
+  "data_as_of": "2026-12-21",
   "clinics": [
     {
       "id": "c001",
@@ -13433,13 +13433,13 @@
       "care_model_basis": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
       "care_model_source": "https://henrymedicalcentre.com/",
       "status": "unknown",
-      "intake_detail": "Ongoing family practice verified. Current new-patient enrolment unconfirmed despite undated homepage registration banner. For information call the clinic at 519-752-9999; no specific ongoing-care application route established. 211 lists registered patients and OHIP requirements for some services.",
+      "intake_detail": "Ongoing family practice verified. Current intake unconfirmed: the main homepage advertises new patients, but a separate undated clinic-owned page displays temporary non-acceptance wording. Call 519-752-9999 to clarify current family-practice intake and application instructions before sharing information. No verified ongoing-care application route; individual physician capacity and attachment are not established.",
       "phone": "519-752-9999",
       "providers": "Dr. Adeela Arooj, Dr. K. M. Anisur Rahman, Dr. Rebecca Leitch (211 lists these physicians; individual intake unconfirmed)",
       "evidence_url": "https://henrymedicalcentre.com/",
       "clinic_url": "https://henrymedicalcentre.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-21",
       "location_quality": "Public 211 address-linked map point for 195 Henry Street Unit 5; building-level, not a suite entrance. Clinic website map pin not used.",
       "community_distance_km": 50.8,
       "latitude": 43.156226,
@@ -13447,8 +13447,8 @@
       "coordinate_source": "https://211north.ca/record/95698538/?exct=1&latitude=43.30181&longitude=-80.462376&searchLocation=North+Dumfries&topicPath=84",
       "coordinate_checked_on": "2026-12-01",
       "coordinate_quality": "Public 211 address-linked map point for 195 Henry Street Unit 5; building-level, not a suite entrance. Clinic website map pin not used.",
-      "notes": "211 verified August 18, 2026. CPSO corroborates Dr. Rahman's practice location, not intake. Website also names residents; no independent roster capacity verified. Do not use generic booking or contact form as an enrolment pathway.",
-      "review_basis": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+      "notes": "211 verified August 18, 2026. CPSO corroborates Dr. Rahman's practice location, not intake. Website also names residents; no independent roster capacity verified. Do not use generic booking or contact form as an enrolment pathway. December 21: conflicting alternate clinic homepage https://henrymedicalcentre.com/home-v1/; both intake banners undated.",
+      "review_basis": "December 21 public review: current homepage advertises new patients, while an alternate undated clinic-owned homepage displays temporary non-acceptance wording. Neither page dates the intake announcement; Forms navigation did not expose a verified ongoing-care application. Ontario 211 describes registered-patient services. Current roster intake remains unconfirmed; no closure inferred and no form submitted.",
       "clinic_address_verified": true,
       "address_verification_source": "https://henrymedicalcentre.com/contact-us/",
       "address_verified_on": "2026-12-01",
@@ -13458,10 +13458,10 @@
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-21",
         "method": "public_webpage_review",
         "source_url": "https://henrymedicalcentre.com/",
-        "finding": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+        "finding": "December 21 public review: current homepage advertises new patients, while an alternate undated clinic-owned homepage displays temporary non-acceptance wording. Neither page dates the intake announcement; Forms navigation did not expose a verified ongoing-care application. Ontario 211 describes registered-patient services. Current roster intake remains unconfirmed; no closure inferred and no form submitted.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13476,13 +13476,15 @@
         ]
       },
       "online_review": {
-        "reviewed_on": "2026-12-01",
-        "finding": "Official clinic contact and home pages, 211 service record last verified August 18, 2026, and CPSO practice listing for Dr. K. M. Anisur Rahman corroborate ongoing family practice at 195 Henry Street Unit 5. Undated homepage registration banner and generic booking do not establish current ongoing roster intake; 211 lists registered patients. Current acceptance, eligibility for new patients and individual roster capacity are unconfirmed. No clinic contact or form submission.",
+        "reviewed_on": "2026-12-21",
+        "finding": "December 21 public review: current homepage advertises new patients, while an alternate undated clinic-owned homepage displays temporary non-acceptance wording. Neither page dates the intake announcement; Forms navigation did not expose a verified ongoing-care application. Ontario 211 describes registered-patient services. Current roster intake remains unconfirmed; no closure inferred and no form submitted.",
         "sources": [
           "https://henrymedicalcentre.com/",
           "https://henrymedicalcentre.com/contact-us/",
           "https://211north.ca/record/95698538/?exct=1&latitude=43.30181&longitude=-80.462376&searchLocation=North+Dumfries&topicPath=84",
-          "https://register.cpso.on.ca/physician-info/?cpsonum=89188"
+          "https://register.cpso.on.ca/physician-info/?cpsonum=89188",
+          "https://henrymedicalcentre.com/home-v1/",
+          "https://211ontario.ca/service/95698538/henry-medical-centre-medical-centre-services/%26alt%3D1/"
         ]
       },
       "confidence": "High for office and care model; current patient intake unknown."
