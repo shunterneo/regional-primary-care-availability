@@ -10076,5 +10076,20 @@
       "coordinate_quality": "adjacent 1575 Victoria Street North building point, NOT exact 1585 clinic entrance",
       "coordinate_checked_on": "2026-11-18"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "clinic_id": "c258",
+    "clinic_name": "Henry Medical Centre",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "type": "independent_public_source_audit",
+    "source": "https://henrymedicalcentre.com/",
+    "review_sources": [
+      "https://henrymedicalcentre.com/home-v1/",
+      "https://henrymedicalcentre.com/contact-us/",
+      "https://211ontario.ca/service/95698538/henry-medical-centre-medical-centre-services/%26alt%3D1/"
+    ],
+    "reviewer_note": "Current main homepage advertises new patients; alternate undated first-party page displays temporary non-acceptance. No dated resolution or dedicated ongoing-care application established. Preserve unknown; telephone inquiry only, no contact or form submission."
   }
 ]
