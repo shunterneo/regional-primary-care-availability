@@ -344,6 +344,22 @@
       "reviewed_on": "2026-12-04",
       "review_outcome": "Out of configured regional radius; no listing or intake change",
       "reviewer_note": "Independent review of the Town of Wasaga Beach November 26 recruitment release identifies 160 Beck Street, Wasaga Beach, far outside the configured Tillsonburg-centered 75 km region. Recruitment is not current clinic-specific intake evidence. https://www.wasagabeach.com/news/posts/wasaga-beach-doctor-recruitment-strategy-delivers-four-physicians-in-four-years/"
+    },
+    {
+      "id": "cardinal-waterloo-preopening-20261221",
+      "detected_at": "2026-12-21",
+      "title": "Cardinal Walk-In Clinic & Family Practice — planned January 2027 opening",
+      "news_link": "https://cardinalmedical.ca/family-doctor-accepting-patients-kitchener-waterloo",
+      "original_source": "https://cardinalmedical.ca/",
+      "source_type": "clinic_first_party",
+      "proposed_action": "Verify actual operation, Ontario registration and office before publication as active practice; pre-registration only",
+      "within_75km": true,
+      "current_intake": "unknown",
+      "review_status": "pending",
+      "note": "373 Bridge Street West Unit 6, Waterloo ON N2K 3K3; 519-340-2704; clinic names Dr. Taiwo Aiyenigba and advertises pre-opening family registration, not confirmed attachment. January 2027 opening explicitly stated. Ontario Health atHome pharmacy listing at exact civic address maps to 43.4955,-80.5014, 72.31 km; shared public commercial address point, not suite entrance. https://www.wwhealthline.ca/mapService.aspx?id=209061. CPSO Ontario practice record not independently found. Do not publish as current operating capacity or submit forms.",
+      "last_reviewed": "2026-12-21",
+      "reviewer_note": "First-party intake and opening date, team and exact address reviewed. Future operation unconfirmed. Retain for opening verification.",
+      "review_outcome": "pending_operational_confirmation"
     }
   ]
 }
