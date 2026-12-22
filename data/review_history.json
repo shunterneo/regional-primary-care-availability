@@ -11491,5 +11491,573 @@
       "https://www.wwhealthline.ca/mapService.aspx?id=221316",
       "https://mapcarta.com/N14367540498"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "b23c092ad0f8c775c6",
+    "source": "https://www.newvisionhealth.ca/need-a-family-doctor",
+    "reviewer_note": "Original URL independently inaccessible; no waitlist renewal.",
+    "clinic_ids": [
+      "c045",
+      "c093"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c045",
+        "status": "waitlist",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      },
+      {
+        "clinic_id": "c093",
+        "status": "waitlist",
+        "tier": "program_general",
+        "scope": "program"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "a4eddc4b1defb3672e",
+    "source": "https://tworiversfht.ca/patient-centre/how-to-become-a-patient/",
+    "reviewer_note": "Original URL independently inaccessible; no waitlist renewal.",
+    "clinic_ids": [
+      "c100",
+      "c101"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c100",
+        "status": "waitlist",
+        "tier": "program_general",
+        "scope": "organization"
+      },
+      {
+        "clinic_id": "c101",
+        "status": "waitlist",
+        "tier": "program_general",
+        "scope": "organization"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "80f186e8f165a77b2f",
+    "source": "https://curexmedicalcenter.com/contact-us/",
+    "reviewer_note": "Contact page names Nwoko and Altaf and holiday hours; earlier contrary first-party notice not reconciled.",
+    "clinic_ids": [
+      "c242"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c242",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "conflicting_first_party_pages"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "fe413923ca5e50ae6c",
+    "source": "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/",
+    "reviewer_note": "Hospital directory retrieved; individual provider changes not fully reconciled.",
+    "clinic_ids": [
+      "c017",
+      "c018"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c017",
+        "status": "reported",
+        "tier": "third_party",
+        "scope": "unverified"
+      },
+      {
+        "clinic_id": "c018",
+        "status": "reported",
+        "tier": "third_party",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "42f11462acb6722a57",
+    "source": "https://www.doctors4cambridge.com/contact.htm",
+    "reviewer_note": "Recruitment directory retrieved with explicit timeliness disclaimer; Forbes Park original denies intake. Other individual claims unresolved.",
+    "clinic_ids": [
+      "c022",
+      "c025",
+      "c098"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c022",
+        "status": "reported",
+        "tier": "third_party",
+        "scope": "unverified"
+      },
+      {
+        "clinic_id": "c025",
+        "status": "reported",
+        "tier": "third_party",
+        "scope": "unverified"
+      },
+      {
+        "clinic_id": "c098",
+        "status": "reported",
+        "tier": "authoritative_secondary",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "aecf0939d7af3d07c1",
+    "source": "https://www.ldam.ca/find-a-doctor",
+    "reviewer_note": "Association directory retrieved; individual provider changes not fully reconciled.",
+    "clinic_ids": [
+      "c029",
+      "c030",
+      "c031",
+      "c035",
+      "c123",
+      "c263"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c029",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "named_clinician"
+      },
+      {
+        "clinic_id": "c030",
+        "status": "reported",
+        "tier": "third_party",
+        "scope": "unverified"
+      },
+      {
+        "clinic_id": "c031",
+        "status": "reported",
+        "tier": "third_party",
+        "scope": "unverified"
+      },
+      {
+        "clinic_id": "c035",
+        "status": "accepting",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      },
+      {
+        "clinic_id": "c123",
+        "status": "reported",
+        "tier": "authoritative_secondary",
+        "scope": "named_clinician"
+      },
+      {
+        "clinic_id": "c263",
+        "status": "reported",
+        "tier": "authoritative_secondary",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "9d30de445241a5cb0e",
+    "source": "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+    "reviewer_note": "Hospital access page retrieved; no independently established current eligible referral pathway.",
+    "clinic_ids": [
+      "c195"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c195",
+        "status": "limited",
+        "tier": "program_general",
+        "scope": "program"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "81d8409d833bb80242",
+    "source": "https://www.eefht.ca/contact-us/",
+    "reviewer_note": "Original page presents access verification challenge; no bypass.",
+    "clinic_ids": [
+      "c081"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c081",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "d649ba995bb9852c59",
+    "source": "https://greenwichmedical.ca/appointment",
+    "reviewer_note": "Original appointment page retrieved; distinct ongoing attachment pathway not established.",
+    "clinic_ids": [
+      "c002"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c002",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "46e7bc463351c74ec4",
+    "source": "https://henrymedicalcentre.com/",
+    "reviewer_note": "Homepage advertises new patients; prior contradictory operator page not reconciled.",
+    "clinic_ids": [
+      "c258"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c258",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "f09b6d8513bd45bb4c",
+    "source": "https://cambridgegatewaymedical.com/patient-registration/",
+    "reviewer_note": "Original registration page still contains Burlington GC Medical footer, address and contact; ownership/recipient discrepancy unresolved. No form submitted.",
+    "clinic_ids": [
+      "c055"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c055",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "671f8a20c9e0c14dca",
+    "source": "https://centralchc.com/",
+    "reviewer_note": "Operator homepage identifies CHC services; current specific intake not established.",
+    "clinic_ids": [
+      "c109"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c109",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "15151a29e6f83d60b4",
+    "source": "https://synergycentre.ca/about-us/about-us",
+    "reviewer_note": "About page lists family medicine; no explicit ongoing roster invitation established.",
+    "clinic_ids": [
+      "c132"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c132",
+        "status": "unknown",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "0b34e6c37d8c60b60c",
+    "source": "https://www.southwestfho.com/",
+    "reviewer_note": "FHO homepage identifies physician team and booking; no full material change isolation.",
+    "clinic_ids": [
+      "c146"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c146",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "676624b9093dced9b1",
+    "source": "https://wharncliffe.medicalsolutionclinic.com/new-patients/",
+    "reviewer_note": "New-patient page retrieved; registration alone not proof of available roster capacity.",
+    "clinic_ids": [
+      "c200"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c200",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "2717c0fea276e9e942",
+    "source": "https://medicareclinicandpharmacy.com/booking/",
+    "reviewer_note": "Booking page advertises family-practice appointments; ongoing attachment unestablished.",
+    "clinic_ids": [
+      "c236"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c236",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "b5c9f508dc0cd14c9f",
+    "source": "https://masonvilleclinic.com/",
+    "reviewer_note": "Homepage advertises walk-in and booking; no verified ongoing attachment.",
+    "clinic_ids": [
+      "c270"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c270",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_review",
+    "queue_item_id": "235a5e0ee6644a4980",
+    "source": "https://www.forbesparkmedical.com/new-patients",
+    "reviewer_note": "Original clinic new-patient page explicitly says no physicians accepting; current not_accepting retained. No permanent closure inferred.",
+    "clinic_ids": [
+      "c099"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c099",
+        "status": "not_accepting",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_review",
+    "queue_item_id": "238e6aaabcc78d9b94",
+    "source": "https://drdinaalkhatib.com/",
+    "reviewer_note": "Physician homepage now lists December holiday hours and updated booking policies; appointment access explicitly restricted to existing patients. No new roster invitation, retain unknown.",
+    "clinic_ids": [
+      "c140"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c140",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_review",
+    "queue_item_id": "b07d559f68001b1954",
+    "source": "https://www.drjonathongriffin.ca/",
+    "reviewer_note": "Named physician homepage invites requests to join waitlist, not immediate attachment; retain waitlist.",
+    "clinic_ids": [
+      "c159"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c159",
+        "status": "waitlist",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_review",
+    "queue_item_id": "fd50882882f7fa0a9a",
+    "source": "https://www.drmichaelvu.ca/",
+    "reviewer_note": "Physician homepage explicitly denies new-patient intake; existing appointments only, no walk-ins. Retain not_accepting.",
+    "clinic_ids": [
+      "c230"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c230",
+        "status": "not_accepting",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_review",
+    "queue_item_id": "32d25a44581381f287",
+    "source": "https://aboriginalhealthcentre.com/",
+    "reviewer_note": "Operator homepage explicitly invites primary care requests at all sites subject to Indigenous identity or current-patient household eligibility; retain limited, no guarantee.",
+    "clinic_ids": [
+      "c249"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c249",
+        "status": "limited",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_review",
+    "queue_item_id": "f2eaf45d3104c874c5",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "reviewer_note": "Official outreach page confirms drop-in service for people facing access barriers, excluding existing-provider patients and specified student groups; holiday hours temporary. Not an attachment route. Retain existing unknown ongoing-intake classifications.",
+    "clinic_ids": [
+      "c253",
+      "c254"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c253",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "location"
+      },
+      {
+        "clinic_id": "c254",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "3c461f1dc6f4465df6",
+    "source": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+    "reviewer_note": "Oxford OHT directory retrieved; individual changes and clinician identity not independently reconciled."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "371ac88b41dbe406fc",
+    "source": "https://www.ldam.ca/find-a-doctor",
+    "reviewer_note": "Association directory retrieved; first-party clinician intake source not established."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "manual-20261219-khan-belmont",
+    "source": "https://register.cpso.on.ca/physician-info/?cpsonum=123192",
+    "reviewer_note": "CPSO read-only physician snapshot dated December 21; registration only, not intake."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "c7c18447ee184c4b63",
+    "source": "https://www.ldam.ca/find-a-doctor",
+    "reviewer_note": "Association directory retrieved; first-party intake form ownership/actual placement not independently established."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "oncare-tillsonburg-review-20261116",
+    "source": "https://www.oncareclinic.ca/tillsonburg/",
+    "reviewer_note": "Operator still states planned March 2027 opening; local operation unconfirmed."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "waterloo-family-care-future-20261119",
+    "source": "https://www.waterlooclinic.com/family-doctor/",
+    "reviewer_note": "Operator says family care coming soon, registration open; currently operating location-specific attachment unverified."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "oxford-oht-woodstock-alnoman-20261124",
+    "source": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+    "reviewer_note": "OHT directory retrieved; independent clinician identity not established."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "oxfordia-suite-discrepancy-20261124",
+    "source": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+    "reviewer_note": "OHT directory retrieved; original Oxfordia site inaccessible; contact and intake discrepancy unresolved."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "cardinal-waterloo-preopening-20261221",
+    "source": "https://cardinalmedical.ca/family-doctor-accepting-patients-kitchener-waterloo",
+    "reviewer_note": "Operator advertises pre-registration, named clinician and January 2027 opening; not yet operating."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "a94c6cfb6cb7ecdcea",
+    "source": "https://register.cpso.on.ca/Advanced-Search01/",
+    "reviewer_note": "CPSO advanced search remains offline/read-only; full CPSO/CNO census not completed."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "independent_queue_pending",
+    "queue_item_id": "b6daf7b87b0ff0ca41",
+    "source": "https://register.cpso.on.ca/Advanced-Search01/",
+    "reviewer_note": "CPSO advanced search remains offline/read-only; full CPSO/CNO census not completed."
   }
 ]

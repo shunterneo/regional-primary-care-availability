@@ -76,3 +76,14 @@ assert c.prior_evidence_for_scan(prior, {}, True)==prior['auto_observation']
 assert c.prior_evidence_for_scan(prior, {}, False)=={}
 assert c.prior_evidence_for_scan(prior, {'batch_recovery_initial_failure': {'error_category': 'transient_network'}}, True)=={}
 print('PASS: recovered network failures reset prior consecutive evidence')
+
+# HTTP-date Retry-After is valid as well as numeric seconds; defer long or malformed windows.
+import datetime
+now=datetime.datetime(2026,12,22,20,0,0,tzinfo=datetime.timezone.utc)
+assert c.bounded_retry_delay('Tue, 22 Dec 2026 20:00:05 GMT',now)==5
+assert c.bounded_retry_delay('Tue, 22 Dec 2026 20:01:00 GMT',now) is None
+assert c.bounded_retry_delay('invalid',now) is None
+assert c.bounded_retry_delay('NaN',now) is None
+assert c.bounded_retry_delay('5',now)==5
+assert c.bounded_retry_delay('60',now) is None
+print('PASS: Retry-After seconds and HTTP-date respect bounded recovery window')

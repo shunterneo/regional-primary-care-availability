@@ -89,6 +89,24 @@ def error_category(exc):
     if 'challenge or login' in str(exc):return 'blocked_page'
     return 'unsupported_or_invalid_content'
 
+def bounded_retry_delay(value, now=None):
+    """Honor both standard Retry-After formats, never retry early."""
+    import math
+    from email.utils import parsedate_to_datetime
+    if not value:return 0
+    try:
+        seconds=float(value)
+    except (ValueError, TypeError):
+        try:
+            deadline=parsedate_to_datetime(value)
+            if deadline.tzinfo is None:return None
+            seconds=(deadline-(now or datetime.datetime.now(datetime.timezone.utc))).total_seconds()
+        except (ValueError, TypeError, OverflowError):
+            return None
+    if not math.isfinite(seconds) or seconds>10:return None
+    return max(0,seconds)
+
+
 def request_source(url):
     # Retry only transient failures. Never evade access controls or disable TLS.
     for attempt in range(3):
@@ -100,11 +118,9 @@ def request_source(url):
             if attempt == 2 or error_category(exc) not in ('transient_network','transient_http'):raise
             # Respect long server retry windows by leaving this source for a later run.
             retry_after=getattr(getattr(exc,'response',None),'headers',{}).get('Retry-After','')
-            if retry_after:
-                try:
-                    if float(retry_after)>10:raise exc
-                except ValueError:raise exc
-            time.sleep(max(2**attempt,float(retry_after or 0)))
+            delay=bounded_retry_delay(retry_after)
+            if delay is None:raise
+            time.sleep(max(2**attempt,delay))
 
 def _fetch_one(pair):
     url, meta=pair
