@@ -11474,5 +11474,22 @@
         "finding": "Alternative 211 listing confirms Woodstock walk-in service, not attachment; dated third-party report."
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "clinic_id": "c274",
+    "clinic_name": "Phoenix Healthcare Centre — Waterloo",
+    "old_status": "not listed",
+    "new_status": "unknown",
+    "type": "independent_public_source_audit",
+    "source": "https://www.phoenixhealthcare.ca/",
+    "reviewer_note": "Reviewed clinic contact/home pages, CPSO 81973 and Ontario Health atHome record. Exact Waterloo Suite 306 corroborated; Healthline directions point 43.5047,-80.5256 gives 72.85 km straight-line, within 75 km. Shared undated waitlist does not establish Waterloo-specific intake. Clinic registered-patient-only appointment policy conflicts with older Healthline walk-in wording. No new roster opening or public walk-in asserted. Distinct from Kitchener c248; no duplicate in queues. No contact or forms submitted.",
+    "sources": [
+      "https://www.phoenixhealthcare.ca/contact/",
+      "https://register.cpso.on.ca/physician-info/?cpsonum=81973",
+      "https://wwhealthline.ca/displayService.aspx?id=221316",
+      "https://www.wwhealthline.ca/mapService.aspx?id=221316",
+      "https://mapcarta.com/N14367540498"
+    ]
   }
 ]
