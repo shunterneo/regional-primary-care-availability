@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-21",
+  "data_as_of": "2026-12-22",
   "clinics": [
     {
       "id": "c001",
@@ -14473,6 +14473,69 @@
         "finding": "Clinic homepage explicitly invites applications from people without a family physician or primary care provider, conditional on capacity; telephone reception for registration. Separate online booking is for existing rostered patients. No physician-specific intake established.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
+      }
+    },
+    {
+      "id": "c274",
+      "name": "Phoenix Healthcare Centre — Waterloo",
+      "community": "Waterloo",
+      "address": "99 Northfield Drive East, Unit 306, Waterloo, ON N2K 3P9",
+      "clinic_type": "MD",
+      "care_model": "ongoing",
+      "care_model_basis": "Clinic-owned contact page and Healthline corroborate Waterloo Suite 306 and reception; CPSO 81973 corroborates the location for a family physician (also lists another suite). Clinic homepage explicitly describes FHO enrolment and registered-patient appointments only. Its undated shared waitlist notice cannot establish Waterloo-specific current intake. Healthline last updated October 9, 2025 describes walk-in, conflicting with the clinic's registered-patient-only policy. Coordinate from exact-office Healthline directions link, cross-checked with same-building OSM pharmacy point. No duplicate in clinic or review/discovery/directory queues.",
+      "care_model_source": "https://www.phoenixhealthcare.ca/",
+      "status": "unknown",
+      "intake_detail": "The shared Phoenix homepage advertises an undated family-practice waitlist for three future physicians, but does not identify which location or confirm that the waitlist remains current. Call the Waterloo office at 519-279-1497 to confirm eligibility, whether it is accepting applications, and where to return any form. Existing-patient appointment booking is not an enrolment pathway. Public walk-in availability is not established; the clinic says it serves registered patients by appointment only.",
+      "phone": "519-279-1497",
+      "providers": "Dr. Shahzad Aziz Bhatty (CPSO lists this office; individual intake not established)",
+      "evidence_url": "https://www.phoenixhealthcare.ca/",
+      "clinic_url": "https://www.phoenixhealthcare.ca/",
+      "source_published": "",
+      "last_reviewed": "2026-12-22",
+      "location_quality": "Exact-office Healthline directions point; not surveyed suite entrance.",
+      "community_distance_km": 72.85,
+      "latitude": 43.5047,
+      "longitude": -80.5256,
+      "coordinate_source": "https://www.wwhealthline.ca/mapService.aspx?id=221316",
+      "coordinate_checked_on": "2026-12-22",
+      "coordinate_quality": "Healthline directions link specifies 43.5047,-80.5256 for 99 Northfield Dr E Unit 306; corroborated by same-building pharmacy OSM point.",
+      "notes": "Healthline record last fully updated 2025-10-09; older walk-in description conflicts with clinic policy. CPSO snapshot 2026-10-27 lists Suite 306 and also Suite 202; current clinic contact page and Healthline agree on 306. No patient data, contact or form submission.",
+      "review_basis": "Clinic-owned contact page and Healthline corroborate Waterloo Suite 306 and reception; CPSO 81973 corroborates the location for a family physician (also lists another suite). Clinic homepage explicitly describes FHO enrolment and registered-patient appointments only. Its undated shared waitlist notice cannot establish Waterloo-specific current intake. Healthline last updated October 9, 2025 describes walk-in, conflicting with the clinic's registered-patient-only policy. Coordinate from exact-office Healthline directions link, cross-checked with same-building OSM pharmacy point. No duplicate in clinic or review/discovery/directory queues.",
+      "clinic_address_verified": true,
+      "address_verification_source": "https://www.phoenixhealthcare.ca/contact/",
+      "address_verified_on": "2026-12-22",
+      "address_verification_scope": "Clinic contact page and Healthline confirm exact public office address; CPSO corroborates.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "confidence": "High for ongoing FHO practice existence and office; unknown site-specific intake and public walk-in availability.",
+      "online_review": {
+        "reviewed_on": "2026-12-22",
+        "finding": "Shared undated waitlist notice, location and current capacity not confirmed; no site-specific ongoing-care intake established.",
+        "sources": [
+          "https://www.phoenixhealthcare.ca/",
+          "https://www.phoenixhealthcare.ca/contact/",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=81973",
+          "https://wwhealthline.ca/displayService.aspx?id=221316",
+          "https://www.wwhealthline.ca/mapService.aspx?id=221316"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-22",
+        "finding": "Clinic describes family health organization enrolment and ongoing registered-patient care.",
+        "sources": [
+          "https://www.phoenixhealthcare.ca/",
+          "https://www.phoenixhealthcare.ca/contact/",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=81973"
+        ]
+      },
+      "walk_in_review": {
+        "status": "uncertain",
+        "reviewed_on": "2026-12-22",
+        "finding": "Clinic says only registered patients with appointments are served; older Healthline describes walk-in services. Do not advertise public walk-in without confirmation.",
+        "sources": [
+          "https://www.phoenixhealthcare.ca/",
+          "https://wwhealthline.ca/displayService.aspx?id=221316"
+        ]
       }
     }
   ]
