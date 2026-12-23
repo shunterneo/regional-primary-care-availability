@@ -12059,5 +12059,21 @@
     "queue_item_id": "b6daf7b87b0ff0ca41",
     "source": "https://register.cpso.on.ca/Advanced-Search01/",
     "reviewer_note": "CPSO advanced search remains offline/read-only; full CPSO/CNO census not completed."
+  },
+  {
+    "date": "2026-12-23",
+    "clinic_id": "c012",
+    "clinic_name": "Oxfordia Medical Centre — Dr. Hamza Aman",
+    "old_status": "accepting",
+    "new_status": "unknown",
+    "source": "https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/",
+    "type": "manual_review_with_evidence_gate",
+    "reviewer_note": "Current Oxford OHT list no longer names Dr. Aman; direct clinic site inaccessible. Historical City announcement dated October 1 and November 13 news remain evidence of previous intake only. Suite and phone discrepancy unresolved. No explicit closure evidence. Prior verified date November 12 not renewed.",
+    "previous_verification_date": "2026-11-12",
+    "sources": [
+      "https://oxfordiamedical.com/",
+      "https://www.cityofwoodstock.ca/news/posts/new-family-physician-opens-oxfordia-medical-centre-in-woodstock/",
+      "https://www.oxfordtoday.ca/news/local-news-oxford/new-family-doctor-accepting-patients-in-woodstock/"
+    ]
   }
 ]
