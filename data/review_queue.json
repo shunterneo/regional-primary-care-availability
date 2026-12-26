@@ -15702,12 +15702,12 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "bab635ec5c7d9541b54131f226b19e1ddf0d81e5c35dd558205aaa2b0c9309b4",
-      "new_hash": "b35e03ca057eb0f5cfac68a33fbaf6fa0d149e904d78ce4872f8aea67e5dfde0",
+      "new_hash": "75b684d7e9b6cbf8dc970b56f68a838ea39b45faa87ced494f36cfe2ab926b55",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
       "prior_excerpt": "How to become a Patient – Two Rivers Family Health Team 2026-2027 Holiday Hours Book Appointment Online Home About Us About Two Rivers Family Health Team News Two Rivers Family Health Team Strategic Plan 2026-2030 Cambridge & North Dumfries Ontario Health Team Career Opportunities Privacy Statements Accessibility Policy Territorial Acknowledgement Patient Centre For Hespeler Medical Clinic Patient\nOr if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients.\nThe Health Care Connect online registration tool provides: Round-the clock access to on-line registration – saving time for busy Ontarians Options to register more than one patient – you can register your family and dependants Registration that will connect patients to a Care Connector – a nurse who will help patients without a family health care pr",
-      "current_excerpt": "How to become a Patient – Two Rivers Family Health Team 2022-05-04T14:46:56-04:00 2025-11-25T14:18:34-05:00 2026-2027 Holiday Hours Book Appointment Online Home About Us About Two Rivers Family Health Team News Two Rivers Family Health Team Strategic Plan 2026-2030 Cambridge & North Dumfries Ontario Health Team Career Opportunities Privacy Statements Accessibility Policy Territorial Acknowledgemen\nOr if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients.\nThe Health Care Connect online registration tool provides: Round-the clock access to on-line registration – saving time for busy Ontarians Options to register more than one patient – you can register your family and dependants Registration that will connect patients to a Care Connector – a nurse who will help patients without a family health care provider to find one Security features to protect t\nYour will receive contact information for your Care Connector by mail after you have registered for the program.\nYou will be referred to a family physician or a nurse practitioner in your community once one is found.\nLearn More Upcoming Events Fri 25 Office Closed December 25 @ 8:00 am - 5:00 pm Mon 28 Office Closed December 28 @ 8:00 am - 5:00 pm Thu 31 Office Closes at 12:00 pm December 31 @ 12:00 pm - 5:00 pm View More… Contact Us Two Rivers F",
+      "current_excerpt": "How to become a Patient – Two Rivers Family Health Team 2022-05-04T14:46:56-04:00 2025-11-25T14:18:34-05:00 2026-2027 Holiday Hours Book Appointment Online Home About Us About Two Rivers Family Health Team News Two Rivers Family Health Team Strategic Plan 2026-2030 Cambridge & North Dumfries Ontario Health Team Career Opportunities Privacy Statements Accessibility Policy Territorial Acknowledgemen\nOr if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients.\nThe Health Care Connect online registration tool provides: Round-the clock access to on-line registration – saving time for busy Ontarians Options to register more than one patient – you can register your family and dependants Registration that will connect patients to a Care Connector – a nurse who will help patients without a family health care provider to find one Security features to protect t\nYour will receive contact information for your Care Connector by mail after you have registered for the program.\nYou will be referred to a family physician or a nurse practitioner in your community once one is found.\nLearn More Upcoming Events Mon 28 Office Closed December 28 @ 8:00 am - 5:00 pm Thu 31 Office Closes at 12:00 pm December 31 @ 12:00 pm - 5:00 pm Jan 01 Office Closed January 1, 2027 @ 8:00 am - 5:00 pm View More… Contact Us Two Rive",
       "possible_claim": "possible_accepting",
       "matched_excerpts": [
         "Or if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients."
@@ -15802,15 +15802,46 @@
             "Or if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "ccec139b4eea9dc797",
+          "detected_at": "2026-12-26T18:06:13+00:00",
+          "old_hash": "b35e03ca057eb0f5cfac68a33fbaf6fa0d149e904d78ce4872f8aea67e5dfde0",
+          "new_hash": "75b684d7e9b6cbf8dc970b56f68a838ea39b45faa87ced494f36cfe2ab926b55",
+          "prior_component_hashes": {
+            "text": "866f52268ba1b4c813ecb75a5ebf342f525e9b992c8a2cddf86b28dd8018eb77",
+            "link_targets": "aafcc3198cdc328153afb9bdfb9737e781b993d6b9fbcadcfe4a868225d66562",
+            "media_targets": "7e9e1e8a22fe030b32ea100d0b0ad21ebc5a587924d1633eafa60cd33b2db5ee",
+            "visibility_hints": "a8a514039a043bc7479d04fb4171870be5c6c32f202b1d54be8153076fedf902",
+            "final_url": "16a06a5ee0b2df27a22cfa1eb90ca8fbf4f277c84aa6e98c836a3a598e8e29e7",
+            "base_url": "16a06a5ee0b2df27a22cfa1eb90ca8fbf4f277c84aa6e98c836a3a598e8e29e7",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "59b6250702698a6d348ea66a5ab58b3eeead21b4e99ead8272c7f3259a23bc67",
+            "link_targets": "10bb7b4d4ff777f5cf260aa812f74499fbacd7f526cd7f5dcf2f9714ad735780",
+            "media_targets": "7e9e1e8a22fe030b32ea100d0b0ad21ebc5a587924d1633eafa60cd33b2db5ee",
+            "visibility_hints": "f0e017c4cde108d2cefe81b38289578c35ee34487c6c192166d921ca4b9753f7",
+            "final_url": "16a06a5ee0b2df27a22cfa1eb90ca8fbf4f277c84aa6e98c836a3a598e8e29e7",
+            "base_url": "16a06a5ee0b2df27a22cfa1eb90ca8fbf4f277c84aa6e98c836a3a598e8e29e7",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "How to become a Patient – Two Rivers Family Health Team 2022-05-04T14:46:56-04:00 2025-11-25T14:18:34-05:00 2026-2027 Holiday Hours Book Appointment Online Home About Us About Two Rivers Family Health Team News Two Rivers Family Health Team Strategic Plan 2026-2030 Cambridge & North Dumfries Ontario Health Team Career Opportunities Privacy Statements Accessibility Policy Territorial Acknowledgemen\nOr if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients.\nThe Health Care Connect online registration tool provides: Round-the clock access to on-line registration – saving time for busy Ontarians Options to register more than one patient – you can register your family and dependants Registration that will connect patients to a Care Connector – a nurse who will help patients without a family health care pr",
+          "current_excerpt": "How to become a Patient – Two Rivers Family Health Team 2022-05-04T14:46:56-04:00 2025-11-25T14:18:34-05:00 2026-2027 Holiday Hours Book Appointment Online Home About Us About Two Rivers Family Health Team News Two Rivers Family Health Team Strategic Plan 2026-2030 Cambridge & North Dumfries Ontario Health Team Career Opportunities Privacy Statements Accessibility Policy Territorial Acknowledgemen\nOr if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients.\nThe Health Care Connect online registration tool provides: Round-the clock access to on-line registration – saving time for busy Ontarians Options to register more than one patient – you can register your family and dependants Registration that will connect patients to a Care Connector – a nurse who will help patients without a family health care provider to find one Security features to protect t\nYour will receive contact information for your Care Connector by mail after you have registered for the program.\nYou will be referred to a family physician or a nurse practitioner in your community once one is found.\nLearn More Upcoming Events Mon 28 Office Closed December 28 @ 8:00 am - 5:00 pm Thu 31 Office Closes at 12:00 pm December 31 @ 12:00 pm - 5:00 pm Jan 01 Office Closed January 1, 2027 @ 8:00 am - 5:00 pm View More… Contact Us Two Rive",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Or if you are in the Cambridge, Ontario area, check the Doctors 4 Cambridge website for Doctors and Nurse Practitioners who are accepting patients."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:19:57+00:00",
-      "observations_count": 5,
+      "last_detected_at": "2026-12-26T18:06:13+00:00",
+      "observations_count": 6,
       "current_component_hashes": {
-        "text": "866f52268ba1b4c813ecb75a5ebf342f525e9b992c8a2cddf86b28dd8018eb77",
-        "link_targets": "aafcc3198cdc328153afb9bdfb9737e781b993d6b9fbcadcfe4a868225d66562",
+        "text": "59b6250702698a6d348ea66a5ab58b3eeead21b4e99ead8272c7f3259a23bc67",
+        "link_targets": "10bb7b4d4ff777f5cf260aa812f74499fbacd7f526cd7f5dcf2f9714ad735780",
         "media_targets": "7e9e1e8a22fe030b32ea100d0b0ad21ebc5a587924d1633eafa60cd33b2db5ee",
-        "visibility_hints": "a8a514039a043bc7479d04fb4171870be5c6c32f202b1d54be8153076fedf902",
+        "visibility_hints": "f0e017c4cde108d2cefe81b38289578c35ee34487c6c192166d921ca4b9753f7",
         "final_url": "16a06a5ee0b2df27a22cfa1eb90ca8fbf4f277c84aa6e98c836a3a598e8e29e7",
         "base_url": "16a06a5ee0b2df27a22cfa1eb90ca8fbf4f277c84aa6e98c836a3a598e8e29e7",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
@@ -16711,12 +16742,12 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "3910b91d1577b5eae9739fe5209e1b2f9965e8c44fa3c2dcc5b9583f670f23e8",
-      "new_hash": "9612ae36afebdbb314cfd2b32fe4da2725066717c12d69358cdae3e03fbbc4b5",
+      "new_hash": "dd69c95e4000f71fc10581c3aaf69a93facaa9127f4982042a426477e7f496a1",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
       "prior_excerpt": "Altaf are accepting new patients.\nAddress 380 King St N Unit 5, Waterloo, ON, N2J 2Z3 Phone (519) 579-8858 Fax (226) 777-8211 Email curex@verismohealth.com Book an appointment → Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat,\nBook appointment Contact › Visit 380 King St N Unit 5 Waterloo, ON · N2J 2Z3 (519) 579-8858 (226) 777-8211 curex@verismohealth.com Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat, Dec 26 9:00 ",
-      "current_excerpt": "Altaf are accepting new patients.\nAddress 380 King St N Unit 5, Waterloo, ON, N2J 2Z3 Phone (519) 579-8858 Fax (226) 777-8211 Email curex@verismohealth.com Book an appointment → Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat,\nBook appointment Contact › Visit 380 King St N Unit 5 Waterloo, ON · N2J 2Z3 (519) 579-8858 (226) 777-8211 curex@ verismohealth.com Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat, Dec 26 9:00",
+      "current_excerpt": "Altaf are accepting new patients.\nAddress 380 King St N Unit 5, Waterloo, ON, N2J 2Z3 Phone (519) 579-8858 Fax (226) 777-8211 Email curex@verismohealth.com Book an appointment → Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Sat, Dec 26 9:00 AM – 11:00 AM Thu, Dec 31 9:00 AM – \nBook appointment Contact › Visit 380 King St N Unit 5 Waterloo, ON · N2J 2Z3 (519) 579-8858 (226) 777-8211 curex@ verismohealth.com Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Sat, Dec 26 9:00 AM – 11:00 AM Thu, Dec 31 9:00 AM – 2:00 PM Fri,",
       "possible_claim": "possible_accepting",
       "matched_excerpts": [
         "Altaf are accepting new patients."
@@ -16935,15 +16966,46 @@
             "Altaf are accepting new patients."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "9634055085ec822ff8",
+          "detected_at": "2026-12-26T18:06:37+00:00",
+          "old_hash": "9612ae36afebdbb314cfd2b32fe4da2725066717c12d69358cdae3e03fbbc4b5",
+          "new_hash": "dd69c95e4000f71fc10581c3aaf69a93facaa9127f4982042a426477e7f496a1",
+          "prior_component_hashes": {
+            "text": "850be11faa4fcc7422df7553ffe744d1c0be0c927671656db0245dd5afe0a549",
+            "link_targets": "70b18b7559d73ad237adc7f414472e150fd47073a08300db204618fee606ca7b",
+            "media_targets": "cbd1835a4b0eea093086ec35f5d965a004c24e2de276feab5557a94cab55047d",
+            "visibility_hints": "95db34b81acbd57632f55ee97fa8cbbac312b650e4d9439d5fb8a5612ab04826",
+            "final_url": "4da21f651c4557640613471867d966ae0e4323c7ae29d31d06414864a7176d6b",
+            "base_url": "4da21f651c4557640613471867d966ae0e4323c7ae29d31d06414864a7176d6b",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "ed854ae78ba9e18ebb3810d7e791e684106016644db5539747fe8953a1b4cc34",
+            "link_targets": "70b18b7559d73ad237adc7f414472e150fd47073a08300db204618fee606ca7b",
+            "media_targets": "cbd1835a4b0eea093086ec35f5d965a004c24e2de276feab5557a94cab55047d",
+            "visibility_hints": "de42cc2113959f99fec204ec03505df4f84d04c9648e59e49a87ff94080d894f",
+            "final_url": "4da21f651c4557640613471867d966ae0e4323c7ae29d31d06414864a7176d6b",
+            "base_url": "4da21f651c4557640613471867d966ae0e4323c7ae29d31d06414864a7176d6b",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Altaf are accepting new patients.\nAddress 380 King St N Unit 5, Waterloo, ON, N2J 2Z3 Phone (519) 579-8858 Fax (226) 777-8211 Email curex@verismohealth.com Book an appointment → Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat,\nBook appointment Contact › Visit 380 King St N Unit 5 Waterloo, ON · N2J 2Z3 (519) 579-8858 (226) 777-8211 curex@ verismohealth.com Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Thu, Dec 24 9:00 AM – 2:00 PM Fri, Dec 25 Closed Sat, Dec 26 9:00",
+          "current_excerpt": "Altaf are accepting new patients.\nAddress 380 King St N Unit 5, Waterloo, ON, N2J 2Z3 Phone (519) 579-8858 Fax (226) 777-8211 Email curex@verismohealth.com Book an appointment → Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Sat, Dec 26 9:00 AM – 11:00 AM Thu, Dec 31 9:00 AM – \nBook appointment Contact › Visit 380 King St N Unit 5 Waterloo, ON · N2J 2Z3 (519) 579-8858 (226) 777-8211 curex@ verismohealth.com Hours Monday 9:00 AM – 5:00 PM Tuesday 9:00 AM – 5:00 PM Wednesday 9:00 AM – 5:00 PM Thursday 9:00 AM – 5:00 PM Friday 9:00 AM – 5:00 PM Saturday 9:00 AM – 5:00 PM Sunday 9:00 AM – 5:00 PM Special hours Sat, Dec 26 9:00 AM – 11:00 AM Thu, Dec 31 9:00 AM – 2:00 PM Fri,",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Altaf are accepting new patients."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:20:27+00:00",
-      "observations_count": 11,
+      "last_detected_at": "2026-12-26T18:06:37+00:00",
+      "observations_count": 12,
       "current_component_hashes": {
-        "text": "850be11faa4fcc7422df7553ffe744d1c0be0c927671656db0245dd5afe0a549",
+        "text": "ed854ae78ba9e18ebb3810d7e791e684106016644db5539747fe8953a1b4cc34",
         "link_targets": "70b18b7559d73ad237adc7f414472e150fd47073a08300db204618fee606ca7b",
         "media_targets": "cbd1835a4b0eea093086ec35f5d965a004c24e2de276feab5557a94cab55047d",
-        "visibility_hints": "95db34b81acbd57632f55ee97fa8cbbac312b650e4d9439d5fb8a5612ab04826",
+        "visibility_hints": "de42cc2113959f99fec204ec03505df4f84d04c9648e59e49a87ff94080d894f",
         "final_url": "4da21f651c4557640613471867d966ae0e4323c7ae29d31d06414864a7176d6b",
         "base_url": "4da21f651c4557640613471867d966ae0e4323c7ae29d31d06414864a7176d6b",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
@@ -17617,7 +17679,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "0eef1ba9cd9d958dd54c9cdc62c8bd125b7c1cbc64c20c57f7a3fcece9a2dc90",
-      "new_hash": "65c224a5ebaa82ae56b5b343db0e0fd0a455d9a5cedafd46d24b407573f13fba",
+      "new_hash": "ac7a8961a8bd66761483d96d111ec30ce29ca57c411955e69b2cf540a7c9cc3d",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -17903,13 +17965,44 @@
             "Health Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "9510d6b7ac37f30ba4",
+          "detected_at": "2026-12-26T18:06:05+00:00",
+          "old_hash": "65c224a5ebaa82ae56b5b343db0e0fd0a455d9a5cedafd46d24b407573f13fba",
+          "new_hash": "ac7a8961a8bd66761483d96d111ec30ce29ca57c411955e69b2cf540a7c9cc3d",
+          "prior_component_hashes": {
+            "text": "16890eade0ef01c4fcb2517fbc4b371c10d5bce35b89557add55cb4c26fda869",
+            "link_targets": "9bbc2b3cff33406782b9171c3df03fbf3825e7b69ccf725cb4e83d94bbb48788",
+            "media_targets": "ae095cc81ebbd33b77101b24968945a59bf48fe3527d039f97fa347cdea4d207",
+            "visibility_hints": "35bdcf23da407464c64e674b192c884e20b12ca392613d3afb855ff30db767d3",
+            "final_url": "0fed4bcf60ff42a1f3a05295ec87e0110a666f9e31feee36db6011e1b8ce6879",
+            "base_url": "0fed4bcf60ff42a1f3a05295ec87e0110a666f9e31feee36db6011e1b8ce6879",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "16890eade0ef01c4fcb2517fbc4b371c10d5bce35b89557add55cb4c26fda869",
+            "link_targets": "c5f03bde1b119a2d70d0bcf18e9da5051ae8183ac92c3b2a632c9efe332b259c",
+            "media_targets": "ae095cc81ebbd33b77101b24968945a59bf48fe3527d039f97fa347cdea4d207",
+            "visibility_hints": "35bdcf23da407464c64e674b192c884e20b12ca392613d3afb855ff30db767d3",
+            "final_url": "0fed4bcf60ff42a1f3a05295ec87e0110a666f9e31feee36db6011e1b8ce6879",
+            "base_url": "0fed4bcf60ff42a1f3a05295ec87e0110a666f9e31feee36db6011e1b8ce6879",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
+          "current_excerpt": "Close alert Skip to main content Skip to footer Brant Community Healthcare System Menu Patients and Visitors Expand sub pages Patients and Visitors Amenities Finding a Doctor Food and Nutrition Health Care Consent and Decision Making Health Care Coverage Indigenous Family Space Leaving the Hospital Maps and Directions Parking Patient and Family Education Patient Experience & Feedback Patient Surve\nIt provides health advice and information and A registered nurse will take your call 24 hours a day, seven days a week, to provide you with health advice and information.\nToll-free: 811 Toll-free TTY: 1-866-797-0007 There is also a chat option Health Care Connect Register with Health Care Connect to find care close to home.\nHealth Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community.",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Health Care Connect finds you a family doctor, nurse practitioner or primary care team that is accepting new patients in your community."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:19:51+00:00",
-      "observations_count": 13,
+      "last_detected_at": "2026-12-26T18:06:05+00:00",
+      "observations_count": 14,
       "current_component_hashes": {
         "text": "16890eade0ef01c4fcb2517fbc4b371c10d5bce35b89557add55cb4c26fda869",
-        "link_targets": "9bbc2b3cff33406782b9171c3df03fbf3825e7b69ccf725cb4e83d94bbb48788",
+        "link_targets": "c5f03bde1b119a2d70d0bcf18e9da5051ae8183ac92c3b2a632c9efe332b259c",
         "media_targets": "ae095cc81ebbd33b77101b24968945a59bf48fe3527d039f97fa347cdea4d207",
         "visibility_hints": "35bdcf23da407464c64e674b192c884e20b12ca392613d3afb855ff30db767d3",
         "final_url": "0fed4bcf60ff42a1f3a05295ec87e0110a666f9e31feee36db6011e1b8ce6879",
@@ -17928,7 +18021,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "6b64f75ffdcb494072279ae11ade91329c7140c8347e39cc70c7336a82c2777a",
-      "new_hash": "c4f28c346f09ff97e849c4394890f12df8f46d50f6eab432c8caa117519d519f",
+      "new_hash": "e64060250ba9ec06e7cf0f4165208acced3f1c810cd80ad9aaf29d96810a4bd5",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -18227,13 +18320,45 @@
             "Please note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "3ce52c6156af98d952",
+          "detected_at": "2026-12-26T18:06:06+00:00",
+          "old_hash": "c4f28c346f09ff97e849c4394890f12df8f46d50f6eab432c8caa117519d519f",
+          "new_hash": "e64060250ba9ec06e7cf0f4165208acced3f1c810cd80ad9aaf29d96810a4bd5",
+          "prior_component_hashes": {
+            "text": "a44c4d705d731d2eaf9d8b406df264be0ae7f12fbbaf3243ea0712be0250c896",
+            "link_targets": "3cc98693cfcd8192e88373924ddce0ed59860e2f5438fe88d5c5efcc2f103df3",
+            "media_targets": "886d59d7e7d9a2f1968841251b7c2e4edc407ffa7a61fbe3f1c65c3abfc2335b",
+            "visibility_hints": "460d945cd42e4fd30cdb34c55ef815a73352e5dd9b49d3813e38b883cb1638a0",
+            "final_url": "4dfc2ae19bb3b44ba8c362b9d201a6e26a2fc0342b44c8341e618ab5681cb7f6",
+            "base_url": "4dfc2ae19bb3b44ba8c362b9d201a6e26a2fc0342b44c8341e618ab5681cb7f6",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "a44c4d705d731d2eaf9d8b406df264be0ae7f12fbbaf3243ea0712be0250c896",
+            "link_targets": "45123b83da371330460ef348c9de8af0be60b6e564b28a5bc5a702f019c6479c",
+            "media_targets": "886d59d7e7d9a2f1968841251b7c2e4edc407ffa7a61fbe3f1c65c3abfc2335b",
+            "visibility_hints": "460d945cd42e4fd30cdb34c55ef815a73352e5dd9b49d3813e38b883cb1638a0",
+            "final_url": "4dfc2ae19bb3b44ba8c362b9d201a6e26a2fc0342b44c8341e618ab5681cb7f6",
+            "base_url": "4dfc2ae19bb3b44ba8c362b9d201a6e26a2fc0342b44c8341e618ab5681cb7f6",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.\nPlease note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients.\nDoctors, Nurse Practitioners and Clinic Address Website Telephone Grandview Medical Centre FHT, welcomes two new physicians Dr.\n343 to register Langs North Dumfries Community Health Centre (for residents of North Dumfries) 2938 Greenfield Road, Ayr Please call 519-653-1470 Ext.\n343 to register Dr.\nSunil Bhatia Saginaw Medical Centre 525 Saginaw Pkwy, Cambridge Please email [email protected] to request a Patient Registration Form Townline Walk-in & Medical Clinic 940 Jamieson Pkwy Register to become a patient with Dr.\nUnit B2 Register to become a patient with Dr.\n",
+          "current_excerpt": "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.\nPlease note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients.\nDoctors, Nurse Practitioners and Clinic Address Website Telephone Grandview Medical Centre FHT, welcomes two new physicians Dr.\n343 to register Langs North Dumfries Community Health Centre (for residents of North Dumfries) 2938 Greenfield Road, Ayr Please call 519-653-1470 Ext.\n343 to register Dr.\nSunil Bhatia Saginaw Medical Centre 525 Saginaw Pkwy, Cambridge Please email [email protected] to request a Patient Registration Form Townline Walk-in & Medical Clinic 940 Jamieson Pkwy Register to become a patient with Dr.\nUnit B2 Register to become a patient with Dr.\nFares Hayek Coronation Family Physicians 182 Pinebush Road www.coronationfamilyphysicians.ca Dr.\nUnit B7A Please call to register (519) 740-1700 Dr.\nemeraldcaremax.ca/registration/ (519) 267-5030 Waterloo Region Nurse Practitioner Led Clinic 13 Water St.\nUnit #1 , Cambridge (519) 740-6437 Forbes Park Medical Centre 26 Forbes Street Please visit clinic to pick up application Physician details To view details for licensed physicians practising in Ontario, such as language spoken, visit the physici",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "PRACTICING IN CAMBRIDGE WORK, PLAY, LIVE NEWS & EVENTS MEDICAL STUDENTS CONTACT Contact Us The following Doctors, Nurse Practitioner's are accepting patients.",
+            "Please note: We attempt to keep this information as accurate as possible, however, it is the discretion of the physician\\clinic as to when they are accepting new patients."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:19:51+00:00",
-      "observations_count": 13,
+      "last_detected_at": "2026-12-26T18:06:06+00:00",
+      "observations_count": 14,
       "current_component_hashes": {
         "text": "a44c4d705d731d2eaf9d8b406df264be0ae7f12fbbaf3243ea0712be0250c896",
-        "link_targets": "3cc98693cfcd8192e88373924ddce0ed59860e2f5438fe88d5c5efcc2f103df3",
+        "link_targets": "45123b83da371330460ef348c9de8af0be60b6e564b28a5bc5a702f019c6479c",
         "media_targets": "886d59d7e7d9a2f1968841251b7c2e4edc407ffa7a61fbe3f1c65c3abfc2335b",
         "visibility_hints": "460d945cd42e4fd30cdb34c55ef815a73352e5dd9b49d3813e38b883cb1638a0",
         "final_url": "4dfc2ae19bb3b44ba8c362b9d201a6e26a2fc0342b44c8341e618ab5681cb7f6",
@@ -19013,7 +19138,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "fb7de67ab1ed7677ba4a63dff7dfd5b3d945509fde4442ff5474c8669e833986",
-      "new_hash": "1b31500a9e528df53af4692d8d97c612c4978c12dec9ae6590c5fe56288d5c92",
+      "new_hash": "68f7bd4f9fcd41e4c66a130eb9497beb11889b8f532a7834e3b3e1a3e2557698",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -19273,15 +19398,44 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "85a22df7a49945f3f0",
+          "detected_at": "2026-12-26T18:06:29+00:00",
+          "old_hash": "1b31500a9e528df53af4692d8d97c612c4978c12dec9ae6590c5fe56288d5c92",
+          "new_hash": "68f7bd4f9fcd41e4c66a130eb9497beb11889b8f532a7834e3b3e1a3e2557698",
+          "prior_component_hashes": {
+            "text": "c9c71da1c99a79a4af8bffd05ec8db86692ef6b33e2b34afd73a69b534f743b2",
+            "link_targets": "5a0d576ab9dced6b9482e98e94bc793119d9a255a025165042406a16d596a816",
+            "media_targets": "421285d4bf47f3bad870c57a4ff86406cfdf32f026dfa9c3942395dea1dea710",
+            "visibility_hints": "453c0f63b96184e89251f737fb8a511bbe2cfc94d888bc846a1a63af240df027",
+            "final_url": "ad47571a9d9c0a39a5107c613bde984a8b9af1a5f337e3f52d9635b5429435d5",
+            "base_url": "ad47571a9d9c0a39a5107c613bde984a8b9af1a5f337e3f52d9635b5429435d5",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "c9c71da1c99a79a4af8bffd05ec8db86692ef6b33e2b34afd73a69b534f743b2",
+            "link_targets": "5a0d576ab9dced6b9482e98e94bc793119d9a255a025165042406a16d596a816",
+            "media_targets": "421285d4bf47f3bad870c57a4ff86406cfdf32f026dfa9c3942395dea1dea710",
+            "visibility_hints": "ecbaf0085128c707abc6ccc78ebe6b6b85d695fe2c8b0dc4a9c89eecbe461341",
+            "final_url": "ad47571a9d9c0a39a5107c613bde984a8b9af1a5f337e3f52d9635b5429435d5",
+            "base_url": "ad47571a9d9c0a39a5107c613bde984a8b9af1a5f337e3f52d9635b5429435d5",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "The program aims to expand research capacity and training opportunities, creating a sustainable and replicable model for trauma and violence informed specialized primary care across the province.",
+          "current_excerpt": "The program aims to expand research capacity and training opportunities, creating a sustainable and replicable model for trauma and violence informed specialized primary care across the province.",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:20:18+00:00",
-      "observations_count": 13,
+      "last_detected_at": "2026-12-26T18:06:29+00:00",
+      "observations_count": 14,
       "current_component_hashes": {
         "text": "c9c71da1c99a79a4af8bffd05ec8db86692ef6b33e2b34afd73a69b534f743b2",
         "link_targets": "5a0d576ab9dced6b9482e98e94bc793119d9a255a025165042406a16d596a816",
         "media_targets": "421285d4bf47f3bad870c57a4ff86406cfdf32f026dfa9c3942395dea1dea710",
-        "visibility_hints": "453c0f63b96184e89251f737fb8a511bbe2cfc94d888bc846a1a63af240df027",
+        "visibility_hints": "ecbaf0085128c707abc6ccc78ebe6b6b85d695fe2c8b0dc4a9c89eecbe461341",
         "final_url": "ad47571a9d9c0a39a5107c613bde984a8b9af1a5f337e3f52d9635b5429435d5",
         "base_url": "ad47571a9d9c0a39a5107c613bde984a8b9af1a5f337e3f52d9635b5429435d5",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
@@ -21219,7 +21373,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "7a6b35fb03c48e314cdb53f77bd7814cf9d546ee37902952f421ca83c5a80e57",
-      "new_hash": "3f2b666fd0e74fc36587857d9ea614b341de0d32a2092a86d16cf576f43b07e6",
+      "new_hash": "7a6b35fb03c48e314cdb53f77bd7814cf9d546ee37902952f421ca83c5a80e57",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -21337,19 +21491,48 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "92367491e9f4974f18",
+          "detected_at": "2026-12-26T18:06:11+00:00",
+          "old_hash": "3f2b666fd0e74fc36587857d9ea614b341de0d32a2092a86d16cf576f43b07e6",
+          "new_hash": "7a6b35fb03c48e314cdb53f77bd7814cf9d546ee37902952f421ca83c5a80e57",
+          "prior_component_hashes": {
+            "text": "77c67689952e7c2a56a5e9c18bde1ba35b2af1eff37224325c65a3238414e06a",
+            "link_targets": "5e9207fcf17af941bffd6d619231ef37b91f605e5a2b4e9025eb1a81f8c8bd31",
+            "media_targets": "06bbace34117cd62bc445e7d36a3d7c09d36a0f07fd858b85dc65854c3beb141",
+            "visibility_hints": "128ae331d6aad0a37974907bf92e8c16821dfe9805d1b7ae5dceb805d2c0dd13",
+            "final_url": "46d9a6ac41ff5b6bb38c1feac1dcab27ab9c96ee64d2510cf4db51352f9891b8",
+            "base_url": "46d9a6ac41ff5b6bb38c1feac1dcab27ab9c96ee64d2510cf4db51352f9891b8",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "77c67689952e7c2a56a5e9c18bde1ba35b2af1eff37224325c65a3238414e06a",
+            "link_targets": "5e9207fcf17af941bffd6d619231ef37b91f605e5a2b4e9025eb1a81f8c8bd31",
+            "media_targets": "06bbace34117cd62bc445e7d36a3d7c09d36a0f07fd858b85dc65854c3beb141",
+            "visibility_hints": "27eb76423fb1bde2771e8abb40664eabfab919448efdc33f3401061bc9b1ce81",
+            "final_url": "46d9a6ac41ff5b6bb38c1feac1dcab27ab9c96ee64d2510cf4db51352f9891b8",
+            "base_url": "46d9a6ac41ff5b6bb38c1feac1dcab27ab9c96ee64d2510cf4db51352f9891b8",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Additionally, you are unable to reach your family doctor through email.\nTo connect with your family doctor you must call the clinic.",
+          "current_excerpt": "Additionally, you are unable to reach your family doctor through email.\nTo connect with your family doctor you must call the clinic.",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
       "current_component_hashes": {
         "text": "77c67689952e7c2a56a5e9c18bde1ba35b2af1eff37224325c65a3238414e06a",
         "link_targets": "5e9207fcf17af941bffd6d619231ef37b91f605e5a2b4e9025eb1a81f8c8bd31",
         "media_targets": "06bbace34117cd62bc445e7d36a3d7c09d36a0f07fd858b85dc65854c3beb141",
-        "visibility_hints": "128ae331d6aad0a37974907bf92e8c16821dfe9805d1b7ae5dceb805d2c0dd13",
+        "visibility_hints": "27eb76423fb1bde2771e8abb40664eabfab919448efdc33f3401061bc9b1ce81",
         "final_url": "46d9a6ac41ff5b6bb38c1feac1dcab27ab9c96ee64d2510cf4db51352f9891b8",
         "base_url": "46d9a6ac41ff5b6bb38c1feac1dcab27ab9c96ee64d2510cf4db51352f9891b8",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
-      "last_detected_at": "2026-12-25T19:19:56+00:00",
-      "observations_count": 5
+      "last_detected_at": "2026-12-26T18:06:11+00:00",
+      "observations_count": 6
     },
     {
       "id": "b1309d2f6312b481c1",
@@ -22903,7 +23086,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "079efa0cdf6e6ddc8b7ab0c8e5058bf5f545231cd6b7c8fc9405095c1b229523",
-      "new_hash": "b94ebcbf21da5634e86af828618336531456e032a6b9c1b361c97991fac21912",
+      "new_hash": "de21b5d431971762ca756794a65d59a5f5d262d96ab2b9990687b7460065fd9c",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -22917,7 +23100,7 @@
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
       "current_component_hashes": {
-        "text": "7916963160544dde1175d707b09676321abafc5588d54d3107c5b439743be103",
+        "text": "7ff3d5747bdb4f23f3012329f47fff13f6ddc3178cdcee77cc9fe91fe6f8648a",
         "link_targets": "dcbb3bbbd9dd71223e756334218ccc630817c099442996efc19c0f744d85ee48",
         "media_targets": "803fba7195b07b857b9ea7d4ea1e1b2368fe0f3ec111e5492e0b00b5222a3957",
         "visibility_hints": "fd4d859ab7c1df90a01594fe85eee9ea48e5f9a40557706ec2b96b582e9da81e",
@@ -23105,10 +23288,39 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "532fd023aa7fb00613",
+          "detected_at": "2026-12-26T18:06:37+00:00",
+          "old_hash": "b94ebcbf21da5634e86af828618336531456e032a6b9c1b361c97991fac21912",
+          "new_hash": "de21b5d431971762ca756794a65d59a5f5d262d96ab2b9990687b7460065fd9c",
+          "prior_component_hashes": {
+            "text": "7916963160544dde1175d707b09676321abafc5588d54d3107c5b439743be103",
+            "link_targets": "dcbb3bbbd9dd71223e756334218ccc630817c099442996efc19c0f744d85ee48",
+            "media_targets": "803fba7195b07b857b9ea7d4ea1e1b2368fe0f3ec111e5492e0b00b5222a3957",
+            "visibility_hints": "fd4d859ab7c1df90a01594fe85eee9ea48e5f9a40557706ec2b96b582e9da81e",
+            "final_url": "9efe211a78c7afefddf31c2bd4443d538d14d9f3a8a45619c4b2999d80770f22",
+            "base_url": "9efe211a78c7afefddf31c2bd4443d538d14d9f3a8a45619c4b2999d80770f22",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "7ff3d5747bdb4f23f3012329f47fff13f6ddc3178cdcee77cc9fe91fe6f8648a",
+            "link_targets": "dcbb3bbbd9dd71223e756334218ccc630817c099442996efc19c0f744d85ee48",
+            "media_targets": "803fba7195b07b857b9ea7d4ea1e1b2368fe0f3ec111e5492e0b00b5222a3957",
+            "visibility_hints": "fd4d859ab7c1df90a01594fe85eee9ea48e5f9a40557706ec2b96b582e9da81e",
+            "final_url": "9efe211a78c7afefddf31c2bd4443d538d14d9f3a8a45619c4b2999d80770f22",
+            "base_url": "9efe211a78c7afefddf31c2bd4443d538d14d9f3a8a45619c4b2999d80770f22",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Computer modelling can help predict what a study should measure, how many people it needs and who to enrol.",
+          "current_excerpt": "Computer modelling can help predict what a study should measure, how many people it needs and who to enrol.",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:20:27+00:00",
-      "observations_count": 6
+      "last_detected_at": "2026-12-26T18:06:37+00:00",
+      "observations_count": 7
     },
     {
       "id": "ee55a492083d17fec6",
@@ -24080,7 +24292,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "e486edea706679de3ff06fccf58f4d6d1d82070da1ddd851e440d76cfa08e516",
-      "new_hash": "aa3f82a405d1bfde8aef9d534b8d1d4d1a52ce0950715b3d50d06fef540d2ddf",
+      "new_hash": "cad2abf97cd319c6c3dd9c658b4c4519066dc331ff7793d422b626dccb8713f6",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -24095,7 +24307,7 @@
       },
       "current_component_hashes": {
         "text": "0f1aaab2cf5f4c6282346de4c6f16a07e63c191dad9967c7342dcc7673d79346",
-        "link_targets": "6e3cd0be6b83501942edd2e4b2de639e977df93bf87345d9cb812a6de445b9c6",
+        "link_targets": "fd868c3cd8e1b146285ea92fa775d68c85992f57f710bea8debe53a1dde85366",
         "media_targets": "a6478521cd73576edd04157e7bf4724856568b5b2eba9b94533bd2c0a01dffcf",
         "visibility_hints": "3a4f9705cd9bd131c868d74fbfefbf1caa97a90e890cd08e8dcef06323c09591",
         "final_url": "a42640850df88d974a487da920509f7b18619d7e9a7b310f1792e8dfd7b0de10",
@@ -24234,10 +24446,41 @@
             "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "d00b3fc96e88741f2e",
+          "detected_at": "2026-12-26T18:06:15+00:00",
+          "old_hash": "aa3f82a405d1bfde8aef9d534b8d1d4d1a52ce0950715b3d50d06fef540d2ddf",
+          "new_hash": "cad2abf97cd319c6c3dd9c658b4c4519066dc331ff7793d422b626dccb8713f6",
+          "prior_component_hashes": {
+            "text": "0f1aaab2cf5f4c6282346de4c6f16a07e63c191dad9967c7342dcc7673d79346",
+            "link_targets": "6e3cd0be6b83501942edd2e4b2de639e977df93bf87345d9cb812a6de445b9c6",
+            "media_targets": "a6478521cd73576edd04157e7bf4724856568b5b2eba9b94533bd2c0a01dffcf",
+            "visibility_hints": "3a4f9705cd9bd131c868d74fbfefbf1caa97a90e890cd08e8dcef06323c09591",
+            "final_url": "a42640850df88d974a487da920509f7b18619d7e9a7b310f1792e8dfd7b0de10",
+            "base_url": "a42640850df88d974a487da920509f7b18619d7e9a7b310f1792e8dfd7b0de10",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "0f1aaab2cf5f4c6282346de4c6f16a07e63c191dad9967c7342dcc7673d79346",
+            "link_targets": "fd868c3cd8e1b146285ea92fa775d68c85992f57f710bea8debe53a1dde85366",
+            "media_targets": "a6478521cd73576edd04157e7bf4724856568b5b2eba9b94533bd2c0a01dffcf",
+            "visibility_hints": "3a4f9705cd9bd131c868d74fbfefbf1caa97a90e890cd08e8dcef06323c09591",
+            "final_url": "a42640850df88d974a487da920509f7b18619d7e9a7b310f1792e8dfd7b0de10",
+            "base_url": "a42640850df88d974a487da920509f7b18619d7e9a7b310f1792e8dfd7b0de10",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "About & Contact Us - Synergy Centre - London Welcome Services Services Cosmetic & Family Dentistry Beauty Within Medical Aesthetics Aesthetics & Skincare Registered-Massage-Therapy Chiropractic & Acupuncture Physiotherapy Laser Therapy Pharmacy Foot Care Natural Health Psychotherapy Family Medicine Liver Health Assessment Orthotics & Compression Therapy About Us About Us Privacy Policy Join Our Te\nThe lower level of Synergy Centre contains a peaceful oasis where patients can relax and enjoy a massage from one of our Registered Massage Therapists, or address any of their Physiotherapy or Chiropractic needs.\nThe dental area has both open areas and a closed room for complete privacy.\nOUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients.\nSYNERGY CENTRE MAIN DESK HOURS Monday - Friday: 9am - 5pm The Centre is closed for Statutory a",
+          "current_excerpt": "About & Contact Us - Synergy Centre - London Welcome Services Services Cosmetic & Family Dentistry Beauty Within Medical Aesthetics Aesthetics & Skincare Registered-Massage-Therapy Chiropractic & Acupuncture Physiotherapy Laser Therapy Pharmacy Foot Care Natural Health Psychotherapy Family Medicine Liver Health Assessment Orthotics & Compression Therapy About Us About Us Privacy Policy Join Our Te\nThe lower level of Synergy Centre contains a peaceful oasis where patients can relax and enjoy a massage from one of our Registered Massage Therapists, or address any of their Physiotherapy or Chiropractic needs.\nThe dental area has both open areas and a closed room for complete privacy.\nOUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients.\nSYNERGY CENTRE MAIN DESK HOURS Monday - Friday: 9am - 5pm The Centre is closed for Statutory and Recognized Holidays.\nPHARMACY HOURS Monday - Friday: 9am - 6pm Saturday: 9am - 12pm Sundays & Holidays: Closed Email pharma questions during or after hours to: pharmacy@sclondon.ca FAMILY MEDICINE HOURS By Appointment Only Monday – Friday: 9am – 5pm Some triaged appointments may fall outside of these parameters for our rostered patients AESTHETIC & LASER HOURS By Appointment ONLY Monday, Tuesday, Wednesday, Thursday: \nWelcome About Us About & Contact Us Synergy Centre 519-266–3600 1635 Hyde P",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-24T19:31:56+00:00",
-      "observations_count": 4
+      "last_detected_at": "2026-12-26T18:06:15+00:00",
+      "observations_count": 5
     },
     {
       "id": "4132ce16ecccba9d2c",
@@ -25243,7 +25486,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "061074e9509049a58c0ba1ee934d7c5d52a6209c5da5e01730badbbecc783119",
-      "new_hash": "1d6e4dc1f30e55b094af78193080554bda414eec7ef9c37d5b8e472c9d208b87",
+      "new_hash": "427d565014c6a2b1bbb6db86a53311cb90ce036f17a5c1afd7588e2ba8e0a0e7",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -25257,9 +25500,9 @@
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
       "current_component_hashes": {
-        "text": "c971b95361407ebcfbbce091a567d7e6fb3a1ebed5696fe04b2222418e840819",
+        "text": "51b5185b4b51564709380196f07a10631194bc0c4f7ad64c8ff17bc7f06c1c26",
         "link_targets": "bd23f8c52a0e214b56a9204d9d9d76937b3dee6e3fc4a909c49ebe80ca61e826",
-        "media_targets": "da670c241a866a1204dca15ff802dc8fa9c112b9425e69e1c6acc8db28e0d209",
+        "media_targets": "1ead7adf78167d9f815f2a1d5bb60a7033b4ddf1bf4804dca721b0ce224b2fd1",
         "visibility_hints": "0f5f1868755a41b075bfaf8fedeb1a3ee338ee4827a0b7894aa970c533f85e16",
         "final_url": "cf0f5be283efe51e202d10ec4a9662ddd6d0abb2e5b5949bff5ea39f271fe3f8",
         "base_url": "cf0f5be283efe51e202d10ec4a9662ddd6d0abb2e5b5949bff5ea39f271fe3f8",
@@ -25434,10 +25677,42 @@
             "You can also register with Health Care Connect , Ontario’s program that searches for a family doctor or nurse practitioner taking new patients near you."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "e688087c424aab7fe9",
+          "detected_at": "2026-12-26T18:06:29+00:00",
+          "old_hash": "1d6e4dc1f30e55b094af78193080554bda414eec7ef9c37d5b8e472c9d208b87",
+          "new_hash": "427d565014c6a2b1bbb6db86a53311cb90ce036f17a5c1afd7588e2ba8e0a0e7",
+          "prior_component_hashes": {
+            "text": "c971b95361407ebcfbbce091a567d7e6fb3a1ebed5696fe04b2222418e840819",
+            "link_targets": "bd23f8c52a0e214b56a9204d9d9d76937b3dee6e3fc4a909c49ebe80ca61e826",
+            "media_targets": "da670c241a866a1204dca15ff802dc8fa9c112b9425e69e1c6acc8db28e0d209",
+            "visibility_hints": "0f5f1868755a41b075bfaf8fedeb1a3ee338ee4827a0b7894aa970c533f85e16",
+            "final_url": "cf0f5be283efe51e202d10ec4a9662ddd6d0abb2e5b5949bff5ea39f271fe3f8",
+            "base_url": "cf0f5be283efe51e202d10ec4a9662ddd6d0abb2e5b5949bff5ea39f271fe3f8",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "51b5185b4b51564709380196f07a10631194bc0c4f7ad64c8ff17bc7f06c1c26",
+            "link_targets": "bd23f8c52a0e214b56a9204d9d9d76937b3dee6e3fc4a909c49ebe80ca61e826",
+            "media_targets": "1ead7adf78167d9f815f2a1d5bb60a7033b4ddf1bf4804dca721b0ce224b2fd1",
+            "visibility_hints": "0f5f1868755a41b075bfaf8fedeb1a3ee338ee4827a0b7894aa970c533f85e16",
+            "final_url": "cf0f5be283efe51e202d10ec4a9662ddd6d0abb2e5b5949bff5ea39f271fe3f8",
+            "base_url": "cf0f5be283efe51e202d10ec4a9662ddd6d0abb2e5b5949bff5ea39f271fe3f8",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "New Family Doctor Joins St.\nThomas History Inside the Newsroom Free Weekly Newsletter About LocVox About LocVox Editorial Standards Corrections Ethics Sponsored Content Contact Set as Homepage Privacy LocVox Original December 8, 2026 · 7:19 am ET New Family Doctor Daniel Madukwe Joins a St.\nThomas has another family doctor.\nHe then spent several years as a family doctor in the UK’s National Health Service, including extended-hours and after-hours work.\nThomas Elgin General Hospital and local doctors run it together, and it has worked since 2008 to bring family doctors to the area.\nIts strategic plan, written in 2025, estimates that about 20,000 Elgin County residents have no family doctor.\nBy the same plan’s count, 34 family doctors had received the $33,000 grant since it began.\nIf you do not have a family doctor, call the practice at 519-633-0038 to ask whether Dr.\nMadukwe is taking new",
+          "current_excerpt": "New Family Doctor Joins St.\nThomas History Inside the Newsroom Free Weekly Newsletter About LocVox About LocVox Editorial Standards Corrections Ethics Sponsored Content Contact Set as Homepage Privacy LocVox Original December 8, 2026 · 7:19 am ET New Family Doctor Daniel Madukwe Joins a St.\nThomas has another family doctor.\nHe then spent several years as a family doctor in the UK’s National Health Service, including extended-hours and after-hours work.\nThomas Elgin General Hospital and local doctors run it together, and it has worked since 2008 to bring family doctors to the area.\nIts strategic plan, written in 2025, estimates that about 20,000 Elgin County residents have no family doctor.\nBy the same plan’s count, 34 family doctors had received the $33,000 grant since it began.\nIf you do not have a family doctor, call the practice at 519-633-0038 to ask whether Dr.\nMadukwe is taking new patients and how to apply.\nYou can also register with Health Care Connect , Ontario’s program that searches for a family doctor or nurse practitioner taking new patients near you.\nRegister online, or call 811 (TTY 711) any hour of any day.\nWeather: Data Source: Environment and Climate Change Canada Customize Reject All Accept All ✖ ► Necessary Cookies Always Active Necessary cookies enable essential site features like secure log-ins and consent preference adjustments.\nNone Reject All Save My Pr",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "Madukwe is taking new patients and how to apply.",
+            "You can also register with Health Care Connect , Ontario’s program that searches for a family doctor or nurse practitioner taking new patients near you."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:20:15+00:00",
-      "observations_count": 5
+      "last_detected_at": "2026-12-26T18:06:29+00:00",
+      "observations_count": 6
     },
     {
       "id": "c9a580ff365e4c7b91",
@@ -25981,7 +26256,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "44aa327f65c261366d44c1be22d6d1380dc8d5d929b23dc9d4dbc1eb6b171b19",
-      "new_hash": "b597f92c16e498198641b90eb0e5704a625effc6ed08446f5a0047666a1c665b",
+      "new_hash": "1b3ff39d1eb33438400616f5f3a770d883a732a4c56ac64a5251447ae90d5205",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -25995,16 +26270,16 @@
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
       "current_component_hashes": {
-        "text": "d2eb3ffb268a1afa64507c924bf0b72cefd637abf9622834d685372de330f1a3",
+        "text": "78a466b1b5f982935998c93b1a556807a567a7dd9f13e58ba364e69a88339d04",
         "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
         "media_targets": "6f1d5949a2355199fc31867937c66bb3b6e9df7b1410a97b92e0486f8a571b88",
-        "visibility_hints": "e69c7371a245aab32f72148710e75c4846898d88e7f8afe2947a262a09b467d5",
+        "visibility_hints": "0d2749b83cfb91ec03d36029c6d862cf67e1d60b54a59651a24b3addb00fc038",
         "final_url": "c38b0ec278a733c594c7737cde9a23e2d831f9f575be1c2ab6e07f17c57e7e66",
         "base_url": "c38b0ec278a733c594c7737cde9a23e2d831f9f575be1c2ab6e07f17c57e7e66",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
       "prior_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Thu, Dec 24 10:00 AM – 2:00 PM Fri, Dec 25 Closed ",
-      "current_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@ verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Thu, Dec 24 10:00 AM – 2:00 PM Fri, Dec 25 Closed",
+      "current_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@ verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Sat, Dec 26 10:00 AM – 11:00 AM Thu, Dec 31 10:00",
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
@@ -26096,10 +26371,39 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "a80f60f1010f7814f5",
+          "detected_at": "2026-12-26T18:06:37+00:00",
+          "old_hash": "b597f92c16e498198641b90eb0e5704a625effc6ed08446f5a0047666a1c665b",
+          "new_hash": "1b3ff39d1eb33438400616f5f3a770d883a732a4c56ac64a5251447ae90d5205",
+          "prior_component_hashes": {
+            "text": "d2eb3ffb268a1afa64507c924bf0b72cefd637abf9622834d685372de330f1a3",
+            "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
+            "media_targets": "6f1d5949a2355199fc31867937c66bb3b6e9df7b1410a97b92e0486f8a571b88",
+            "visibility_hints": "e69c7371a245aab32f72148710e75c4846898d88e7f8afe2947a262a09b467d5",
+            "final_url": "c38b0ec278a733c594c7737cde9a23e2d831f9f575be1c2ab6e07f17c57e7e66",
+            "base_url": "c38b0ec278a733c594c7737cde9a23e2d831f9f575be1c2ab6e07f17c57e7e66",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "78a466b1b5f982935998c93b1a556807a567a7dd9f13e58ba364e69a88339d04",
+            "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
+            "media_targets": "6f1d5949a2355199fc31867937c66bb3b6e9df7b1410a97b92e0486f8a571b88",
+            "visibility_hints": "0d2749b83cfb91ec03d36029c6d862cf67e1d60b54a59651a24b3addb00fc038",
+            "final_url": "c38b0ec278a733c594c7737cde9a23e2d831f9f575be1c2ab6e07f17c57e7e66",
+            "base_url": "c38b0ec278a733c594c7737cde9a23e2d831f9f575be1c2ab6e07f17c57e7e66",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@ verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Thu, Dec 24 10:00 AM – 2:00 PM Fri, Dec 25 Closed",
+          "current_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@ verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Sat, Dec 26 10:00 AM – 11:00 AM Thu, Dec 31 10:00",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-24T19:32:18+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-26T18:06:37+00:00",
+      "observations_count": 4
     },
     {
       "id": "5a3b483a076fc8bb0f",
@@ -26728,7 +27032,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "e9caf853f2f149960bc1a6a2998c514ed6ed4e2cd65425953cdd5df1d53f7f35",
-      "new_hash": "6871636f75cd6403993169e3671b83686c88458d049d97dbc73aab38392e7d4e",
+      "new_hash": "fc4791cd4a41f0db6a7fd3edb7d8f9cfe0ed699aea4ee32a22b49a18588b6f18",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -26745,7 +27049,7 @@
         "text": "be1023209251dbf9282950c858a3e1b83f65076e3f0949d991613eb08b557833",
         "link_targets": "ec42331442000d577f15bdb66430fe50a0a5fcae1865eb91749c597822615e60",
         "media_targets": "0bb35645c8cd8ee68495fec01419ceafcb06bf04ba87203482a112406d0451e3",
-        "visibility_hints": "37ad3164086afb555a9bd3b34b19c4b3a22278e3840244293d7d6a20452c281d",
+        "visibility_hints": "9f9ed67fa4d808712f7fb108796e2aa94c68edaf72aa5c2835f6b1a0a78612bd",
         "final_url": "be5db07686b500318c1d2d179ba10d3c4fbc701507f03dc864bb592720379f52",
         "base_url": "be5db07686b500318c1d2d179ba10d3c4fbc701507f03dc864bb592720379f52",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
@@ -26842,10 +27146,39 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "46df2c0395327b8642",
+          "detected_at": "2026-12-26T18:06:06+00:00",
+          "old_hash": "6871636f75cd6403993169e3671b83686c88458d049d97dbc73aab38392e7d4e",
+          "new_hash": "fc4791cd4a41f0db6a7fd3edb7d8f9cfe0ed699aea4ee32a22b49a18588b6f18",
+          "prior_component_hashes": {
+            "text": "be1023209251dbf9282950c858a3e1b83f65076e3f0949d991613eb08b557833",
+            "link_targets": "ec42331442000d577f15bdb66430fe50a0a5fcae1865eb91749c597822615e60",
+            "media_targets": "0bb35645c8cd8ee68495fec01419ceafcb06bf04ba87203482a112406d0451e3",
+            "visibility_hints": "37ad3164086afb555a9bd3b34b19c4b3a22278e3840244293d7d6a20452c281d",
+            "final_url": "be5db07686b500318c1d2d179ba10d3c4fbc701507f03dc864bb592720379f52",
+            "base_url": "be5db07686b500318c1d2d179ba10d3c4fbc701507f03dc864bb592720379f52",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "be1023209251dbf9282950c858a3e1b83f65076e3f0949d991613eb08b557833",
+            "link_targets": "ec42331442000d577f15bdb66430fe50a0a5fcae1865eb91749c597822615e60",
+            "media_targets": "0bb35645c8cd8ee68495fec01419ceafcb06bf04ba87203482a112406d0451e3",
+            "visibility_hints": "9f9ed67fa4d808712f7fb108796e2aa94c68edaf72aa5c2835f6b1a0a78612bd",
+            "final_url": "be5db07686b500318c1d2d179ba10d3c4fbc701507f03dc864bb592720379f52",
+            "base_url": "be5db07686b500318c1d2d179ba10d3c4fbc701507f03dc864bb592720379f52",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "If you wish to be enrolled in our family practice, you must first complete the registration form found below.\nOnce you have completed a Meet-&-Greet session with the physician and you become enrolled in their practice, you will be able to use the Family Practice Book Appointment Today button to schedule subsequent appointments.\nWalk-In Patients – Book Appointment Today Family Practice Book Appointment Today Register for Family Practice Today .\nIf both you and the doctor agree to move forward, you will be given a final registration form.\nThis form completes the family practice rostering process and officially registers you with the clinic.\nIf you are or were rostered with another family doctor, your medical records will need to be transferred.\nYour physician will let you know when your next physical exam should be booked based on your age and health history.\nDo you accept Walk-Ins or is e",
+          "current_excerpt": "If you wish to be enrolled in our family practice, you must first complete the registration form found below.\nOnce you have completed a Meet-&-Greet session with the physician and you become enrolled in their practice, you will be able to use the Family Practice Book Appointment Today button to schedule subsequent appointments.\nWalk-In Patients – Book Appointment Today Family Practice Book Appointment Today Register for Family Practice Today .\nIf both you and the doctor agree to move forward, you will be given a final registration form.\nThis form completes the family practice rostering process and officially registers you with the clinic.\nIf you are or were rostered with another family doctor, your medical records will need to be transferred.\nYour physician will let you know when your next physical exam should be booked based on your age and health history.\nDo you accept Walk-Ins or is everything appointment-based?\nWe accept walk-ins during operational hours, however walk-in doctor availability is subject to clinic volume.\nWe accept appointment for rostered patients to book appointments with their family doctors.\nHow early should I book a family doctor appointment?\nRostered patients may select their family physician.\nWalk-in physician availability depends on scheduling.\nIf you are a rostered family practice patient, you can book an appointment with your family doctor for prescr",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:19:51+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-26T18:06:06+00:00",
+      "observations_count": 4
     },
     {
       "id": "0546e3c864ebb0a7d5",
@@ -26856,7 +27189,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "923ca3485b3283ebfa0704188bf177c386aabfe8eb16069d54ce8049b881be00",
-      "new_hash": "57db6aeb5d62018c49b704467693bf469712df1969a183e31264ad0fbde8a46a",
+      "new_hash": "d3ee682681625484e1d9750ef1e35a5613ca7b141181f80539fb79f774e4f151",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -26873,7 +27206,7 @@
         "text": "8826472d54bdb1f1e9e174794036ad2e11f33c162afc936111d6b79dc23812fd",
         "link_targets": "95efc21ca32753c607e9a5c1971af0678debaa080dfb31f91ecbe737c2be5175",
         "media_targets": "99bebec3854353731e12724dc9e90653e90ac6f231d9dd311418551fd7863623",
-        "visibility_hints": "5187479bafb39127b4abc522e645c4fbc38c2c9c1ac175dfaef2860879060cbd",
+        "visibility_hints": "7f8eb7bf9761f29fb7bb1b40fac186b37c88ad42055fa0233d595c802084161a",
         "final_url": "36416426b71bf2b9fe8dbc0f9a3b11622490f329cfce3df004ce9b16e8ace0a6",
         "base_url": "36416426b71bf2b9fe8dbc0f9a3b11622490f329cfce3df004ce9b16e8ace0a6",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
@@ -26970,10 +27303,39 @@
           "possible_claim": "unclear",
           "matched_excerpts": [],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "90519ae34b82c06f55",
+          "detected_at": "2026-12-26T18:06:07+00:00",
+          "old_hash": "57db6aeb5d62018c49b704467693bf469712df1969a183e31264ad0fbde8a46a",
+          "new_hash": "d3ee682681625484e1d9750ef1e35a5613ca7b141181f80539fb79f774e4f151",
+          "prior_component_hashes": {
+            "text": "8826472d54bdb1f1e9e174794036ad2e11f33c162afc936111d6b79dc23812fd",
+            "link_targets": "95efc21ca32753c607e9a5c1971af0678debaa080dfb31f91ecbe737c2be5175",
+            "media_targets": "99bebec3854353731e12724dc9e90653e90ac6f231d9dd311418551fd7863623",
+            "visibility_hints": "5187479bafb39127b4abc522e645c4fbc38c2c9c1ac175dfaef2860879060cbd",
+            "final_url": "36416426b71bf2b9fe8dbc0f9a3b11622490f329cfce3df004ce9b16e8ace0a6",
+            "base_url": "36416426b71bf2b9fe8dbc0f9a3b11622490f329cfce3df004ce9b16e8ace0a6",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "8826472d54bdb1f1e9e174794036ad2e11f33c162afc936111d6b79dc23812fd",
+            "link_targets": "95efc21ca32753c607e9a5c1971af0678debaa080dfb31f91ecbe737c2be5175",
+            "media_targets": "99bebec3854353731e12724dc9e90653e90ac6f231d9dd311418551fd7863623",
+            "visibility_hints": "7f8eb7bf9761f29fb7bb1b40fac186b37c88ad42055fa0233d595c802084161a",
+            "final_url": "36416426b71bf2b9fe8dbc0f9a3b11622490f329cfce3df004ce9b16e8ace0a6",
+            "base_url": "36416426b71bf2b9fe8dbc0f9a3b11622490f329cfce3df004ce9b16e8ace0a6",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Townline Walk-in & Family Medical clinic Home Services About Us Contact Booking Call Us: 519-260-8100 Walk-in Patients Book Appointment Family Patients Book Appointment New Family Doctors Joining August 2025 REGISTER NOW AS A FAMILY PATIENT Dr.\nMehreen Saif is a compassionate female family physician with a special interest in Integrated Medicine, which focuses on healing the mind, body, and soul as one.\nMuhammad Waqar Faisal is an experienced male family physician with advanced qualifications from the UK’s Royal Colleges.\nClick to Register as a Family Practice Patient WHAT TO EXPECT AFTER SUBMITTING THE REGISTRATION FORM 1.\nMutual Agreement: If both you and the doctor agree to proceed, you will be provided with the final registration form to complete the onboarding process.\nTransfer of Medical Records (if applicable): If you currently have a family physician and would like us to obtain y",
+          "current_excerpt": "Townline Walk-in & Family Medical clinic Home Services About Us Contact Booking Call Us: 519-260-8100 Walk-in Patients Book Appointment Family Patients Book Appointment New Family Doctors Joining August 2025 REGISTER NOW AS A FAMILY PATIENT Dr.\nMehreen Saif is a compassionate female family physician with a special interest in Integrated Medicine, which focuses on healing the mind, body, and soul as one.\nMuhammad Waqar Faisal is an experienced male family physician with advanced qualifications from the UK’s Royal Colleges.\nClick to Register as a Family Practice Patient WHAT TO EXPECT AFTER SUBMITTING THE REGISTRATION FORM 1.\nMutual Agreement: If both you and the doctor agree to proceed, you will be provided with the final registration form to complete the onboarding process.\nTransfer of Medical Records (if applicable): If you currently have a family physician and would like us to obtain your previous medical records, you will need to sign a medical release form.\nHours of Operation Sunday: Closed Monday: 9:30 am – 6:00 pm Tuesday: 9:30 am – 6:00 pm Wednesday: 9:30 am – 6:00 pm Thursday: 9:30 am – 6:00 pm Friday: 9:30 am – 5:30 pm Saturday: 9:30 am – 2:30 pm Synchronized with Google in real time Holiday Hours our location Conveniently located with everything else you need Restaurants Nearby Pharmacy Accessible Free Parking TESTIMONIALS What our patients say\nWe have successfully re",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:19:51+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-26T18:06:07+00:00",
+      "observations_count": 4
     },
     {
       "id": "3f34ea95490ae865ab",
@@ -27465,7 +27827,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "4a659c49e002099bbf7674f2a1b847d3c79d52a886b4b3d0036be20a89805841",
-      "new_hash": "36488d6563f4df1eedf246c65da9289f8820e78e1a07727d43ab539c9b01dd6d",
+      "new_hash": "e048df9948b1c6a6be7de106feb837544edeff2c6c96f28c9dd4d7e640ad349f",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -27479,19 +27841,81 @@
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
       "current_component_hashes": {
-        "text": "f1a87ae9ec52bc14762799fb3ed6c2826941f81c472f9bbefd6d8939d72666c2",
-        "link_targets": "fbfa36f418f245938d9ab3acc87f9d97b8ccbf7c290d87393aca8462b961dc5c",
+        "text": "4d65de279a1f980117d725e61500173cd301b3428da35f1d6dcbb3d932fb92cb",
+        "link_targets": "770b305a4e5e1919edde4e373b85036510703bc891bd72d5e4279441a50ebff4",
         "media_targets": "56042d7dbb5e69c3e9ed448c1213305ad3f4525d402bd13225c29b8de6d8c445",
-        "visibility_hints": "4188cb71a67e186cddfc345bdbb1a2bdbc3a784deb43802aaf15a551199b029e",
+        "visibility_hints": "b1980fd3d04e8088c0da465f208e5c7381d6f62964c8d40f170e9392fcae85a5",
         "final_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
         "base_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
       "prior_excerpt": "Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 22 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 23 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 24 5pm to 7:30pm Dr.\nSaturday December 26 Closed Clinic closed December 25 and 26 for statutory holidays.\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 5:00–7:00 PM Thursday, December 10 5:00–7:30 PM Saturday, December 12 9:00 AM–12:00 PM Thursday, December 17 5:00–7:30 PM Thursday, December 24 5:00–7:30 PM Christmas Eve hours Monday, December 28 Statutory holiday – cl",
-      "current_excerpt": "Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 22 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 23 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 24 5pm to 7:30pm Dr.\nSaturday December 26 Closed Clinic closed December 25 and 26 for statutory holidays.\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 5:00–7:00 PM Thursday, December 10 5:00–7:30 PM Saturday, December 12 9:00 AM–12:00 PM Thursday, December 17 5:00–7:30 PM Thursday, December 24 5:00–7:30 PM Christmas Eve hours Monday, December 28 Statutory holiday – clinic closed Tuesday, December 29 1:00–7:00 PM Thursday, December 31 9:00 AM–12:00 PM 4:00–7:30 PM New Year’s Eve hours January 2027 Thursday, Janu\nDec 28 closed.",
+      "current_excerpt": "Registered patients can schedule appointments online through our secure booking system.\nAlKhatib’s FHO Group Weekly AFTER HOURS Schedule (UPDATED WEEKLY) Date Hours Doctor Address Phone Notes Monday December 28 Closed Clinic closed December 28 and January 1 for the holidays.\nNo walk-ins accepted Thursday December 31 9 am – noon 4 pm – 7:30 pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 5:00–7:00 PM Thursday, December 10 5:00–7:30 PM Saturday, December 12 9:00 AM–12:00 PM Thursday, December 17 5:00–7:30 PM Thursday, December 24 5:00–7:30 PM Christmas Eve hours Monday, December 28 Statutory holiday – clinic closed Tuesday, December 29 1:00–7:00 PM Thursday, December 31 9:00 AM–12:00 PM 4:00–7:30 PM New Year’s Eve hours January 2027 Thursday, Janu\nDec 28 closed.",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "initial_transition": {
+        "id": "698c5fd4a6a9b3b67f",
+        "detected_at": "2026-12-23T19:36:56+00:00",
+        "old_hash": "4a659c49e002099bbf7674f2a1b847d3c79d52a886b4b3d0036be20a89805841",
+        "new_hash": "36488d6563f4df1eedf246c65da9289f8820e78e1a07727d43ab539c9b01dd6d",
+        "prior_component_hashes": {
+          "text": "bf244acd4c5fb1a3bb5c2fdac3fa94fa2a98e0310d4923a2b8b6daafbf20ed1a",
+          "link_targets": "fbfa36f418f245938d9ab3acc87f9d97b8ccbf7c290d87393aca8462b961dc5c",
+          "media_targets": "dde34e225305af396aea9650d775262c8fdf97fede3f1c3aca5abfdcf26410ae",
+          "visibility_hints": "4188cb71a67e186cddfc345bdbb1a2bdbc3a784deb43802aaf15a551199b029e",
+          "final_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+          "base_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+          "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+        },
+        "current_component_hashes": {
+          "text": "f1a87ae9ec52bc14762799fb3ed6c2826941f81c472f9bbefd6d8939d72666c2",
+          "link_targets": "fbfa36f418f245938d9ab3acc87f9d97b8ccbf7c290d87393aca8462b961dc5c",
+          "media_targets": "56042d7dbb5e69c3e9ed448c1213305ad3f4525d402bd13225c29b8de6d8c445",
+          "visibility_hints": "4188cb71a67e186cddfc345bdbb1a2bdbc3a784deb43802aaf15a551199b029e",
+          "final_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+          "base_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+          "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+        },
+        "prior_excerpt": "Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 22 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 23 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 24 5pm to 7:30pm Dr.\nSaturday December 26 Closed Clinic closed December 25 and 26 for statutory holidays.\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 5:00–7:00 PM Thursday, December 10 5:00–7:30 PM Saturday, December 12 9:00 AM–12:00 PM Thursday, December 17 5:00–7:30 PM Thursday, December 24 5:00–7:30 PM Christmas Eve hours Monday, December 28 Statutory holiday – cl",
+        "current_excerpt": "Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 22 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 23 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 24 5pm to 7:30pm Dr.\nSaturday December 26 Closed Clinic closed December 25 and 26 for statutory holidays.\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 5:00–7:00 PM Thursday, December 10 5:00–7:30 PM Saturday, December 12 9:00 AM–12:00 PM Thursday, December 17 5:00–7:30 PM Thursday, December 24 5:00–7:30 PM Christmas Eve hours Monday, December 28 Statutory holiday – clinic closed Tuesday, December 29 1:00–7:00 PM Thursday, December 31 9:00 AM–12:00 PM 4:00–7:30 PM New Year’s Eve hours January 2027 Thursday, Janu\nDec 28 closed.",
+        "possible_claim": "unclear",
+        "matched_excerpts": [],
+        "extraction_version": "review-context-v2"
+      },
+      "transition_history": [
+        {
+          "id": "3af61914eb10c4bc79",
+          "detected_at": "2026-12-26T18:06:19+00:00",
+          "old_hash": "36488d6563f4df1eedf246c65da9289f8820e78e1a07727d43ab539c9b01dd6d",
+          "new_hash": "e048df9948b1c6a6be7de106feb837544edeff2c6c96f28c9dd4d7e640ad349f",
+          "prior_component_hashes": {
+            "text": "f1a87ae9ec52bc14762799fb3ed6c2826941f81c472f9bbefd6d8939d72666c2",
+            "link_targets": "fbfa36f418f245938d9ab3acc87f9d97b8ccbf7c290d87393aca8462b961dc5c",
+            "media_targets": "56042d7dbb5e69c3e9ed448c1213305ad3f4525d402bd13225c29b8de6d8c445",
+            "visibility_hints": "4188cb71a67e186cddfc345bdbb1a2bdbc3a784deb43802aaf15a551199b029e",
+            "final_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+            "base_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "4d65de279a1f980117d725e61500173cd301b3428da35f1d6dcbb3d932fb92cb",
+            "link_targets": "770b305a4e5e1919edde4e373b85036510703bc891bd72d5e4279441a50ebff4",
+            "media_targets": "56042d7dbb5e69c3e9ed448c1213305ad3f4525d402bd13225c29b8de6d8c445",
+            "visibility_hints": "b1980fd3d04e8088c0da465f208e5c7381d6f62964c8d40f170e9392fcae85a5",
+            "final_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+            "base_url": "434b6b369d516d517df14a6b40273725fe687efa96f6d7943f3f98a5b1b68ffe",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Registered patients can schedule appointments online through our secure booking system.\nNo walk-ins accepted Tuesday December 22 5pm to 8pm Dr.\nNo walk-ins accepted Wednesday December 23 5pm to 8pm Dr.\nNo walk-ins accepted Thursday December 24 5pm to 7:30pm Dr.\nSaturday December 26 Closed Clinic closed December 25 and 26 for statutory holidays.\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 5:00–7:00 PM Thursday, December 10 5:00–7:30 PM Saturday, December 12 9:00 AM–12:00 PM Thursday, December 17 5:00–7:30 PM Thursday, December 24 5:00–7:30 PM Christmas Eve hours Monday, December 28 Statutory holiday – cl",
+          "current_excerpt": "Registered patients can schedule appointments online through our secure booking system.\nAlKhatib’s FHO Group Weekly AFTER HOURS Schedule (UPDATED WEEKLY) Date Hours Doctor Address Phone Notes Monday December 28 Closed Clinic closed December 28 and January 1 for the holidays.\nNo walk-ins accepted Thursday December 31 9 am – noon 4 pm – 7:30 pm Dr.\nNo walk-ins accepted If the doctor in After Hour Clinic is NOT Dr Al Khatib - then its for urgent issues only (such as fever, new ear pain, new rash, UTI, asthma attack etc).\nIf a call is needed, call the on call physician between 4:30 pm- 6:30 pm to reserve a spot.\nNo intake after 6:30pm.\nAlkhatib’s After - hours days: FOR FHO Patients WEEKDAYS : Please check in 4:45 PM and try to check in before 7:30 max- I will not accept pts after 7:30 as the clinic gets very busy.\nDecember 2026 Thursday, December 3 5:00–7:00 PM Thursday, December 10 5:00–7:30 PM Saturday, December 12 9:00 AM–12:00 PM Thursday, December 17 5:00–7:30 PM Thursday, December 24 5:00–7:30 PM Christmas Eve hours Monday, December 28 Statutory holiday – clinic closed Tuesday, December 29 1:00–7:00 PM Thursday, December 31 9:00 AM–12:00 PM 4:00–7:30 PM New Year’s Eve hours January 2027 Thursday, Janu\nDec 28 closed.",
+          "possible_claim": "unclear",
+          "matched_excerpts": [],
+          "extraction_version": "review-context-v2"
+        }
+      ],
+      "last_detected_at": "2026-12-26T18:06:19+00:00",
+      "observations_count": 2
     },
     {
       "id": "d99231fa39d38bcd13",
@@ -28027,7 +28451,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "3916f179fe1ba431a27bbc35c92aea9597460ecb6009e8e0f4131d4798b8d03f",
-      "new_hash": "d44de8caf3b4d16ac4ea182540fd54529b00f96eca4e9679a1a67cf1a55f8915",
+      "new_hash": "73b767ab6512fa653dbd341e71cdf45a9f6e18a7ea462bdba3a8f1339406dd4e",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -28042,9 +28466,9 @@
       },
       "current_component_hashes": {
         "text": "1f14650c73b9b7ea4f79aa09dc539a3e0538c86a99559ae6a37b10591bdac0c5",
-        "link_targets": "b7b9a5b95af3ca97b95c093372ebf10c4658ee3fc180e175f71f61fe682eb7b5",
+        "link_targets": "026c89bf88440053a9a72034d5536b8ab1d28719b547fc8eb51c023d1563ea06",
         "media_targets": "0ad4bb62ca6cdc063c77da8c1bc50beb405612a60e69c0b4c5b8d37526aee258",
-        "visibility_hints": "6a241162cff822e027d2bc23285a9639049c9f7b177a02c89a6689ef0c11cbc3",
+        "visibility_hints": "8b0204a0da52a7efdd36f8bc4e2d9ddda0d63a83642a60c0179f390861a91a39",
         "final_url": "39e99cb72dfb99f8486868e71a5d07de950349223289c3bff7992869ce34530b",
         "base_url": "39e99cb72dfb99f8486868e71a5d07de950349223289c3bff7992869ce34530b",
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
@@ -28149,10 +28573,41 @@
             "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more."
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "634c02c8c27545fdc6",
+          "detected_at": "2026-12-26T18:06:38+00:00",
+          "old_hash": "d44de8caf3b4d16ac4ea182540fd54529b00f96eca4e9679a1a67cf1a55f8915",
+          "new_hash": "73b767ab6512fa653dbd341e71cdf45a9f6e18a7ea462bdba3a8f1339406dd4e",
+          "prior_component_hashes": {
+            "text": "1f14650c73b9b7ea4f79aa09dc539a3e0538c86a99559ae6a37b10591bdac0c5",
+            "link_targets": "b7b9a5b95af3ca97b95c093372ebf10c4658ee3fc180e175f71f61fe682eb7b5",
+            "media_targets": "0ad4bb62ca6cdc063c77da8c1bc50beb405612a60e69c0b4c5b8d37526aee258",
+            "visibility_hints": "6a241162cff822e027d2bc23285a9639049c9f7b177a02c89a6689ef0c11cbc3",
+            "final_url": "39e99cb72dfb99f8486868e71a5d07de950349223289c3bff7992869ce34530b",
+            "base_url": "39e99cb72dfb99f8486868e71a5d07de950349223289c3bff7992869ce34530b",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "1f14650c73b9b7ea4f79aa09dc539a3e0538c86a99559ae6a37b10591bdac0c5",
+            "link_targets": "026c89bf88440053a9a72034d5536b8ab1d28719b547fc8eb51c023d1563ea06",
+            "media_targets": "0ad4bb62ca6cdc063c77da8c1bc50beb405612a60e69c0b4c5b8d37526aee258",
+            "visibility_hints": "8b0204a0da52a7efdd36f8bc4e2d9ddda0d63a83642a60c0179f390861a91a39",
+            "final_url": "39e99cb72dfb99f8486868e71a5d07de950349223289c3bff7992869ce34530b",
+            "base_url": "39e99cb72dfb99f8486868e71a5d07de950349223289c3bff7992869ce34530b",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more.\nPlease note: new patients must identify as Indigenous including First Nations (Status/Non-Status), Métis, or Inuit or or direct household member of an current patient at DAHC.\nIf you’d like to become a patient, please complete the “New Patient Request” form below.\nCookie Settings Accept All Manage consent Close Privacy Overview This website uses cookies to improve your experience while you navigate through the website.\nSAVE & ACCEPT De dwa da dehs nye>s Aboriginal Health Centre De dwa da dehs nye>s Aboriginal Health Centre Join the Team we're hiring This-is-our-shot CCA-Acredited By Canadian Centre for Accreditation De dwa da dehs nye>s Aboriginal Health Centre",
+          "current_excerpt": "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more.\nPlease note: new patients must identify as Indigenous including First Nations (Status/Non-Status), Métis, or Inuit or or direct household member of an current patient at DAHC.\nIf you’d like to become a patient, please complete the “New Patient Request” form below.\nCookie Settings Accept All Manage consent Close Privacy Overview This website uses cookies to improve your experience while you navigate through the website.\nSAVE & ACCEPT De dwa da dehs nye>s Aboriginal Health Centre De dwa da dehs nye>s Aboriginal Health Centre Join the Team we're hiring This-is-our-shot CCA-Acredited By Canadian Centre for Accreditation De dwa da dehs nye>s Aboriginal Health Centre",
+          "possible_claim": "possible_accepting",
+          "matched_excerpts": [
+            "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more."
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:20:28+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-26T18:06:38+00:00",
+      "observations_count": 4
     },
     {
       "id": "8f57f7f189ea3147f3",
@@ -28164,7 +28619,7 @@
       ],
       "source_kind": "intake evidence",
       "old_hash": "46b876af6411a1abb6413b15a23caf195d3ceb77ba14fe9b9623108f25f9f5e3",
-      "new_hash": "4218c9454d59d844b29ac0dcb97bb4b8ac69548962b355d062b622288580b4d4",
+      "new_hash": "da7223b2e1c71605c1ac8509de668b2d1b7ee1c1822f70a60793001d7169cf82",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
       "review_status": "pending",
@@ -28179,7 +28634,7 @@
       },
       "current_component_hashes": {
         "text": "19d34b8abbc068a4dfb07e144867fd84ae88ef07b79164e0d3cd1be5f7464de4",
-        "link_targets": "b78aa886abc1ff3de1636febb43044ab30e679644153bcfa663ea743d75f7172",
+        "link_targets": "ec37ed07250b8b56ea51be89e6f32620c9f9405ef3b94bb03c5b73418f94ba5e",
         "media_targets": "f8dc6b4ea63e5bcbfad76ebe12bf492680948e166dc1cf9bb1266b4a47fa7013",
         "visibility_hints": "b543bf73994f486d89bcfc0e33b6f2edf4a8265fa3ece9346daa92da0dd67512",
         "final_url": "9a8cf29f61d8d850f3569192c2b91d79a86f0696156b880de7fc6654b1f37d00",
@@ -28286,10 +28741,41 @@
             "It is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse"
           ],
           "extraction_version": "review-context-v2"
+        },
+        {
+          "id": "ec68fb557d3c6e0b28",
+          "detected_at": "2026-12-26T18:06:39+00:00",
+          "old_hash": "4218c9454d59d844b29ac0dcb97bb4b8ac69548962b355d062b622288580b4d4",
+          "new_hash": "da7223b2e1c71605c1ac8509de668b2d1b7ee1c1822f70a60793001d7169cf82",
+          "prior_component_hashes": {
+            "text": "19d34b8abbc068a4dfb07e144867fd84ae88ef07b79164e0d3cd1be5f7464de4",
+            "link_targets": "b78aa886abc1ff3de1636febb43044ab30e679644153bcfa663ea743d75f7172",
+            "media_targets": "f8dc6b4ea63e5bcbfad76ebe12bf492680948e166dc1cf9bb1266b4a47fa7013",
+            "visibility_hints": "b543bf73994f486d89bcfc0e33b6f2edf4a8265fa3ece9346daa92da0dd67512",
+            "final_url": "9a8cf29f61d8d850f3569192c2b91d79a86f0696156b880de7fc6654b1f37d00",
+            "base_url": "9a8cf29f61d8d850f3569192c2b91d79a86f0696156b880de7fc6654b1f37d00",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "current_component_hashes": {
+            "text": "19d34b8abbc068a4dfb07e144867fd84ae88ef07b79164e0d3cd1be5f7464de4",
+            "link_targets": "ec37ed07250b8b56ea51be89e6f32620c9f9405ef3b94bb03c5b73418f94ba5e",
+            "media_targets": "f8dc6b4ea63e5bcbfad76ebe12bf492680948e166dc1cf9bb1266b4a47fa7013",
+            "visibility_hints": "b543bf73994f486d89bcfc0e33b6f2edf4a8265fa3ece9346daa92da0dd67512",
+            "final_url": "9a8cf29f61d8d850f3569192c2b91d79a86f0696156b880de7fc6654b1f37d00",
+            "base_url": "9a8cf29f61d8d850f3569192c2b91d79a86f0696156b880de7fc6654b1f37d00",
+            "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+          },
+          "prior_excerpt": "Skip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nOutreach Teams: Nurse Practitioner Registered Nurse Outreach and Service Navigation Worker Together, these teams deliver a wide range of services including medical assessments, mental health support, harm reduction, sexual health care, wound care, immunizations, and connections to community resources.\nIt is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a prim",
+          "current_excerpt": "Skip to main content Skip to footer Grand River Community Health Centre Menu Your Health Expand sub pages Your Health Seeking a Family Doctor or Nurse Practitioner Flu Shot Clinic RSV Vaccine Clinic Gender Affirming Clinic Midwife Outreach Nutrition Counselling Online Appointment Booking Partner Agencies Primary Health Care Seniors Assessment Service Social Prescribing and Navigation Social Work a\nOutreach Teams: Nurse Practitioner Registered Nurse Outreach and Service Navigation Worker Together, these teams deliver a wide range of services including medical assessments, mental health support, harm reduction, sexual health care, wound care, immunizations, and connections to community resources.\nIt is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse ",
+          "possible_claim": "possible_limited",
+          "matched_excerpts": [
+            "It is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse"
+          ],
+          "extraction_version": "review-context-v2"
         }
       ],
-      "last_detected_at": "2026-12-25T19:20:29+00:00",
-      "observations_count": 3
+      "last_detected_at": "2026-12-26T18:06:39+00:00",
+      "observations_count": 4
     },
     {
       "id": "0540561d2900af5d8c",
@@ -28885,6 +29371,240 @@
       "current_excerpt": "Hours of Operation Monday: Closed Tuesday: 9:00 am – 5:00 pm Wednesday: Closed Thursday: Closed Friday: Closed Saturday: Closed Sunday: Closed Synchronized with Google in real time our location Conveniently located with everything else you need Restaurants and Groceries Nearby On-site Pharmacy Accessible Free Parking TESTIMONIALS What our patients say 4.1 117 reviews Connie Deighan My previous doc\nNnamdi Orazulike is our family physician—Kind and attentive.\nWe have successfully recruited over 200 talented physicians to serve patients at our various locations in Ontario.\nTechnology We use bleeding edge technology powered by machine intelligence to ensure low wait times with real-time notification of when it is your turn so you do not have to wait Patient Care We employ only the best physicians and allied healthcare professionals in Ontario, who are carefully vetted and onboarded to provide you with the best quality episodic care Innovation We care about the patien\nComprised of experienced physicians, compassionate nurses, and friendly support staff, we’re committed to your health and well-being.\nAlex Yeh, BASc Co-Founder, Verismo Apps BASc, University of Toronto Jordan Liu, BASc Co-Founder, Verismo Apps BASc, University of Toronto 725 Bridge Street West, Unit 202, Waterloo, ON N2V 2H1 519-340-2164 519-340-1818 bridge@verismohealth.com LinkedIn Facebook Instagram Hours Monday: Cl",
       "possible_claim": "unclear",
       "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "8d13ed36b926ee4954",
+      "detected_at": "2026-12-26T18:06:09+00:00",
+      "url": "https://www.bfmc.ca/for-patients",
+      "clinic_ids": [
+        "c062"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "11ab382bce383a864ac328d2c4a85d82212c8fcb996e63cfdfbd8a4e218c023f",
+      "new_hash": "d2ba699958baa95db2bb846549fcb7434676f223dd63db994ab2faf63f5bbf05",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_component_hashes": {
+        "text": "d0beabca181bdba8212a6ea61c509936e40dfc1789f6b7e81c562cac3105c2d2",
+        "link_targets": "0dd34f1b72c2b6169d7d95d18c843bc6f3ec47e2d54d54b970bdb2e87b243d7f",
+        "media_targets": "022508c17a23ddb2ece672fa04043bb58b85f3712d84b51cd58ac85368936545",
+        "visibility_hints": "e9c53e51cbde5559c349001671a5580f52a8fe316c58fe48deca9e14a9a35ae7",
+        "final_url": "a9b025d585b631df685af398ec61f50174686a9b3bb15e0330a2aeb5e05e2dec",
+        "base_url": "a9b025d585b631df685af398ec61f50174686a9b3bb15e0330a2aeb5e05e2dec",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "current_component_hashes": {
+        "text": "d0beabca181bdba8212a6ea61c509936e40dfc1789f6b7e81c562cac3105c2d2",
+        "link_targets": "0dd34f1b72c2b6169d7d95d18c843bc6f3ec47e2d54d54b970bdb2e87b243d7f",
+        "media_targets": "3f8986bc78db123bbe2be917d4c2ea48302dcb5db627d8141e41ffcaf3c1c31b",
+        "visibility_hints": "16ec909292ebf74cb979046ece7ad1de7f783838e3a431bf7ff8f279a540731f",
+        "final_url": "a9b025d585b631df685af398ec61f50174686a9b3bb15e0330a2aeb5e05e2dec",
+        "base_url": "a9b025d585b631df685af398ec61f50174686a9b3bb15e0330a2aeb5e05e2dec",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "prior_excerpt": "Our clinic is NOT accepting any new patients.\nPlease refer to the link below: The London & District Academy of Medicine - Doctors Accepting patients page (click here) or Health Care Connect .\nYour care is always shared by team members that include your Family Physician, Residents on the team, and a Family Practice Nurse.\nOther extended members of the team that may share in your care include a Nurse Practitioner, Social Worker, Mental Health Specialists, Dietitian, and Occupational Therapist.\nIt is important to know that your Family Physician and Family Practice Nurse will be aware of the care provided by any other members of the team.\nT here is always a physician available to help you 24 hours a day, every day .",
+      "current_excerpt": "Our clinic is NOT accepting any new patients.\nPlease refer to the link below: The London & District Academy of Medicine - Doctors Accepting patients page (click here) or Health Care Connect .\nYour care is always shared by team members that include your Family Physician, Residents on the team, and a Family Practice Nurse.\nOther extended members of the team that may share in your care include a Nurse Practitioner, Social Worker, Mental Health Specialists, Dietitian, and Occupational Therapist.\nIt is important to know that your Family Physician and Family Practice Nurse will be aware of the care provided by any other members of the team.\nT here is always a physician available to help you 24 hours a day, every day .",
+      "possible_claim": "conflicting_or_conditional",
+      "matched_excerpts": [
+        "Our clinic is NOT accepting any new patients.",
+        "Please refer to the link below: The London & District Academy of Medicine - Doctors Accepting patients page (click here) or Health Care Connect ."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "2bf255f1d8b648495c",
+      "detected_at": "2026-12-26T18:06:11+00:00",
+      "url": "https://smhc.net/",
+      "clinic_ids": [
+        "c072"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "a661d0df404ac2cbf03a73fea3c64f7c6f880c27b7a17d12dce3b92ec445f949",
+      "new_hash": "375f628726d3ebe7887d9ed4a6fae596af82d46153236f4e4af53e0bcae14ce2",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_component_hashes": {
+        "text": "f99d939a405646e5abb1743f623f491f94297c8b94077a26a13b71ab9dd4fffa",
+        "link_targets": "35cf303f1429fa5d44a3fbab7b6b8f2976355898c178643163b8bc258d04ca6b",
+        "media_targets": "7cb179221923bab792695e3562f07ac02ef77c55ba191489484ee03c28b59217",
+        "visibility_hints": "5faa37f22ff54966d48b9f999f1f728d333065321b6908a6613e768745b39215",
+        "final_url": "a0d459173ea0c67ba9092e4cea4d212c7dc8bb1195dd9f0b44cbd502307b3f42",
+        "base_url": "a0d459173ea0c67ba9092e4cea4d212c7dc8bb1195dd9f0b44cbd502307b3f42",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "current_component_hashes": {
+        "text": "a84b840710ad1be99bcc01cca0fec2b223c4c5fe93678ebfa25d70ce5e4b30e5",
+        "link_targets": "35cf303f1429fa5d44a3fbab7b6b8f2976355898c178643163b8bc258d04ca6b",
+        "media_targets": "7cb179221923bab792695e3562f07ac02ef77c55ba191489484ee03c28b59217",
+        "visibility_hints": "5faa37f22ff54966d48b9f999f1f728d333065321b6908a6613e768745b39215",
+        "final_url": "a0d459173ea0c67ba9092e4cea4d212c7dc8bb1195dd9f0b44cbd502307b3f42",
+        "base_url": "a0d459173ea0c67ba9092e4cea4d212c7dc8bb1195dd9f0b44cbd502307b3f42",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "prior_excerpt": "Meet our New Medical Operations Administrator Our Administrative Director, Mary Hay, is semi-retiring on September 1, and taking on a purely financial role.\nReycraft is currently accepting patients who are family members of his existing patients.\nFaraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients.\nOne-Stop Shop Health Care Southwest Middlesex Health Centre is a non-profit, charitable community-governed organization in Mount Brydges, Ontario that provides comprehensive primary care, health promotion, disease prevention and management, education and research for the benefit of our enrolled clients.\nAs a “one-stop shop” for all your healthcare needs, we have staff physicians, medical residents, and family practice registered nurses.\nSocial Worker Please inquire with your physician about a referral.\n519-264-2800",
+      "current_excerpt": "Meet our New Medical Operations Administrator Our Administrative Director, Mary Hay, is semi-retiring on September 1, and taking on a purely financial role.\nReycraft is currently accepting patients who are family members of his existing patients.\nFaraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients.\nOne-Stop Shop Health Care Southwest Middlesex Health Centre is a non-profit, charitable community-governed organization in Mount Brydges, Ontario that provides comprehensive primary care, health promotion, disease prevention and management, education and research for the benefit of our enrolled clients.\nAs a “one-stop shop” for all your healthcare needs, we have staff physicians, medical residents, and family practice registered nurses.\nSocial Worker Please inquire with your physician about a referral.\n519-264-2800 x2333 Occupational Therapist Please inquire with your physician about a referral.\nStaff Physicians Experienced family doctors certified by the College of Family Physicians of Canada and faculty members of the Department of Family Physicians at Western.\nRegistered Nurses Family practice registered nurses are your first point of contact.\nDietician Please inquire with your physician about a referral.\nHours of Operation Medical Centre Monday 9:00 am - 5:00 pm Tuesday 9:00 am - 5:00 pm Wednesday Lim",
+      "possible_claim": "possible_accepting",
+      "matched_excerpts": [
+        "Reycraft is currently accepting patients who are family members of his existing patients.",
+        "Faraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "58e52b7a8ec189a944",
+      "detected_at": "2026-12-26T18:06:12+00:00",
+      "url": "https://www.forbesparkmedical.com/new-patients",
+      "clinic_ids": [
+        "c099"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "acb9618e7167b1e950945b2da126c8dac8b763e0b6cd52351ab51f4ca5bab661",
+      "new_hash": "08ed89bd5e9154ef6abad8264be18235fbe8a71c3ad61cb7e15d9d82b66475e0",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_component_hashes": {
+        "text": "61a5f47f25ee0356cdc3cabf50d31428dc13943b2ff09dfbb4c0beb953d3308c",
+        "link_targets": "bf2a69a1c68c6d8964bad4a018df0c0392a3e2a7628edf7ae022314fe948afb3",
+        "media_targets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "visibility_hints": "3502d83a6fa95ae4d8d1b7eb0a03573a8a6a4fbbd789945b4dd0c9d172636722",
+        "final_url": "0cac77b42c8e9bd35abc26966e72d390394bd57a13be5cb557a0c80e00332b18",
+        "base_url": "0cac77b42c8e9bd35abc26966e72d390394bd57a13be5cb557a0c80e00332b18",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "current_component_hashes": {
+        "text": "61a5f47f25ee0356cdc3cabf50d31428dc13943b2ff09dfbb4c0beb953d3308c",
+        "link_targets": "bf2a69a1c68c6d8964bad4a018df0c0392a3e2a7628edf7ae022314fe948afb3",
+        "media_targets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "visibility_hints": "e70edd7594f4859cfc8a11d879a951ab6428bc9133681ad2ebb82cd79559d9c2",
+        "final_url": "0cac77b42c8e9bd35abc26966e72d390394bd57a13be5cb557a0c80e00332b18",
+        "base_url": "0cac77b42c8e9bd35abc26966e72d390394bd57a13be5cb557a0c80e00332b18",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "prior_excerpt": "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time.",
+      "current_excerpt": "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time.",
+      "possible_claim": "possible_closed",
+      "matched_excerpts": [
+        "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "687b5fd4b0666c3527",
+      "detected_at": "2026-12-26T18:06:20+00:00",
+      "url": "https://www.drjonathongriffin.ca/",
+      "clinic_ids": [
+        "c159"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "f64768b650ed09cfa2a33c08481c6d8fc020834ff8d3992a62afc182185b306e",
+      "new_hash": "91df97e373c66b6c6d7c38775220b425148e4a4476ae41880ed9ea0df1f747d6",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_component_hashes": {
+        "text": "da3f25871bc04669f0ba4121c37d1a8824cd5955039924720d1f70abc44eb6e9",
+        "link_targets": "374f42a003adc20b545afd644b38c55678f36c17da6a2a1fb45e76a09c7016d3",
+        "media_targets": "2e427cab0b19e90e4b309f0b66d41eb57a536a3d1659dcb79ff6315eafb294e4",
+        "visibility_hints": "e592500c25d87ec97160ebee3266921f9c37b0e53310c2319f4a449bf9b44886",
+        "final_url": "b09f64d8ef3fb413cdc42c67cb1cabbe2a1eccd9483055c2d1ee7e83bec3ff6e",
+        "base_url": "b09f64d8ef3fb413cdc42c67cb1cabbe2a1eccd9483055c2d1ee7e83bec3ff6e",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "current_component_hashes": {
+        "text": "da3f25871bc04669f0ba4121c37d1a8824cd5955039924720d1f70abc44eb6e9",
+        "link_targets": "374f42a003adc20b545afd644b38c55678f36c17da6a2a1fb45e76a09c7016d3",
+        "media_targets": "c3dcd77d02abee9dfaf2becb9499b2cbe5dff908d0d981aae4832f23f07337b3",
+        "visibility_hints": "009cde8d9e6c75e911bf85b20a45b35da7938b4f5e9c168b89ffd4396acedb13",
+        "final_url": "b09f64d8ef3fb413cdc42c67cb1cabbe2a1eccd9483055c2d1ee7e83bec3ff6e",
+        "base_url": "b09f64d8ef3fb413cdc42c67cb1cabbe2a1eccd9483055c2d1ee7e83bec3ff6e",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "prior_excerpt": "We are currently adding patients to our wait list.\nOffice Hours: Monday - 8:30am-4:00pm Tuesday - 8:30am-4:00pm Wednesday - 8:30am-4:00pm Thursday - 8:30am-4:00pm Friday - 8:30am-12:30pm Saturday/Sunday - closed **Office hours subject to change After Hours Clinic: (for urgent medical concerns) Monday - 5:00pm-8:00pm Tuesday - 5:00pm-8:00pm Wednesday - 5:00pm-8:00pm Thursday - 5:00pm-8:00pm Friday- closed Saturday- 8:30am-5:30pm Sunday - closed Sta\nGriffin and the Nurse Practitioner is unable to see you.",
+      "current_excerpt": "We are currently adding patients to our wait list.\nOffice Hours: Monday - 8:30am-4:00pm Tuesday - 8:30am-4:00pm Wednesday - 8:30am-4:00pm Thursday - 8:30am-4:00pm Friday - 8:30am-12:30pm Saturday/Sunday - closed **Office hours subject to change After Hours Clinic: (for urgent medical concerns) Monday - 5:00pm-8:00pm Tuesday - 5:00pm-8:00pm Wednesday - 5:00pm-8:00pm Thursday - 5:00pm-8:00pm Friday- closed Saturday- 8:30am-5:30pm Sunday - closed Sta\nGriffin and the Nurse Practitioner is unable to see you.",
+      "possible_claim": "possible_waitlist",
+      "matched_excerpts": [
+        "We are currently adding patients to our wait list."
+      ],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "fb9b80db45d812941c",
+      "detected_at": "2026-12-26T18:06:21+00:00",
+      "url": "https://londonlambeth.ca/",
+      "clinic_ids": [
+        "c169"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "205f521544f5c4d93e51a9e950c7b15af0e2e9ab5a5db830e4fbb56aad010e5e",
+      "new_hash": "102b920c8380ccb332dcc4d76a8b709c78be665eb4cfcf5088e46155374ea7f1",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_component_hashes": {
+        "text": "8841b4d419d0516c5059aed9f3aa726ff226fd260b6c22b3e73906f97aa28136",
+        "link_targets": "48157a5853e4d38f6daf0a6556481565bf1a9f4ca740192fcda3a43b1ed12aca",
+        "media_targets": "f69fcd499fc1340cd85fd522b011554f82c610eae65432d19a3c45749d9b92ef",
+        "visibility_hints": "543b8cd5a2957c563842330c5af3fc7adea9848e2c890fc5fc8ee537fee1ef61",
+        "final_url": "ee424951d1b903c1ddf1443be7a8d8f22f41616b107e1b34b16e3ac7bd7b0a39",
+        "base_url": "ee424951d1b903c1ddf1443be7a8d8f22f41616b107e1b34b16e3ac7bd7b0a39",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "current_component_hashes": {
+        "text": "151131894d9a4e8835e4f147d288f0d807ad56079c555bb189fc24353fbe544d",
+        "link_targets": "48157a5853e4d38f6daf0a6556481565bf1a9f4ca740192fcda3a43b1ed12aca",
+        "media_targets": "f69fcd499fc1340cd85fd522b011554f82c610eae65432d19a3c45749d9b92ef",
+        "visibility_hints": "a3f1c45bb73ebd24831a10db4e5ee704eb62ed7646e81c562aef5c36cae00d89",
+        "final_url": "ee424951d1b903c1ddf1443be7a8d8f22f41616b107e1b34b16e3ac7bd7b0a39",
+        "base_url": "ee424951d1b903c1ddf1443be7a8d8f22f41616b107e1b34b16e3ac7bd7b0a39",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "prior_excerpt": "London Lambeth Medical Clinic Home Online Services & Fees Our Physicians Patient Information Contact Us More Home Online Services & Fees Our Physicians Patient Information Contact Us Home Online Services & Fees Our Physicians Patient Information Contact Us London Lambeth Medical Clinic London Lambeth Medical Clinic London Lambeth Medical Clinic London Lambeth Medical Clinic Family Physicians Londo\nLONDON LAMBETH FAMILY HEALTH ORGANIZATION Physicians Who Care Our physicians aim to treat your existing conditions, and also work to prevent pain and illness from occurring.\nNote: your physician's office hours may differ from the building hours.\nPlease visit the \"Contact Us\" section for your physician's specific hours of operation.",
+      "current_excerpt": "London Lambeth Medical Clinic Home Online Services & Fees Our Physicians Patient Information Contact Us More Home Online Services & Fees Our Physicians Patient Information Contact Us Home Online Services & Fees Our Physicians Patient Information Contact Us London Lambeth Medical Clinic London Lambeth Medical Clinic London Lambeth Medical Clinic London Lambeth Medical Clinic Family Physicians Londo\nHoliday hours for December 2026-January 2027 Closed: Saturday, December 26 Open: Sunday, December 27 to Thursday, December 31 Phones answered 8:45 a.m.\nClosed: Friday, January 1 Open: Saturday, January 2 and Sunday, January 3 Phones answered 8:45 a.m.\nPlease don't use your physician's main line, as it is not answered and has no voicemail.\nLONDON LAMBETH FAMILY HEALTH ORGANIZATION Physicians Who Care Our physicians aim to treat your existing conditions, and also work to prevent pain and illness from occurring.\nLondon Lambeth Family Health Organization 3090 Colonel Talbot Road Unit 2, London, Ontario N6P 0B3, Canada Main Line: 519-266-2878 - Not answered and no voicemail After Hours Line: 226-213-6992 Building Hours Note: your physician's office hours may differ from the building hours.\nPlease visit the \"Contact Us\" section for your physician's specific hours of operation.",
+      "possible_claim": "unclear",
+      "matched_excerpts": [],
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+    },
+    {
+      "id": "83bd0594378d16f5a9",
+      "detected_at": "2026-12-26T18:06:36+00:00",
+      "url": "https://www.drmichaelvu.ca/",
+      "clinic_ids": [
+        "c230"
+      ],
+      "source_kind": "intake evidence",
+      "old_hash": "c224237b7acb0bddaf1272c6dd5d6611a571343fee36ff05cfaad80bb150a380",
+      "new_hash": "03a8ec3f1e2a123f6fcb670ea124e3d84bb30f05afad4beac9c5d614d48dc779",
+      "extraction_version": "review-context-v2",
+      "assessment_version": "intake-hints-v3",
+      "review_status": "pending",
+      "prior_component_hashes": {
+        "text": "6ffcf00d2c7c09d83659d032bb62b2fa1801fc57d512890e62014b7598ba05f3",
+        "link_targets": "f5b961d9e219109fe8b751612466e2ec0cc06a8c4ddd58bb7b4a4e2ac891208c",
+        "media_targets": "fb4858d95515fbb059c8bdacd188928af60faaaaf4be845d17e88a6be06a62b5",
+        "visibility_hints": "e4c6814f978d3d376d8d1596f137d1b037248c4c14e6a016981503eca383f0f9",
+        "final_url": "5ed5d69dbf463be70604e00e7a207897ff102909706b803e8b9fbd58b73cfe23",
+        "base_url": "5ed5d69dbf463be70604e00e7a207897ff102909706b803e8b9fbd58b73cfe23",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "current_component_hashes": {
+        "text": "6ffcf00d2c7c09d83659d032bb62b2fa1801fc57d512890e62014b7598ba05f3",
+        "link_targets": "f5b961d9e219109fe8b751612466e2ec0cc06a8c4ddd58bb7b4a4e2ac891208c",
+        "media_targets": "c139efe7ff83a27cdf7c7dd00d14422e80b7673b5f242bacb0d59dff315151d7",
+        "visibility_hints": "6b1aeac57c31f8771ee12dbb81793abfbacec83c94565ac22bcabfbb914c2d3f",
+        "final_url": "5ed5d69dbf463be70604e00e7a207897ff102909706b803e8b9fbd58b73cfe23",
+        "base_url": "5ed5d69dbf463be70604e00e7a207897ff102909706b803e8b9fbd58b73cfe23",
+        "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
+      },
+      "prior_excerpt": "Please be advised that our office will be closed from December 23, 2026 through January 3, 2027.\nAt this time, we are not accepting new patients.\nVu has been certified by the College of Family Physicians of Canada (CFPC) and licensed by the College of Physicians and Surgeons of Ontario (CPSO) since 2024.\nIn 2025, he completed a certificate in Acceptance and Commitment (ACT) Therapy from Wilfred Laurier University.\nContact Us Address: 1329 Fuller Street Suite 2 London, Ontario, N5Y 4R1 Contact: Phone: (519) 455-2200 Fax: (519) 471-8725 Clinic Hours: Monday - Friday: 10:00 AM - 3:30 PM Saturday - Sunday: Closed Closed for lunch: 1:00 PM - 2:00 PM By appointment only.",
+      "current_excerpt": "Please be advised that our office will be closed from December 23, 2026 through January 3, 2027.\nAt this time, we are not accepting new patients.\nVu has been certified by the College of Family Physicians of Canada (CFPC) and licensed by the College of Physicians and Surgeons of Ontario (CPSO) since 2024.\nIn 2025, he completed a certificate in Acceptance and Commitment (ACT) Therapy from Wilfred Laurier University.\nContact Us Address: 1329 Fuller Street Suite 2 London, Ontario, N5Y 4R1 Contact: Phone: (519) 455-2200 Fax: (519) 471-8725 Clinic Hours: Monday - Friday: 10:00 AM - 3:30 PM Saturday - Sunday: Closed Closed for lunch: 1:00 PM - 2:00 PM By appointment only.",
+      "possible_claim": "possible_closed",
+      "matched_excerpts": [
+        "At this time, we are not accepting new patients."
+      ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
     }
   ]
