@@ -84,3 +84,38 @@ def record_change(queue, new_item):
     primary["last_detected_at"] = new_item.get("detected_at")
     primary["observations_count"] = len(primary["transition_history"]) + 1
     return False
+
+
+def issue_review_disposition(body, queues):
+    """Resolve exact issue IDs against documented terminal decisions.
+    Unknown, ambiguous, pending, undocumented, or cyclic references block closure.
+    This helper never closes an issue or changes clinical records.
+    """
+    import re
+    ids = re.findall(r'^- `([^`]+)` — ', body or '', flags=re.M)
+    expected = re.search(r'New leads/change notices: (\d+)', body or '')
+    if not ids or not expected or int(expected.group(1)) != len(ids) or len(set(ids)) != len(ids):
+        return {'closable': False, 'decisions': {}, 'blockers': ['Invalid or incomplete issue item list']}
+    rows = defaultdict(list)
+    for queue in queues:
+        for item in queue.get('items', []):
+            if item.get('id'):
+                rows[item['id']].append(item)
+    decisions = {}
+    blockers = []
+    for ident in ids:
+        current = ident
+        seen = set()
+        while current and current not in seen and len(rows.get(current, [])) == 1:
+            seen.add(current)
+            item = rows[current][0]
+            status = item.get('review_status')
+            if status == 'superseded':
+                current = item.get('superseded_by')
+                continue
+            if status in ('reviewed', 'resolved', 'published', 'rejected', 'dismissed') and item.get('reviewer_note'):
+                decisions[ident] = current
+            break
+        if ident not in decisions:
+            blockers.append(ident)
+    return {'closable': not blockers, 'decisions': decisions, 'blockers': blockers}

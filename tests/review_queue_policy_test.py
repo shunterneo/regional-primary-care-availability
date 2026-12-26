@@ -78,3 +78,21 @@ legacy["new_hash"]="old-merge"
 record_change({"items":[legacy]},event("later","2026-12-19T01:00:00Z"))
 assert "initial_transition" not in legacy
 print("PASS: preserve original transition before consolidation; no fabricated legacy history")
+
+# An old issue cannot be closed while a referenced merged case remains pending.
+from review_queue_policy import issue_review_disposition
+body = "New leads/change notices: 2\n- `old` — public source\n- `other` — public source\n"
+cases = {'items': [
+    {'id':'old','review_status':'superseded','superseded_by':'active'},
+    {'id':'active','review_status':'pending'},
+    {'id':'other','review_status':'reviewed','reviewer_note':'Independently reviewed'}]}
+assert not issue_review_disposition(body,[cases])['closable']
+cases['items'][1].update(review_status='reviewed',reviewer_note='Reviewed current original source')
+assert issue_review_disposition(body,[cases]) == {'closable':True,'decisions':{'old':'active','other':'other'},'blockers':[]}
+assert not issue_review_disposition(body.replace('notices: 2','notices: 3'),[cases])['closable']
+assert not issue_review_disposition(body,[cases,{'items':[cases['items'][1]]}])['closable']
+cases['items'][1].pop('reviewer_note')
+assert not issue_review_disposition(body,[cases])['closable']
+cases['items'][1].update(review_status='superseded',superseded_by='old')
+assert not issue_review_disposition(body,[cases])['closable']
+print('PASS: exact issue references, terminal review documentation and superseded chains are checked fail-closed')

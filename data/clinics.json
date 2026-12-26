@@ -23,7 +23,7 @@
       "evidence_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
       "clinic_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
       "source_published": "",
-      "last_reviewed": "2026-12-15",
+      "last_reviewed": "2026-12-26",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 48.1,
       "notes": "",
@@ -34,10 +34,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://www.grandriverchc.ca/your-health/seeking-a-family-doctor-or-nurse-practitioner/",
-        "finding": "Official intake page explicitly invites unattached people to join and offers a new-client intake form and reception submission.",
+        "finding": "Official intake page still offers unattached patients a new-client application via reception or email, with a linked form. Holiday schedule is separate from intake.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -52,7 +52,7 @@
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
       "application_url": "https://www.grandriverchc.ca/media/x52hwhsg/pc-client-intake-form-final-feb2026.pdf",
-      "intake_reviewed_on": "2026-12-15"
+      "intake_reviewed_on": "2026-12-26"
     },
     {
       "id": "c002",
@@ -188,7 +188,7 @@
       "evidence_url": "https://londonfht.ca/frequently-asked-questions/",
       "clinic_url": "https://londonfht.ca/family-physicians/",
       "source_published": "2026-08-26",
-      "last_reviewed": "2026-12-21",
+      "last_reviewed": "2026-12-26",
       "location_quality": "Street address source checked; map pin still community-centre approximate.",
       "community_distance_km": 44.6,
       "notes": "Conflict sources: https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/ and https://londonfht.ca/our-locations/. Clinic's own FAQ and physician directory specifically name Dr Behzad Hassani and NP Mahsa Haghighi as accepting applications at Beaverbrook; other LFHT physicians are stated not accepting. General locations page contradicts the August 26 announcement. Do not apply site-wide accepting status.",
@@ -199,10 +199,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-21",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://londonfht.ca/frequently-asked-questions/",
-        "finding": "Hassani and NP at Beaverbrook accepting, others not accepting and no waiting list.",
+        "finding": "Dedicated FAQ still names Hassani and his NP accepting at Beaverbrook, says other physicians are not accepting and no waitlist; general locations notice remains contradictory. Do not expand acceptance beyond named clinician scope.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -226,7 +226,7 @@
           "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/"
         ]
       },
-      "intake_reviewed_on": "2026-12-21"
+      "intake_reviewed_on": "2026-12-26"
     },
     {
       "id": "c005",
@@ -1418,7 +1418,7 @@
       "evidence_url": "https://standrewsclinic.ca/booking/",
       "clinic_url": "https://standrewsclinic.ca/",
       "source_published": "",
-      "last_reviewed": "2026-12-21",
+      "last_reviewed": "2026-12-26",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
@@ -1429,10 +1429,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-21",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://standrewsclinic.ca/booking/",
-        "finding": "Separate family-practice registration and meet-and-greet before enrolment.",
+        "finding": "Original booking page separates walk-in and family-practice registration; explicitly requires registration and meet-and-greet before enrolment. Application does not guarantee attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1469,7 +1469,7 @@
           "https://standrewsclinic.ca/booking/"
         ]
       },
-      "intake_reviewed_on": "2026-12-21"
+      "intake_reviewed_on": "2026-12-26"
     },
     {
       "id": "c027",
@@ -1484,7 +1484,7 @@
       "evidence_url": "https://townlineclinic.com/",
       "clinic_url": "https://townlineclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-21",
+      "last_reviewed": "2026-12-26",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
@@ -1495,10 +1495,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-21",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://townlineclinic.com/",
-        "finding": "Named physician announcement and separate family-practice registration; announcement dated August 2025.",
+        "finding": "Original homepage retains named family-doctor registration for Saif and Faisal, with dated August 2025 arrival announcement; separate family-patient route. Do not interpret the historic announcement alone as a new opening.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1536,7 +1536,7 @@
           "https://townlineclinic.com/booking/"
         ]
       },
-      "intake_reviewed_on": "2026-12-21"
+      "intake_reviewed_on": "2026-12-26"
     },
     {
       "id": "c028",
@@ -3427,7 +3427,7 @@
       "evidence_url": "https://londonfht.ca/frequently-asked-questions/",
       "clinic_url": "https://londonfht.ca/family-physicians/",
       "source_published": "",
-      "last_reviewed": "2026-12-21",
+      "last_reviewed": "2026-12-26",
       "location_quality": "Public business address point for the same 1205 Oxford Street West building; London FHT and Healthline confirm the clinical civic address. Not the clinic entrance.",
       "community_distance_km": 44.6,
       "notes": "",
@@ -3438,10 +3438,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-21",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://londonfht.ca/frequently-asked-questions/",
-        "finding": "FAQ excludes other physicians from current acceptance; no waitlist. Beaverbrook named exception not applicable to Medway.",
+        "finding": "Dedicated FAQ still names Hassani and his NP accepting at Beaverbrook, says other physicians are not accepting and no waitlist; general locations notice remains contradictory. Do not expand acceptance beyond named clinician scope.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3461,7 +3461,7 @@
           "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/"
         ]
       },
-      "intake_reviewed_on": "2026-12-21",
+      "intake_reviewed_on": "2026-12-26",
       "latitude": 42.9765267,
       "longitude": -81.3228982,
       "coordinate_source": "https://opengovca.com/place/ChIJtzWr_GvwLogRrJxtkqXl6xs",
@@ -6208,16 +6208,16 @@
       "status": "limited",
       "evidence_url": "https://www.soahac.on.ca/locations/waterloo-wellington",
       "intake_detail": "Applications: Indigenous primary care service; contact the clinic about eligibility and intake. Organization explicitly advertises new clients in Cambridge; confirm primary-care placement.\nEligibility / service area: Indigenous primary care; confirm individual eligibility and location-specific placement with SOAHAC.\nPriorities: A current intake priority order was not established by the reviewed source.\nWaiting time: No current wait-time estimate verified.",
-      "last_reviewed": "2026-12-13",
+      "last_reviewed": "2026-12-26",
       "review_basis": "Original public source re-read 2026-12-13: SOAHAC location page explicitly identifies Cambridge as accepting new clients and lists primary care at Waterloo Wellington; eligibility and individual placement not guaranteed. No phone contact or form submission.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-13",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://www.soahac.on.ca/locations/waterloo-wellington",
-        "finding": "SOAHAC location page explicitly identifies Cambridge as accepting new clients and lists primary care at Waterloo Wellington; eligibility and individual placement not guaranteed.",
+        "finding": "Operator Waterloo Wellington page identifies Cambridge primary-care clinic and Cambridge in explicit new-client banner. Retain restricted intake; no guaranteed placement.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -6226,7 +6226,7 @@
       "coordinate_source": "https://www.openstreetmap.org/way/663880906",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
-      "intake_reviewed_on": "2026-12-13"
+      "intake_reviewed_on": "2026-12-26"
     },
     {
       "id": "c120",
@@ -11079,8 +11079,8 @@
       "review_basis": "Address-matched Ontario 211 map at 1360 Weber St E links to 43.43387,-80.44015. Clinic's current site explicitly welcomes registration for a new family doctor by phone or in person and says walk-ins are no longer accepted, despite generic walk-in wording and Ontario 211's March 23, 2026 walk-in listing. No clinician-specific capacity or attachment guarantee.",
       "location_quality": "Public office address matched to Ontario 211 map point; 67.23 km straight-line; not entrance-level.",
       "confidence": "High published ongoing-care registration; current roster capacity not phone-confirmed.",
-      "last_reviewed": "2026-12-04",
-      "intake_reviewed_on": "2026-12-04",
+      "last_reviewed": "2026-12-26",
+      "intake_reviewed_on": "2026-12-26",
       "clinic_address_verified": true,
       "address_verification_source": "https://kwhlclinic.com/",
       "address_verified_on": "2026-11-15",
@@ -11088,10 +11088,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://kwhlclinic.com/",
-        "finding": "Homepage explicitly invites family-doctor registration by phone or in person and says no walk-ins. Holiday closure Dec 23-Jan 3, reopens Jan 4. Acceptance retained.",
+        "finding": "Original homepage explicitly invites people seeking a new family doctor to call or visit to register; separately says no walk-ins and holiday closure through January 3.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -12959,7 +12959,7 @@
       "evidence_url": "https://aboriginalhealthcentre.com/",
       "clinic_url": "https://aboriginalhealthcentre.com/brantford/",
       "source_published": "",
-      "last_reviewed": "2026-12-21",
+      "last_reviewed": "2026-12-26",
       "location_quality": "Public Healthline address-matched service map point; not a surveyed entrance.",
       "community_distance_km": 47.98,
       "latitude": 43.14,
@@ -12986,15 +12986,15 @@
           "https://www.hnhbhealthline.ca/displayService.aspx?id=182578"
         ]
       },
-      "intake_reviewed_on": "2026-12-21",
+      "intake_reviewed_on": "2026-12-26",
       "application_url": "https://aboriginalhealthcentre.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-21",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://aboriginalhealthcentre.com/",
-        "finding": "Operator advertises eligible Indigenous or current-patient household applications at all sites, including primary care.",
+        "finding": "Operator homepage still invites new primary-care requests at all locations, including Brantford, limited to Indigenous applicants or direct household members of current patients.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13329,7 +13329,7 @@
       "phone": "647-360-2218",
       "providers": "Dr. Obiora Nelson Okonkwo, Dr. Adesola Ajiboye, Dr. Fouad Majeed",
       "source_published": "",
-      "last_reviewed": "2026-12-19",
+      "last_reviewed": "2026-12-26",
       "clinic_address_verified": true,
       "address_verification_source": "https://ottawariverclinic.com/contact-us/",
       "address_verified_on": "2026-11-30",
@@ -13349,10 +13349,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-19",
+        "reviewed_on": "2026-12-26",
         "method": "public_webpage_review",
         "source_url": "https://ottawariverclinic.com/",
-        "finding": "Homepage explicitly names Okonkwo, Ajiboye and Majeed and family-practice booking route. Retain scoped acceptance.",
+        "finding": "Clinic homepage explicitly names Okonkwo, Ajiboye and Majeed as accepting family-practice patients and directs applicants to the family-practice appointment route. No guarantee of enrolment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -13385,7 +13385,7 @@
           "https://mapcarta.com/W144058437"
         ]
       },
-      "intake_reviewed_on": "2026-12-19"
+      "intake_reviewed_on": "2026-12-26"
     },
     {
       "id": "c257",
