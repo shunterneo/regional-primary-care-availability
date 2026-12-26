@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-23",
+  "data_as_of": "2026-12-26",
   "clinics": [
     {
       "id": "c001",
@@ -11665,7 +11665,7 @@
       "care_model_basis": "First-party site describes ongoing family-physician care and separately identifies walk-in care where applicable; see https://www.grandriverfamilyhealth.ca/",
       "care_model_source": "https://www.grandriverfamilyhealth.ca/",
       "status": "accepting",
-      "intake_detail": "Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed.",
+      "intake_detail": "Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed. December 26, 2026: The clinic homepage's Directions link leads to 244 King Street, Welland, not the published Kitchener address. Do not use that link for travel; confirm the Kitchener office at 519-340-5835. Exact civic-address coordinates remain unverified; do not count as confirmed within the 75 km boundary.",
       "application_url": "https://www.grandriverfamilyhealth.ca/register-now",
       "phone": "519-340-5835",
       "providers": "Clinic site names Dr. Nizar Mohammed and other physicians; which specific physician has new family-roster capacity is unconfirmed",
@@ -11674,7 +11674,7 @@
       "source_published": "",
       "last_reviewed": "2026-12-10",
       "intake_reviewed_on": "2026-12-10",
-      "notes": "Clinic page advertises several family doctors accepting, but it does not match the current intake promise to a specific clinician; do not label every doctor accepting. Geospatial source maps adjacent 1575 Victoria Street N, not the 1585 office itself. The location is near the 75-km margin but neighbouring address point is ~71.4 km, providing substantial boundary margin.",
+      "notes": "Clinic page advertises several family doctors accepting, but it does not match the current intake promise to a specific clinician; do not label every doctor accepting. Geospatial source maps adjacent 1575 Victoria Street N, not the 1585 office itself. The location is near the 75-km margin but neighbouring address point is ~71.4 km, providing substantial boundary margin. December 26, 2026: The clinic homepage's Directions link leads to 244 King Street, Welland, not the published Kitchener address. Do not use that link for travel; confirm the Kitchener office at 519-340-5835. Exact civic-address coordinates remain unverified; do not count as confirmed within the 75 km boundary.",
       "review_basis": "Original clinic homepage and linked family-practice registration page read 2026-12-10; no telephone contact or form submission. Clinic homepage explicitly advertises ongoing family-doctor intake separately from new-patient walk-ins. Its dedicated registration page invites joining the family practice at 1585 Victoria St N and lists 519-340-5835. Specific accepting physician and actual attachment not confirmed.",
       "confidence": "High for clinic's own family-doctor registration announcement and physical address; moderate for unspecified accepting clinician; exact suite coordinate unverified.",
       "intake_verification": {
@@ -11715,7 +11715,14 @@
           "coordinate_source": "https://www.openstreetmap.org/way/233699213",
           "coordinate_quality": "adjacent 1575 Victoria Street North building point, NOT exact 1585 clinic entrance",
           "coordinate_checked_on": "2026-11-18"
-        }
+        },
+        "last_attempted_on": "2026-12-26",
+        "additional_finding": "December 26, 2026: The clinic homepage's Directions link leads to 244 King Street, Welland, not the published Kitchener address. Do not use that link for travel; confirm the Kitchener office at 519-340-5835. Exact civic-address coordinates remain unverified; do not count as confirmed within the 75 km boundary.",
+        "additional_sources": [
+          "https://www.grandriverfamilyhealth.ca/",
+          "https://www.google.com/maps/place/244+King+St,+Welland,+ON+L3B+3J8/data=!4m2!3m1!1s0x89d349d21d599d4d:0x28ebd8ed9b16c379",
+          "https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Addresses/FeatureServer/0"
+        ]
       }
     },
     {
