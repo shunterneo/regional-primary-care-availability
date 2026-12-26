@@ -26987,7 +26987,7 @@
       "new_hash": "b4b0463fd6a6271cb8ef322eb22163a208bca8bb90190aaba8e9eeb0840b0d25",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "e02a265b323657edcc696b146db55f08b9c7ee6fabee395a712d6f662b3286e9",
         "link_targets": "99620d3b22725726fcf2df4f4e99de91f3a945177b377fa12d4a058f52f078f4",
@@ -27014,7 +27014,13 @@
         "Important Information About Wait List Inquiries Due to the volume of requests received, our administrative staff are unable to provide updates on wait list status, estimated timelines, or confirmation of your position on the list.",
         "Visit Health Care Connect Please submit only one wait list request."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Official page accepts waitlist requests as capacity allows; no timeline, position or placement guaranteed. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.gmcfht.ca/wait-list/"
+      ]
     },
     {
       "id": "c15b198bc8490d8841",
@@ -27028,7 +27034,7 @@
       "new_hash": "11ab382bce383a864ac328d2c4a85d82212c8fcb996e63cfdfbd8a4e218c023f",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "d0beabca181bdba8212a6ea61c509936e40dfc1789f6b7e81c562cac3105c2d2",
         "link_targets": "0dd34f1b72c2b6169d7d95d18c843bc6f3ec47e2d54d54b970bdb2e87b243d7f",
@@ -27154,7 +27160,13 @@
         }
       ],
       "last_detected_at": "2026-12-25T19:19:55+00:00",
-      "observations_count": 3
+      "observations_count": 3,
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Patient information page explicitly excludes new patients; Health Care Connect referral language is not clinic intake. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.bfmc.ca/for-patients"
+      ]
     },
     {
       "id": "e2a3ee9aac5fa9b55b",
@@ -27168,7 +27180,7 @@
       "new_hash": "a661d0df404ac2cbf03a73fea3c64f7c6f880c27b7a17d12dce3b92ec445f949",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "a090f7e6b09fe8e6a2a254401d95f3e2744db011354aa53d2f9565c8193aa92a",
         "link_targets": "35cf303f1429fa5d44a3fbab7b6b8f2976355898c178643163b8bc258d04ca6b",
@@ -27294,7 +27306,13 @@
         }
       ],
       "last_detected_at": "2026-12-25T19:19:56+00:00",
-      "observations_count": 3
+      "observations_count": 3,
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Homepage names Schoettle and Hafezi as taking new patients; Reycraft separately restricts intake to relatives of existing patients. Announcement remains undated; confirm by phone. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://smhc.net/"
+      ]
     },
     {
       "id": "a936e2c3a9ed9854b0",
@@ -27308,7 +27326,7 @@
       "new_hash": "acb9618e7167b1e950945b2da126c8dac8b763e0b6cd52351ab51f4ca5bab661",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "61a5f47f25ee0356cdc3cabf50d31428dc13943b2ff09dfbb4c0beb953d3308c",
         "link_targets": "bf2a69a1c68c6d8964bad4a018df0c0392a3e2a7628edf7ae022314fe948afb3",
@@ -27430,7 +27448,13 @@
         }
       ],
       "last_detected_at": "2026-12-25T19:19:57+00:00",
-      "observations_count": 3
+      "observations_count": 3,
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; New-patient page states no physicians currently taking patients. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.forbesparkmedical.com/new-patients"
+      ]
     },
     {
       "id": "698c5fd4a6a9b3b67f",
@@ -27481,7 +27505,7 @@
       "new_hash": "f64768b650ed09cfa2a33c08481c6d8fc020834ff8d3992a62afc182185b306e",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "da3f25871bc04669f0ba4121c37d1a8824cd5955039924720d1f70abc44eb6e9",
         "link_targets": "374f42a003adc20b545afd644b38c55678f36c17da6a2a1fb45e76a09c7016d3",
@@ -27603,7 +27627,13 @@
         }
       ],
       "last_detected_at": "2026-12-25T19:20:07+00:00",
-      "observations_count": 3
+      "observations_count": 3,
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Physician homepage invites callers to request a waitlist place; no guaranteed attachment. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.drjonathongriffin.ca/"
+      ]
     },
     {
       "id": "fd5ec780047effad7e",
@@ -27654,7 +27684,7 @@
       "new_hash": "8e6e1c62da53c809725f5c0090a00c941757dd71c364e4f5143876da83f16c87",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "12eedf55cae21d6cd5852dd57102f23d9c53c3d9d8e3b395019270ddc99c2206",
         "link_targets": "592598b11f47f8cae37df95be81c9bec0ad49ea9005da54d04877317a3ee26ad",
@@ -27680,7 +27710,13 @@
         "MTO medicals ALUMO insurance Intake form Clinic hours Family Doctor Accepting New Patients in London, Ontario Dr.",
         "Saadiyah Rao is accepting new patients for her family practice at Highbury Medical Clinic."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Clinic names Dr. Rao and instructs applicants to deliver the intake form in person; submission does not confirm registration. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://kamvamedical.ca/patient-intake/"
+      ]
     },
     {
       "id": "9f64fc0d6752864d5a",
@@ -27770,7 +27806,7 @@
       "new_hash": "c224237b7acb0bddaf1272c6dd5d6611a571343fee36ff05cfaad80bb150a380",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "8a5f5a8e1fa505566e22bd710f8af95253dcaee6d93b718554a567258de598d3",
         "link_targets": "f5b961d9e219109fe8b751612466e2ec0cc06a8c4ddd58bb7b4a4e2ac891208c",
@@ -27892,7 +27928,13 @@
         }
       ],
       "last_detected_at": "2026-12-25T19:20:26+00:00",
-      "observations_count": 3
+      "observations_count": 3,
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Physician homepage explicitly says no new patients; temporary holiday office closure is separate. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.drmichaelvu.ca/"
+      ]
     },
     {
       "id": "3d9146839baff800cc",
@@ -27943,7 +27985,7 @@
       "new_hash": "e335e03d855f30165033bb5c819bcb9f8d7d06453d69979a1bfada6448b301a3",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "32a9f8b4acfdd143b4db0ea7f822d7efd7fa0930ea50d0135e26fc4df53aa7f8",
         "link_targets": "1a3df34dc2ac686bd4eb2bd0391806a48e01e294a0eba8bfa3c3a277e4058e39",
@@ -27968,7 +28010,13 @@
       "matched_excerpts": [
         "We are accepting new patients for the family practice!"
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Homepage explicitly invites new family-practice patients separately from walk-in care; ask front desk. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://bentonmedicalclinic.com/"
+      ]
     },
     {
       "id": "e442289c3296b2d60d",
@@ -28767,7 +28815,7 @@
       "new_hash": "7dcfdce9ba555c0c3996325984d1d2f0a8d68e389b9d2c6a5c86b0f50383ad5e",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "10bae47d46a109e104da7e34dac9cc26c32ad3250fa5a6a9acefc508c13f3e3e",
         "link_targets": "aafcd320cfd3139c86e56778eda86ce915fd244d26d5d2dfac179821c741493e",
@@ -28794,7 +28842,13 @@
         "1241 STRASBURG RD - UNIT 4 KITCHENER ON N2R 1S6 TEL: 519-742-4321 FAX: 519-742-1305 Book an Appointment Home Book Appointment After Hours Clinic Uninsured Services Annual Block Fee Payment About Us New Patients New Patient Information Package Waiting List Clinic Policies AI scribe Patient Resources Patient Concerns Careers Contact More Use tab to navigate through the menu items.",
         "REGISTER HERE New patients ​ ​ Bleams Medical maintains an active waiting list for individuals who are seeking a family doctor."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-26",
+      "reviewer_note": "Current original clinic page independently reviewed via indexed web retrieval; Clinic maintains waitlist; Ike invites registration with estimated 4–6 weeks, Dwivedi has limited spots, Qayyum is not accepting; no guaranteed placement. Current intake assessment retained; historical full raw transition not reconstructed.",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.bleamsmedical.ca/newpatients"
+      ]
     },
     {
       "id": "b94dc83bc608c6d8ca",
