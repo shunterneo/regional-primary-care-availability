@@ -12218,5 +12218,15 @@
     "type": "manual_review_with_evidence_gate",
     "previous_verification_date": "2026-12-01",
     "reviewer_note": "December 26 original public clinic page retrieved via web search (indexed copy may predate review). Clinic maintains waitlist; Ike invites registration with estimated 4–6 weeks, Dwivedi has limited spots, Qayyum is not accepting; no guaranteed placement. No telephone confirmation, form submission, or guaranteed attachment."
+  },
+  {
+    "date": "2026-12-26",
+    "clinic_id": "c226",
+    "clinic_name": "Grand River Family Health & Walk-In Clinic — Kitchener",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.grandriverfamilyhealth.ca/",
+    "type": "manual_location_conflict_review",
+    "reviewer_note": "December 26 public-source review: official Grand River Family Health homepage lists 1585 Victoria Street North, Kitchener, but its Directions link resolves to 244 King Street, Welland. Added public warning; do not use that link. The clinic and separate family-practice registration page still advertise ongoing family practice; no intake change or verified within-radius point. City Kitchener civic-address query could not be retrieved. Existing coordinate quarantine preserved. No contact or form submission."
   }
 ]
