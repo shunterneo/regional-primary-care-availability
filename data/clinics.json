@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-26",
+  "data_as_of": "2026-12-27",
   "clinics": [
     {
       "id": "c001",
@@ -10454,7 +10454,7 @@
       "clinic_url": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
       "evidence_url": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
       "source_published": "",
-      "last_reviewed": "2026-12-14",
+      "last_reviewed": "2026-12-27",
       "notes": "",
       "review_basis": "Original public source re-read 2026-12-14: Fowler Kennedy student health page and Fanshawe College health services page identify student-only medical appointments at J1004; college April 15 and June 8 notices explicitly describe ongoing care. Not unrestricted attachment. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
       "care_model_basis": "Affiliated family-practice directory or clinic-owned description identifies ongoing family medicine.",
@@ -10468,20 +10468,19 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-27",
         "method": "public_webpage_review",
         "source_url": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
-        "finding": "Fowler Kennedy student health page and Fanshawe College health services page identify student-only medical appointments at J1004; college April 15 and June 8 notices explicitly describe ongoing care. Not unrestricted attachment.",
+        "finding": "Fowler Kennedy offers primary care appointments for Fanshawe students. Fanshawe confirms ongoing care. Student eligibility retained, with no general roster opening.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "community_distance_km": 44.6,
       "online_review": {
-        "reviewed_on": "2026-12-14",
-        "finding": "Fowler Kennedy student health page and Fanshawe College health services page identify student-only medical appointments at J1004; college April 15 and June 8 notices explicitly describe ongoing care. Not unrestricted attachment.",
+        "reviewed_on": "2026-12-27",
+        "finding": "Fowler Kennedy offers primary care appointments for Fanshawe students. Fanshawe confirms ongoing care. Student eligibility retained, with no general roster opening.",
         "sources": [
           "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
-          "https://www.fanshawec.ca/students/support/health-wellness/services",
           "https://www.fanshawec.ca/current-students/news/campus-health-services-fanshawe-students"
         ]
       },
@@ -11606,14 +11605,14 @@
       "care_model_basis": "First-party site describes ongoing family-physician care and separately identifies walk-in care where applicable; see https://kwbrucemedical.ca/patient-registration/",
       "care_model_source": "https://kwbrucemedical.ca/",
       "status": "accepting",
-      "intake_detail": "Official patient-registration form lists 'Family Doctor' as a service and says physicians accepting patients from February 23, 2026. Clinic describes ongoing family medicine and says it welcomes new patients from the Kitchener-Waterloo region and Bruce County. Submit the clinic's patient registration form, or call 226-336-1046. Application is not guaranteed roster attachment.",
+      "intake_detail": "The clinic advertises family doctor intake at 809 Victoria Street North. Select Family Doctor on the clinic’s registration form or call 226-336-1046 to confirm current availability. Applying does not guarantee enrolment.",
       "application_url": "https://kwbrucemedical.ca/patient-registration/",
       "phone": "226-336-1046",
       "providers": "Dr. Omowunmi Sonubi; Dr. Sunday Ocharifu (individual enrolment availability not separately stated)",
       "clinic_url": "https://kwbrucemedical.ca/",
       "evidence_url": "https://kwbrucemedical.ca/patient-registration/",
       "source_published": "",
-      "last_reviewed": "2026-12-07",
+      "last_reviewed": "2026-12-27",
       "intake_reviewed_on": "2026-11-18",
       "notes": "Live homepage retains pre-opening February 2026 marketing copy even though it lists current office hours; first-party patient form explicitly dates intake from February 23, 2026. No telephone confirmation. Same-property shop location is not exact clinic entrance.",
       "review_basis": "Independent public-source review December 7, 2026; Clinic registration page at 809 Victoria St N explicitly says physicians accepting from February 23, 2026 and lists Family Doctor as a service. It is an application, not proof of immediate attachment. No telephone confirmation or form submission.",
@@ -11621,10 +11620,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2026-12-27",
         "method": "public_webpage_review",
         "source_url": "https://kwbrucemedical.ca/patient-registration/",
-        "finding": "Original location-specific registration form states physicians accepting from February 23 2026 and includes Family Doctor selection. Existing qualified acceptance retained.",
+        "finding": "The registration page for 809 Victoria Street North lists Family Doctor and states physicians accepting from February 23, 2026. Availability for a specific applicant is not guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -11647,8 +11646,8 @@
         ]
       },
       "online_review": {
-        "reviewed_on": "2026-12-07",
-        "finding": "Clinic registration page at 809 Victoria St N explicitly says physicians accepting from February 23, 2026 and lists Family Doctor as a service. It is an application, not proof of immediate attachment.",
+        "reviewed_on": "2026-12-27",
+        "finding": "The registration page for 809 Victoria Street North lists Family Doctor and states physicians accepting from February 23, 2026. Availability for a specific applicant is not guaranteed.",
         "sources": [
           "https://kwbrucemedical.ca/patient-registration/"
         ]

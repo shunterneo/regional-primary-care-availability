@@ -24295,7 +24295,7 @@
       "new_hash": "cad2abf97cd319c6c3dd9c658b4c4519066dc331ff7793d422b626dccb8713f6",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "0f1aaab2cf5f4c6282346de4c6f16a07e63c191dad9967c7342dcc7673d79346",
         "link_targets": "72073788e4ad60fab1abb086f315d8e3050644852f2e7e507cd4be982d8a59fa",
@@ -24321,7 +24321,7 @@
         "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: About page lists family medicine; no explicit ongoing roster invitation established.\n2026-12-22: About page lists family medicine; no explicit ongoing roster invitation established.",
+      "reviewer_note": "2026-12-21: About page lists family medicine; no explicit ongoing roster invitation established.\n2026-12-22: About page lists family medicine; no explicit ongoing roster invitation established.\n2026-12-27: Synergy's invitation is for dental patients. Family medicine hours and instructions for rostered patients do not establish medical intake at 1635 Hyde Park. Current public page review only. No historical change reconstruction or phone confirmation.",
       "initial_transition": {
         "id": "15151a29e6f83d60b4",
         "detected_at": "2026-12-21T21:41:08+00:00",
@@ -24480,7 +24480,12 @@
         }
       ],
       "last_detected_at": "2026-12-26T18:06:15+00:00",
-      "observations_count": 5
+      "observations_count": 5,
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://synergycentre.ca/about-us/about-us"
+      ]
     },
     {
       "id": "4132ce16ecccba9d2c",
@@ -24760,7 +24765,7 @@
       "new_hash": "14205c71ad35370fe6750bdbdfd99eddb62ae72f43f30f268698f897d1321f12",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "5ce62e866e8c7392550bc247fc663d30e5c9a06f01718610b76db2efad2ab5a3",
         "link_targets": "ffaf817e01b708de281147d7b588d054310c76cf237c697060fb4e0b31ee91bc",
@@ -24784,7 +24789,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: FHO home page retrieved; no complete material change isolation.\n2026-12-22: FHO homepage identifies physician team and booking; no full material change isolation."
+      "reviewer_note": "2026-12-21: FHO home page retrieved; no complete material change isolation.\n2026-12-22: FHO homepage identifies physician team and booking; no full material change isolation.\n2026-12-27: Southwest FHO lists primary care, appointments and 551 Knight’s Hill Road Unit 3. The menopause consultation route is separate. No explicit family roster opening verified. Current public page review only. No historical change reconstruction or phone confirmation.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.southwestfho.com/"
+      ]
     },
     {
       "id": "0e74b3dae405be4f46",
@@ -25992,7 +26002,7 @@
       "new_hash": "7825afeae6c8b031e4756510f352ef9c2d5d5acfff42c5bb5ea74607a9a99cf2",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "21f3cac1a27c76208a986d8dc10c93b5a81fd3be2bc85f5588018e4302b3e362",
         "link_targets": "b237f8f8bc20fca4a6924c852e939abf2aecbe297ff9d3827c6680e5ca47af65",
@@ -26016,7 +26026,7 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: New-patient page retrieved; registration alone does not establish current capacity.\n2026-12-22: New-patient page retrieved; registration alone not proof of available roster capacity.",
+      "reviewer_note": "2026-12-21: New-patient page retrieved; registration alone does not establish current capacity.\n2026-12-22: New-patient page retrieved; registration alone not proof of available roster capacity.\n2026-12-27: 217 Wharncliffe South offers a registration upload. Capacity and acceptance into ongoing care are not stated. No information submitted. Current public page review only. No historical change reconstruction or phone confirmation.",
       "initial_transition": {
         "id": "676624b9093dced9b1",
         "detected_at": "2026-12-21T21:41:26+00:00",
@@ -26078,7 +26088,12 @@
         }
       ],
       "last_detected_at": "2026-12-22T19:57:33+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://wharncliffe.medicalsolutionclinic.com/new-patients/"
+      ]
     },
     {
       "id": "ede8b5e50808920b73",
@@ -26259,7 +26274,7 @@
       "new_hash": "1b3ff39d1eb33438400616f5f3a770d883a732a4c56ac64a5251447ae90d5205",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "363683b2b30ecbf0cdaf0c3300ab44e616dae2112e97b1ec41a905aefc2c133c",
         "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
@@ -26283,7 +26298,7 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Booking page names four physicians accepting family-practice appointments, not explicit ongoing rostering.\n2026-12-22: Booking page advertises family-practice appointments; ongoing attachment unestablished.",
+      "reviewer_note": "2026-12-21: Booking page names four physicians accepting family-practice appointments, not explicit ongoing rostering.\n2026-12-22: Booking page advertises family-practice appointments; ongoing attachment unestablished.\n2026-12-27: 720 Westmount East offers family practice appointments with four doctors. The booking offer does not establish patient enrolment. Current public page review only. No historical change reconstruction or phone confirmation.",
       "initial_transition": {
         "id": "2717c0fea276e9e942",
         "detected_at": "2026-12-21T21:41:33+00:00",
@@ -26403,7 +26418,12 @@
         }
       ],
       "last_detected_at": "2026-12-26T18:06:37+00:00",
-      "observations_count": 4
+      "observations_count": 4,
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://medicareclinicandpharmacy.com/booking/"
+      ]
     },
     {
       "id": "5a3b483a076fc8bb0f",
@@ -26591,7 +26611,7 @@
       "new_hash": "2803dc25839ec1a62c1190179c305a4c14338910c39958c180c4b7a65420f5d7",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "8ba34659ef28301af3a5b549721fae7a3cc8fd9a82f515762831c82e86b6bc8f",
         "link_targets": "d8d65bac3dee45291af2ee4fd9fb53230e535daae2f53e6974c66067dcfb28c1",
@@ -26615,7 +26635,7 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Homepage retrieved; generic booking not proof of ongoing attachment.\n2026-12-22: Homepage advertises walk-in and booking; no verified ongoing attachment.",
+      "reviewer_note": "2026-12-21: Homepage retrieved; generic booking not proof of ongoing attachment.\n2026-12-22: Homepage advertises walk-in and booking; no verified ongoing attachment.\n2026-12-27: 1673 Richmond advertises walk-in visits and appointment booking. General articles about family doctors provide no location-specific enrolment offer. Current public page review only. No historical change reconstruction or phone confirmation.",
       "initial_transition": {
         "id": "b5c9f508dc0cd14c9f",
         "detected_at": "2026-12-21T21:41:44+00:00",
@@ -26677,7 +26697,12 @@
         }
       ],
       "last_detected_at": "2026-12-23T19:37:26+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://masonvilleclinic.com/"
+      ]
     },
     {
       "id": "196618fbf5e533633b",
@@ -28095,7 +28120,7 @@
       "new_hash": "847dcdb77906b419cf81e1b84938038a2983ca8cbbf735cb089c7db1fcd57235",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "9ec3e7ba5d50b8dee645a87c9177b2e4dace119f24caaae63e21c27ee4a50b8f",
         "link_targets": "89281522c4c4395389ff429d1c4ec929fa169092e163153f5d69bd61cb1d8c33",
@@ -28118,7 +28143,14 @@
       "current_excerpt": "Fanshawe College Students - Fowler Kennedy Sport Medicine 2026-05-01T12:42:17+00:00 Donate Today Retail Services Careers Referral Forms Contact Us Blog For Patients Services Orthopaedic Sport Medicine Sport & Exercise Medicine Physical Medicine & Rehabilitation (Physiatrist) Physiotherapy Acute Injury Clinic Pelvic Health Program Registered Massage Therapy Sport Concussion Custom Knee Braces Custo\nIf an Injury Occurs (Home, Away, or Practice): Report the injury immediately to on-site medical staff (Physician, Physiotherapist, or Trainer).\nPhysiotherapy Services: All student-athletes must remain enrolled in the FSU Student Insurance Plan (do not opt out) to ensure adequate injury coverage.\nYes, you can see our physicians for anything you would see your family doctor for.\nYes, our nurses will draw blood if the requisition has been ordered by our physicians.\n| All Rights Reserved Back to Top Designed & Developed by RhinoActive Fowler Kennedy Sport Medicine Clinic will be closed for the holiday break from Thursday, December 24, 2026, through Sunday, January 3, 2027.",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
+        "https://www.fanshawec.ca/current-students/news/campus-health-services-fanshawe-students"
+      ],
+      "reviewer_note": "2026-12-27: Fowler Kennedy offers primary care appointments for Fanshawe students. Fanshawe confirms ongoing care. Student eligibility retained, with no general roster opening. Current public page review only. No historical change reconstruction or phone confirmation."
     },
     {
       "id": "5d7e6d3c2ff8fa5c13",
@@ -28221,7 +28253,7 @@
       "new_hash": "c42bfac799730cf59d410bcb7ee4e3861cfa00a793452e0e47ce31492b6e1863",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "cd5d6ae12324c9a852f920714c7aa54fbef916fff717dee208576263fef3685d",
         "link_targets": "b9f56b28586e97ef64c7666ad6410f16b71cc54238501e7667fcb457fd02dd0b",
@@ -28247,7 +28279,12 @@
         "The Municipality is also pleased to announce that the West Elgin CHC has hired a new Nurse Practitioner and Registered Practical Nurse who are accepting new clients."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-26: October 14 municipal announcement retrieved, not a current first-party physician intake notice."
+      "reviewer_note": "2026-12-26: October 14 municipal announcement retrieved, not a current first-party physician intake notice.\n2026-12-27: October 14 municipal transition notice addresses existing Dr. Kamar patients and a separate West Elgin CHC application. No new Dutton physician intake or permanent office closure established. Current public page review only. No historical change reconstruction or phone confirmation.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.duttondunwich.on.ca/your-government/news/post/continuing-primary-healthcare-for-our-community"
+      ]
     },
     {
       "id": "322f30af3a734aed81",
@@ -28403,7 +28440,7 @@
       "new_hash": "de6ed9b1a8ec9534e43dad21a243ed7b471e9984541a66755c7fd081aa7ead0a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "cacee4f13dbb8bcc7c4da5673763a778c866d5c0da970270348dbe67730f8155",
         "link_targets": "1e0ec29abaed75138cbc5624e8b468164ef8d99cea15912022fce1de85e0848b",
@@ -28426,7 +28463,14 @@
       "current_excerpt": "Doctors Walk-In Medical Clinic | London, Ontario Skip to content Facebook Canadian-maple-leaf Linkedin info@kamvamedical.ca Highbury Medical Clinic Doctors Walk-In Medical Clinic Home About Us Careers Services Walk-In Clinic Services OB/GYN & Womens Health Injections & Vaccines Botox & Filler MTO Driver Medicals ALUMO Student Direct Billing Insurance & Direct Billing FAQs Refer A Patient Patient I\nRao OB/GYN & Women’s Health Botox & Fillers Injections & Vaccines Patient Resources Insurance & Direct Billing FAQs Family Doctor & Patient Intake Refer a Patient About About Kamva Medical Careers Contact Search website Search clinic information.\nMTO medicals ALUMO insurance Intake form Clinic hours Doctors Walk-In Medical Clinic in London, Ontario South London Walk-in clinic services on Commissioners Road East See a physician for common illnesses and minor injuries.\nFirst-come, first-served, subject to capacity.\nYour family doctor or a walk-in physician can assess you and refer when appropriate.\nOther accepted plans may also qualify.\nAccepted plans and payment information Before you visit What to bring Your health card or insurance documents, identification and a current medication list.\nUseful Links Home About Us FAQs Insurance & Direct Billing Patient Intake Contact Us Services Walk-In Clinic Services MTO Driver Medicals Vaccinations & Immunizations Cervical Screening (HPV / Pap) O",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://kamvamedical.ca/doctors-walk-in-medical-clinic/",
+        "https://kamvamedical.ca/patient-intake/"
+      ],
+      "reviewer_note": "2026-12-27: The Commissioners Road page confirms Dr. Haddad’s practice, while the linked application names Dr. Rao at Highbury only. Walk-in access remains separate. Current public page review only. No historical change reconstruction or phone confirmation."
     },
     {
       "id": "65c947d193903bb428",
@@ -28659,7 +28703,7 @@
       "new_hash": "da7223b2e1c71605c1ac8509de668b2d1b7ee1c1822f70a60793001d7169cf82",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "19d34b8abbc068a4dfb07e144867fd84ae88ef07b79164e0d3cd1be5f7464de4",
         "link_targets": "58fb420b78efe228fdfb2d1567850abcb171d579d038256d650e5fdd87b8b530",
@@ -28812,7 +28856,13 @@
         }
       ],
       "last_detected_at": "2026-12-26T18:06:39+00:00",
-      "observations_count": 4
+      "observations_count": 4,
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/"
+      ],
+      "reviewer_note": "2026-12-27: Operator confirms Friendship House Wednesday 9–11 and St. Andrew’s Tuesday and Wednesday noon–3, with access barriers and eligibility exclusions. Drop-in only, no roster invitation. Current public page review only. No historical change reconstruction or phone confirmation."
     },
     {
       "id": "0540561d2900af5d8c",

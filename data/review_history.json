@@ -12824,5 +12824,227 @@
     "queue_item_id": "b6daf7b87b0ff0ca41",
     "source": "https://register.cpso.on.ca/Advanced-Search01/",
     "reviewer_note": "CPSO advanced search displays offline read-only page; CNO retrieval failed. Full census pending."
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "15151a29e6f83d60b4",
+    "source": "https://synergycentre.ca/about-us/about-us",
+    "review_sources": [
+      "https://synergycentre.ca/about-us/about-us"
+    ],
+    "reviewer_note": "Synergy's invitation is for dental patients. Family medicine hours and instructions for rostered patients do not establish medical intake at 1635 Hyde Park. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c132"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c132",
+        "status": "unknown",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "0b34e6c37d8c60b60c",
+    "source": "https://www.southwestfho.com/",
+    "review_sources": [
+      "https://www.southwestfho.com/"
+    ],
+    "reviewer_note": "Southwest FHO lists primary care, appointments and 551 Knight’s Hill Road Unit 3. The menopause consultation route is separate. No explicit family roster opening verified. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c146"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c146",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "676624b9093dced9b1",
+    "source": "https://wharncliffe.medicalsolutionclinic.com/new-patients/",
+    "review_sources": [
+      "https://wharncliffe.medicalsolutionclinic.com/new-patients/"
+    ],
+    "reviewer_note": "217 Wharncliffe South offers a registration upload. Capacity and acceptance into ongoing care are not stated. No information submitted. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c200"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c200",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "2717c0fea276e9e942",
+    "source": "https://medicareclinicandpharmacy.com/booking/",
+    "review_sources": [
+      "https://medicareclinicandpharmacy.com/booking/"
+    ],
+    "reviewer_note": "720 Westmount East offers family practice appointments with four doctors. The booking offer does not establish patient enrolment. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c236"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c236",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "b5c9f508dc0cd14c9f",
+    "source": "https://masonvilleclinic.com/",
+    "review_sources": [
+      "https://masonvilleclinic.com/"
+    ],
+    "reviewer_note": "1673 Richmond advertises walk-in visits and appointment booking. General articles about family doctors provide no location-specific enrolment offer. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c270"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c270",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "fd5ec780047effad7e",
+    "source": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
+    "review_sources": [
+      "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
+      "https://www.fanshawec.ca/current-students/news/campus-health-services-fanshawe-students"
+    ],
+    "reviewer_note": "Fowler Kennedy offers primary care appointments for Fanshawe students. Fanshawe confirms ongoing care. Student eligibility retained, with no general roster opening. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c203"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c203",
+        "status": "limited",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "cafcd130a14d9085b5",
+    "source": "https://www.duttondunwich.on.ca/your-government/news/post/continuing-primary-healthcare-for-our-community",
+    "review_sources": [
+      "https://www.duttondunwich.on.ca/your-government/news/post/continuing-primary-healthcare-for-our-community"
+    ],
+    "reviewer_note": "October 14 municipal transition notice addresses existing Dr. Kamar patients and a separate West Elgin CHC application. No new Dutton physician intake or permanent office closure established. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c223"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c223",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "3d9146839baff800cc",
+    "source": "https://kamvamedical.ca/doctors-walk-in-medical-clinic/",
+    "review_sources": [
+      "https://kamvamedical.ca/doctors-walk-in-medical-clinic/",
+      "https://kamvamedical.ca/patient-intake/"
+    ],
+    "reviewer_note": "The Commissioners Road page confirms Dr. Haddad’s practice, while the linked application names Dr. Rao at Highbury only. Walk-in access remains separate. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c231"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c231",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "8f57f7f189ea3147f3",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "review_sources": [
+      "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/"
+    ],
+    "reviewer_note": "Operator confirms Friendship House Wednesday 9–11 and St. Andrew’s Tuesday and Wednesday noon–3, with access barriers and eligibility exclusions. Drop-in only, no roster invitation. Current public page review only. No historical change reconstruction or phone confirmation.",
+    "clinic_ids": [
+      "c253",
+      "c254"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c253",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "unverified"
+      },
+      {
+        "clinic_id": "c254",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "clinic_id": "c203",
+    "clinic_name": "Fanshawe College — Student Health Services",
+    "type": "independent_intake_review",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://www.fowlerkennedy.com/services/fanshawe-college-students/",
+    "reviewer_note": "Fowler Kennedy offers primary care appointments for Fanshawe students. Fanshawe confirms ongoing care. Student eligibility retained, with no general roster opening.",
+    "tier": "clinic_first_party",
+    "scope": "location"
+  },
+  {
+    "date": "2026-12-27",
+    "clinic_id": "c225",
+    "clinic_name": "KW Bruce Medical — Kitchener",
+    "type": "independent_intake_review",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://kwbrucemedical.ca/patient-registration/",
+    "reviewer_note": "The registration page for 809 Victoria Street North lists Family Doctor and states physicians accepting from February 23, 2026. Availability for a specific applicant is not guaranteed.",
+    "tier": "clinic_first_party",
+    "scope": "location"
   }
 ]
