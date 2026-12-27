@@ -13046,5 +13046,303 @@
     "reviewer_note": "The registration page for 809 Victoria Street North lists Family Doctor and states physicians accepting from February 23, 2026. Availability for a specific applicant is not guaranteed.",
     "tier": "clinic_first_party",
     "scope": "location"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "dc894b61e6765da00b",
+    "source": "https://standrewsclinic.ca/booking/",
+    "review_sources": [
+      "https://standrewsclinic.ca/booking/"
+    ],
+    "reviewer_note": "St. Andrews links family practice registration to a meet and greet before enrolment. Subsequent booking is for enrolled patients. No capacity guarantee. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c026"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c026",
+        "status": "accepting",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "e41a054979166f7997",
+    "source": "https://townlineclinic.com/",
+    "review_sources": [
+      "https://townlineclinic.com/"
+    ],
+    "reviewer_note": "Townline still invites family practice registration separately from walk-in booking. August 2025 recruitment wording cannot establish a particular physician’s current availability. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c027"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c027",
+        "status": "accepting",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "bd82277571fdcddb9e",
+    "source": "https://www.bfmc.ca/for-patients",
+    "review_sources": [
+      "https://www.bfmc.ca/for-patients"
+    ],
+    "reviewer_note": "Byron explicitly declines new patients. The acceptance link is an outside directory. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c062"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c062",
+        "status": "not_accepting",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "4a21cafe88075a32fd",
+    "source": "https://smhc.net/",
+    "review_sources": [
+      "https://smhc.net/"
+    ],
+    "reviewer_note": "Southwest Middlesex names Schoettle and Hafezi for intake. Reycraft is restricted to relatives of existing patients. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c072"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c072",
+        "status": "accepting",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "5e7204fdb4f9fe3f2c",
+    "source": "https://talbothealth.ca/",
+    "review_sources": [
+      "https://talbothealth.ca/"
+    ],
+    "reviewer_note": "Talbot explicitly declines new patients. Appointment instructions are not enrolment. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c078"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c078",
+        "status": "not_accepting",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "32579f309b62f78418",
+    "source": "https://www.forbesparkmedical.com/new-patients",
+    "review_sources": [
+      "https://www.forbesparkmedical.com/new-patients"
+    ],
+    "reviewer_note": "Forbes Park states no physician currently accepts patients. No office closure inferred. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c099"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c099",
+        "status": "not_accepting",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "ffbc4fe176fcd9a51f",
+    "source": "https://www.drjonathongriffin.ca/",
+    "review_sources": [
+      "https://www.drjonathongriffin.ca/"
+    ],
+    "reviewer_note": "Dr. Griffin invites office contact to join a wait list. No immediate enrolment promised. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c159"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c159",
+        "status": "waitlist",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "ce095763c76f4ed459",
+    "source": "https://spurlinemedclinic.com/about-us/",
+    "review_sources": [
+      "https://spurlinemedclinic.com/about-us/",
+      "https://spurlinemedclinic.com/",
+      "https://spurlinemedclinic.com/booking/"
+    ],
+    "reviewer_note": "Spurline welcomes new visits and names Dr. Folorunsho on its homepage. Family practice appointments are offered but ongoing attachment is not explicit. Preserve unknown. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c227"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c227",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "a77df11b77fddecbb9",
+    "source": "https://www.drmichaelvu.ca/",
+    "review_sources": [
+      "https://www.drmichaelvu.ca/"
+    ],
+    "reviewer_note": "Dr. Vu explicitly declines new patients, separately from temporary holiday hours. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c230"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c230",
+        "status": "not_accepting",
+        "tier": "clinic_first_party",
+        "scope": "named_clinician"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "091156e90883a31ada",
+    "source": "https://aboriginalhealthcentre.com/",
+    "review_sources": [
+      "https://aboriginalhealthcentre.com/"
+    ],
+    "reviewer_note": "DAHC invites primary care applications from First Nations, Métis or Inuit people or direct household members of a current patient. Limited eligibility retained. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c249"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c249",
+        "status": "limited",
+        "tier": "clinic_first_party",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "b19b7ff6c5bdd498cb",
+    "source": "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/",
+    "review_sources": [
+      "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/"
+    ],
+    "reviewer_note": "Reopened the new link-change alert. Operator confirms Friendship House Wednesday 9–11 and St. Andrew’s Tuesday and Wednesday noon–3. Drop-in only with eligibility exclusions, not enrolment. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c253",
+      "c254"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c253",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "unverified"
+      },
+      {
+        "clinic_id": "c254",
+        "status": "unknown",
+        "tier": "unverified",
+        "scope": "unverified"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_pending",
+    "queue_item_id": "f774732145003d13fc",
+    "source": "https://londonfht.ca/our-locations/",
+    "review_sources": [
+      "https://londonfht.ca/our-locations/"
+    ],
+    "reviewer_note": "The locations page still denies intake while the August 26 announcement invites applications at both sites. Preserve conflict pending further evidence. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [],
+    "intake_evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "type": "independent_queue_review",
+    "queue_item_id": "81d8409d833bb80242",
+    "source": "https://www.eefht.ca/contact-us/",
+    "review_sources": [
+      "https://www.eefht.ca/contact-us/",
+      "https://www.eefht.ca/locations-and-hours/"
+    ],
+    "reviewer_note": "East Elgin contact and location pages agree on 9254 Plank Road and central telephone 519-773-3715. Neither establishes ongoing intake at Straffordville. Current public source review only. No phone contact or historical reconstruction.",
+    "clinic_ids": [
+      "c081"
+    ],
+    "intake_evidence": [
+      {
+        "clinic_id": "c081",
+        "status": "unknown",
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "clinic_id": "c008",
+    "clinic_name": "Thames Valley FHT — Springbank NP Clinic",
+    "type": "independent_intake_review",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://thamesvalleyfht.ca/become-a-patient/",
+    "reviewer_note": "Thames Valley FHT invites regional NP applications for people with no local provider. Call 519-286-2991 or use the contact form. Site availability and physician attachment are unconfirmed.",
+    "tier": "program_general",
+    "scope": "organization"
+  },
+  {
+    "date": "2026-12-27",
+    "clinic_id": "c013",
+    "clinic_name": "Thames Valley Family Health Team — Woodstock",
+    "type": "independent_intake_review",
+    "old_status": "limited",
+    "new_status": "limited",
+    "source": "https://thamesvalleyfht.ca/become-a-patient/",
+    "reviewer_note": "Thames Valley FHT invites regional NP applications for people with no local provider. Call 519-286-2991 or use the contact form. Site availability and physician attachment are unconfirmed.",
+    "tier": "program_general",
+    "scope": "organization"
   }
 ]

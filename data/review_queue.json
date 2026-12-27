@@ -21468,13 +21468,13 @@
       "new_hash": "7a6b35fb03c48e314cdb53f77bd7814cf9d546ee37902952f421ca83c5a80e57",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_excerpt": "Additionally, you are unable to reach your family doctor through email.\nTo connect with your family doctor you must call the clinic.",
       "current_excerpt": "Additionally, you are unable to reach your family doctor through email.\nTo connect with your family doctor you must call the clinic.",
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-18: Contact page accessible but no explicit new intake; material change not isolated.\n2026-12-19: Team contact page retrieved, no explicit ongoing intake; full change not isolated.\n2026-12-20: Team contact page reopened; no current roster invitation or complete change isolation.\n2026-12-21: Original contact page retrieved; no independently confirmed roster invitation or full change isolation.\n2026-12-22: Original page presents access verification challenge; no bypass.",
+      "reviewer_note": "2026-12-18: Contact page accessible but no explicit new intake; material change not isolated.\n2026-12-19: Team contact page retrieved, no explicit ongoing intake; full change not isolated.\n2026-12-20: Team contact page reopened; no current roster invitation or complete change isolation.\n2026-12-21: Original contact page retrieved; no independently confirmed roster invitation or full change isolation.\n2026-12-22: Original page presents access verification challenge; no bypass.\n2026-12-27: East Elgin contact and location pages agree on 9254 Plank Road and central telephone 519-773-3715. Neither establishes ongoing intake at Straffordville. Current public source review only. No phone contact or historical reconstruction.",
       "transition_history": [
         {
           "id": "14ee769c217a7fed6b",
@@ -21624,7 +21624,13 @@
         "format": "4e3c1a697b854d115d7f72bf11f68a6634a09cdbb0b039db973d6839efc148a9"
       },
       "last_detected_at": "2026-12-26T18:06:11+00:00",
-      "observations_count": 6
+      "observations_count": 6,
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.eefht.ca/contact-us/",
+        "https://www.eefht.ca/locations-and-hours/"
+      ]
     },
     {
       "id": "b1309d2f6312b481c1",
@@ -30023,7 +30029,7 @@
       "new_hash": "54512697b6332c752b9f0677f7fd780c7817efe861cfe56dbc658fad3ebfdbc5",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "be1023209251dbf9282950c858a3e1b83f65076e3f0949d991613eb08b557833",
         "link_targets": "ec42331442000d577f15bdb66430fe50a0a5fcae1865eb91749c597822615e60",
@@ -30046,7 +30052,13 @@
       "current_excerpt": "If you wish to be enrolled in our family practice, you must first complete the registration form found below.\nOnce you have completed a Meet-&-Greet session with the physician and you become enrolled in their practice, you will be able to use the Family Practice Book Appointment Today button to schedule subsequent appointments.\nWalk-In Patients – Book Appointment Today Family Practice Book Appointment Today Register for Family Practice Today .\nIf both you and the doctor agree to move forward, you will be given a final registration form.\nThis form completes the family practice rostering process and officially registers you with the clinic.\nIf you are or were rostered with another family doctor, your medical records will need to be transferred.\nYour physician will let you know when your next physical exam should be booked based on your age and health history.\nDo you accept Walk-Ins or is everything appointment-based?\nWe accept walk-ins during operational hours, however walk-in doctor availability is subject to clinic volume.\nWe accept appointment for rostered patients to book appointments with their family doctors.\nHow early should I book a family doctor appointment?\nRostered patients may select their family physician.\nWalk-in physician availability depends on scheduling.\nIf you are a rostered family practice patient, you can book an appointment with your family doctor for prescr",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: St. Andrews links family practice registration to a meet and greet before enrolment. Subsequent booking is for enrolled patients. No capacity guarantee. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://standrewsclinic.ca/booking/"
+      ]
     },
     {
       "id": "e41a054979166f7997",
@@ -30060,7 +30072,7 @@
       "new_hash": "c040cbac2db47ccfbd370f37c4c3e50e558b905e00cc1cf3178f27b7a3fd9cc5",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "8826472d54bdb1f1e9e174794036ad2e11f33c162afc936111d6b79dc23812fd",
         "link_targets": "95efc21ca32753c607e9a5c1971af0678debaa080dfb31f91ecbe737c2be5175",
@@ -30083,7 +30095,13 @@
       "current_excerpt": "Townline Walk-in & Family Medical clinic Home Services About Us Contact Booking Call Us: 519-260-8100 Walk-in Patients Book Appointment Family Patients Book Appointment New Family Doctors Joining August 2025 REGISTER NOW AS A FAMILY PATIENT Dr.\nMehreen Saif is a compassionate female family physician with a special interest in Integrated Medicine, which focuses on healing the mind, body, and soul as one.\nMuhammad Waqar Faisal is an experienced male family physician with advanced qualifications from the UK’s Royal Colleges.\nClick to Register as a Family Practice Patient WHAT TO EXPECT AFTER SUBMITTING THE REGISTRATION FORM 1.\nMutual Agreement: If both you and the doctor agree to proceed, you will be provided with the final registration form to complete the onboarding process.\nTransfer of Medical Records (if applicable): If you currently have a family physician and would like us to obtain your previous medical records, you will need to sign a medical release form.\nHours of Operation Sunday: Closed Monday: 9:30 am – 6:00 pm Tuesday: 9:30 am – 6:00 pm Wednesday: 9:30 am – 6:00 pm Thursday: 9:30 am – 6:00 pm Friday: 9:30 am – 5:30 pm Saturday: 9:30 am – 2:30 pm Synchronized with Google in real time Holiday Hours our location Conveniently located with everything else you need Restaurants Nearby Pharmacy Accessible Free Parking TESTIMONIALS What our patients say\nWe have successfully re",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Townline still invites family practice registration separately from walk-in booking. August 2025 recruitment wording cannot establish a particular physician’s current availability. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://townlineclinic.com/"
+      ]
     },
     {
       "id": "bd82277571fdcddb9e",
@@ -30097,7 +30115,7 @@
       "new_hash": "66926056c11b9b44a262f6c03faec4e6c8f0bd04c7d027fd87a2b10c2ffa3082",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "d0beabca181bdba8212a6ea61c509936e40dfc1789f6b7e81c562cac3105c2d2",
         "link_targets": "0dd34f1b72c2b6169d7d95d18c843bc6f3ec47e2d54d54b970bdb2e87b243d7f",
@@ -30123,7 +30141,13 @@
         "Our clinic is NOT accepting any new patients.",
         "Please refer to the link below: The London & District Academy of Medicine - Doctors Accepting patients page (click here) or Health Care Connect ."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Byron explicitly declines new patients. The acceptance link is an outside directory. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.bfmc.ca/for-patients"
+      ]
     },
     {
       "id": "4a21cafe88075a32fd",
@@ -30137,7 +30161,7 @@
       "new_hash": "9556618b326aae651dbe035837abd963ca00d98db1e1adaeef5f99a2f957cdea",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "a84b840710ad1be99bcc01cca0fec2b223c4c5fe93678ebfa25d70ce5e4b30e5",
         "link_targets": "35cf303f1429fa5d44a3fbab7b6b8f2976355898c178643163b8bc258d04ca6b",
@@ -30163,7 +30187,13 @@
         "Reycraft is currently accepting patients who are family members of his existing patients.",
         "Faraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Southwest Middlesex names Schoettle and Hafezi for intake. Reycraft is restricted to relatives of existing patients. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://smhc.net/"
+      ]
     },
     {
       "id": "5e7204fdb4f9fe3f2c",
@@ -30177,7 +30207,7 @@
       "new_hash": "246b5740e6a5804c7776d7825358e27da1d17a24a687656f3fa9e8ac5ef081e9",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "e6302a3d003d9908efc5c652bbd9f80b0e7c2844d39003cf184ea19a520d2001",
         "link_targets": "80b2fbc1dff0ce2ed054da2d1071ae68532dd1e01aae37fc41d820595f1c603d",
@@ -30200,7 +30230,13 @@
       "current_excerpt": "Thomas, Ontario 2026-11-16T19:21:28+00:00 Skip to content For the health & safety of our patients and staff, face masks are required upon entry to our office Home News About Us Non-OHIP Services Policies Hours Contact Book An Appointment Home News About Us Non-OHIP Services Policies Hours Contact Book An Appointment Formerly Elmdale Family Health Organization Welcome to Talbot Family Health Book a\nYou are assigned to one of our 7 physicians (Dr.\n● If you no longer wish to be a patient, or if you move far away, we would appreciate it if you would please notify the office so that we may open a spot for another patient who does not have a family doctor.\nNew patients cannot book appointments online.\nWe accept debit, credit card, cash (if exact amount) PATIENT SERV LETTER: Dear Patient, We hope this letter finds you in good health.\n• Every phone call, prescription request, form, letter, note, email, fax, or other request requires staff and physician time, skill, and resources.\nAs mentioned above, faxed prescription refills outside of a visit are not covered by OHIP, and each refill request takes significant staff and physician chart review time.\nWe will generally give you enough refills to last until a follow-up appointment is recommended, which means that if you are out of refills, please book an appointment as it is time for your physician to reassess the condition for which you r",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Talbot explicitly declines new patients. Appointment instructions are not enrolment. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://talbothealth.ca/"
+      ]
     },
     {
       "id": "32579f309b62f78418",
@@ -30214,7 +30250,7 @@
       "new_hash": "081be4bc97d9702ee303342bcf169a4aaf04e04445f2baf7dcefc7a801cf2feb",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "61a5f47f25ee0356cdc3cabf50d31428dc13943b2ff09dfbb4c0beb953d3308c",
         "link_targets": "bf2a69a1c68c6d8964bad4a018df0c0392a3e2a7628edf7ae022314fe948afb3",
@@ -30239,7 +30275,13 @@
       "matched_excerpts": [
         "Forbes Park Medical - New Patients Search this site Embedded Files Skip to main content Skip to navigation Forbes Park Medical Home Office Hours Appointment Booking Physicians and Staff Cold and Flu New Patients Mental Health Resources Uninsured Services Forbes Park Medical New Patients We do not have any physicians accepting patients at this time."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Forbes Park states no physician currently accepts patients. No office closure inferred. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.forbesparkmedical.com/new-patients"
+      ]
     },
     {
       "id": "ffbc4fe176fcd9a51f",
@@ -30253,7 +30295,7 @@
       "new_hash": "cb9e9f33ae4308eec8beda539b2af4d3994153513461c1833d87b1c407ec6ab1",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "da3f25871bc04669f0ba4121c37d1a8824cd5955039924720d1f70abc44eb6e9",
         "link_targets": "374f42a003adc20b545afd644b38c55678f36c17da6a2a1fb45e76a09c7016d3",
@@ -30278,7 +30320,13 @@
       "matched_excerpts": [
         "We are currently adding patients to our wait list."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Dr. Griffin invites office contact to join a wait list. No immediate enrolment promised. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.drjonathongriffin.ca/"
+      ]
     },
     {
       "id": "ce095763c76f4ed459",
@@ -30292,7 +30340,7 @@
       "new_hash": "5e024cea50df3d0b00bde4cb43259effeb1d1a77332e64da35e78f27b3f35f1a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "e44ec2c0c4d713a424e5199c717985f31786aade61bbdce0ea876b72d42e140c",
         "link_targets": "42b10644cd622a271ba2f80614332044583d2a6ccb29742be2b177312e688799",
@@ -30315,7 +30363,15 @@
       "current_excerpt": "Clear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nOF Ope Folorunsho Physician View profile → SW Dr.\nStefanie Wright Physician View profile → Clinical Support KJ Kayesanmi Jijoho-Ogun Client View profile → SS Shabnam Shereef Sabeena Beevi Medical Office Administrator View profile → CA Cletus Akoh Medical Office Administrator View profile → TF Troydon Fernandes Medical Office Administrator View profile → ET Eugene Tester Medical Office Administrator View profile → EJ Esther Jijoho-Ogun Client View\nVerismo Health partners with independent family medicine clinics across Ontario — handling the operational side so physicians can focus entirely on patient care.\n“A practice that runs well is a practice that heals well.” — Verismo Health Learn about Verismo → New patients welcome Ready to become a patient ?\nMost new patients get their first appointment within 48 hours.\nBook appointment Contact › Visit 55 Erb Street East, Unit 108 Waterloo, ON · N2J 4K8 (519) 883-8581 (519) 883-7192 spurline@ verismohealth.com Hours Monday 9:00 AM – 7:00 PM Tuesday 9:00 AM – 7:00 PM Wednesday 9:00 AM – 7:00 PM Thursday 10:00 AM – 7:00 PM Friday 9:00 AM – 7:00 PM Saturday 10:00 AM – 2:00 PM Sunday Closed Special hours Sat, Dec 26 Closed Mon, Dec 28 9:00 AM – 7:00 PM Fri, Jan 1 Clo",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Spurline welcomes new visits and names Dr. Folorunsho on its homepage. Family practice appointments are offered but ongoing attachment is not explicit. Preserve unknown. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://spurlinemedclinic.com/about-us/",
+        "https://spurlinemedclinic.com/",
+        "https://spurlinemedclinic.com/booking/"
+      ]
     },
     {
       "id": "a77df11b77fddecbb9",
@@ -30329,7 +30385,7 @@
       "new_hash": "7469b105c26454ca8637db31c2ddfef1bfcccff6c8e4b035a8f25f3312b2fd78",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "6ffcf00d2c7c09d83659d032bb62b2fa1801fc57d512890e62014b7598ba05f3",
         "link_targets": "f5b961d9e219109fe8b751612466e2ec0cc06a8c4ddd58bb7b4a4e2ac891208c",
@@ -30354,7 +30410,13 @@
       "matched_excerpts": [
         "At this time, we are not accepting new patients."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Dr. Vu explicitly declines new patients, separately from temporary holiday hours. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.drmichaelvu.ca/"
+      ]
     },
     {
       "id": "091156e90883a31ada",
@@ -30368,7 +30430,7 @@
       "new_hash": "f7311847cfe77b0f5ae64cb0d2d2b27d98cf7ed35d8d4ab34364f4d37e305fd1",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "1f14650c73b9b7ea4f79aa09dc539a3e0538c86a99559ae6a37b10591bdac0c5",
         "link_targets": "026c89bf88440053a9a72034d5536b8ab1d28719b547fc8eb51c023d1563ea06",
@@ -30393,7 +30455,13 @@
       "matched_excerpts": [
         "We’re welcoming new patients for all of our locations and services, including Primary Care, Mental Health & Addictions, Traditional Healing, and more."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: DAHC invites primary care applications from First Nations, Métis or Inuit people or direct household members of a current patient. Limited eligibility retained. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://aboriginalhealthcentre.com/"
+      ]
     },
     {
       "id": "b19b7ff6c5bdd498cb",
@@ -30408,7 +30476,7 @@
       "new_hash": "1b194374a022c2cdf74de8c59ffd74d031954ca32e16ad5c4de6e72e4676f584",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "19d34b8abbc068a4dfb07e144867fd84ae88ef07b79164e0d3cd1be5f7464de4",
         "link_targets": "ec37ed07250b8b56ea51be89e6f32620c9f9405ef3b94bb03c5b73418f94ba5e",
@@ -30433,7 +30501,13 @@
       "matched_excerpts": [
         "It is especially intended for those who: Use substances Are experiencing mental health challenges Are unhoused or street-involved Struggle to make or keep scheduled appointments Do not have a primary care provider and/or lack a valid health card Who Is Not Eligible Are post-secondary or international students without local health care access Have an existing primary care provider (doctor or nurse"
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: Reopened the new link-change alert. Operator confirms Friendship House Wednesday 9–11 and St. Andrew’s Tuesday and Wednesday noon–3. Drop-in only with eligibility exclusions, not enrolment. Current public source review only. No phone contact or historical reconstruction.",
+      "reviewed_on": "2026-12-27",
+      "review_outcome": "independent_source_review_status_retained",
+      "review_sources": [
+        "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/"
+      ]
     },
     {
       "id": "f774732145003d13fc",
@@ -30470,7 +30544,8 @@
       "matched_excerpts": [
         "Please note that the London Family Health Team is NOT accepting any new patients at this time."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewer_note": "2026-12-27: The locations page still denies intake while the August 26 announcement invites applications at both sites. Preserve conflict pending further evidence. Current public source review only. No phone contact or historical reconstruction."
     }
   ]
 }
