@@ -12,6 +12,8 @@ from collections import defaultdict
 def _transition(item):
     return {
         "id": item.get("id"),
+        "clinic_ids": copy.deepcopy(item.get("clinic_ids")),
+        "source_kind": item.get("source_kind"),
         "detected_at": item.get("detected_at"),
         "old_hash": item.get("old_hash"),
         "new_hash": item.get("new_hash"),
@@ -35,6 +37,13 @@ def _retain_initial_transition(primary):
         primary.setdefault("initial_transition", _transition(primary))
 
 
+def _retain_affected_clinics(primary, incoming):
+    """Retain every affected clinic if ownership changes on a shared URL."""
+    if "clinic_ids" in primary or "clinic_ids" in incoming:
+        primary["clinic_ids"] = sorted(set(primary.get("clinic_ids") or []) |
+                                       set(incoming.get("clinic_ids") or []))
+
+
 def consolidate_pending(queue):
     """Collapse unresolved duplicates without deleting evidence or prior decisions.
 
@@ -54,6 +63,7 @@ def consolidate_pending(queue):
         for duplicate in rows[1:]:
             _retain_initial_transition(primary)
             primary.setdefault("transition_history", []).append(_transition(duplicate))
+            _retain_affected_clinics(primary, duplicate)
             for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
                           "matched_excerpts", "assessment_version", "extraction_version"):
                 if field in duplicate:
@@ -77,6 +87,7 @@ def record_change(queue, new_item):
     # Record transition even if a page alternates between earlier versions.
     _retain_initial_transition(primary)
     primary.setdefault("transition_history", []).append(_transition(new_item))
+    _retain_affected_clinics(primary, new_item)
     for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
                   "matched_excerpts", "assessment_version", "extraction_version"):
         if field in new_item:

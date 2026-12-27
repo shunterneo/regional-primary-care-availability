@@ -96,3 +96,18 @@ assert not issue_review_disposition(body,[cases])['closable']
 cases['items'][1].update(review_status='superseded',superseded_by='old')
 assert not issue_review_disposition(body,[cases])['closable']
 print('PASS: exact issue references, terminal review documentation and superseded chains are checked fail-closed')
+
+# New owners of a shared pending URL must remain in review scope.
+first=event("owner-a","2026-12-27T01:00:00Z"); first["clinic_ids"]=["c001"]
+second=event("owner-b","2026-12-27T02:00:00Z"); second["clinic_ids"]=["c002"]
+third=event("owner-c","2026-12-27T03:00:00Z"); third["clinic_ids"]=["c003"]
+scoped={"items":[first,second]}
+assert consolidate_pending(scoped)==1
+assert first["clinic_ids"]==["c001","c002"]
+assert first["initial_transition"]["clinic_ids"]==["c001"]
+assert first["transition_history"][0]["clinic_ids"]==["c002"]
+assert not record_change(scoped,third)
+assert first["clinic_ids"]==["c001","c002","c003"]
+assert first["transition_history"][-1]["clinic_ids"]==["c003"]
+assert second["clinic_ids"]==["c002"]
+print("PASS: all affected clinic owners retained across consolidated alerts")
