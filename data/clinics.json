@@ -120,21 +120,21 @@
       "evidence_url": "https://emeraldcaremax.ca/registration/",
       "clinic_url": "https://emeraldcaremax.ca/registration/",
       "source_published": "",
-      "last_reviewed": "2026-12-21",
+      "last_reviewed": "2026-12-28",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "Original public source reread 2026-12-21. Dedicated family-practice invitation distinct from walk-in care; shared booking system, confirm ongoing-care route. No telephone confirmation or guaranteed attachment.",
+      "review_basis": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-21.",
       "care_model": "both",
       "care_model_basis": "Official clinic: separate family-practice registration and walk-in service.",
       "care_model_source": "https://emeraldcaremax.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-21",
+        "reviewed_on": "2026-12-28",
         "method": "public_webpage_review",
         "source_url": "https://emeraldcaremax.ca/registration/",
-        "finding": "Dedicated family-practice invitation distinct from walk-in care; shared booking system, confirm ongoing-care route.",
+        "finding": "Cambridge clinic explicitly invites new family-practice patients, separately describing walk-in care. Shared booking route does not guarantee attachment; call clinic to clarify route.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -166,7 +166,7 @@
           "https://emeraldcaremax.ca/registration/"
         ]
       },
-      "intake_reviewed_on": "2026-12-21",
+      "intake_reviewed_on": "2026-12-28",
       "online_review": {
         "reviewed_on": "2026-12-07",
         "finding": "Cambridge clinic registration page explicitly invites continuing family-practice patients at 140 Hespeler Rd F, separately from walk-in intake; clinic contacts applicants for next steps. Verify the correct form and capacity before sharing sensitive information.",
@@ -1005,21 +1005,21 @@
       "evidence_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "clinic_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
       "source_published": "",
-      "last_reviewed": "2026-12-12",
+      "last_reviewed": "2026-12-28",
       "location_quality": "Previously verified address-matched map point; 49.56 km straight-line from configured origin, not suite entrance.",
       "community_distance_km": 49.56,
       "notes": "Clinic location index and contact page identify Unit 8 at 603 Colborne St E. Ontario 211 lists this office inside Maple Care Pharmacy and links to 43.138874,-80.241373; current clinic phone 519-929-9819 differs from 211's 519-929-8919. Use first-party phone. Clinic registration remains a request only, distinct from walk-in visits. December 12: both location pages and physician profile list Dr. Omotosho; no separate physician-specific application or capacity claim. ",
-      "review_basis": "The location's public website lists Dr. Kolawole Gbolagade and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-929-9819. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
+      "review_basis": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-12.",
       "care_model": "both",
       "care_model_basis": "Official clinic site describes both ongoing family medicine and walk-in visits; intake pertains to family practice only.",
       "care_model_source": "https://valleyviewbrantford.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-12",
+        "reviewed_on": "2026-12-28",
         "method": "public_webpage_review",
         "source_url": "https://valleyviewmedical.ca/locations/brantford-colborne",
-        "finding": "The location's public website lists Dr. Kolawole Gbolagade and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-929-9819. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
+        "finding": "Colborne location lists family physicians and links a location-specific application expressly for joining a family practice. Separate existing-patient and walk-in routes; no specific physician or placement guaranteed.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1046,7 +1046,7 @@
           "https://valleyviewmedical.ca/staff/oluwaseun-omotosho"
         ]
       },
-      "intake_reviewed_on": "2026-12-12",
+      "intake_reviewed_on": "2026-12-28",
       "latitude": 43.138874,
       "longitude": -80.241373,
       "coordinate_source": "https://211ontario.ca/service/97799475/",
@@ -1076,21 +1076,21 @@
       "evidence_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
       "clinic_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
       "source_published": "",
-      "last_reviewed": "2026-12-12",
+      "last_reviewed": "2026-12-28",
       "location_quality": "Previously verified address-matched map point; 52.55 km straight-line from configured origin, not suite entrance.",
       "community_distance_km": 52.55,
       "notes": "Source identity discrepancy (reviewed 2026-11-19): lyndenmedical.ca independently advertises a clinic at the exact same Unit A5-A but uses phone 905-595-6967 and names no doctors. The clinic and Brant Community Healthcare System list Dr. Tunde Omisore and phone 519-398-7477. Ontario 211 identifies the same unit and doctor but lists a conflicting number, 905-398-7477. Use the clinic's published number. Relationship between names is unverified. Do not create a duplicate office or assume the alternate site is a separate practice. Confirm the operator by phone before visiting. December 12: both location pages and physician profile list Dr. Omotosho; no separate physician-specific application or capacity claim. Both competing same-unit sites remain accessible; hospital still lists Valleyview. Identity discrepancy unresolved; no duplicate added.",
-      "review_basis": "The location's public website lists Dr. Tunde Samuel Omisore and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-398-7477. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. A separately branded site claims the same unit with a different number; confirm operator and registration route by phone before sharing information. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
+      "review_basis": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-12.",
       "care_model": "both",
       "care_model_basis": "Official clinic site describes both ongoing family medicine and walk-in visits; intake pertains to family practice only.",
       "care_model_source": "https://valleyviewbrantford.ca",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-12-12",
+        "reviewed_on": "2026-12-28",
         "method": "public_webpage_review",
         "source_url": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
-        "finding": "The location's public website lists Dr. Tunde Samuel Omisore and Dr. Oluwaseun Omotosho as family physicians. The linked location-specific registration form expressly concerns joining an ongoing family practice, separate from walk-in and existing-patient bookings. Apply through the clinic form or call 519-398-7477. Individual physician availability, selection, eligibility beyond the form and attachment are not confirmed. A separately branded site claims the same unit with a different number; confirm operator and registration route by phone before sharing information. First-party clinician profile also lists both Brantford locations, not two separate new-patient openings. No form submitted or telephone confirmation.",
+        "finding": "Lynden Road location lists family physicians and links a location-specific application for joining a family practice. Separate walk-in and existing-patient routes; prior operator/contact discrepancy remains flagged, confirm before submitting information.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1132,7 +1132,7 @@
           "https://211ontario.ca/service/97799476/agency/valleyview-medical-centre-brantford-walk-in-and-family-medicine-clinic/"
         ]
       },
-      "intake_reviewed_on": "2026-12-12",
+      "intake_reviewed_on": "2026-12-28",
       "application_url": "https://valleyviewmedical.ca/new-patient-form?clinic=brantford-lynden-road",
       "online_review": {
         "reviewed_on": "2026-12-12",
@@ -1810,21 +1810,21 @@
       "evidence_url": "https://www.oldsouthfho.ca/new-patients",
       "clinic_url": "https://www.oldsouthfho.ca/new-patients",
       "source_published": "",
-      "last_reviewed": "2026-12-18",
+      "last_reviewed": "2026-12-28",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 44.6,
       "notes": "",
-      "review_basis": "Clinic-owned public page reviewed online on 2026-11-12; no telephone contact; application does not guarantee enrolment.",
+      "review_basis": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-18.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://thamesvalleyfht.ca/locations/old-south-family-health-organization/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-18",
+        "reviewed_on": "2026-12-28",
         "method": "public_webpage_review",
         "source_url": "https://www.oldsouthfho.ca/new-patients",
-        "finding": "Old South FHO explicitly identifies Drs. Shizar Goosheh and Jeff Spence as accepting primary-care patients. Both individual profiles confirm Suite 309, 460 Springbank Drive and 519-858-0013. Contact the office for registration; attachment is not guaranteed.",
+        "finding": "Old South FHO explicitly lists Drs. Shizar Goosheh and Jeff Spence for primary-care intake. No guaranteed placement.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1839,7 +1839,8 @@
       "longitude": -81.2855056,
       "coordinate_source": "https://www.openstreetmap.org/node/1993164397",
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
-      "coordinate_reviewed_on": "2026-11-12"
+      "coordinate_reviewed_on": "2026-11-12",
+      "intake_reviewed_on": "2026-12-28"
     },
     {
       "id": "c034",
@@ -2943,21 +2944,21 @@
       "evidence_url": "https://hopetonmedical.com/",
       "clinic_url": "https://hopetonmedical.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-28",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
-      "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
+      "review_basis": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-11-11.",
       "care_model": "both",
       "care_model_basis": "Clinic describes both family practice and walk-in care.",
       "care_model_source": "https://hopetonmedical.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-28",
         "method": "public_webpage_review",
         "source_url": "https://hopetonmedical.com/",
-        "finding": "Clinic banner directs new patients to join the waitlist by applying in person. Family practice and walk-in services are separate; no immediate roster placement guaranteed.",
+        "finding": "Clinic homepage explicitly instructs new family-practice applicants to join its waitlist in person, despite general acceptance language. No immediate attachment or queue length established.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -2986,7 +2987,8 @@
         "sources": [
           "https://hopetonmedical.com/"
         ]
-      }
+      },
+      "intake_reviewed_on": "2026-12-28"
     },
     {
       "id": "c057",
@@ -3385,21 +3387,21 @@
       "evidence_url": "https://healthzonenplc.com/contact-us/new-patient-wait-list",
       "clinic_url": "https://healthzonenplc.com/",
       "source_published": "",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2026-12-28",
       "location_quality": "Street address independently compared with current public source; map marker remains community-centre estimate",
       "community_distance_km": 44.6,
       "notes": " Clinic-owned contact page explicitly confirms 230 Victoria Street Suite 230 and 226-777-1988; third-party 1057 Southdale claim should not replace first-party contact address.",
-      "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
+      "review_basis": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-11-11.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://www.southwesthealthline.ca/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-28",
         "method": "public_webpage_review",
         "source_url": "https://healthzonenplc.com/contact-us/new-patient-wait-list",
-        "finding": "Online waitlist for people in London and surrounding area without a primary-care provider. Assessment may take months and joining does not guarantee attachment; clinic asks applicants not to call for waitlist updates.",
+        "finding": "Clinic-owned waitlist page explicitly offers ongoing NP care applications for unattached London-area residents; assessment may take months and application does not guarantee enrolment. Do not call for waitlist updates.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -3412,7 +3414,8 @@
       "latitude": 43.00447,
       "longitude": -81.256931,
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
-      "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding."
+      "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
+      "intake_reviewed_on": "2026-12-28"
     },
     {
       "id": "c065",
@@ -7547,8 +7550,8 @@
       "evidence_url": "https://www.dralexadeyemi.ca/",
       "intake_detail": "Physician’s own site continues to invite applications for long-term family medicine at 230 Victoria Street, London. Spaces are limited; the office must confirm acceptance. Application does not establish a physician–patient relationship. Use the practice website’s Apply to become a patient link or call 226-270-9077 for inquiry. Individual eligibility and actual capacity are unconfirmed.",
       "source_published": "",
-      "last_reviewed": "2026-12-14",
-      "review_basis": "Original public source re-read 2026-12-14: Physician homepage invites applications specifically for long-term family medicine; limited capacity and office acceptance required. No telephone confirmation, form submission or guaranteed enrolment. Indexed retrieval may predate review.",
+      "last_reviewed": "2026-12-28",
+      "review_basis": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-14.",
       "clinic_address_verified": true,
       "address_verification_source": "https://advancedpracticefho.com/contact-us",
       "address_verified_on": "2026-11-18",
@@ -7562,10 +7565,10 @@
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-28",
         "method": "public_webpage_review",
         "source_url": "https://www.dralexadeyemi.ca/",
-        "finding": "Physician homepage invites applications specifically for long-term family medicine; limited capacity and office acceptance required.",
+        "finding": "Physician-owned page offers applications for long-term family medicine at 230 Victoria Street, London. Limited spaces; office must confirm acceptance.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -7581,7 +7584,7 @@
           "https://www.dralexadeyemi.ca/"
         ]
       },
-      "intake_reviewed_on": "2026-12-14"
+      "intake_reviewed_on": "2026-12-28"
     },
     {
       "id": "c146",

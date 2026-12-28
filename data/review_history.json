@@ -13513,5 +13513,89 @@
     "reviewer_note": "2026-12-27: Midtown explicitly declines family-practice enrolment; walk-ins and booking available without enrolment. Original public source reopened; current intake disposition retained. Historical DOM/media transition not reconstructed; no verification-date refresh or phone confirmation.",
     "tier": "clinic_first_party",
     "scope": "location"
+  },
+  {
+    "date": "2026-12-28",
+    "clinic_id": "c003",
+    "clinic_name": "Emerald Caremax Walk-in & Family Practice",
+    "type": "independent_source_review",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://emeraldcaremax.ca/registration/",
+    "reviewer_note": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-21. Cambridge clinic explicitly invites new family-practice patients, separately describing walk-in care. Shared booking route does not guarantee attachment; call clinic to clarify route.",
+    "tier": "clinic_first_party",
+    "scope": "location"
+  },
+  {
+    "date": "2026-12-28",
+    "clinic_id": "c019",
+    "clinic_name": "Valleyview Medical Centre — Colborne",
+    "type": "independent_source_review",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://valleyviewmedical.ca/locations/brantford-colborne",
+    "reviewer_note": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-12. Colborne location lists family physicians and links a location-specific application expressly for joining a family practice. Separate existing-patient and walk-in routes; no specific physician or placement guaranteed.",
+    "tier": "clinic_first_party",
+    "scope": "location"
+  },
+  {
+    "date": "2026-12-28",
+    "clinic_id": "c020",
+    "clinic_name": "Valleyview Medical Centre — Lynden",
+    "type": "independent_source_review",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://valleyviewmedical.ca/locations/brantford-lynden-road",
+    "reviewer_note": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-12. Lynden Road location lists family physicians and links a location-specific application for joining a family practice. Separate walk-in and existing-patient routes; prior operator/contact discrepancy remains flagged, confirm before submitting information.",
+    "tier": "clinic_first_party",
+    "scope": "location"
+  },
+  {
+    "date": "2026-12-28",
+    "clinic_id": "c033",
+    "clinic_name": "Old South FHO — Dr. Spence & Dr. Goosheh",
+    "type": "independent_source_review",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.oldsouthfho.ca/new-patients",
+    "reviewer_note": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-18. Old South FHO explicitly lists Drs. Shizar Goosheh and Jeff Spence for primary-care intake. No guaranteed placement.",
+    "tier": "clinic_first_party",
+    "scope": "named_clinician"
+  },
+  {
+    "date": "2026-12-28",
+    "clinic_id": "c145",
+    "clinic_name": "Dr. Alexander Adeyemi — Family Medicine",
+    "type": "independent_source_review",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://www.dralexadeyemi.ca/",
+    "reviewer_note": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-12-14. Physician-owned page offers applications for long-term family medicine at 230 Victoria Street, London. Limited spaces; office must confirm acceptance.",
+    "tier": "clinic_first_party",
+    "scope": "named_clinician"
+  },
+  {
+    "date": "2026-12-28",
+    "clinic_id": "c056",
+    "clinic_name": "Hopeton Medical Centre",
+    "type": "independent_source_review",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://hopetonmedical.com/",
+    "reviewer_note": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-11-11. Clinic homepage explicitly instructs new family-practice applicants to join its waitlist in person, despite general acceptance language. No immediate attachment or queue length established.",
+    "tier": "clinic_first_party",
+    "scope": "location"
+  },
+  {
+    "date": "2026-12-28",
+    "clinic_id": "c064",
+    "clinic_name": "Health Zone Nurse Practitioner-Led Clinic",
+    "type": "independent_source_review",
+    "old_status": "waitlist",
+    "new_status": "waitlist",
+    "source": "https://healthzonenplc.com/contact-us/new-patient-wait-list",
+    "reviewer_note": "December 28 independent original public webpage review; confirms published application pathway only. No telephone contact or form submission. Prior intake verification 2026-11-11. Clinic-owned waitlist page explicitly offers ongoing NP care applications for unattached London-area residents; assessment may take months and application does not guarantee enrolment. Do not call for waitlist updates.",
+    "tier": "clinic_first_party",
+    "scope": "location"
   }
 ]
