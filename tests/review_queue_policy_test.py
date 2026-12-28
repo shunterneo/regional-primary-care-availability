@@ -111,3 +111,17 @@ assert first["clinic_ids"]==["c001","c002","c003"]
 assert first["transition_history"][-1]["clinic_ids"]==["c003"]
 assert second["clinic_ids"]==["c002"]
 print("PASS: all affected clinic owners retained across consolidated alerts")
+
+# Older duplicate must not replace a newer observation on the retained case.
+primary=event("early-primary","2026-12-27T01:00:00Z")
+older=event("older-duplicate","2026-12-27T02:00:00Z")
+latest=event("latest","2026-12-27T03:00:00Z")
+ordered={"items":[primary]}
+assert not record_change(ordered,latest)
+ordered["items"].append(older)
+assert consolidate_pending(ordered)==1
+assert primary["new_hash"]=="latest"
+assert primary["last_detected_at"]=="2026-12-27T03:00:00Z"
+assert older["review_status"]=="superseded"
+assert {x["id"] for x in primary["transition_history"]}=={"older-duplicate","latest"}
+print("PASS: merging an old duplicate preserves latest source observation")

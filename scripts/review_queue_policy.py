@@ -64,11 +64,16 @@ def consolidate_pending(queue):
             _retain_initial_transition(primary)
             primary.setdefault("transition_history", []).append(_transition(duplicate))
             _retain_affected_clinics(primary, duplicate)
-            for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
-                          "matched_excerpts", "assessment_version", "extraction_version"):
-                if field in duplicate:
-                    primary[field] = copy.deepcopy(duplicate[field])
-            primary["last_detected_at"] = duplicate.get("detected_at")
+            # Do not overwrite a newer observation already on the retained case.
+            primary_latest = primary.get("last_detected_at") or primary.get("detected_at") or ""
+            duplicate_latest = duplicate.get("last_detected_at") or duplicate.get("detected_at") or ""
+            if duplicate_latest >= primary_latest:
+                for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
+                              "matched_excerpts", "assessment_version", "extraction_version"):
+                    if field in duplicate:
+                        primary[field] = copy.deepcopy(duplicate[field])
+                primary["last_detected_at"] = duplicate_latest
+            primary["observations_count"] = len(primary["transition_history"]) + 1
             duplicate["review_status"] = "superseded"
             duplicate["superseded_by"] = primary["id"]
             collapsed += 1
