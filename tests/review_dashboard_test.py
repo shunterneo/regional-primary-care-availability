@@ -73,6 +73,15 @@ class DashboardTests(unittest.TestCase):
     self.assertTrue(render(r).endswith('</html>'))
     if refs in ('c1',['c1']):self.assertIn('One Practice',r['items'][0]['title'])
 
+ def test_register_changes_are_separate_without_clearing_queue(self):
+  with tempfile.TemporaryDirectory() as t:
+   d=pathlib.Path(t); rows=[{'id':'cpso','review_status':'pending','url':'https://register.cpso.on.ca/physician-info/?cpsonum=123'},{'id':'other','review_status':'pending','url':'https://register.cpso.on.ca.evil.example/physician-info/'}]
+   self.make(d,{'review_queue.json':{'items':rows}})
+   before=(d/'review_queue.json').read_bytes();r=collect(d,[])
+   self.assertEqual(r['counts']['register_change'],1);self.assertEqual(r['counts']['source_change'],1)
+   self.assertEqual((d/'review_queue.json').read_bytes(),before)
+   self.assertIn('not patient-intake alerts',render(r))
+
  def test_missing_queue_is_visible_not_zero_success(self):
   with tempfile.TemporaryDirectory() as t:
    d=pathlib.Path(t);self.make(d);(d/'review_queue.json').write_text('not-json');r=collect(d,[])
@@ -112,7 +121,7 @@ class DashboardTests(unittest.TestCase):
   r=collect(ROOT/'data',clinics);h=render(r)
   self.assertEqual(clinics,original);self.assertEqual(before,{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'data').glob('*.json')})
   pending=lambda name:sum(x.get('review_status')=='pending' for x in json.loads((ROOT/'data'/name).read_text())['items'])
-  self.assertEqual(r['counts']['source_change'],pending('review_queue.json'));self.assertEqual(r['counts']['discovery'],pending('discovery_queue.json')+pending('directory_queue.json'))
+  self.assertEqual(r['counts']['source_change']+r['counts']['register_change'],pending('review_queue.json'));self.assertEqual(r['counts']['discovery'],pending('discovery_queue.json')+pending('directory_queue.json'))
   s=BeautifulSoup(h,'html.parser');self.assertEqual(s.title.string,'Review findings | Primary Care Availability')
   self.assertTrue(s.find('main'));self.assertTrue(h.endswith('</html>'));self.assertEqual(len(s.select('details.finding')),r['total'])
   self.assertFalse(s.select('script,form,input,iframe,img'));self.assertIn('Automatic status publication is paused',s.get_text())

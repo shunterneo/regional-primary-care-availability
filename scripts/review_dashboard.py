@@ -15,6 +15,7 @@ REPO_URL = 'https://github.com/shunterneo/regional-primary-care-availability'
 GROUPS = {
     'source_change': 'Changed clinic sources',
     'discovery': 'News and directory leads',
+    'register_change': 'Professional-register source changes',
     'registry_profile': 'Government profile observations',
     'manual_audit': 'Professional-register review tasks',
     'failure': 'Sources needing repair',
@@ -40,6 +41,16 @@ def text(value, limit=1800):
 
 def url(value):
     return value if isinstance(value, str) and len(value) <= 3000 and public_https_url(value) else ''
+
+
+def is_cpso_profile_url(value):
+    if not isinstance(value, str): return False
+    try:
+        parts = urlsplit(value)
+        return (parts.scheme == 'https' and parts.netloc.lower() == 'register.cpso.on.ca'
+                and parts.path.rstrip('/') == '/physician-info')
+    except ValueError:
+        return False
 
 
 def read_json(path, fallback):
@@ -113,7 +124,10 @@ def collect(data, clinics, now=None):
             title = text(row.get('title'), 220) or ', '.join(names) or 'Public source change requires review'
             default = ('Compare the original clinic page and specific location. Check ongoing-care intake, eligibility and dated evidence before changing any listing.'
                        if group == 'source_change' else 'Verify identity, office address, duplicates, the 75 km boundary, care model and direct clinic evidence. This is not a confirmed opening.')
-            item = {'id': f'{filename}:{text(row.get("id"), 100) or index}', 'group': group,
+            item_group = 'register_change' if group == 'source_change' and is_cpso_profile_url(row.get('url')) else group
+            if item_group == 'register_change':
+                default = 'Check physician identity, registration and business location; a register change cannot establish patient intake.'
+            item = {'id': f'{filename}:{text(row.get("id"), 100) or index}', 'group': item_group,
                     'title': title, 'date': text(row.get('detected_at'), 40),
                     'source_url': url(row.get('url') or row.get('news_link')),
                     'secondary_url': url(row.get('second_url')),
@@ -278,6 +292,8 @@ def render(report, health=None):
                          + '<div class="body"><p class="action">' + e(item['action']) + '</p><p class="caution">' + e(item['note']) + '</p>'
                          + review_note + excerpts + last_good + manual_note + version + '<div class="links">' + links + '</div></div></details>')
         description = ('<p class="caution">These observations did not match the exact stored office identity. Many may already be listed under a different name. The count is <strong>not a count of new or missing clinics</strong>.</p>' if group == 'registry_profile' else '')
+        if group == 'register_change':
+            description = '<p class="caution">These are regulatory profile changes, not patient-intake alerts. Unresolved observations remain in the queue.</p>'
         if group == 'registry_profile' and report.get('reconciled_registry'):
             reviewed_cards = ''.join('<li><strong>' + e(r['title']) + '</strong> — reviewed ' + e(r['reviewed_on']) + ': ' + e(r['finding']) + ' ' + ''.join('<a href="' + e(u, quote=True) + '" target="_blank" rel="noopener noreferrer">Source</a> ' for u in r['sources']) + '</li>' for r in report['reconciled_registry'])
             cards.append('<details class="alternate-check"><summary>Previously reconciled observations (' + str(len(report['reconciled_registry'])) + ')</summary><div class="body"><p>Identity reconciliation only, not fresh intake confirmation. Changed source or clinic identities reopen review. Historical review evidence remains visible.</p><ul>' + reviewed_cards + '</ul></div></details>')

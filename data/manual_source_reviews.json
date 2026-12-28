@@ -186,6 +186,18 @@
       "reviewed_on": "2026-11-27",
       "method": "public_html_review",
       "finding": "Exact Ancaster and London locations appear with separate family-practice application links. The provider does not publish a position or wait time and does not guarantee placement."
+    },
+    {
+      "source_url": "https://thamesvalleyfht.ca/become-a-patient/",
+      "reviewed_on": "2026-12-28",
+      "method": "public_html_review",
+      "finding": "Team-published regional NP attachment page accepts applications from people without a local primary-care provider. Specific office assignment and capacity are not guaranteed. Manual public review, not a repair of blocked automated access."
+    },
+    {
+      "source_url": "https://wchc.on.ca/registered-client-services/accepting-new-patients/",
+      "reviewed_on": "2026-12-28",
+      "method": "public_html_review",
+      "finding": "Organization-published application page describes an existing prioritized waitlist; applicants should apply once. Assignment to a specific office and timing are unconfirmed."
     }
   ]
 }
