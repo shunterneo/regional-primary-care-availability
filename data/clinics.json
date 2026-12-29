@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-28",
+  "data_as_of": "2026-12-29",
   "clinics": [
     {
       "id": "c001",
@@ -5364,8 +5364,8 @@
       "address_verification_source": "https://family-medicine.ca/victoria-street/",
       "address_verified_on": "2026-11-12",
       "address_verification_scope": "Published street address; no building-coordinate validation.",
-      "location_quality": "Street address source checked; map pin remains an approximate community point.",
-      "community_distance_km": 67.8,
+      "location_quality": "Published 10 B Victoria Street South address corroborated by clinic; civic point from Healthline directions link; not a surveyed entrance.",
+      "community_distance_km": 67.7,
       "audit_scope": "Public source review; not a comprehensive practitioner census",
       "intake_reviewed_by_phone": false,
       "status": "not_accepting",
@@ -5384,7 +5384,11 @@
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
-      "intake_reviewed_on": "2026-12-28"
+      "intake_reviewed_on": "2026-12-28",
+      "latitude": 43.4522,
+      "longitude": -80.4991,
+      "coordinate_source": "https://www.wwhealthline.ca/mapService.aspx?id=154468",
+      "coordinate_quality": "Ontario Health atHome Healthline address-matched civic point from directions link; approximately building-level, not a surveyed entrance or suite."
     },
     {
       "id": "c103",
