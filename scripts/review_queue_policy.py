@@ -93,11 +93,15 @@ def record_change(queue, new_item):
     _retain_initial_transition(primary)
     primary.setdefault("transition_history", []).append(_transition(new_item))
     _retain_affected_clinics(primary, new_item)
-    for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
-                  "matched_excerpts", "assessment_version", "extraction_version"):
-        if field in new_item:
-            primary[field] = copy.deepcopy(new_item[field])
-    primary["last_detected_at"] = new_item.get("detected_at")
+    # Keep delayed observations as history without replacing newer evidence.
+    primary_latest = primary.get("last_detected_at") or primary.get("detected_at") or ""
+    incoming_latest = new_item.get("detected_at") or ""
+    if incoming_latest >= primary_latest:
+        for field in ("new_hash", "current_excerpt", "current_component_hashes", "possible_claim",
+                      "matched_excerpts", "assessment_version", "extraction_version"):
+            if field in new_item:
+                primary[field] = copy.deepcopy(new_item[field])
+        primary["last_detected_at"] = incoming_latest
     primary["observations_count"] = len(primary["transition_history"]) + 1
     return False
 

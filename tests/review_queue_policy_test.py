@@ -125,3 +125,13 @@ assert primary["last_detected_at"]=="2026-12-27T03:00:00Z"
 assert older["review_status"]=="superseded"
 assert {x["id"] for x in primary["transition_history"]}=={"older-duplicate","latest"}
 print("PASS: merging an old duplicate preserves latest source observation")
+
+# Delayed incoming observation preserves latest case evidence while retaining history.
+case=event("first","2026-12-29T01:00:00Z")
+late_queue={"items":[case]}
+assert not record_change(late_queue,event("newest","2026-12-29T03:00:00Z"))
+assert not record_change(late_queue,event("delayed","2026-12-29T02:00:00Z"))
+assert case["new_hash"]=="newest"
+assert case["last_detected_at"]=="2026-12-29T03:00:00Z"
+assert {x["id"] for x in case["transition_history"]}=={"newest","delayed"}
+print("PASS: delayed incoming observation preserves latest evidence")

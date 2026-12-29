@@ -1,0 +1,113 @@
+{
+  "expected": {
+    "data/review_queue.json": "96b5912d1442ab78c642df88ac132d8c60d49103",
+    "data/discovery_queue.json": "1abac6d932913212e4d3df95e92617de718799d6",
+    "data/directory_queue.json": "7eea74fc212a65938dd1d9515978b03e5cfd0d0c",
+    "data/registry_audit_queue.json": "55b8879fada38bf746bcaa88981073c22d107a43",
+    "data/clinics.json": "5dc401cfb3f052a0149de877a51fabc5dd543a8d",
+    "data/review_history.json": "df74b4f67b4be264fade298d5d492f6f8c379a54"
+  },
+  "resolved": {
+    "7f3b12cf089fa96d96": [
+      "authoritative_secondary",
+      "Hospital list still identifies Shaikh and Mutasher at Bonavista and Obanor at King George; existing reported-only classification retained. No first-party roster confirmation."
+    ],
+    "0988b38f0a95ce90cd": [
+      "authoritative_secondary",
+      "Regional directory lists Mikhail, Ghali and Schuster with matching practice/phone details; third-party report only. Forbes Park first-party page contradicts directory and says no intake."
+    ],
+    "99cd032cf3524eb51f": [
+      "first_party",
+      "St Andrews original booking page separates new family registration and meet-and-greet from enrolled-patient and walk-in booking. Existing evidence classification unchanged."
+    ],
+    "290b23f0c2f0aabf18": [
+      "first_party",
+      "Townline names Saif and Faisal and describes registration, meet-and-greet and mutual agreement; no guaranteed attachment."
+    ],
+    "3bfe8b5eb73cbb69ce": [
+      "first_party",
+      "Byron says no new patients and no walk-in; retain current classification."
+    ],
+    "604689c634fffb3687": [
+      "first_party",
+      "Southwest Middlesex lists Schoettle and Hafezi taking patients; Reycraft limited to family members of existing patients. No broadened eligibility."
+    ],
+    "be5b24375562e84146": [
+      "first_party",
+      "Talbot says not accepting new patients."
+    ],
+    "5c0a66ee0a82912bca": [
+      "first_party",
+      "Forbes Park states none of its physicians is accepting new patients."
+    ],
+    "79455fa885b8eba1ce": [
+      "first_party",
+      "Alkhatib original page provides holiday walk-in and registered-patient booking; no explicit new ongoing roster invitation."
+    ],
+    "b206dd374422aa5865": [
+      "first_party",
+      "Griffin original page describes a waitlist, not guaranteed attachment."
+    ],
+    "250c40915caf26c7d3": [
+      "first_party",
+      "Vu denies new-patient intake; holiday closure Dec 23-Jan 3 with Jan 4 reopening is not permanent closure."
+    ],
+    "fb56ec8f0be7d5af0f": [
+      "first_party",
+      "Benton explicitly invites family-practice patients to inquire at front desk, separate from walk-in."
+    ],
+    "88d87c59bf506a7a5e": [
+      "first_party",
+      "DAHC new patient requests across sites limited to Indigenous people or a household member of a current patient; no unconditional site-specific opening."
+    ],
+    "1622d4587847f031a6": [
+      "first_party",
+      "Grand River CHC outreach locations and eligibility confirmed: unattached persons facing barriers, episodic sessions, not evidence of ongoing roster enrolment."
+    ],
+    "5dd511548c34858a2f": [
+      "first_party",
+      "Midtown says ongoing family practice closed to new patients; walk-in remains."
+    ],
+    "1ad2b07568bb9f9511": [
+      "first_party",
+      "Masonville page describes general appointment and walk-in services; no explicit ongoing new-patient enrolment."
+    ],
+    "77647f78641e2eea5f": [
+      "first_party",
+      "Kamva Commissioners Road page identifies Haddad's ongoing family care, but no explicit ongoing new-patient intake. Existing unknown status retained; postal discrepancy needs separate verification."
+    ]
+  },
+  "pending": {
+    "b23c092ad0f8c775c6": "New Vision original intake unavailable independently; no fresh site-specific waitlist evidence.",
+    "a4eddc4b1defb3672e": "Two Rivers original inaccessible; prior team waitlist not current site-specific evidence.",
+    "80f186e8f165a77b2f": "Curex names Nwoko/Altaf accepting; earlier conflicting clinic-owned notice not reconciled.",
+    "aecf0939d7af3d07c1": "LDAM accessible; Niaz location conflict persists.",
+    "d649ba995bb9852c59": "Greenwich family/walk-in route and contact conflict remain unresolved.",
+    "46e7bc463351c74ec4": "Henry conflicting pages and timing remain unresolved.",
+    "6850b6668a7f05dee6": "KGK public feed no confirmed operational clinic or roster.",
+    "671f8a20c9e0c14dca": "Central CHC confirms primary care but no current site roster invitation.",
+    "fadd8973cd410b13a1": "Madukwe dated news; no clinic-owned current ongoing roster confirmation.",
+    "f774732145003d13fc": "London FHT general locations denial conflicts with Aug 26 announcement and named Hassani FAQ. Do not broaden named exception; Stoney Creek unknown.",
+    "186c970317c593c95c": "EEFHT team page read; full provider changes not reconciled.",
+    "e1fb66a7bb8b96a0bf": "EEFHT contact page read; changed links not fully reconciled.",
+    "7cf4ebcc54ce9f101b": "Synergy dental invitation, family intake unknown; links not isolated.",
+    "d8881ba1ea05d04a38": "SJHC specialized service page read; detailed referral form not reverified.",
+    "36a31bd1427cd10116": "Wharnox inquiry about availability; changed link targets not validated; no roster claim.",
+    "f0327898f257520a62": "Hespeler meet-and-greet waitlist, address conflict persists.",
+    "313167c29f2f249a0e": "Medicare four doctors and family appointments, no explicit roster intake.",
+    "0eb0418dd7197de7ee": "Phillbrook Adebola booking not confirmed ongoing roster.",
+    "oncare-tillsonburg-review-20261116": "Original operator still says planned March 2027; not current operation.",
+    "waterloo-family-care-future-20261119": "Original registration describes future family care; no operating site confirmed.",
+    "oxford-oht-woodstock-alnoman-20261124": "OHT lists 300 Main Unit 4 and Health Care Connect; independent clinician identity unresolved.",
+    "oxfordia-suite-discrepancy-20261124": "OHT list and historical Oct 1 municipal notice; original Oxfordia inaccessible.",
+    "cardinal-waterloo-preopening-20261221": "Original operator advertises planned January 2027 opening and pre-registration, not present operation.",
+    "3c461f1dc6f4465df6": "OHT full provider changes not reconciled.",
+    "371ac88b41dbe406fc": "LDAM Armogan, no clinic-owned ongoing intake source.",
+    "manual-20261219-khan-belmont": "CPSO individual read-only snapshot is registration evidence, not current intake or occupancy.",
+    "c7c18447ee184c4b63": "LDAM Dundas form ownership and actual placement remain unconfirmed.",
+    "a94c6cfb6cb7ecdcea": "CPSO advanced search offline/read-only and CNO registry unavailable; census incomplete.",
+    "b6daf7b87b0ff0ca41": "CPSO advanced search offline/read-only and CNO registry unavailable; census incomplete.",
+    "50f28822546cc01936": "CPSO advanced search offline/read-only and CNO registry unavailable; census incomplete."
+  },
+  "date": "2026-12-29"
+}
