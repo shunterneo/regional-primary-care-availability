@@ -24106,7 +24106,7 @@
       "new_hash": "d8825ebee5a5d929b15c1612f92c0716bf54b975ad7506730c80faddc00d3db4",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "8c1bfe87f2c72394c12331313c5dce13bd4352b9cba3889f41968e0be23d722b",
         "link_targets": "3843e9405a1d95633c3bbd8eec9e94fb826f5a36901b3f5ee93d48d5b2cbe3ed",
@@ -24130,7 +24130,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Edward Ernest Vivoda; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=75971"
+      ]
     },
     {
       "id": "1f3b937c287b23a65c",
@@ -24144,7 +24149,7 @@
       "new_hash": "10db8cbb34945f58f9060c57f003daef8ce8bb43030e957f74eaad2e0bbad04d",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "a7f1923ea2e7e0b0ab6163faf3de9bf16c470d3f113b44fc71b9b55b65ac0958",
         "link_targets": "3ab093db217da48c932cf05c4d606fbaca4f9ebe268e7821f63b5177f7ade2ce",
@@ -24168,7 +24173,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Steven Gordon David Rioux; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=116967"
+      ]
     },
     {
       "id": "f09b6d8513bd45bb4c",
@@ -24328,7 +24338,7 @@
       "new_hash": "c301c4fb4e5915ecde0c404ce4ae67347d7a886e61434320ca33e6678c618643",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "deefca84580bdf2fe01623f27d837b184ce058750c8cba9efc453eeb1c5a9ca8",
         "link_targets": "7cc43f7eb22a6683b5df77248dfd7b466f967f07d336f4e585728002c2ecdbbf",
@@ -24352,7 +24362,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Gurmeet Singh Sidhu; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=91809"
+      ]
     },
     {
       "id": "1c77feba52ee0d4d1f",
@@ -24457,7 +24472,7 @@
       "new_hash": "a6a960da41984489eb502936fa40702714f67304de7ec1b8a9aad706bc19f7c0",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "554057fc978ee6887fd5e05568ce547577c795c57d2b44376b195960e112c135",
         "link_targets": "43638f2c3bddb6ce1f560db2c12bd6987a7d0b0e154e052edeac5737394592dc",
@@ -24481,7 +24496,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Ruth Irene Caperchione; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=83281"
+      ]
     },
     {
       "id": "4a6c2db56518eb01e2",
@@ -24495,7 +24515,7 @@
       "new_hash": "4b6a45e940253c1f3bb6f4f6b5dd08263a64db5b5a3971a589fb6dac71bb0c69",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "86b75272899edd97c9ca5cee25c9765d0cc545697821d3d5084c35109990bd92",
         "link_targets": "1784e0d826d8901ca3b4a325c5c8f0706a514a6d733bd211ba3dcb1e8fb3fe1e",
@@ -24519,7 +24539,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Jennifer Eileen Bonnett; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=69085"
+      ]
     },
     {
       "id": "5d45b156d68e4c4f07",
@@ -24533,7 +24558,7 @@
       "new_hash": "0b7b3198489239621819c43130bdade7484043298156579c83e34dc4d9d8d2c7",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "99ce9217be56b8279438281c95d06e9e95d96132ac32524effb9aeb9ace472fa",
         "link_targets": "095a8f2ff0baf51aa9829a947195e7118829d57bc25563b687c6240c01f2c16c",
@@ -24557,7 +24582,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Shameena Tamachi; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=115111"
+      ]
     },
     {
       "id": "dba792a2e8db5eb974",
@@ -24704,7 +24734,7 @@
       "new_hash": "ca928038fb0a8045042cd363378cf90be8bf63c7bdcfed08ea2046a87796023c",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "bf5cbfb02d5e8c1e3953c8b675f2d83b576590148c1ce2082c054228b6e4751e",
         "link_targets": "c637f2b825908ee3b523f552df7448f624e867251314a2af9a952d56c00c992c",
@@ -24728,7 +24758,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Kristin Elizabeth Richter; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=100988"
+      ]
     },
     {
       "id": "d4ea8194c75e644e46",
@@ -24742,7 +24777,7 @@
       "new_hash": "f1758faa8db557daa95329f0f338e3a4cf34f0c7ba52b6ab2661052d57962fdd",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "e2acbc395ab310a9db839c63d2ae886f20d6cf7a4d452b9bae7a1e5895ad6950",
         "link_targets": "35a802ca918aa194e922559262b910ab0580717d766b65a977b35c4ad36c334e",
@@ -24766,7 +24801,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Brendan Joseph Peel Boyd; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=103833"
+      ]
     },
     {
       "id": "dc93018a28cef77b1c",
@@ -24780,7 +24820,7 @@
       "new_hash": "4852cb907a2b78fcf373ceed69ffa38250e3b7b661dcc6a2248e802a2dcaabc2",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "b77db77ecd35e4ec42b35a299666e68a304f12e19bc0bfc75b11976bc7d6648e",
         "link_targets": "1a14b15acba8343ab82be76862093220901a00b87c8865564f2d3618459f443b",
@@ -24804,7 +24844,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Nasreen Hossain; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=96271"
+      ]
     },
     {
       "id": "15151a29e6f83d60b4",
@@ -25022,7 +25067,7 @@
       "new_hash": "4584689f4c3e509aad5bab5a692608ba6f1823fedd9b23245ae8754f5c8be2bb",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "b00ec6f1c84db972848b523d478c922057a71cfab75de3e6da7d7fc02440ddf9",
         "link_targets": "f5542598dce59d5e1e914ed06e48d0012ad5bed19ad000103675f7bb35f44085",
@@ -25046,7 +25091,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Michelle Louise Andersen-Kay; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=71229"
+      ]
     },
     {
       "id": "0878d408497c26439e",
@@ -25060,7 +25110,7 @@
       "new_hash": "2e7b3b331a367c68478cd9903362c8b3f767d5dec262147ad81adabc20ae9a34",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "23691acd34a551472d211724508fff7b4be8b9e235a514d63ffb7871ff9763a2",
         "link_targets": "66ab6b2d2acbef69909e7889f017f65c06240219113cdc54f889610b77621bc3",
@@ -25084,7 +25134,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Jeffrey Lee Nichols; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=56952"
+      ]
     },
     {
       "id": "7049b145d646b34c09",
@@ -25098,7 +25153,7 @@
       "new_hash": "cbf950461a1711f2051ea7cc4c1e09936e520e424e96b68746fff2e5ae52deba",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "015349bb246b0fc89efb957a39a86c6b852c41549ac13c05efe773cc3d34f05d",
         "link_targets": "118589b5bc4028e41c87442149e7b98515e126cdfc39b85f15032bf4c4b51ed4",
@@ -25122,7 +25177,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Rosaria Domenicone; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=62101"
+      ]
     },
     {
       "id": "0060919fe3fee33e60",
@@ -25136,7 +25196,7 @@
       "new_hash": "84f95c120b1b368583c4d89bd2b1c90750704f4b1f9f4aefe9b5f616c2d93ab0",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "9d1027e35c5b46286d1d51883b9eb4c3958336a64597239b74c845644f5234f6",
         "link_targets": "a456b182dc3404b74632dac6058509629c5aab186b86572fac625bbd0090ac87",
@@ -25160,7 +25220,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Donna Kathleen Onishenko; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=62100"
+      ]
     },
     {
       "id": "c56551f3878a44b511",
@@ -25174,7 +25239,7 @@
       "new_hash": "0dac6c7efb4320a00eb61b47818b9847dafab87e3a23c1981c931e74ab6f6640",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "253691611a726dc7c713603d43c3740b1fcb0cd31837c629d2af53c311c76cac",
         "link_targets": "9426775cf0fea5c3ca81bfc6241282b5bc8bbe5018c1cbcd277a9906d469eaab",
@@ -25198,7 +25263,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Brock John Frederick Tompkins; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=70097"
+      ]
     },
     {
       "id": "c7b884ac8b55d1db51",
@@ -25212,7 +25282,7 @@
       "new_hash": "ce991ac3b8dc6de813ab67e97f6a60b83b5b15a3a3c96111130e4e590de399bc",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "4dfff083351a8c1128eddf6666f2722a1079008acb620fa48fd5b978e084e2c0",
         "link_targets": "76588a458fb774611c090eee45baa0f1bf45b0be557ccfbf9e8c80ae5d3656a6",
@@ -25236,7 +25306,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Pauline Edana Zhang; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=114431"
+      ]
     },
     {
       "id": "a2450dc2e7500a15e2",
@@ -25331,7 +25406,7 @@
       "new_hash": "4dd6c2f2b4ab0ffabd112def98070e211993045dfbf95f3e3ce35c15af783166",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "6206c503ad90017472691bdc28d65a01b387523eaf151d5ecd607770e09ee508",
         "link_targets": "94146a1a7f9da86bbf5a0e1a512bd7f915a7328fab73e99a5aab7e1f95a0c16c",
@@ -25355,7 +25430,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Elena Matusa; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=97631"
+      ]
     },
     {
       "id": "9f8359a75fe1f6c187",
@@ -25369,7 +25449,7 @@
       "new_hash": "0c36e311e6fa4201ba0a925998abd09b77bd656ebfef4957fcc6330ff57651c3",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "c1834b9405f241b9058aee5d635c5e96c268c1aa90886ea4b94aa862ad4de994",
         "link_targets": "1cfb31590f4632380647c944327ed19fc30a2e8eae83db18c25d950b117d73de",
@@ -25393,7 +25473,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Robert Satyamurti Butchey; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=87374"
+      ]
     },
     {
       "id": "e79b37eb5f2ba657b0",
@@ -25407,7 +25492,7 @@
       "new_hash": "a6c71720dc1f3829a3e046bde6ea6d02af8c18dc5bd9ece8383eeff0b9070a82",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "ab58ac7cc2220b307758a2837bec63b01d18d7bf906d901cc3ac7bb0b96ddd55",
         "link_targets": "5bc75b2f1473cc633abd19668972f7e92546e2d504ec5021ea1648d095891d6f",
@@ -25431,7 +25516,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Catherine Wegrzyn; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=109486"
+      ]
     },
     {
       "id": "1a3bffd61a020ec869",
@@ -25445,7 +25535,7 @@
       "new_hash": "4d635e9e7bd530bae80e73c63d57bc4ee57c58567b1a4eeca999fb4b885e4cd8",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "4ac7dde2360e47dd2420d4cc8783d2db65cf28d0d9553946cba4b921a1e996ee",
         "link_targets": "6c8507e206c1bafc603a60bdc8ac17dd3296a7b805c5f3afa28cb3f6704764c9",
@@ -25469,7 +25559,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Tarun Nanda; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=109391"
+      ]
     },
     {
       "id": "4a4904e712f76bc136",
@@ -25528,7 +25623,7 @@
       "new_hash": "7b9c5c9551efd3c370c5ae38cb4be1de5d585f51afe850b2e1f841a6113b1f33",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "3e1f7695925a80bff1c419582a6eb8a868b5ae9fe3c3b369d3e1c33b9f7e7fc7",
         "link_targets": "3d5fa4d5c0c211a32f9874827b2b00d888f54396db91b2c979408902791d71a8",
@@ -25552,7 +25647,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Dorota Marczuk; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=85714"
+      ]
     },
     {
       "id": "a3d8a38f59d9ad9b70",
@@ -25604,7 +25704,7 @@
       "new_hash": "798eb012b31fdc5e91d7b198690816decf2d648c57c450287c465f56788c0aac",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "1f093d17ab9b62bc7314d231fcab0f54f9badbc5357c0c2920ad04d0c5f8bc96",
         "link_targets": "02b614eead857ac39de1fc30fafe1ed66a3a5214a85cb28fafef2bf81ba7769e",
@@ -25628,7 +25728,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Eric Herbert Nicholls; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=66438"
+      ]
     },
     {
       "id": "6dfe63231a296c7733",
@@ -25680,7 +25785,7 @@
       "new_hash": "6f61b9f7e70654838ecd17b3a105569ec55afa3d8247c91edba49f48e32d3a58",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "21b3ad069575baf14cfff6ea171c3445bccf8d24cf98ee534f3409ab5aa8d394",
         "link_targets": "f9e5e577a3f3a3afb8258b69331531a5671d21819822fcfee95ab4d7382329ab",
@@ -25704,7 +25809,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Ejike Adolphus Obute; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=122944"
+      ]
     },
     {
       "id": "a3d7323c8d07171d3a",
@@ -25908,7 +26018,7 @@
       "new_hash": "60a93027e95302966f1cd818a2c51c56c12a2af990c9474ee9600f39fc6e44cb",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "0000ffebbb87b944fc6f3942dea7e2c95f601f17c1f8324179fec4406ccd98ba",
         "link_targets": "e2c1428bb0e6bf66137f06ead935e92ddd718276683dcec7a082d14dfb14435e",
@@ -25932,7 +26042,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Chukwudi Olusegun Koyenikan; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=116919"
+      ]
     },
     {
       "id": "ffe618fb907715006a",
@@ -25946,7 +26061,7 @@
       "new_hash": "f0f23e60c4cbe2c53f02b4f71c52588f4f7c3860e2c973513106b9bdca0696d0",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "cb949a90eb2ca43e2b1eca4ebe8777b0acd62599ef6dd9186ce093e4792b5dcc",
         "link_targets": "3c3436d2ee2ec4db488f98b2f48a27ed2c513fb4afdf371f2d8489fe4cdcc97f",
@@ -25970,7 +26085,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Ofure Elsie Osagie; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=94506"
+      ]
     },
     {
       "id": "76e16ff04331aefd3a",
@@ -26398,7 +26518,7 @@
       "new_hash": "132b2695ff8508708e7302c89ba32e90090774be022c117c9a899e1663f4d6fb",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "458872816dc5d466c868b9054fd2c3578e6e9d906f988420c87b48de4dc5dd87",
         "link_targets": "5130244caa8bdaa1132e5ddb2cb93cf2160b05562560a7ce629ae700895f59bf",
@@ -26422,7 +26542,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Jonathan Mathew Carter; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=95304"
+      ]
     },
     {
       "id": "ab509fa8dd90b3ac90",
@@ -26436,7 +26561,7 @@
       "new_hash": "d1c658d476f55e1aaef474ae28352b0919751f8368b8dda4ac3f2d3bc50ce21a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "983f060d64da2f0012849ae88b7baa069d52ed65c8e9dde0b7753f6655f72746",
         "link_targets": "4d0e717ee5c3f29a344e4574760dace585885f376b9489ca852f5a78713714da",
@@ -26460,7 +26585,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Ian Merrill Hons; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=103033"
+      ]
     },
     {
       "id": "cbd74ab1756e8a31a8",
@@ -26550,7 +26680,7 @@
       "new_hash": "95f0b63a3cd70f42c18fb621d8f0eac4d79f29777b50573c1b45835ccda4af01",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "5d68b7588a653fd7a50f9f275609869bc13f9817123336f56e7e0e73a55bf355",
         "link_targets": "0aa2069a079e368d68622aa2905507aef7f4248a2c22e9014e6e82451027f9ba",
@@ -26574,7 +26704,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Caroline Margaret Bryk; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=56735"
+      ]
     },
     {
       "id": "44409d3ab850b7c3c6",
@@ -26626,7 +26761,7 @@
       "new_hash": "4678b99a3e12f91f92b70720e9275547ab22b094a474ab4057f5fe30de1afdc2",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "0263687e50a0e3ca0ef9abf55d0cc314be399608b172624d68447998a7b01447",
         "link_targets": "4c300b434b4a4ffa9c3ef68c2339276a3848cb0220a81793e5a4f98a7a423814",
@@ -26650,7 +26785,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Franklin Ejiofor Ossai; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=105391"
+      ]
     },
     {
       "id": "676624b9093dced9b1",
@@ -26769,7 +26909,7 @@
       "new_hash": "b5e155c02a65f1856bf00e43cb4b598660dd6b71ecbf5e8bbacd414b8733ce0c",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "50265336905105b7a889a276851fb73ce3886eec161f37c84749d16305ff644e",
         "link_targets": "b6a771100f301d3e3debf7f96c838108c1a4a030385aaa79d1866252c12a83f8",
@@ -26793,7 +26933,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Ikechukwu Walter Ibeme; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=149588"
+      ]
     },
     {
       "id": "2e7624021f902e0833",
@@ -26807,7 +26952,7 @@
       "new_hash": "c3ba9e14a9877c7776f708aec65f8ae1351d8b5034563b97172e02971f0aa538",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "aff8b3ca2afdfa56599e90b7be0252693739f410b2a82e4944122ff7f69743dd",
         "link_targets": "59e4f8c6ee9570895baa2dc27d055c4e40ea1106043278c9ae771132672e2136",
@@ -26831,7 +26976,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Anna Agata Trzcieniecka; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=77325"
+      ]
     },
     {
       "id": "1c564f73a79bc46d92",
@@ -27378,7 +27528,7 @@
       "new_hash": "5ebaf7a0d1261d2b9a951ea7009f50f0e28eb53ad1fd32f26f40ce3d43acdbf6",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "2ea8c37d1f205c423e49b74763f4fd16446936ac600e3998ac130f64b25203a1",
         "link_targets": "f3ed0c029b207d249e2c8fa3ed04df1a6cc2f6ae065c05f7a84e3dae1a1f1d6b",
@@ -27402,7 +27552,12 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-21: Stored transition includes shared CPSO administrative holiday notice; link, media, base, final URL and format fingerprints unchanged, but full text and visibility differences cannot be isolated from excerpts. Retain pending; no current physician-specific intake inference. CPSO advanced search read-only; sample physician 75971 independently reopened, dated snapshot only."
+      "reviewer_note": "Prior stored excerpt is an exact prefix after removing the CPSO holiday-office banner; link target hash unchanged. Reopened current public physician register for Beenish Murad Khan; primary location and office phone match the existing clinic record (formatting may differ). This is a disposition of the banner alert, not verification of current roster capacity, clinic opening or closure, or full historical raw-page equivalence. Leave existing clinic intake status and any separate clinic/site discrepancies unchanged.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Registry holiday banner alert checked; no clinic intake change",
+      "review_sources": [
+        "https://register.cpso.on.ca/physician-info/?cpsonum=123192"
+      ]
     },
     {
       "id": "235a5e0ee6644a4980",
