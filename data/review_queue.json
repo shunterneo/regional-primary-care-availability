@@ -31647,7 +31647,7 @@
       "new_hash": "1dbf1b44ce49d8b7014d955d0ff3f4a9013adbcc3abb8bf61df5a4797487b2b4",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "16890eade0ef01c4fcb2517fbc4b371c10d5bce35b89557add55cb4c26fda869",
         "link_targets": "800aa89caef30126d280d7f02ad872c32c6a1fa47e144e288ee631acadfad956",
@@ -31748,7 +31748,13 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:25+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.bchsys.org/patients-and-visitors/finding-a-doctor/"
+      ],
+      "reviewer_note": "BCHS currently names Obanor, Shaikh and Mutasher at the same addresses and phones; regional report only, direct roster capacity unknown. Keep c017/c018 reported."
     },
     {
       "id": "2580c95ba0ac0f8bd0",
@@ -31764,7 +31770,7 @@
       "new_hash": "a263e9babee065eacb025a2f8e5ae95cd12ce5396c4e089273ae681d156c1ff0",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "a44c4d705d731d2eaf9d8b406df264be0ae7f12fbbaf3243ea0712be0250c896",
         "link_targets": "28e59f602370f594cc5e055bf550f1488855abdac205ec40b47d769929059b69",
@@ -31870,7 +31876,13 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:26+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.doctors4cambridge.com/contact.htm"
+      ],
+      "reviewer_note": "Doctors 4 Cambridge still lists Mikhail, Ghali and Schuster with its timeliness disclaimer. No direct acceptance verified; retain reported and Schuster suite discrepancy."
     },
     {
       "id": "d7c9824d49f4ab3c15",
@@ -31884,7 +31896,7 @@
       "new_hash": "972b5b633221d97f585907ceba25b899dd6765d3d16d0a123f8b8f42daee4943",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "9903795e8c5973ebcec8d568922a75e8deb266b9d23b2b05bf20d5340249853a",
         "link_targets": "ec42331442000d577f15bdb66430fe50a0a5fcae1865eb91749c597822615e60",
@@ -31907,7 +31919,13 @@
       "current_excerpt": "If you wish to be enrolled in our family practice, you must first complete the registration form found below.\nOnce you have completed a Meet-&-Greet session with the physician and you become enrolled in their practice, you will be able to use the Family Practice Book Appointment Today button to schedule subsequent appointments.\nWalk-In Patients – Book Appointment Today Family Practice Book Appointment Today Register for Family Practice Today .\nIf both you and the doctor agree to move forward, you will be given a final registration form.\nThis form completes the family practice rostering process and officially registers you with the clinic.\nIf you are or were rostered with another family doctor, your medical records will need to be transferred.\nYour physician will let you know when your next physical exam should be booked based on your age and health history.\nDo you accept Walk-Ins or is everything appointment-based?\nWe accept walk-ins during operational hours, however walk-in doctor availability is subject to clinic volume.\nWe accept appointment for rostered patients to book appointments with their family doctors.\nHow early should I book a family doctor appointment?\nRostered patients may select their family physician.\nWalk-in physician availability depends on scheduling.\nIf you are a rostered family practice patient, you can book an appointment with your family doctor for prescr",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://standrewsclinic.ca/booking/"
+      ],
+      "reviewer_note": "Current booking page distinguishes family registration, meet-and-greet, mutual agreement and final roster registration from walk-in booking. Keep advertised intake; form access and placement not verified."
     },
     {
       "id": "0c40f5edf73f92cae2",
@@ -31921,7 +31939,7 @@
       "new_hash": "923ca3485b3283ebfa0704188bf177c386aabfe8eb16069d54ce8049b881be00",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "8826472d54bdb1f1e9e174794036ad2e11f33c162afc936111d6b79dc23812fd",
         "link_targets": "95efc21ca32753c607e9a5c1971af0678debaa080dfb31f91ecbe737c2be5175",
@@ -31944,7 +31962,13 @@
       "current_excerpt": "Townline Walk-in & Family Medical clinic Home Services About Us Contact Booking Call Us: 519-260-8100 Walk-in Patients Book Appointment Family Patients Book Appointment New Family Doctors Joining August 2025 REGISTER NOW AS A FAMILY PATIENT Dr.\nMehreen Saif is a compassionate female family physician with a special interest in Integrated Medicine, which focuses on healing the mind, body, and soul as one.\nMuhammad Waqar Faisal is an experienced male family physician with advanced qualifications from the UK’s Royal Colleges.\nClick to Register as a Family Practice Patient WHAT TO EXPECT AFTER SUBMITTING THE REGISTRATION FORM 1.\nMutual Agreement: If both you and the doctor agree to proceed, you will be provided with the final registration form to complete the onboarding process.\nTransfer of Medical Records (if applicable): If you currently have a family physician and would like us to obtain your previous medical records, you will need to sign a medical release form.\nHours of Operation Sunday: Closed Monday: 9:30 am – 6:00 pm Tuesday: 9:30 am – 6:00 pm Wednesday: 9:30 am – 6:00 pm Thursday: 9:30 am – 6:00 pm Friday: 9:30 am – 5:30 pm Saturday: 9:30 am – 2:30 pm Synchronized with Google in real time Holiday Hours our location Conveniently located with everything else you need Restaurants Nearby Pharmacy Accessible Free Parking TESTIMONIALS What our patients say\nWe have successfully re",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://townlineclinic.com/"
+      ],
+      "reviewer_note": "Clinic's current family-practice application banner names Saif and Faisal, announcement dated August 2025. Meet-and-greet and final enrolment required; keep advertised application, no guarantee."
     },
     {
       "id": "8ca7d15e9d305b32e1",
@@ -31958,7 +31982,7 @@
       "new_hash": "3062c9cc0e3becefcd0d6689e388899aa29d330c308866f44b7f3e0a33b58d23",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "13d0528059fd9e01cb862f8e2d2b221e962911457f3d5626356378c073f7a66e",
         "link_targets": "196fc80127a297eb7b655636fde37011057bf7503042017f8e052554de7fd673",
@@ -31984,7 +32008,13 @@
         "Book Appointment OHIP accepted · Accepting new patients Quick Links Home About Services Doctors Contact Services Walk-In Care Family Medicine Lab & Diagnostics Vaccinations Minor Procedures Preventive Care Contact 100 Plains Rd W, Unit 20 Burlington, ON L7T 0A5 (905) 639-1858 Call the clinic info@gcmedical.ca Email us Mon-Fri 8 AM - 7 PM Sat 9 AM - 4 PM © 2025 GC Medical.",
         "Accredited Facility · OHIP Accepted · Accepting New Patients Scroll to Top"
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://cambridgegatewaymedical.com/patient-registration/"
+      ],
+      "reviewer_note": "Current form still identifies Burlington GC Medical, Plains Road West and 905 number; sensitive form must not be treated as Cambridge intake. Retain unknown, Cambridge call-first."
     },
     {
       "id": "eb9be24877ecd49a02",
@@ -31998,7 +32028,7 @@
       "new_hash": "084e058f14b18e99749ecf7762ab4065564b4066bf9007208838f49333f1be29",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "d0beabca181bdba8212a6ea61c509936e40dfc1789f6b7e81c562cac3105c2d2",
         "link_targets": "0dd34f1b72c2b6169d7d95d18c843bc6f3ec47e2d54d54b970bdb2e87b243d7f",
@@ -32100,7 +32130,13 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:30+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.bfmc.ca/for-patients"
+      ],
+      "reviewer_note": "First-party For Patients page explicitly says no new patients and not a walk-in facility. Keep not accepting; no closure of practice inferred."
     },
     {
       "id": "4d293e4261316e1d57",
@@ -32114,7 +32150,7 @@
       "new_hash": "d2f8457733e250194762f574f11f910d650750590441ed641fd9b6d25c3fb87d",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "213f9b191fb9a2e2139c6d838db7efd6304c4d369f526a38f57974709490ac50",
         "link_targets": "35cf303f1429fa5d44a3fbab7b6b8f2976355898c178643163b8bc258d04ca6b",
@@ -32140,7 +32176,13 @@
         "Reycraft is currently accepting patients who are family members of his existing patients.",
         "Faraz Hafezi, who are establishing a joint practice at the Southwest Middlesex Health Centre, and are currently taking new patients."
       ],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://smhc.net/"
+      ],
+      "reviewer_note": "First-party site still advertises Schoettle/Hafezi taking new patients and Reycraft only family of existing patients. No visible announcement year or guaranteed capacity; keep named application and qualification."
     },
     {
       "id": "d64991f847e5495921",
@@ -32154,7 +32196,7 @@
       "new_hash": "d510dcf08f0b7704c797014ba49ac28a13dcbf57ac8eeb06b02b8f6b4df4d707",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "61a5f47f25ee0356cdc3cabf50d31428dc13943b2ff09dfbb4c0beb953d3308c",
         "link_targets": "bf2a69a1c68c6d8964bad4a018df0c0392a3e2a7628edf7ae022314fe948afb3",
@@ -32253,7 +32295,14 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:32+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.forbesparkmedical.com/new-patients",
+        "https://www.doctors4cambridge.com/contact.htm"
+      ],
+      "reviewer_note": "Clinic states no physicians accepting new patients; overrides regional directory's application advice. Keep existing not accepting classification, not clinic closure."
     },
     {
       "id": "2ed2b9c878237b5090",
@@ -32267,7 +32316,7 @@
       "new_hash": "08024ebe312b011f4621420c3be20e9dc0769fcc3e79fd8389691aa91e4d21a9",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "0f1aaab2cf5f4c6282346de4c6f16a07e63c191dad9967c7342dcc7673d79346",
         "link_targets": "a98e83446c6671641218dad678b611da91bdf3066f1b7bacc8b4ccc8767db52f",
@@ -32366,7 +32415,14 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:36+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://synergycentre.ca/about-us/about-us",
+        "https://synergycentre.ca/services/family-medicine"
+      ],
+      "reviewer_note": "About page acceptance is explicitly dental; family medicine page addresses rostered patients. No physician roster opening demonstrated; keep unknown."
     },
     {
       "id": "8d19d3e756004c4f48",
@@ -32380,7 +32436,7 @@
       "new_hash": "bb9a968ff79abded2011c29ad05d072777e6bb1e9582c34982aaf3a1837acf0a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "da3f25871bc04669f0ba4121c37d1a8824cd5955039924720d1f70abc44eb6e9",
         "link_targets": "374f42a003adc20b545afd644b38c55678f36c17da6a2a1fb45e76a09c7016d3",
@@ -32479,7 +32535,13 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:41+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.drjonathongriffin.ca/"
+      ],
+      "reviewer_note": "Named physician's own page still invites waitlist requests. Keep waitlist; no roster placement or start date guaranteed."
     },
     {
       "id": "21add03dc1744eec0d",
@@ -32493,7 +32555,7 @@
       "new_hash": "610e12dd6624ff87dc828487812eaa79a31ef03b9629eb7a32333ac6e9de01b4",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "c9c71da1c99a79a4af8bffd05ec8db86692ef6b33e2b34afd73a69b534f743b2",
         "link_targets": "5a0d576ab9dced6b9482e98e94bc793119d9a255a025165042406a16d596a816",
@@ -32586,7 +32648,15 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:51+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+        "https://www.sjhc.london.on.ca/referral-forms",
+        "https://www.sjhc.london.on.ca/media/15723/download"
+      ],
+      "reviewer_note": "Current access page still says public access; current referral directory and previously checked linked hospital form support specialized eligibility/referral and unknown referrer/capacity. No general acceptance; yesterday's published c195 clarification remains."
     },
     {
       "id": "842f322f6fa02730cf",
@@ -32600,7 +32670,7 @@
       "new_hash": "8b8c1313e3c4a58cf828380b1d288adbc7ec84d08c5875acb6bb1f379fb3eb23",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "2a7995ebcedc09d28f82d0ca4ae5c2d3a79ef1ed900136cda8193e9311985853",
         "link_targets": "09e8a275918cf2d99c32cd07238c79aa845bb211e390c26a2e76c3af00abf3c7",
@@ -32623,7 +32693,13 @@
       "current_excerpt": "New Patients | Register with a Family Doctor in London, ON | Wharnox 2022-07-21T07:35:31+00:00 2026-12-16T10:12:53+00:00 205 Oxford Street East London ON, N6A 5G6 Canada 226-289-7173 Wharncliffe Medical Solutions Clinic Click Here Mon -Fri: 9:00 AM - 5:00 PM Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact Walk-In Clinic in London, Ontario Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact Walk-In Clinic in London, Ontario Home About Us Services Pharmacy New Patients Doctors Dr.\nIyabode Adesiji Dr Vitalis Ojike Contact Walk-In Clinic in London, Ontario New Patients Home New Patients New Register patients Register Your Patients’ Medical Information Today We welcome inquiries from new patients.\nPlease contact our office to learn about availability and registration requirements.\nQuick Link Home About Us Contact Services Pharmacy FAQ New Patients Privacy Policy Open – Closed Time Monday 9.00 - 17.00 Tuesday 9.00 - 17.00 Wednesday 9.00 - 17.00 Thursday 9.00 - 17.00 Friday 9.00 - 17.00 Saturday close - close Sunday close - close © 2026 Wharnox Medical Clinic .\nDesigned & Developed by Assist My Day IMPORTANT NOTICE This website is for patient information and new patient applications only.",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://wharnox.medicalsolutionclinic.com/new-patients/"
+      ],
+      "reviewer_note": "First-party new-patient page invites inquiry about availability and registration, not named open panel. Unknown ongoing intake; call office before sending medical information."
     },
     {
       "id": "204f4d79bec4f10be4",
@@ -32637,7 +32713,7 @@
       "new_hash": "215787e8ce0e1886ffd3c802ccb12ac5e766704f486963b4adf1e5276f4c3be1",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "34b723eab9e1b76b1bf127c280553a9252d326fca61030de60c044d85900e47d",
         "link_targets": "70bb417f3c4eac68c5eae3f8a3cf02e2a5eb3c4d61bc572a6f253a52a89c6cb6",
@@ -32660,7 +32736,15 @@
       "current_excerpt": "OHIP, WSIB and Blue Cross accepted.\nBook an appointment → Explore services › Book Your Flu Shot – Vaccination → Accepted coverage OHIP WSIB Blue Cross Our services Comprehensive care, all in one place .\nClear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nPhysicians, nurses, and support staff working together — so you always have someone who knows you.\nMA Mohsin Ahsan Physician View profile → DW Dilini Wijayanayaka Physician View profile → Clinical Support AS Anna Senko Medical Office Administrator View profile → SS Shivali Singh Medical Office Administrator View profile → AS Aini Shamim Client View profile → AB Adetola Bakare Medical Office Administrator View profile → × Hours of operation Here when you need us .\nBook visit (519) 340-3043 Holiday Closure: The clinic will be closed from December 23, 2026 to January 3, 2027, and will reopen on January 4, 2027.\nPlease Note: We are no longer Accepting Walk-In Patients.\nPatients who are looking for a new family doctor are welcome to call the clinic or visit us in person to register.\nMonday 10:00 AM – 4:00 PM Tuesday 10:00 AM – 4:00 PM Wednesday 10:00 AM – 4:00 PM Thursday 10:00 AM – 4:00 PM Friday Closed Saturday Closed Sunday Closed Special hours Dec 28 – Jan 3 Closed From the practice Staying informed shouldn’t be hard .\nPatient Resources 5 Things to Prepare Before Your First Appointment Starting with a new family doctor is a",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://kwhlclinic.com/",
+        "https://kwhlclinic.com/booking/",
+        "https://kwhlclinic.com/contact-us/"
+      ],
+      "reviewer_note": "Homepage, booking and contact pages still invite new family doctor registration; specific notices no walk-ins and Dec 23–Jan 3 holiday closure. Keep advertised family intake separate from episodic care; no clinician-specific capacity."
     },
     {
       "id": "3117a767edf3af52e4",
@@ -32674,7 +32758,7 @@
       "new_hash": "d1ba723fa39c61fdbfaa1c1a86b7572b3478a1a57bfbfb24165ff9d86c38b2b2",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "5f7dea312cd0f77cb4d4575af23ff28dae665b2567e5ffb9b376a8e1d3b8c85d",
         "link_targets": "42b10644cd622a271ba2f80614332044583d2a6ccb29742be2b177312e688799",
@@ -32697,7 +32781,14 @@
       "current_excerpt": "Clear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nOF Ope Folorunsho Physician View profile → SW Dr.\nStefanie Wright Physician View profile → Clinical Support KJ Kayesanmi Jijoho-Ogun Client View profile → SS Shabnam Shereef Sabeena Beevi Medical Office Administrator View profile → CA Cletus Akoh Medical Office Administrator View profile → TF Troydon Fernandes Medical Office Administrator View profile → ET Eugene Tester Medical Office Administrator View profile → EJ Esther Jijoho-Ogun Client View\nVerismo Health partners with independent family medicine clinics across Ontario — handling the operational side so physicians can focus entirely on patient care.\n“A practice that runs well is a practice that heals well.” — Verismo Health Learn about Verismo → New patients welcome Ready to become a patient ?\nMost new patients get their first appointment within 48 hours.\nBook appointment Contact › Visit 55 Erb Street East, Unit 108 Waterloo, ON · N2J 4K8 (519) 883-8581 (519) 883-7192 spurline@ verismohealth.com Hours Monday 9:00 AM – 7:00 PM Tuesday 9:00 AM – 7:00 PM Wednesday 9:00 AM – 7:00 PM Thursday 10:00 AM – 7:00 PM Friday 9:00 AM – 7:00 PM Saturday 10:00 AM – 2:00 PM Sunday Closed Special hours Mon, Dec 28 9:00 AM – 7:00 PM Fri, Jan 1 Closed Sat, Jan 2 10:0",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://spurlinemedclinic.com/about-us/",
+        "https://spurlinemedclinic.com/"
+      ],
+      "reviewer_note": "About page lists current physicians; homepage names Folorunsho accepting new patients in mixed walk-in/family clinic. Booking and generic care language do not prove new ongoing roster attachment. Retain call-first unknown, separate from Wright."
     },
     {
       "id": "ae061114a7f33b000b",
@@ -32711,7 +32802,7 @@
       "new_hash": "4694d8a829f42f40589adca3ea4c129b61a326f85b73812b2e8ba4d04732d902",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "6ffcf00d2c7c09d83659d032bb62b2fa1801fc57d512890e62014b7598ba05f3",
         "link_targets": "f5b961d9e219109fe8b751612466e2ec0cc06a8c4ddd58bb7b4a4e2ac891208c",
@@ -32810,7 +32901,13 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:56+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.drmichaelvu.ca/"
+      ],
+      "reviewer_note": "First-party Vu page states no new patients and temporary office holiday closure Dec 23–Jan 3, reopening Jan 4. Keep not accepting; no permanent closure inferred."
     },
     {
       "id": "d7222c7fc44de30803",
@@ -32824,7 +32921,7 @@
       "new_hash": "1bbf41b0e5f2dd8e1ec3b8ec73f915c7505cafb1aa89eff10ce8e5408707f51d",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "78a466b1b5f982935998c93b1a556807a567a7dd9f13e58ba364e69a88339d04",
         "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
@@ -32847,7 +32944,13 @@
       "current_excerpt": "Clement are now accepting Family practice appointments.\nBook appointment Contact › Visit 720 Westmount Rd E Unit 4 Kitchener, ON · N2E 1J2 (519) 900-8950 (519) 340-7525 medicare@ verismohealth.com Hours Monday 10:00 AM – 5:00 PM Tuesday 10:00 AM – 7:30 PM Wednesday 10:00 AM – 5:00 PM Thursday 10:00 AM – 5:00 PM Friday 10:00 AM – 7:00 PM Saturday 10:00 AM – 5:00 PM Sunday 10:00 AM – 5:00 PM Special hours Mon, Dec 28 10:00 AM – 12:00 PM Thu, Dec 31 10:00",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://medicareclinicandpharmacy.com/booking/"
+      ],
+      "reviewer_note": "First-party booking advertises family practice appointments with named physicians; page does not explicitly establish new ongoing roster enrolment. No capacity or placement confirmation; retain call-first unknown."
     },
     {
       "id": "2cb4b0e0ae3401bb8e",
@@ -32861,7 +32964,7 @@
       "new_hash": "4f0388487bd31ef925210a1871570c7b67c07f0cd1d42ec4fab79c80ab93b215",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "1f14650c73b9b7ea4f79aa09dc539a3e0538c86a99559ae6a37b10591bdac0c5",
         "link_targets": "d77f12053e8b2d0bdf4c9e176a1ce92ffb2c34858f70322b2ac597c1f07b8087",
@@ -32960,7 +33063,13 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:58+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://aboriginalhealthcentre.com/"
+      ],
+      "reviewer_note": "Homepage advertises primary-care requests for Indigenous people or direct household members of current DAHC patients at all locations. Existing limited classification unchanged; no form submission, roster capacity or individual clinician availability."
     },
     {
       "id": "0a9df67e539d5d9c96",
@@ -32975,7 +33084,7 @@
       "new_hash": "c048457b1092bfe6aadc8357eefa430d3c2f7019daf06f5be2dcfbc2d802004a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "19d34b8abbc068a4dfb07e144867fd84ae88ef07b79164e0d3cd1be5f7464de4",
         "link_targets": "967bcbd6d3d52915578a4fdf597137615deeb6ce4da8cf3cfd6ed1c1d1a1eaf6",
@@ -33076,7 +33185,13 @@
         }
       ],
       "last_detected_at": "2026-12-28T23:23:59+00:00",
-      "observations_count": 2
+      "observations_count": 2,
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://www.grandriverchc.ca/community-programs-and-outreach/outreach-drop-in-clinic/"
+      ],
+      "reviewer_note": "Operator still advertises eligible unattached-person nonurgent outreach drop-ins Friendship House Wed 9–11 and St Andrew's Tue/Wed 12–3; no referral/appointment/OHIP required. Not an ongoing roster pathway; no holiday slot inferred."
     },
     {
       "id": "e6cbce42d0a6347579",
@@ -33090,7 +33205,7 @@
       "new_hash": "6d9f1ce47e4780fd708e3bbfea54b942ed227cb6ad81c5c2e86fb9a67e98833d",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "8b1af8cdf993ee999b663708ed47e4cd4f065a43e87638026f9f852f7df7e689",
         "link_targets": "df35b742140fc19f22e98a89291dbe9aab98c0df1616d58b7b968cc170ceee76",
@@ -33113,7 +33228,16 @@
       "current_excerpt": "Book an appointment → Explore services › Accepted coverage OHIP WSIB Blue Cross Our services Comprehensive care, all in one place .\nClear billing Accepted: OHIP, WSIB, and Blue Cross IFHP.\nPhysicians, nurses, and support staff working together — so you always have someone who knows you.\nZM Ziad Malek Physician View profile → SK Salman Karim Physician View profile → JS Dr.\nJyotsna Shailendra Ziradkar Physician View profile → SZ Dr.\nShailendra Ziradkar Physician View profile → Clinical Support MB Mike Bosta Client View profile → MB Milad Bosta Client View profile → SR Sahle Redae Client View profile → BV Brinda Vaghela Medical Office Administrator View profile → × Hours of operation Here when you need us .\nBook visit (905) 291-1549 Thrsday, Dec 24 9am to 2pm ⁠Friday, Dec 25 Closed ⁠Saturday, Dec 26 Closed Thu, Dec 31 10 AM to 2 PM Friday, Jan 1 Closed Monday 9:00 AM – 6:00 PM Tuesday 9:00 AM – 6:00 PM Wednesday 9:00 AM – 6:00 PM Thursday 9:00 AM – 6:00 PM Friday 9:00 AM – 6:00 PM Saturday Closed Sunday Closed Special hours Mon, Dec 28 9:00 AM – 4:00 PM Thu, Dec 31 9:00 AM – 2:00 PM Fri, Jan 1 Closed\nPatient Resources 5 Things to Prepare Before Your First Appointment Starting with a new family doctor is an important step in taking control of your health.\nBook appointment Contact › Visit 1673 Richmond St London, Ontario · N6G 2N3 (905) 291-1549 (905) 291-4065 masonville@ verismohea",
       "possible_claim": "unclear",
       "matched_excerpts": [],
-      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically."
+      "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
+      "reviewed_on": "2026-12-29",
+      "review_outcome": "Current public-source alert reviewed; retain existing classification and unresolved capacity caveat",
+      "review_sources": [
+        "https://masonvilleclinic.com/",
+        "https://masonvilleclinic.com/contact-us/",
+        "https://masonvilleclinic.com/booking/",
+        "https://masonvilleclinic.com/about-us/"
+      ],
+      "reviewer_note": "Official home/contact/booking pages confirm episodic walk-in and address/phone; family doctor appointment label and new-patient appointment language not explicit ongoing roster registration. Keep walk-in only established, ongoing unknown."
     }
   ]
 }
