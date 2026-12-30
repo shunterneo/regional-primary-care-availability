@@ -59,3 +59,18 @@ with tempfile.TemporaryDirectory() as tmp:
         d.run()
         assert [call.args[0] for call in fetch.call_args_list]==[d.build_feed(q) for q in ['d','e','a']]
 print('PASS: deferred failed-query retries preserve request budget and rotating coverage')
+
+# A widespread outage retains every failed query, without extra requests.
+with tempfile.TemporaryDirectory() as tmp:
+    tmp=pathlib.Path(tmp)
+    d.CONF=tmp/'config.json';d.QUEUE=tmp/'queue.json';d.STATE=tmp/'state.json'
+    d.CONF.write_text(json.dumps({'queries_per_run':8,'queries':list('abcdefgh')}))
+    d.QUEUE.write_text(json.dumps({'version':1,'items':[]}))
+    d.STATE.write_text(json.dumps({'version':1,'seen':{},'last_summary':{}}))
+    with patch.object(d,'fetch_feed',side_effect=d.requests.RequestException('429')) as fetch:
+        d.run()
+        assert fetch.call_count==8
+    state=json.loads(d.STATE.read_text())
+    assert len(state['last_summary']['errors'])==state['last_summary']['queries_failed']==8
+    assert state['last_run_started_at']<=state['last_run']
+print('PASS: full failed-query diagnostics and actual batch completion timestamp')

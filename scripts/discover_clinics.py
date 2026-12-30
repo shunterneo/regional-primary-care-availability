@@ -100,8 +100,9 @@ def run():
     cutoff=(dt.datetime.now(dt.timezone.utc)-dt.timedelta(days=180)).isoformat(timespec='seconds')
     state['seen']={k:v for k,v in state['seen'].items() if v>=cutoff}
     state['next_query_index']=(start+advanced)%len(queries)
-    state['last_run']=now
-    state['last_summary']={'queries_attempted':len(chosen),'retried_prior_failures':len(retries),'queries_failed':len(errors),'feed_items_seen':found,'new_leads_queued':queued,'duplicates_skipped':duplicates,'headlines_filtered':geography_filtered,'errors':errors[:5]}
+    state['last_run_started_at']=now
+    state['last_run']=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    state['last_summary']={'queries_attempted':len(chosen),'retried_prior_failures':len(retries),'queries_failed':len(errors),'feed_items_seen':found,'new_leads_queued':queued,'duplicates_skipped':duplicates,'headlines_filtered':geography_filtered,'errors':errors}
     STATE.write_text(json.dumps(state,indent=2,ensure_ascii=False)+'\n')
     QUEUE.write_text(json.dumps(queue,indent=2,ensure_ascii=False)+'\n')
     print('Discovery:',state['last_summary'])
