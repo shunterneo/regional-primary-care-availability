@@ -1483,13 +1483,13 @@
       "address": "940 Jamieson Parkway",
       "clinic_type": "MD",
       "status": "accepting",
-      "intake_detail": "Clinic website invites family-practice registration for Dr. Mehreen Saif and Dr. Muhammad Waqar Faisal. Use “Register for Family Practice Today,” not the existing-patient appointment button. Enrolment follows a meet-and-greet and mutual agreement; submitting the form does not guarantee attachment. The physician-arrival announcement is dated August 2025.",
+      "intake_detail": "Clinic-level family practice registration followed by meet-and-greet and mutual agreement. Use dedicated registration; walk-in and existing-patient appointments are separate. August 2025 announcement names Dr Saif and Dr Faisal; current clinician-specific capacity unconfirmed. No guaranteed attachment.",
       "phone": "519-260-8100",
       "providers": "Dr Mehreen Saif; Dr Waqar Faisal",
       "evidence_url": "https://townlineclinic.com/",
       "clinic_url": "https://townlineclinic.com/",
       "source_published": "",
-      "last_reviewed": "2026-12-27",
+      "last_reviewed": "2026-12-30",
       "location_quality": "Street address checked; address-matched map point, not entrance or unit.",
       "community_distance_km": 64.4,
       "notes": "",
@@ -1499,11 +1499,11 @@
       "care_model_source": "https://townlineclinic.com/booking/",
       "intake_verification": {
         "tier": "clinic_first_party",
-        "scope": "named_clinician",
-        "reviewed_on": "2026-12-27",
+        "scope": "location",
+        "reviewed_on": "2026-12-30",
         "method": "public_webpage_review",
         "source_url": "https://townlineclinic.com/",
-        "finding": "Townline still invites family practice registration separately from walk-in booking. August 2025 recruitment wording cannot establish a particular physician’s current availability.",
+        "finding": "Clinic homepage and separate booking page advertise family-practice registration, followed by meet-and-greet and mutual agreement. August 2025 physician announcement does not establish current named-physician capacity. No guaranteed attachment.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1541,7 +1541,7 @@
           "https://townlineclinic.com/booking/"
         ]
       },
-      "intake_reviewed_on": "2026-12-26"
+      "intake_reviewed_on": "2026-12-30"
     },
     {
       "id": "c028",
@@ -13425,7 +13425,7 @@
       "phone": "519-340-2164",
       "providers": "Dr. Sonika Kainth named on current homepage; earlier sources name Dr. Nnamdi Orazulike (current role unconfirmed)",
       "source_published": "",
-      "last_reviewed": "2026-12-18",
+      "last_reviewed": "2026-12-30",
       "clinic_address_verified": true,
       "address_verification_source": "https://quickcarewalkinclinic.com/contact-us/",
       "address_verified_on": "2026-11-30",
@@ -13436,7 +13436,7 @@
       "care_model_basis": "Clinic homepage identifies family practice and follow-up; walk-in provision conflicts across sources and is not treated as confirmed.",
       "care_model_source": "https://quickcarewalkinclinic.com/",
       "status": "unknown",
-      "intake_detail": "Homepage and contact page both display Tuesday 9 a.m.–5 p.m. only, all other days closed (dynamic hours, reviewed December 18). Call 519-340-2164 before travelling. Follow-up and walk-in appointments do not establish ongoing family-practice enrolment.",
+      "intake_detail": "Hours conflict on clinic-owned pages. Homepage advertises temporary closure January 6–10, 2027 and Monday/Friday 9–5 from January 11; contact page gives different hours. Confirm directly before travel. Ongoing attachment remains unknown.",
       "evidence_url": "https://quickcarewalkinclinic.com/",
       "notes": "The December 2 discrepancy (contact page showed every day closed) was not present in the December 4 public pages. Both advertise Monday and Thursday 9 a.m.–4 p.m. at the time of review; hours may change. No telephone confirmation or clinic closure inference.",
       "review_basis": "Original public sources read December 11, 2026; Homepage displays Monday 9–4 only; contact page displays Monday and Thursday 9–4. Hours conflict. Call 519-340-2164 before travelling; follow-up or walk-in booking is not ongoing enrolment. No telephone confirmation or form submission.",
