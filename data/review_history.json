@@ -14780,5 +14780,17 @@
     "type": "coordinate_verification",
     "source": "https://www.wwhealthline.ca/mapService.aspx?id=154468",
     "reviewer_note": "Original clinic address https://family-medicine.ca/victoria-street/ matches Healthline directions destination 10B Victoria St S Kitchener @43.4522,-80.4991; calculated distance 67.71248267 km, no boundary tolerance. Intake verification unchanged."
+  },
+  {
+    "date": "2026-12-30",
+    "clinic_id": "c275",
+    "clinic_name": "Woodstock Main Street family practice — Dr. Ali Sabah Abdulhussein (registry-listed)",
+    "old_status": "not listed",
+    "new_status": "unknown",
+    "type": "manual_verified_public_office_addition",
+    "source": "https://register.cpso.on.ca/physician-info/?cpsonum=120157",
+    "reviewer_note": "CPSO public read-only snapshot dated December 28, 2026 identifies Dr. Ali Sabah Abdulhussein, family medicine, and additional business office at 4-300 Main Street, Woodstock. McMaster faculty biography explicitly corroborates an active family medicine practice in Woodstock separately from his Paris office. CPSO December 26 snapshot for Dr. Salwan Mahdi Salih Al-Kubaisi lists the same civic address without unit and a separate telephone number. Oxford OHT names Dr. Mustafa Al-Noman at Unit 4 and lists Health Care Connect; identity and any physician-specific application pathway remain unresolved. No claim that these clinicians share a roster or are accepting. Current suite occupancy not directly confirmed with the practice. Current ongoing family-practice intake, eligibility and waitlist are unconfirmed. Oxford OHT advertises Health Care Connect for a differently named physician at this suite; do not assume that referral is for Dr. Abdulhussein or Dr. Al-Kubaisi. The public 519-290-5080 number appears in the OHT listing and Dr. Al-Kubaisi's CPSO additional office entry; confirm clinician and office before sharing information. No direct application verified. No guaranteed attachment. Strict Haversine distance 29.15 km; https://www.southwesthealthline.ca/mapService.aspx?id=199531; no duplicate Woodstock civic record. Other sources: https://register.cpso.on.ca/physician-info/?cpsonum=120157 | https://register.cpso.on.ca/physician-info/?cpsonum=123965 | https://experts.mcmaster.ca/people/abdua38 | https://oxfordoht.ca/primary-care-resources-without-a-family-doctor-or-nurse-practitioner/ | https://www.southwesthealthline.ca/mapService.aspx?id=199531 | https://wholehealthpharmacy.ca/store/pharmacy-corner-woodstock/ | https://mapcarta.com/N9996009333",
+    "tier": "conflicting_or_unconfirmed",
+    "scope": "location"
   }
 ]
