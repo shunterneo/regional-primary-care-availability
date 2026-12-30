@@ -33970,7 +33970,7 @@
       "new_hash": "3e4c19ce5cc4506dd3b6114b96d707ffbc71d7732441f6fe2b25fb0113b4510a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "77c67689952e7c2a56a5e9c18bde1ba35b2af1eff37224325c65a3238414e06a",
         "link_targets": "5e9207fcf17af941bffd6d619231ef37b91f605e5a2b4e9025eb1a81f8c8bd31",
@@ -33994,9 +33994,9 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-29: EEFHT contact page read; changed links not fully reconciled.",
-      "reviewed_on": "2026-12-29",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-29: EEFHT contact page read; changed links not fully reconciled.\n2026-12-30: Verified current official contact page: Aylmer contact 519-773-3715, Straffordville address 9254 Plank Road; no Straffordville-specific intake offer. Office expressly says not to transmit health information by email and to call for physician contact. Existing c081 call-first and program-vs-location distinction remains accurate.",
+      "reviewed_on": "2026-12-30",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
         "https://www.eefht.ca/contact-us/"
       ],
@@ -34059,7 +34059,7 @@
       "new_hash": "2e7be6f0e8035a226305d0a675860acaa6780297e584c2feb979b3f5e499d5b0",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "0f1aaab2cf5f4c6282346de4c6f16a07e63c191dad9967c7342dcc7673d79346",
         "link_targets": "a45c8a73f254fa2d54be97a36adbe18b7eb3348d95def3f02d1ca92abcb5c3c8",
@@ -34085,11 +34085,12 @@
         "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-29: Synergy dental invitation, family intake unknown; links not isolated.",
-      "reviewed_on": "2026-12-29",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-29: Synergy dental invitation, family intake unknown; links not isolated.\n2026-12-30: Verified linked first-party family-medicine page and about/contact page. Explicit new-patient invitation refers to dental practice; family-medicine workflow is for enrolled/rostered patients. No current location-specific family-physician enrolment invitation found; existing c132 unknown classification accurate.",
+      "reviewed_on": "2026-12-30",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://synergycentre.ca/about-us/about-us"
+        "https://synergycentre.ca/about-us/about-us",
+        "https://synergycentre.ca/services/family-medicine"
       ],
       "review_blocker": "Synergy dental invitation, family intake unknown; links not isolated."
     },
@@ -34193,7 +34194,7 @@
       "new_hash": "c9be0e18aa4596caf92de1679f3cd4e6d5d774c274e07aec5ff8bcf5eb6873c8",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "c9c71da1c99a79a4af8bffd05ec8db86692ef6b33e2b34afd73a69b534f743b2",
         "link_targets": "5a0d576ab9dced6b9482e98e94bc793119d9a255a025165042406a16d596a816",
@@ -34217,11 +34218,13 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-29: SJHC specialized service page read; detailed referral form not reverified.",
-      "reviewed_on": "2026-12-29",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-29: SJHC specialized service page read; detailed referral form not reverified.\n2026-12-30: Verified public program access page and original referral PDF pages 1–2. Eligibility is absence of family doctor plus significant childhood adversity/neglect (ACE >3) or significant adult trauma. Form fax 519-646-6166, extension 62956; form main switchboard differs from hospital contact page as already disclosed. No general roster opening or guarantee; existing c195 referral caution unchanged.",
+      "reviewed_on": "2026-12-30",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access"
+        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+        "https://www.sjhc.london.on.ca/media/15714/download",
+        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/contact-details"
       ],
       "review_blocker": "SJHC specialized service page read; detailed referral form not reverified."
     },
@@ -34417,7 +34420,7 @@
       "new_hash": "c28522c621345ba789447965146a579d72ecc4e8b1d3696bea71a0ec49bba91e",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "c522e4a0f5718c8c6366a83a3e3e13597789ff260fffbfc7f6ebb8e7193fd569",
         "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
@@ -34441,9 +34444,9 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-29: Medicare four doctors and family appointments, no explicit roster intake.",
-      "reviewed_on": "2026-12-29",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-29: Medicare four doctors and family appointments, no explicit roster intake.\n2026-12-30: Verified current booking page lists four clinicians' family practice appointments and 720 Westmount Rd E Unit 4, phone 519-900-8950; appointment link is not an express ongoing roster enrolment route. No inference of new-patient capacity or immediate placement; existing c236 unknown and call-first distinction accurate.",
+      "reviewed_on": "2026-12-30",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
         "https://medicareclinicandpharmacy.com/booking/"
       ],
