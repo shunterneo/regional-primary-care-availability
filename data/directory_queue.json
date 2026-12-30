@@ -2278,6 +2278,24 @@
         "https://www.ldam.ca/find-a-doctor"
       ],
       "review_blocker": "LDAM Dundas form ownership and actual placement remain unconfirmed."
+    },
+    {
+      "id": "4c91c7f01b3aeb0b28",
+      "detected_at": "2026-12-30",
+      "title": "Langs North Dumfries Community Health Centre (for residents of North Dumfries)",
+      "url": "https://www.doctors4cambridge.com/contact.htm",
+      "source_directory": "cambridge_recruitment",
+      "source_name": "Doctors4Cambridge — recruitment and accepting directory",
+      "extraction_version": "directory-v4",
+      "source_signature": "766bb5b31d9eccb36294cfa0b4de1299babd9578dc9f11b5b9bb413cc42bad8c",
+      "source_url": "https://www.doctors4cambridge.com/contact.htm",
+      "source_mode": "table",
+      "event_sequence": 3,
+      "review_status": "pending",
+      "proposed_action": "Check whether directory listing was removed or renamed",
+      "intake_status": "unconfirmed",
+      "radius_checked": false,
+      "note": "Removal from one webpage is NEVER proof that intake closed or that the clinic closed."
     }
   ]
 }
