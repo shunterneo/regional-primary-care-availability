@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-30",
+  "data_as_of": "2026-12-31",
   "clinics": [
     {
       "id": "c001",
@@ -14648,6 +14648,81 @@
           "https://register.cpso.on.ca/physician-info/?cpsonum=120157",
           "https://experts.mcmaster.ca/people/abdua38",
           "https://wholehealthpharmacy.ca/store/pharmacy-corner-woodstock/"
+        ]
+      }
+    },
+    {
+      "id": "c276",
+      "name": "White Oaks Medical Clinic",
+      "community": "London",
+      "address": "1074 Dearness Drive, Unit 80, London, ON N6E 1N9",
+      "clinic_type": "MD",
+      "care_model": "unverified",
+      "care_model_basis": "Current first-party homepage explicitly announces the medical clinic open, lists Unit 80 and separate clinic reception. Pre-opening operator page advertises family and walk-in care; employer advertisement dated September 8, 2026 identifies a new family medicine practice at this civic address. Current clinician identities, ongoing care and walk-in availability are not explicitly confirmed on the current homepage. Healthline corroborates the co-located pharmacy at the exact suite, not the clinic services.",
+      "care_model_source": "https://www.whiteoaksmedical.com/",
+      "operating_status": "active",
+      "status": "unknown",
+      "intake_detail": "Unknown/unconfirmed. Call the published clinic reception at 519-668-5555 for eligibility, current care model and whether applications for ongoing family care are being accepted. No verified enrolment form, named provider, waitlist or guaranteed attachment. Do not use the pharmacy profile-transfer or prescription-refill link as a patient intake form.",
+      "phone": "519-668-5555",
+      "providers": "Not independently verified",
+      "evidence_url": "https://www.whiteoaksmedical.com/",
+      "clinic_url": "https://www.whiteoaksmedical.com/",
+      "source_published": "",
+      "last_reviewed": "2026-12-31",
+      "latitude": 42.934385,
+      "longitude": -81.219696,
+      "coordinate_source": "https://canadapharmacymap.com/pharmacy/london-on/white-oaks-guardian-pharmacy/",
+      "coordinate_checked_on": "2026-12-31",
+      "coordinate_reviewed_on": "2026-12-31",
+      "coordinate_quality": "Address-matched same-suite pharmacy public directory Directions and Waze links explicitly encode 42.934385,-81.219696; location point is not a surveyed clinic entrance. Healthline and first-party clinic corroborate the same civic address and suite.",
+      "location_quality": "Address-matched same-suite pharmacy public directory Directions and Waze links explicitly encode 42.934385,-81.219696; location point is not a surveyed clinic entrance. Healthline and first-party clinic corroborate the same civic address and suite.",
+      "community_distance_km": 41.19,
+      "clinic_address_verified": true,
+      "address_verification_source": "https://www.whiteoaksmedical.com/",
+      "address_verified_on": "2026-12-31",
+      "address_verification_scope": "Clinic first-party street address and suite; Healthline co-located pharmacy corroborates exact suite.",
+      "review_basis": "Current first-party homepage explicitly announces the medical clinic open, lists Unit 80 and separate clinic reception. Pre-opening operator page advertises family and walk-in care; employer advertisement dated September 8, 2026 identifies a new family medicine practice at this civic address. Current clinician identities, ongoing care and walk-in availability are not explicitly confirmed on the current homepage. Healthline corroborates the co-located pharmacy at the exact suite, not the clinic services.",
+      "confidence": "High for first-party advertised clinic opening and address; moderate for same-suite directory coordinate; current care model and intake unconfirmed.",
+      "notes": "Homepage undated; September 8 employer recruitment and pre-opening site are historical descriptions, not current roster evidence. No clinic contact or form submission.",
+      "auto_updates_enabled": false,
+      "intake_reviewed_by_phone": false,
+      "intake_verification": {
+        "tier": "conflicting_or_unconfirmed",
+        "scope": "location",
+        "reviewed_on": "2026-12-31",
+        "method": "public_webpage_review",
+        "source_url": "https://www.whiteoaksmedical.com/",
+        "finding": "Unknown/unconfirmed. Call the published clinic reception at 519-668-5555 for eligibility, current care model and whether applications for ongoing family care are being accepted. No verified enrolment form, named provider, waitlist or guaranteed attachment. Do not use the pharmacy profile-transfer or prescription-refill link as a patient intake form.",
+        "telephone_confirmed": false,
+        "enrolment_guaranteed": false
+      },
+      "online_review": {
+        "reviewed_on": "2026-12-31",
+        "finding": "Current first-party homepage explicitly announces the medical clinic open, lists Unit 80 and separate clinic reception. Pre-opening operator page advertises family and walk-in care; employer advertisement dated September 8, 2026 identifies a new family medicine practice at this civic address. Current clinician identities, ongoing care and walk-in availability are not explicitly confirmed on the current homepage. Healthline corroborates the co-located pharmacy at the exact suite, not the clinic services. Unknown/unconfirmed. Call the published clinic reception at 519-668-5555 for eligibility, current care model and whether applications for ongoing family care are being accepted. No verified enrolment form, named provider, waitlist or guaranteed attachment. Do not use the pharmacy profile-transfer or prescription-refill link as a patient intake form.",
+        "sources": [
+          "https://www.whiteoaksmedical.com/",
+          "https://chihuahua-carillon-rzj3.squarespace.com/coming-soon",
+          "https://pathwaysehc.ca/jobs/medical-receptionists",
+          "https://familyinfo.ca/en/Services/Display/226577/Dearness_Dr_White_Oaks_Pharmacy",
+          "https://canadapharmacymap.com/pharmacy/london-on/white-oaks-guardian-pharmacy/"
+        ]
+      },
+      "ongoing_care_review": {
+        "reviewed_on": "2026-12-31",
+        "finding": "Historical family-medicine plans; actual ongoing care model and enrolment not independently established.",
+        "sources": [
+          "https://www.whiteoaksmedical.com/",
+          "https://chihuahua-carillon-rzj3.squarespace.com/coming-soon",
+          "https://pathwaysehc.ca/jobs/medical-receptionists"
+        ]
+      },
+      "walk_in_review": {
+        "status": "uncertain",
+        "reviewed_on": "2026-12-31",
+        "finding": "Pre-opening operator advertised walk-in care; current site does not confirm current walk-in service.",
+        "sources": [
+          "https://www.whiteoaksmedical.com/",
+          "https://chihuahua-carillon-rzj3.squarespace.com/coming-soon"
         ]
       }
     }

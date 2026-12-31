@@ -375,6 +375,39 @@
       "reviewed_on": "2026-12-30",
       "review_blocker": "Operator plans January 2027 opening; advance registration not current operating roster.",
       "review_sources": []
+    },
+    {
+      "id": "white-oaks-dearness-20261231",
+      "detected_at": "2026-12-31",
+      "title": "White Oaks Medical Clinic — current care model and intake",
+      "news_link": "https://www.whiteoaksmedical.com/",
+      "original_source": "https://www.whiteoaksmedical.com/",
+      "source_type": "manual_public_source_review",
+      "proposed_action": "Confirm named clinicians, ongoing family care versus episodic services, and direct current enrolment eligibility and pathway. Do not infer intake from opening or pharmacy registration.",
+      "within_75km": true,
+      "current_intake": "unknown",
+      "review_status": "pending",
+      "clinic_id": "c276",
+      "note": "New office added as unknown intake and unverified care model; Address-matched same-suite pharmacy public directory Directions and Waze links explicitly encode 42.934385,-81.219696; location point is not a surveyed clinic entrance. Healthline and first-party clinic corroborate the same civic address and suite.",
+      "last_reviewed": "2026-12-31",
+      "reviewer_note": "Current first-party homepage explicitly announces the medical clinic open, lists Unit 80 and separate clinic reception. Pre-opening operator page advertises family and walk-in care; employer advertisement dated September 8, 2026 identifies a new family medicine practice at this civic address. Current clinician identities, ongoing care and walk-in availability are not explicitly confirmed on the current homepage. Healthline corroborates the co-located pharmacy at the exact suite, not the clinic services.",
+      "review_outcome": "pending_care_model_and_intake_confirmation"
+    },
+    {
+      "id": "stellarcare-london-suite305-20261231",
+      "detected_at": "2026-12-31",
+      "title": "StellarCare London — planned family practice/walk-in, suite identified",
+      "news_link": "https://stellarcareclinics.ca/clinics",
+      "original_source": "https://stellarcareclinics.ca/clinics",
+      "source_type": "manual_public_source_review",
+      "proposed_action": "Verify actual opening, named clinician and clinic-specific ongoing registration; confirm exact suite in operator contact page. No present capacity claim.",
+      "within_75km": true,
+      "current_intake": "unknown",
+      "review_status": "pending",
+      "note": "Employer recruitment advertises 240 Wharncliffe Road, Unit 305, London, with preferred physician start February 2027; not an opening date. Existing records at same civic building establish radius; different suite. Operator advertises registration and future booking, not operating care.",
+      "last_reviewed": "2026-12-31",
+      "reviewer_note": "Operator and employer job notice reviewed; planned clinic only. Source: https://ca.linkedin.com/jobs/view/family-physician-at-london-walk-in-clinic-family-practice-4500961601",
+      "review_outcome": "pending_operational_confirmation"
     }
   ]
 }
