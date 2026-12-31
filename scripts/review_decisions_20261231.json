@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-31",
+  "expected": {
+    "data/clinics.json": "d6ccdf3938011ce5f818396b73e6af051ebf9441",
+    "data/review_queue.json": "393171164a903af2f2b197b430740d32ffab1e09",
+    "data/review_history.json": "4aa6c8a6b51fc712c1d649c6b84197e6fd3ee6ac",
+    "data/directory_queue.json": "b80b9d2d948122a5148d90eac967ee706839892c",
+    "data/discovery_queue.json": "5c9a50380b64b307e5765cf02eb210d88c7a0d73",
+    "data/registry_audit_queue.json": "a45d3e3c04b37b325e6335ce1c824cafaaa230e6"
+  },
+  "resolved": {
+    "84924cc46a81e350ee": [
+      "clinic_first_party",
+      "FAQ explicitly identifies Hassani and his NP at Beaverbrook and excludes other LFHT physicians. Existing named pathway and Medway negative classification retained; separate general locations/banner conflict remains pending. No general intake claim."
+    ],
+    "7cbe7de9def8540c9b": [
+      "clinic_first_party",
+      "Langs explicitly describes Health Care Connect matching to Cambridge or North Dumfries, not guaranteed site placement. Correct public registration phone to the number on the current original page, 1-800-445-1822. Limited matching-program status retained."
+    ],
+    "6c05e457cc69d71d17": [
+      "third_party",
+      "BCHS lists Obanor, Shaikh and Mutasher with practice contact information; secondary report only. Current associated claims reviewed, not historical link equivalence."
+    ],
+    "bc7ac5dfb10e4dc8b6": [
+      "clinic_first_party",
+      "Colborne location page explicitly distinguishes registered-patient appointments, new registration request and walk-ins. Current location-level application pathway remains supported; no individual roster or immediate attachment claim."
+    ],
+    "d1b1de0df88a40d8a9": [
+      "third_party",
+      "Doctors4Cambridge still lists Mikhail, Ghali and Schuster; directory itself cautions that changes may not be communicated promptly. Secondary reports only. Forbes listing is contradicted by its own clinic page; no upgrade."
+    ],
+    "a402e14daf2c32dc78": [
+      "clinic_first_party",
+      "Original booking page explicitly requires family-practice registration and meet-and-greet before enrolment; walk-in separate. Current pathway supported."
+    ],
+    "045825d5c3a35578b1": [
+      "clinic_first_party",
+      "Homepage and booking page confirm clinic-level family registration with meet-and-greet before enrolment. August 2025 named announcement does not establish current named capacity."
+    ],
+    "680b1c48b572259cdd": [
+      "clinic_first_party",
+      "Clinic explicitly says Adeniran is no longer accepting and serves former Ukpong patients. Holiday closure through January 4 is temporary; reopening January 5. Existing named negative status supported."
+    ],
+    "da7e4ac06387c0e2ba": [
+      "clinic_first_party",
+      "Byron explicitly declines new patients and is not a walk-in facility. LDAM link does not override clinic's own statement."
+    ],
+    "41f84e51ae5484f796": [
+      "clinic_first_party",
+      "Original page names Schoettle and Hafezi as taking patients and limits Reycraft to relatives of his existing patients. Announcement year not stated; existing classification retained without new verification date."
+    ],
+    "bf41f65cac2f59f562": [
+      "clinic_first_party",
+      "Talbot explicitly states not accepting new patients. Holiday dates are temporary, not permanent closure."
+    ],
+    "237fb6826c275dbec9": [
+      "clinic_first_party",
+      "Original contact page lists both Aylmer and Straffordville and warns not to send health information by email. No site-specific ongoing intake invitation; existing unknown remains."
+    ],
+    "87f2deb10878f80713": [
+      "clinic_first_party",
+      "Original clinic new-patients page explicitly states no physician accepting; supersedes contradictory secondary directory."
+    ],
+    "b0a8aec3dde7f2877f": [
+      "clinic_first_party",
+      "Original clinician page describes appointments for existing patients and holiday walk-in schedule, not new ongoing attachment. Unknown retained."
+    ],
+    "2237925a9710d94f4a": [
+      "clinic_first_party",
+      "Named physician explicitly invites requests for waitlist placement; urgent after-hours service distinct. No immediate enrolment."
+    ],
+    "e5ec0002d72fd66e8c": [
+      "clinic_first_party",
+      "Dr Vu's original site explicitly declines new patients; December 23 to January 3 holiday closure is temporary."
+    ],
+    "fff056cd53f4585cc0": [
+      "clinic_first_party",
+      "Original centre homepage invites new primary-care applications across locations restricted to Indigenous people or direct household members of current patients. Limited eligibility retained."
+    ],
+    "8dfb21f3c14afe8064": [
+      "clinic_first_party",
+      "Original outreach page confirms both Brantford venues, hours, access barriers and exclusions; drop-in care only, no ongoing attachment application."
+    ]
+  },
+  "pending": {
+    "b23c092ad0f8c775c6": "Direct page inaccessible; current indexed official Greenbrook waitlist does not establish Boardwalk-specific placement or fresh directly reviewed evidence.",
+    "a4eddc4b1defb3672e": "Direct original inaccessible; indexed October 2025 announcement and older team-wide waitlist page cannot establish current individual site intake.",
+    "80f186e8f165a77b2f": "Both clinic-owned pages reopened: contact names Nwoko and Altaf accepting; Squarespace clinic policy at same Waterloo suite explicitly denies family-practice enrolment. Dates/priority unresolved.",
+    "aecf0939d7af3d07c1": "LDAM directory readable; previous Niaz primary-office conflict unresolved; secondary reports only.",
+    "d649ba995bb9852c59": "Greenwich appointment page readable and identifies Brantford; shared family/walk-in form and prior recipient/location conflict not reconciled.",
+    "46e7bc463351c74ec4": "Henry homepage advertises registration; previously conflicting separate clinic page not independently reconciled today. No upgrade.",
+    "6850b6668a7f05dee6": "KGK corporate LinkedIn feed retrieved; no independently established operational date or physician roster.",
+    "671f8a20c9e0c14dca": "Central CHC homepage confirms primary-care services in St Thomas area; current site-specific enrolment capacity not established.",
+    "fadd8973cd410b13a1": "December 8 local news reopened; secondary recruitment report is not current clinic-owned intake evidence.",
+    "f774732145003d13fc": "LFHT general locations page still denies new intake while FAQ confirms named Beaverbrook exception and banner links to application. Do not extend named pathway to other locations.",
+    "186c970317c593c95c": "Team page returned access challenge; contact page available but cannot reconcile provider roster change.",
+    "36a31bd1427cd10116": "Wharnox original page invites inquiries about availability and registration; no roster-capacity statement; link changes not isolated.",
+    "f0327898f257520a62": "Hespeler site offers waitlist; conflicting location and earlier contact information not resolved.",
+    "0eb0418dd7197de7ee": "Phillbrook named Adebola banner and booking remain visible; ongoing enrolment rather than episodic new-patient appointment not established.",
+    "d571ef1ff49b543b9c": "Cambridge Gateway original registration page still identifies Burlington GC Medical in footer. Recipient/location conflict persists; no information submitted.",
+    "713d2566579d385447": "Lynden page still offers location-specific registration; prior separately branded operator/contact discrepancy remains unresolved. Media digest change alone cannot settle it.",
+    "6a162705dfd7989c59": "Indexed original Hopeton page (yesterday) retains in-person waitlist; today's monitor recorded a changed holiday banner. Current visible intake after latest observation not independently established.",
+    "8a32c98bff3e135cee": "Courtland names Ogboghodo and Uba accepting and posts temporary holiday closure; booking alone does not establish continuing roster enrolment.",
+    "9f9f8a30f3efeb43da": "Hospital original access page confirms specialized program open to public; previously reviewed referral form not freshly independently checked. Existing restricted pathway retained.",
+    "b21109138735c4b58b": "Wharncliffe original page offers registration upload for family medicine, but explicit present roster capacity and changed content not established.",
+    "2930909fcc84a1f6ef": "Original Bleams page retains Ike wait, Dwivedi limited spaces, Qayyum not accepting; indexed holiday banner differs from latest automated observation. Preserve waitlist; latest material change not fully isolated.",
+    "56418c5ac309250d64": "Medicare clinic advertises named family-practice appointments; ongoing rostering distinct from booking not demonstrated.",
+    "oncare-tillsonburg-review-20261116": "Operator again states planned March 2027 opening, not operational.",
+    "waterloo-family-care-future-20261119": "Operator explicitly states family care coming soon and registration open; no current site-specific attachment.",
+    "oxford-oht-woodstock-alnoman-20261124": "Oxford OHT original directory reopened; independent Al-Noman identity and relation to existing c275 at suite not resolved.",
+    "oxfordia-suite-discrepancy-20261124": "Original Oxfordia domain remains inaccessible; Oxford OHT listing cannot settle suite/contact or current intake.",
+    "cardinal-waterloo-preopening-20261221": "Operator page advertises January 2027 opening and advance registration; no current operation.",
+    "white-oaks-dearness-20261231": "Original site announces open at 1074 Dearness Unit 80; existing c276 already represents practice. Current ongoing care model and intake not expressly established.",
+    "stellarcare-london-suite305-20261231": "Operator lists London at 240 Wharncliffe Rd N, registering now with booking coming soon. No operating date/current roster or exact suite corroborated independently today.",
+    "ernest-medical-london-20261231": "Employer recruitment ad at 1401 Ernest Avenue accessible; no clinic-owned ongoing-care or opening statement.",
+    "3c461f1dc6f4465df6": "Oxford OHT directory reopened; individual provider changes and Al-Noman identity not fully reconciled.",
+    "371ac88b41dbe406fc": "LDAM directory retrieved; same-day earlier audit records aesthetic/episodic alternatives, no current clinic-owned ongoing family roster established.",
+    "manual-20261219-khan-belmont": "CPSO individual read-only snapshot dated December 30 confirms registration record; not current office occupancy or intake confirmation.",
+    "c7c18447ee184c4b63": "LDAM directory reopened; independent first-party ownership of Dundas registration route and actual placement remain unverified.",
+    "a94c6cfb6cb7ecdcea": "CPSO advanced search returned offline read-only view; CNO register endpoint inaccessible. Census incomplete.",
+    "b6daf7b87b0ff0ca41": "CPSO advanced search returned offline read-only view; CNO register endpoint inaccessible. Census incomplete.",
+    "50f28822546cc01936": "CPSO advanced search returned offline read-only view; CNO register endpoint inaccessible. Census incomplete."
+  },
+  "extra": {
+    "80f186e8f165a77b2f": [
+      "https://clementine-ranunculus-845s.squarespace.com/walk-in-clinic"
+    ],
+    "045825d5c3a35578b1": [
+      "https://townlineclinic.com/booking/"
+    ],
+    "7cbe7de9def8540c9b": [
+      "https://www.ontario.ca/page/health-care-connect-find-family-doctor-or-nurse-practitioner"
+    ],
+    "f774732145003d13fc": [
+      "https://londonfht.ca/frequently-asked-questions/",
+      "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/"
+    ],
+    "186c970317c593c95c": [
+      "https://www.eefht.ca/contact-us/"
+    ],
+    "a4eddc4b1defb3672e": [
+      "https://tworiversfht.ca/now-accepting-patients-to-our-wait-list/"
+    ],
+    "oxfordia-suite-discrepancy-20261124": [
+      "https://oxfordiamedical.com/"
+    ]
+  }
+}

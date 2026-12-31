@@ -83,6 +83,9 @@ jobs:
       - name: Apply exact-input December 30 audited review dispositions
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[review-dec30]')
         run: python scripts/apply_review_decisions_20261230.py
+      - name: Apply exact-input December 31 audited review dispositions
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[review-dec31]')
+        run: python scripts/apply_review_decisions_20261231.py
       - name: Validate database and create Word/PDF/map from published records only
         run: |
           python scripts/validate.py
@@ -132,7 +135,7 @@ jobs:
             fi
           fi
       - name: Save monitored evidence and confidently auto-published changes
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[full-audit]') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[review-dec29]') || contains(github.event.head_commit.message, '[review-dec30]')))
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[full-audit]') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[review-dec29]') || contains(github.event.head_commit.message, '[review-dec30]') || contains(github.event.head_commit.message, '[review-dec31]')))
         run: |
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git config user.name 'github-actions[bot]'

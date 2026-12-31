@@ -17,7 +17,7 @@ import requests
 
 
 FILES = ("index.html", "report.json", "documents/primary-care-directory.docx",
-         "documents/primary-care-directory.pdf")
+         "documents/primary-care-directory.pdf", "review.html")
 
 
 def verify(base_url, site_dir, session=requests, attempts=6, pause=15):

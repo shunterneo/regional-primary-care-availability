@@ -36,9 +36,10 @@ with tempfile.TemporaryDirectory() as tmp:
     )
     (root / FILES[2]).write_bytes(b"PK\x03\x04fake-zip")
     (root / FILES[3]).write_bytes(b"%PDF-1.7 fake")
+    (root / "review.html").write_text("<html>Review inbox</html>")
     data = {name: (root / name).read_bytes() for name in FILES}
     url = "https://example.github.io/regional-primary-care-availability/"
-    assert verify(url, root, session=FakeSession(data), attempts=1)["files"] == 4
+    assert verify(url, root, session=FakeSession(data), attempts=1)["files"] == 5
     tampered = dict(data)
     tampered["report.json"] = b'{"count": 2}'
     try:
@@ -46,4 +47,10 @@ with tempfile.TemporaryDirectory() as tmp:
         raise AssertionError("Mismatch must fail")
     except RuntimeError as exc:
         assert "report.json" in str(exc)
-print("PASS: all four synchronized files accepted; mismatched report rejected")
+    tampered = dict(data, **{"review.html": b"stale review inbox"})
+    try:
+        verify(url, root, session=FakeSession(tampered), attempts=1)
+        raise AssertionError("Stale review inbox must fail")
+    except RuntimeError as exc:
+        assert "review.html" in str(exc)
+print("PASS: all five synchronized files accepted; mismatched report and review inbox rejected")
