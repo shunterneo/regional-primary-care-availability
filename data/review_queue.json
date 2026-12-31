@@ -35205,7 +35205,7 @@
       "new_hash": "be30c58a8061877f9c87ee3de03553460fe8a2d1798a3d5c0fe977cbe3184cfd",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "0f1aaab2cf5f4c6282346de4c6f16a07e63c191dad9967c7342dcc7673d79346",
         "link_targets": "ee14304b25292c13d1414835faa0157aaf92d01638147a09df7e6eecf67c939a",
@@ -35231,13 +35231,14 @@
         "OUR FULL STORY Contact Us Synergy Centre, your trusted London dental practice, is currently accepting new patients."
       ],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-30: Synergy About and family medicine sources reviewed; changed links and current intake not established.",
-      "reviewed_on": "2026-12-30",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-30: Synergy About and family medicine sources reviewed; changed links and current intake not established.\n2026-12-31: Current About/Contact explicitly describes dental new-patient invitation and rostered family-medicine appointments; linked family-medicine page identifies Tetelbaum’s enrolled-patient FHO workflow. Address 1635 Hyde Park #101 and reception agree. No new family roster claim; existing c132 unknown remains accurate.",
+      "reviewed_on": "2026-12-31",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://synergycentre.ca/about-us/about-us"
+        "https://synergycentre.ca/about-us/about-us",
+        "https://synergycentre.ca/services/family-medicine"
       ],
-      "review_blocker": "Synergy About and family medicine sources reviewed; changed links and current intake not established."
+      "review_blocker": ""
     },
     {
       "id": "148f3cf53c76f63678",
@@ -35251,7 +35252,7 @@
       "new_hash": "8efa8c1caa6244efe8ec7c9154f05586dbf64b42ed0995e8814ece467d061381",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "74f032b604b52d889ad2cb4f318518b6806cdb802c2a3bc17b36cbf6649d9f89",
         "link_targets": "4b59fbdb4023ae846fd7757bcae9f15a19aba764d6aecc2165ebf238e43ecd12",
@@ -35275,13 +35276,13 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-30: Cobblestone Burford team page read; no verified family physician roster and staff changes unresolved.",
-      "reviewed_on": "2026-12-30",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-30: Cobblestone Burford team page read; no verified family physician roster and staff changes unresolved.\n2026-12-31: Current Burford team page expressly names Dr. Joanne Ozog-Bartlett as family physician, medical services independent of Cobblestone rehab, 3 Maple Ave N. Rehab team and contacts are not the physician’s registration path. This reconciles the exact host-team event; existing c133 unknown direct phone, roster and care capacity retained.",
+      "reviewed_on": "2026-12-31",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
         "https://cobblestonemedicineandrehab.com/our-staff-burford/"
       ],
-      "review_blocker": "Cobblestone Burford team page read; no verified family physician roster and staff changes unresolved."
+      "review_blocker": ""
     },
     {
       "id": "6b0af225e506a96e4c",
@@ -35426,7 +35427,7 @@
       "new_hash": "2a20ab010e6facd4cd8108da3bbc4f36ee2ab1895e3807d3db7b93f56679f1d7",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "c9c71da1c99a79a4af8bffd05ec8db86692ef6b33e2b34afd73a69b534f743b2",
         "link_targets": "5a0d576ab9dced6b9482e98e94bc793119d9a255a025165042406a16d596a816",
@@ -35450,13 +35451,16 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-30: St Joseph specialized trauma/violence program; current access details not fully available, no general opening.",
-      "reviewed_on": "2026-12-30",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-30: St Joseph specialized trauma/violence program; current access details not fully available, no general opening.\n2026-12-31: Current public program page and official referral form list verify limited specialized referral route. Original 15714 pages 1–2 require absence of family doctor and significant childhood adversity/neglect (ACE >3) or significant adult trauma. Hospital contact page 519-646-6100 ext 62956 differs from referral-form main switchboard 519-646-6000; fax 519-646-6166 agrees. Existing c195 caution and limited classification unchanged; no guarantee or general family intake, referral-provider scope unresolved.",
+      "reviewed_on": "2026-12-31",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access"
+        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+        "https://www.sjhc.london.on.ca/referral-forms",
+        "https://www.sjhc.london.on.ca/media/15714/download",
+        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/contact-details"
       ],
-      "review_blocker": "St Joseph specialized trauma/violence program; current access details not fully available, no general opening."
+      "review_blocker": ""
     },
     {
       "id": "f8ea1bfb4310c1ddc4",
@@ -35470,7 +35474,7 @@
       "new_hash": "33bf8c7bf2982e0bf1b5e179f1fb9d8c63705255e58abd77b71e692974e7a5fe",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "ae0a45b041c233129db323a99c719d059a3d2aa2a0ca608298f0f9ebb2252ae2",
         "link_targets": "42b10644cd622a271ba2f80614332044583d2a6ccb29742be2b177312e688799",
@@ -35494,13 +35498,15 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-30: Spurline physician absence January 5–17 and generic appointments; provider changes and attachment not reconciled.",
-      "reviewed_on": "2026-12-30",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-30: Spurline physician absence January 5–17 and generic appointments; provider changes and attachment not reconciled.\n2026-12-31: Current About, homepage and booking page name Folorunsho and Wright, same address/phone, physician-specific family-practice booking, and temporary Jan 5–17 2027 absence of Folorunsho. No evidence of permanent departure or new ongoing roster attachment. Preserve c227 named lead/unknown status and call-first; temporary absence not a closure. No booking or form submitted.",
+      "reviewed_on": "2026-12-31",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://spurlinemedclinic.com/about-us/"
+        "https://spurlinemedclinic.com/about-us/",
+        "https://spurlinemedclinic.com/",
+        "https://spurlinemedclinic.com/booking/"
       ],
-      "review_blocker": "Spurline physician absence January 5–17 and generic appointments; provider changes and attachment not reconciled."
+      "review_blocker": ""
     },
     {
       "id": "6d5adb5bda7808d1b1",
@@ -35559,7 +35565,7 @@
       "new_hash": "72b79b21cc0fc48cab25ad729837413d38555ea1deede0b62ae898a516e0762f",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "bf73d7b36129080febc97561b4b226825aa0289d9908ddf2d291bc0744bd7f91",
         "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
@@ -35583,13 +35589,14 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-30: Medicare offers family-practice appointments with four doctors; no explicit new ongoing roster confirmation.",
-      "reviewed_on": "2026-12-30",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-30: Medicare offers family-practice appointments with four doctors; no explicit new ongoing roster confirmation.\n2026-12-31: Current clinic booking page confirms four family-practice appointment names and 720 Westmount E Unit 4 phone 519-900-8950; homepage distinctly highlights Malik/Araoye new-patient booking, four physicians listed. The changed excerpt reflects special-hour dates; external booking link rendered generic service marketing, not verified enrolment. No inference of roster, immediate availability or a broken link from that view; phone-first, unknown c236 unchanged.",
+      "reviewed_on": "2026-12-31",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://medicareclinicandpharmacy.com/booking/"
+        "https://medicareclinicandpharmacy.com/booking/",
+        "https://medicareclinicandpharmacy.com/"
       ],
-      "review_blocker": "Medicare offers family-practice appointments with four doctors; no explicit new ongoing roster confirmation."
+      "review_blocker": ""
     },
     {
       "id": "2d3efe19a65b951038",
@@ -35784,7 +35791,7 @@
       "new_hash": "491f1fb7801115f06cca007d2f2ee47abbcc31509562fbda66ad798da325b974",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "b89e60e81c6a4d3d625d259ca0840022daf16cfc9952e8e3d4ea101a6ad6374d",
         "link_targets": "d8d65bac3dee45291af2ee4fd9fb53230e535daae2f53e6974c66067dcfb28c1",
@@ -35808,13 +35815,14 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-30: Masonville family/walk-in page read; team and link changes not fully reconciled.",
-      "reviewed_on": "2026-12-30",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-30: Masonville family/walk-in page read; team and link changes not fully reconciled.\n2026-12-31: Current homepage retains the same four physicians and 1673 Richmond Street/905-291-1549, advertises walk-in access; booking page labels generic Family Doctor appointments, not express ongoing enrolment. Intraday holiday banner vs special hours conflict; call before visiting as existing c270 advises. No physician departure or roster change inferred; existing care-model uncertainty remains.",
+      "reviewed_on": "2026-12-31",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://masonvilleclinic.com/"
+        "https://masonvilleclinic.com/",
+        "https://masonvilleclinic.com/booking/"
       ],
-      "review_blocker": "Masonville family/walk-in page read; team and link changes not fully reconciled."
+      "review_blocker": ""
     }
   ]
 }
