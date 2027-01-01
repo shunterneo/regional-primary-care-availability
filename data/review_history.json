@@ -16566,5 +16566,56 @@
       "enrolment_guaranteed": false
     },
     "reviewer_note": "Langs explicitly describes Health Care Connect matching to Cambridge or North Dumfries, not guaranteed site placement. Correct public registration phone to the number on the current original page, 1-800-445-1822. Limited matching-program status retained."
+  },
+  {
+    "date": "2027-01-01",
+    "clinic_id": "c028",
+    "clinic_name": "Active Care Medical Centre — Dr. Ankit Sachdeva",
+    "type": "independent_source_review",
+    "old_status": "accepting",
+    "new_status": "accepting",
+    "source": "https://activecaremedicalcentre.com/",
+    "review_sources": [
+      "https://activecaremedicalcentre.com/",
+      "https://activecaremedicalcentre.com/acmc/",
+      "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+      "https://register.cpso.on.ca/physician-info/?cpsonum=274759"
+    ],
+    "reviewer_note": "Clinic site and visually checked blank physician-selection PDF retain Sachdeva and Nasir applications. Dargar is selectable but the January 1 CPSO snapshot lists England practice locations; actual London practice and general family roster unconfirmed. No additional named intake or clinic added. No clinic contact, form submission or guaranteed attachment.",
+    "tier": "clinic_first_party",
+    "scope": "named_clinician"
+  },
+  {
+    "date": "2027-01-01",
+    "clinic_id": "c109",
+    "clinic_name": "Central Community Health Centre",
+    "type": "independent_source_review",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://centralchc.com/",
+    "review_sources": [
+      "https://centralchc.com/",
+      "https://centralchc.com/contact/"
+    ],
+    "reviewer_note": "Official FAQ explicitly confirms phone enquiry for enrolment and no OHIP card required for services; no explicit current roster capacity, so unknown retained. Not walk-in. No clinic contact, form submission or guaranteed attachment.",
+    "tier": "conflicting_or_unconfirmed",
+    "scope": "unverified"
+  },
+  {
+    "date": "2027-01-01",
+    "clinic_id": "c260",
+    "clinic_name": "Phillbrook Family Medical Clinic — Dr. Abiola Adebola",
+    "type": "independent_source_review",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://phillbrookfamilyclinic.ca/",
+    "review_sources": [
+      "https://phillbrookfamilyclinic.ca/",
+      "https://phillbrookfamilyclinic.ca/contact-us/",
+      "https://verismo-libre.com/g/kN7tt8TE"
+    ],
+    "reviewer_note": "Named new-patient banner persists, but following linked booking returned generic platform information, not independently readable enrolment. Telephone inquiry only; ongoing attachment unknown. No clinic contact, form submission or guaranteed attachment.",
+    "tier": "conflicting_or_unconfirmed",
+    "scope": "named_clinician"
   }
 ]

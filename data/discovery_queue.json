@@ -435,6 +435,28 @@
       "reviewed_on": "2026-12-31",
       "review_sources": [],
       "review_blocker": "Employer recruitment ad at 1401 Ernest Avenue accessible; no clinic-owned ongoing-care or opening statement."
+    },
+    {
+      "id": "active-care-dargar-location-conflict-20270101",
+      "detected_at": "2027-01-01",
+      "title": "Active Care Suite 201 — Dr. Saumya Dargar practice-location and intake-scope conflict",
+      "news_link": "https://activecaremedicalcentre.com/acmc/",
+      "original_source": "https://register.cpso.on.ca/physician-info/?cpsonum=274759",
+      "source_type": "manual_public_source_review",
+      "proposed_action": "Verify actual London clinical operation and general family-practice roster scope; do not add a separate clinic or count an additional accepting family doctor until reconciled.",
+      "within_75km": "Existing c028 building point is 50.96 km; clinician's London practice unconfirmed",
+      "current_intake": "unconfirmed",
+      "review_status": "pending",
+      "last_reviewed": "2027-01-01",
+      "note": "Clinic's physician-selection PDF and website name Dr. Dargar in Suite 201, with reproductive medicine/women's health scope. January 1 CPSO snapshot lists practice locations in England. No current Ontario site or general family-practice intake independently established for this physician. Keep existing c028 applications for Sachdeva and Nasir distinct.",
+      "reviewer_note": "January 1: reviewed current clinic pages, blank physician-selection PDF and dated CPSO snapshot; conflict retained. No contact or form submission.",
+      "review_sources": [
+        "https://activecaremedicalcentre.com/",
+        "https://activecaremedicalcentre.com/acmc/",
+        "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+        "https://register.cpso.on.ca/physician-info/?cpsonum=274759"
+      ],
+      "clinic_id": "c028"
     }
   ]
 }

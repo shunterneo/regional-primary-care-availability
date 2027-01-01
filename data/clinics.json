@@ -8,7 +8,7 @@
     "coordinate_source": "https://www.openstreetmap.org/way/564144865",
     "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit"
   },
-  "data_as_of": "2026-12-31",
+  "data_as_of": "2027-01-01",
   "clinics": [
     {
       "id": "c001",
@@ -1550,27 +1550,27 @@
       "address": "1807 Wonderland Road North, Suite 201",
       "clinic_type": "MD",
       "status": "accepting",
-      "intake_detail": "Applications for ongoing family practice are advertised for Dr. Ankit Sachdeva and Dr. Humira Nasir in Suite 201. Use the physician-specific registration PDF and call 519-433-2996 to confirm capacity and a secure submission route; have OHIP information available. Registration does not guarantee attachment.",
+      "intake_detail": "Applications for ongoing family practice are advertised for Dr. Ankit Sachdeva and Dr. Humira Nasir in Suite 201. Use the physician-specific registration PDF and call 519-433-2996 to confirm capacity and a secure submission route; have OHIP information available. Registration does not guarantee attachment. Dr. Dargar is also listed on the registration form, but her actual London practice location and general family-care intake are unconfirmed.",
       "phone": "519-433-2996",
       "providers": "Dr. Ankit Sachdeva; Dr. Humira Nasir (advertised family-practice applications); other physicians have separate scope/capacity",
       "evidence_url": "https://activecaremedicalcentre.com/",
       "clinic_url": "https://activecaremedicalcentre.com/acmc/",
       "source_published": "",
-      "last_reviewed": "2026-12-11",
+      "last_reviewed": "2027-01-01",
       "location_quality": "Ontario Health atHome same-civic-address map directions for Bentley Hearing, Unit 102, at 1807 Wonderland Road North; building-level point, not a suite entrance.",
       "community_distance_km": 50.96,
-      "notes": "The September 1, 2026 building-management announcement and current physician-selection PDF support the intake pathway. Separate planned Suite 104 pathway is not counted as currently operating. No clinic contact or form submission.",
-      "review_basis": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
+      "notes": "The September 1, 2026 building-management announcement and current physician-selection PDF support the intake pathway. Separate planned Suite 104 pathway is not counted as currently operating. No clinic contact or form submission. 2027-01-01: January 1 review: the clinic's website and physician-selection PDF continue to advertise family-practice applications for Dr. Sachdeva and Dr. Nasir. Dr. Dargar is also selectable, but her January 1 CPSO snapshot still lists practice locations in England; actual London office operation and general family-care intake are not established for her. Her advertised reproductive medicine/women's health scope does not establish an open general roster. Suite 104 remains separately recorded.",
+      "review_basis": "January 1 review: the clinic's website and physician-selection PDF continue to advertise family-practice applications for Dr. Sachdeva and Dr. Nasir. Dr. Dargar is also selectable, but her January 1 CPSO snapshot still lists practice locations in England; actual London office operation and general family-care intake are not established for her. Her advertised reproductive medicine/women's health scope does not establish an open general roster. Suite 104 remains separately recorded.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://activecaremedicalcentre.com/",
       "intake_verification": {
         "tier": "clinic_first_party",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-11",
+        "reviewed_on": "2027-01-01",
         "method": "public_webpage_review",
         "source_url": "https://activecaremedicalcentre.com/",
-        "finding": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
+        "finding": "January 1 review: the clinic's website and physician-selection PDF continue to advertise family-practice applications for Dr. Sachdeva and Dr. Nasir. Dr. Dargar is also selectable, but her January 1 CPSO snapshot still lists practice locations in England; actual London office operation and general family-care intake are not established for her. Her advertised reproductive medicine/women's health scope does not establish an open general roster. Suite 104 remains separately recorded.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -1586,27 +1586,29 @@
       "coordinate_quality": "Ontario Health atHome same-civic-address map directions for Bentley Hearing, Unit 102, at 1807 Wonderland Road North; building-level point, not a suite entrance.",
       "coordinate_checked_on": "2026-12-11",
       "application_url": "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
-      "intake_reviewed_on": "2026-12-11",
+      "intake_reviewed_on": "2027-01-01",
       "confidence": "High for advertised named family-practice application pathway; actual availability unconfirmed.",
       "ongoing_care_review": {
-        "reviewed_on": "2026-12-11",
-        "finding": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
-        "sources": [
-          "https://activecaremedicalcentre.com/",
-          "https://activecaremedicalcentre.com/acmc/",
-          "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
-          "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf"
-        ]
-      },
-      "online_review": {
-        "reviewed_on": "2026-12-11",
-        "finding": "The clinic's current site identifies Dr. Ankit Sachdeva and Dr. Humira Nasir (spelling varies on clinic materials) in Suite 201 as accepting patients, and the current physician-selection registration PDF offers both as selectable physicians and instructs applicants to confirm availability. No current attachment guarantee, named roster size, catchment or start time established. Dr. Dargar's reproductive medicine/women's health intake is not assumed to be general primary care; Suite 104's future clinician is separately recorded.",
+        "reviewed_on": "2027-01-01",
+        "finding": "January 1 review: the clinic's website and physician-selection PDF continue to advertise family-practice applications for Dr. Sachdeva and Dr. Nasir. Dr. Dargar is also selectable, but her January 1 CPSO snapshot still lists practice locations in England; actual London office operation and general family-care intake are not established for her. Her advertised reproductive medicine/women's health scope does not establish an open general roster. Suite 104 remains separately recorded.",
         "sources": [
           "https://activecaremedicalcentre.com/",
           "https://activecaremedicalcentre.com/acmc/",
           "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
           "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
-          "https://www.southwesthealthline.ca/mapService.aspx?id=174946"
+          "https://register.cpso.on.ca/physician-info/?cpsonum=274759"
+        ]
+      },
+      "online_review": {
+        "reviewed_on": "2027-01-01",
+        "finding": "January 1 review: the clinic's website and physician-selection PDF continue to advertise family-practice applications for Dr. Sachdeva and Dr. Nasir. Dr. Dargar is also selectable, but her January 1 CPSO snapshot still lists practice locations in England; actual London office operation and general family-care intake are not established for her. Her advertised reproductive medicine/women's health scope does not establish an open general roster. Suite 104 remains separately recorded.",
+        "sources": [
+          "https://activecaremedicalcentre.com/",
+          "https://activecaremedicalcentre.com/acmc/",
+          "https://activecaremedicalcentre.com/2026/09/01/new-family-doctors/",
+          "https://activecaremedicalcentre.com/wp-content/uploads/2026/11/New-Patients-Application-Form-Web.pdf",
+          "https://www.southwesthealthline.ca/mapService.aspx?id=174946",
+          "https://register.cpso.on.ca/physician-info/?cpsonum=274759"
         ]
       },
       "auto_updates_enabled": false
@@ -5698,7 +5700,7 @@
       "care_model_basis": "Named organization identifies primary family physician or nurse practitioner services at this office.",
       "care_model_source": "https://centralchc.com/contact/",
       "source_published": "",
-      "notes": "Phone enrolment route reviewed November 18, 2026; no form submitted or personal information entered.",
+      "notes": "Phone enrolment route reviewed November 18, 2026; no form submitted or personal information entered. 2027-01-01: Current official FAQ instructs prospective patients to telephone for enrolment and states an OHIP card is not required for services. No current explicit open-roster invitation on the homepage; capacity and eligibility remain unconfirmed. Not a walk-in clinic.",
       "clinic_address_verified": true,
       "address_verification_source": "https://centralchc.com/contact/",
       "address_verified_on": "2026-11-12",
@@ -5709,17 +5711,17 @@
       "intake_reviewed_by_phone": false,
       "status": "unknown",
       "evidence_url": "https://centralchc.com/",
-      "intake_detail": "Central Community Health Centre provides ongoing primary care in St. Thomas, Central Elgin and Southwold Township. Its redesigned website no longer displays the previously reviewed enrolment invitation. Current applications and capacity are unconfirmed; call 519-633-7989 about the current intake route. No closure inferred.",
-      "last_reviewed": "2026-11-27",
-      "review_basis": "Current homepage and programs page reviewed; previous enrolment invitation not visible. Downgraded to unconfirmed, not closed. Public-source review only; no telephone confirmation.",
+      "intake_detail": "Central Community Health Centre provides ongoing physician and NP care for St. Thomas, Central Elgin and Southwold Township. Its contact FAQ directs prospective patients to call 519-633-7989 for enrolment inquiries and says an OHIP card is not required for services. Individual eligibility and current roster capacity remain unconfirmed. Not a walk-in clinic. No closure inferred.",
+      "last_reviewed": "2027-01-01",
+      "review_basis": "Current official FAQ instructs prospective patients to telephone for enrolment and states an OHIP card is not required for services. No current explicit open-roster invitation on the homepage; capacity and eligibility remain unconfirmed. Not a walk-in clinic.",
       "auto_updates_enabled": false,
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "unverified",
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2027-01-01",
         "method": "public_webpage_review",
         "source_url": "https://centralchc.com/",
-        "finding": "Central Community Health Centre provides ongoing primary care in St. Thomas, Central Elgin and Southwold Township. Its redesigned website no longer displays the previously reviewed enrolment invitation. Current applications and capacity are unconfirmed; call 519-633-7989 about the current intake route. No closure inferred.",
+        "finding": "Current official FAQ instructs prospective patients to telephone for enrolment and states an OHIP card is not required for services. No current explicit open-roster invitation on the homepage; capacity and eligibility remain unconfirmed. Not a walk-in clinic.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -5729,19 +5731,20 @@
       "coordinate_quality": "Address-matched OpenStreetMap building/address point; not an entrance or unit",
       "coordinate_reviewed_on": "2026-11-12",
       "online_review": {
-        "reviewed_on": "2026-11-18",
-        "finding": "Current homepage/contact pages direct prospective patients to phone for enrolment and no longer link the previously reviewed Microsoft Forms intake. Replaced the obsolete form/privacy warning with the current phone route; earlier observation retained in history. No clinic contact or form submission.",
+        "reviewed_on": "2027-01-01",
+        "finding": "Current official FAQ instructs prospective patients to telephone for enrolment and states an OHIP card is not required for services. No current explicit open-roster invitation on the homepage; capacity and eligibility remain unconfirmed. Not a walk-in clinic.",
         "sources": [
           "https://centralchc.com/",
           "https://centralchc.com/contact/"
         ]
       },
       "ongoing_care_review": {
-        "reviewed_on": "2026-11-27",
-        "finding": "Central Community Health Centre provides ongoing primary care in St. Thomas, Central Elgin and Southwold Township. Its redesigned website no longer displays the previously reviewed enrolment invitation. Current applications and capacity are unconfirmed; call 519-633-7989 about the current intake route. No closure inferred.",
+        "reviewed_on": "2027-01-01",
+        "finding": "Current official FAQ instructs prospective patients to telephone for enrolment and states an OHIP card is not required for services. No current explicit open-roster invitation on the homepage; capacity and eligibility remain unconfirmed. Not a walk-in clinic.",
         "sources": [
           "https://centralchc.com/",
-          "https://centralchc.com/programs-services/"
+          "https://centralchc.com/programs-services/",
+          "https://centralchc.com/contact/"
         ]
       },
       "walk_in_review": {
@@ -13619,10 +13622,10 @@
       "care_model_source": "https://phillbrookfamilyclinic.ca/",
       "clinic_url": "https://phillbrookfamilyclinic.ca/",
       "evidence_url": "https://phillbrookfamilyclinic.ca/",
-      "intake_detail": "The clinic advertises Dr. Adebola accepting new patients and links to provider-specific booking. Whether this is for ongoing family-practice enrolment rather than a new-patient episodic visit could not be established. Call the clinic's published 519-713-0542 to ask specifically about ongoing family-doctor attachment. No enrolment form verified. Eligibility, roster capacity and immediate attachment unknown.",
+      "intake_detail": "The clinic advertises Dr. Abiola Adebola accepting new patients. On January 1, following the named-provider booking link returned general booking-platform information, not a readable clinic-specific enrolment form. Ongoing attachment remains unconfirmed. Call the clinic's published 519-713-0542 to ask about continuing family-doctor care. Eligibility, roster capacity and immediate attachment are unknown.",
       "source_published": "",
-      "last_reviewed": "2026-12-09",
-      "review_basis": "Clinic's first-party homepage names Dr. Abiola Adebola in a new-patient advertisement and describes continuity and family medicine. The dedicated provider-specific booking link did not expose its appointment type or enrolment fields; the network booking listing labels its new-patient option a virtual visit. No explicit ongoing roster-enrolment wording independently established. Do not infer attachment from generic visits or booking. CPSO September 14 snapshot confirms Dr. Adebola's primary office at the same unit; family practice and walk-in services are documented.",
+      "last_reviewed": "2027-01-01",
+      "review_basis": "January 1: the named physician banner remains, but following its booking link returned generic software-provider content rather than a readable clinic-specific enrolment form. Ongoing family-practice enrolment is unconfirmed. Call clinic reception; no form submitted.",
       "clinic_address_verified": true,
       "address_verification_source": "https://register.cpso.on.ca/physician-info/?cpsonum=283353",
       "address_verified_on": "2026-12-09",
@@ -13634,29 +13637,30 @@
       "coordinate_source": "https://www.southwesthealthline.ca/mapService.aspx?id=191307",
       "coordinate_checked_on": "2026-12-09",
       "coordinate_quality": "Public Healthline map directions destination for same-unit Phillbrook Pharmacy; exact civic address and unit corroborated by CPSO and clinic.",
-      "notes": "Use clinic-published reception number; older CPSO and walk-in directory numbers differ. No form submitted, clinic contacted or individual roster capacity established. The clinic's named advertisement is undated; no claim that all physicians are accepting.",
+      "notes": "Use clinic-published reception number; older CPSO and walk-in directory numbers differ. No form submitted, clinic contacted or individual roster capacity established. The clinic's named advertisement is undated; no claim that all physicians are accepting. 2027-01-01: January 1: the named physician banner remains, but following its booking link returned generic software-provider content rather than a readable clinic-specific enrolment form. Ongoing family-practice enrolment is unconfirmed. Call clinic reception; no form submitted.",
       "confidence": "High for address and named advertisement; ongoing enrolment unconfirmed because booking purpose is not established.",
       "auto_updates_enabled": false,
       "intake_reviewed_by_phone": false,
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "named_clinician",
-        "reviewed_on": "2026-12-09",
+        "reviewed_on": "2027-01-01",
         "method": "public_webpage_review",
         "source_url": "https://phillbrookfamilyclinic.ca/",
-        "finding": "Clinic's first-party homepage names Dr. Abiola Adebola in a new-patient advertisement and describes continuity and family medicine. The dedicated provider-specific booking link did not expose its appointment type or enrolment fields; the network booking listing labels its new-patient option a virtual visit. No explicit ongoing roster-enrolment wording independently established. Do not infer attachment from generic visits or booking. CPSO September 14 snapshot confirms Dr. Adebola's primary office at the same unit; family practice and walk-in services are documented.",
+        "finding": "January 1: the named physician banner remains, but following its booking link returned generic software-provider content rather than a readable clinic-specific enrolment form. Ongoing family-practice enrolment is unconfirmed. Call clinic reception; no form submitted.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
       "online_review": {
-        "reviewed_on": "2026-12-09",
-        "finding": "Clinic's first-party homepage names Dr. Abiola Adebola in a new-patient advertisement and describes continuity and family medicine. The dedicated provider-specific booking link did not expose its appointment type or enrolment fields; the network booking listing labels its new-patient option a virtual visit. No explicit ongoing roster-enrolment wording independently established. Do not infer attachment from generic visits or booking. CPSO September 14 snapshot confirms Dr. Adebola's primary office at the same unit; family practice and walk-in services are documented.",
+        "reviewed_on": "2027-01-01",
+        "finding": "January 1: the named physician banner remains, but following its booking link returned generic software-provider content rather than a readable clinic-specific enrolment form. Ongoing family-practice enrolment is unconfirmed. Call clinic reception; no form submitted.",
         "sources": [
           "https://phillbrookfamilyclinic.ca/",
           "https://verismo-libre.com/g/kN7tt8TE",
           "https://www.verismohealth.com/locations/phillbrook-family-medical-clinic",
           "https://register.cpso.on.ca/physician-info/?cpsonum=283353",
-          "https://www.southwesthealthline.ca/mapService.aspx?id=191307"
+          "https://www.southwesthealthline.ca/mapService.aspx?id=191307",
+          "https://phillbrookfamilyclinic.ca/contact-us/"
         ]
       },
       "uncertainty_reason": "no_current_statement",
