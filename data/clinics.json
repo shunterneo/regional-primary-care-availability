@@ -4015,27 +4015,27 @@
       "address": "185 Robinson Street, Suite 101",
       "clinic_type": "FHT",
       "status": "unknown",
-      "intake_detail": "Norfolk FHT lists referral resources for finding a provider but does not confirm new-patient roster openings at this site. A separate BBN Primary Care Access Clinic serves unattached people living or working in Brantford, Brant or Norfolk by appointment; this is not proof of roster placement.",
+      "intake_detail": "No current office-specific family physician or NP roster opening verified. Norfolk FHT's June 10, 2026 retirement notice directs Dr. Bak's former patients to Health Care Connect for future attachment and states the team no longer maintains an internal waitlist. Register with Health Care Connect at https://www.ontario.ca/page/find-family-doctor-or-nurse-practitioner or 1-800-445-1822; replacement not confirmed. Separate Primary Care Access Clinic appointments are not ongoing enrolment.",
       "phone": "519-582-2323",
-      "providers": "Physicians named on team site include Thorogood; Bak; Nunn; Bijlani; Weiler; Rollins (confirm individual site assignment)",
+      "providers": "Physicians on current team roster: Thorogood; Nunn; Bijlani; Weiler; Rollins (individual site assignment unconfirmed).",
       "evidence_url": "https://norfolkfht.ca/find-a-doctor/",
       "clinic_url": "https://norfolkfht.ca/contact/",
       "source_published": "2026-11-06",
-      "last_reviewed": "2026-11-11",
+      "last_reviewed": "2027-01-01",
       "location_quality": "Street address independently compared with current public source; map marker remains community-centre estimate",
       "community_distance_km": 33.4,
-      "notes": "",
-      "review_basis": "Individual public-source review on 2026-11-11. Reviewed does not mean intake confirmed; no telephone verification.",
+      "notes": "June 10, 2026 official retirement notice (indexed text; direct page challenge) gives September 1, 2026 retirement from Norfolk FHT practice, last care August 28. Current physician roster omits Bak, but older contact page retains her. Notice directs former patients to Health Care Connect and states no internal waitlist; replacement intake not independently confirmed. No claim about licence or other practice. No calls or forms.",
+      "review_basis": "June 10, 2026 official retirement notice (indexed text; direct page challenge) gives September 1, 2026 retirement from Norfolk FHT practice, last care August 28. Current physician roster omits Bak, but older contact page retains her. Notice directs former patients to Health Care Connect and states no internal waitlist; replacement intake not independently confirmed. No claim about licence or other practice. No calls or forms.",
       "care_model": "ongoing",
       "care_model_basis": "Existing primary-care provider directory lists this as family physician, NP attachment or ongoing CHC/FHT care; walk-in service was not comprehensively assessed.",
       "care_model_source": "https://norfolkfht.ca/contact/",
       "intake_verification": {
         "tier": "conflicting_or_unconfirmed",
         "scope": "location",
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2027-01-01",
         "method": "public_webpage_review",
         "source_url": "https://norfolkfht.ca/find-a-doctor/",
-        "finding": "Norfolk FHT lists referral resources for finding a provider but does not confirm new-patient roster openings at this site.",
+        "finding": "June 10, 2026 official retirement notice (indexed text; direct page challenge) gives September 1, 2026 retirement from Norfolk FHT practice, last care August 28. Current physician roster omits Bak, but older contact page retains her. Notice directs former patients to Health Care Connect and states no internal waitlist; replacement intake not independently confirmed. No claim about licence or other practice. No calls or forms.",
         "telephone_confirmed": false,
         "enrolment_guaranteed": false
       },
@@ -4051,14 +4051,31 @@
       "coordinate_source": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/26",
       "coordinate_quality": "Government planning point matched to published street address; not entrance-level geocoding.",
       "online_review": {
-        "reviewed_on": "2026-11-12",
-        "finding": "Reviewed Norfolk FHT information and its doctor-finding route. Hours and access-clinic services do not establish new ongoing-patient intake at these branches.",
+        "reviewed_on": "2027-01-01",
+        "finding": "June 10, 2026 official retirement notice (indexed text; direct page challenge) gives September 1, 2026 retirement from Norfolk FHT practice, last care August 28. Current physician roster omits Bak, but older contact page retains her. Notice directs former patients to Health Care Connect and states no internal waitlist; replacement intake not independently confirmed. No claim about licence or other practice. No calls or forms.",
         "sources": [
-          "https://www.norfolkfht.ca/"
+          "https://norfolkfht.ca/news/dr-margaret-bak-will-be-retiring-from-practice-effective-september-1-2026/",
+          "https://norfolkfht.ca/physicians/",
+          "https://norfolkfht.ca/contact/",
+          "https://norfolkfht.ca/find-a-doctor/",
+          "https://norfolkfht.ca/blog/",
+          "https://norfolkfht.ca/current-positions/"
         ]
       },
       "uncertainty_reason": "no_current_statement",
-      "uncertainty_label": "No current office-specific intake established"
+      "uncertainty_label": "No current office-specific intake established",
+      "ongoing_care_review": {
+        "reviewed_on": "2027-01-01",
+        "finding": "June 10, 2026 official retirement notice (indexed text; direct page challenge) gives September 1, 2026 retirement from Norfolk FHT practice, last care August 28. Current physician roster omits Bak, but older contact page retains her. Notice directs former patients to Health Care Connect and states no internal waitlist; replacement intake not independently confirmed. No claim about licence or other practice. No calls or forms.",
+        "sources": [
+          "https://norfolkfht.ca/news/dr-margaret-bak-will-be-retiring-from-practice-effective-september-1-2026/",
+          "https://norfolkfht.ca/physicians/",
+          "https://norfolkfht.ca/contact/",
+          "https://norfolkfht.ca/find-a-doctor/",
+          "https://norfolkfht.ca/blog/",
+          "https://norfolkfht.ca/current-positions/"
+        ]
+      }
     },
     {
       "id": "c077",

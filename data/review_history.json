@@ -16617,5 +16617,24 @@
     "reviewer_note": "Named new-patient banner persists, but following linked booking returned generic platform information, not independently readable enrolment. Telephone inquiry only; ongoing attachment unknown. No clinic contact, form submission or guaranteed attachment.",
     "tier": "conflicting_or_unconfirmed",
     "scope": "named_clinician"
+  },
+  {
+    "date": "2027-01-01",
+    "clinic_id": "c076",
+    "clinic_name": "Norfolk Family Health Team — Simcoe",
+    "type": "provider_roster_correction",
+    "old_status": "unknown",
+    "new_status": "unknown",
+    "source": "https://norfolkfht.ca/news/dr-margaret-bak-will-be-retiring-from-practice-effective-september-1-2026/",
+    "review_sources": [
+      "https://norfolkfht.ca/news/dr-margaret-bak-will-be-retiring-from-practice-effective-september-1-2026/",
+      "https://norfolkfht.ca/physicians/",
+      "https://norfolkfht.ca/contact/",
+      "https://norfolkfht.ca/find-a-doctor/",
+      "https://norfolkfht.ca/blog/"
+    ],
+    "reviewer_note": "June 10, 2026 indexed official retirement notice gives September 1 retirement from Norfolk FHT; direct notice page challenged, but current official roster omits Bak and older contact page still lists her. Corrected stale provider list, retained unknown intake. Notice states future replacement attachment via Health Care Connect, no internal waitlist. No claim of licence cessation or other practice.",
+    "tier": "conflicting_or_unconfirmed",
+    "scope": "location"
   }
 ]
