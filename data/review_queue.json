@@ -37003,7 +37003,7 @@
       "new_hash": "e05cf88d01baf69550ade744d61f55f0a6e2c434217769daa6723eabece3ef7c",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "c9c71da1c99a79a4af8bffd05ec8db86692ef6b33e2b34afd73a69b534f743b2",
         "link_targets": "5a0d576ab9dced6b9482e98e94bc793119d9a255a025165042406a16d596a816",
@@ -37027,13 +37027,16 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-31: Hospital original access page confirms specialized program open to public; previously reviewed referral form not freshly independently checked. Existing restricted pathway retained.",
-      "reviewed_on": "2026-12-31",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-31: Hospital original access page confirms specialized program open to public; previously reviewed referral form not freshly independently checked. Existing restricted pathway retained.\n2027-01-01: Event prior/current excerpt identical, only visibility_hints hash changed. Original program page says open to public; current hospital referral index links 15723 (read pp. 1–2), requires no family doctor and qualifying significant childhood adversity/neglect (ACE >3) or adult trauma. Provider form fax 519-646-6166; its main switchboard differs from older hospital contact page, extension agrees. Existing limited specialized referral route and disclosed number discrepancy unchanged. No self-referral, specific provider category or capacity confirmed. No clinical listing change.",
+      "reviewed_on": "2027-01-01",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access"
+        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/how-to-access",
+        "https://www.sjhc.london.on.ca/referral-forms",
+        "https://www.sjhc.london.on.ca/media/15723/download",
+        "https://www.sjhc.london.on.ca/areas-of-care/trauma-and-violence-specialized-primary-care-program/contact-details"
       ],
-      "review_blocker": "Hospital original access page confirms specialized program open to public; previously reviewed referral form not freshly independently checked. Existing restricted pathway retained."
+      "review_blocker": ""
     },
     {
       "id": "b21109138735c4b58b",
@@ -37047,7 +37050,7 @@
       "new_hash": "6dc1e4752c2740e5be274d5b8cc4cbb1ad38ebe59e847b58cef6f308e417a87a",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "21f3cac1a27c76208a986d8dc10c93b5a81fd3be2bc85f5588018e4302b3e362",
         "link_targets": "b237f8f8bc20fca4a6924c852e939abf2aecbe297ff9d3827c6680e5ca47af65",
@@ -37071,13 +37074,13 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-31: Wharncliffe original page offers registration upload for family medicine, but explicit present roster capacity and changed content not established.",
-      "reviewed_on": "2026-12-31",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-31: Wharncliffe original page offers registration upload for family medicine, but explicit present roster capacity and changed content not established.\n2027-01-01: Event changed text/visibility only; prior and current excerpts retain same 217 Wharncliffe South contact, named navigation doctors and download/upload instructions. Current original page confirms ongoing family medicine and exact 226-289-7228, distinct Wharnox link and registration upload; footer year changed. Linked blank New-Patients.docx was not readable in the text tool, no claim its contents checked. No explicit current capacity or enrolment guarantee, c200 unknown remains correct. Resolve this content alert only; recheck blank form and current roster if new evidence, no submission.",
+      "reviewed_on": "2027-01-01",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
         "https://wharncliffe.medicalsolutionclinic.com/new-patients/"
       ],
-      "review_blocker": "Wharncliffe original page offers registration upload for family medicine, but explicit present roster capacity and changed content not established."
+      "review_blocker": ""
     },
     {
       "id": "2930909fcc84a1f6ef",
@@ -37184,7 +37187,7 @@
       "new_hash": "8afa8fe28e1f128d06f7d2edaeed3a82a6c66a3890c398179af4c94ef4ad5ac9",
       "extraction_version": "review-context-v2",
       "assessment_version": "intake-hints-v3",
-      "review_status": "pending",
+      "review_status": "reviewed",
       "prior_component_hashes": {
         "text": "9059ee99a6e7d609f8f616b0fd199205e2271b5d61fa86ea94f1e3b3f4a7f972",
         "link_targets": "dc7ce99cce54482b46cc6b96f024f1cb920310e059b1ad7c52da9455ace6478e",
@@ -37208,13 +37211,14 @@
       "possible_claim": "unclear",
       "matched_excerpts": [],
       "note": "Raw public source content or its links changed. Text may be hidden, conditional or dynamically replaced. Verify the visible clinic-specific source; do not infer opening or closure automatically.",
-      "reviewer_note": "2026-12-31: Medicare clinic advertises named family-practice appointments; ongoing rostering distinct from booking not demonstrated.",
-      "reviewed_on": "2026-12-31",
-      "review_outcome": "Unresolved; no intake status change",
+      "reviewer_note": "2026-12-31: Medicare clinic advertises named family-practice appointments; ongoing rostering distinct from booking not demonstrated.\n2027-01-01: Exact prior/current event excerpts show same named family-practice appointment banner and civic contact, changed holiday dates. Current original booking page independently confirms four advertised doctors, 720 Westmount Rd E Unit 4, 519-900-8950 and Jan 1 holiday closure only. The linked Libre URL rendered generic vendor page, not a verified roster or broken link. No new ongoing attachment evidence; retain c236 unknown and phone-first. This disposition resolves event, not intake capacity.",
+      "reviewed_on": "2027-01-01",
+      "review_outcome": "Current public source reviewed; no intake status change",
       "review_sources": [
-        "https://medicareclinicandpharmacy.com/booking/"
+        "https://medicareclinicandpharmacy.com/booking/",
+        "https://verismo-libre.com/b/l5DN1Thd"
       ],
-      "review_blocker": "Medicare clinic advertises named family-practice appointments; ongoing rostering distinct from booking not demonstrated."
+      "review_blocker": ""
     },
     {
       "id": "fff056cd53f4585cc0",
