@@ -187,5 +187,16 @@ class ContextObservationTests(unittest.TestCase):
         self.assertNotIn(key, document_context(banner + before, URL)['component_hashes'])
         self.assertNotEqual(second['component_hashes'][key], document_context(banner.replace('CPSO will', 'Clinic will') + before, url)['component_hashes'][key])
 
+    def test_copyright_year_diagnostic_never_suppresses_raw_changes(self):
+        before = '<p>Family practice accepting applications through 2026.</p><footer>Copyright 2026 © Clinic</footer>'
+        after = before.replace('Copyright 2026', 'Copyright 2027')
+        a = document_context(before, URL); b = document_context(after, URL)
+        key = 'copyright_year_normalized_text_v1'
+        self.assertNotEqual(a['hash'], b['hash'])
+        self.assertNotEqual(a['component_hashes']['text'], b['component_hashes']['text'])
+        self.assertEqual(a['component_hashes'][key], b['component_hashes'][key])
+        c = document_context(after.replace('through 2026', 'through 2027'), URL)
+        self.assertNotEqual(b['component_hashes'][key], c['component_hashes'][key])
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

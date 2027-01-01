@@ -79,6 +79,13 @@ def document_context(content, final_url, format='html'):
     components = {key: hashlib.sha256(json.dumps(digest_input[key], sort_keys=True,
         ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
         for key in ('text', 'link_targets', 'media_targets', 'visibility_hints', 'final_url', 'base_url', 'format')}
+    # Diagnostic only: identify explicit copyright-year rollover without changing
+    # the raw observation digest or suppressing notices. Do not normalize dates
+    # in clinical text, headings, metadata or links. A matching component alone
+    # never authorizes a terminal disposition.
+    if format == 'html':
+        copyright_text = re.sub(r'(?i)((?:copyright\s+(?:©\s*)?|©\s*(?:copyright\s+)?))(?<!\d)(?:19|20)\d{2}(?!\d)', r'\1[year]', text)
+        components['copyright_year_normalized_text_v1'] = hashlib.sha256(copyright_text.encode()).hexdigest()
     if format == 'html' and urlsplit(final_url).hostname == 'register.cpso.on.ca' and urlsplit(final_url).path.rstrip('/') == '/physician-info':
         notice = 'CPSO will be closed from Thursday, December 24 to Friday, January 1.'
         reopen = 'We will reopen on Monday, January 4, at 8:00 a.m.'
